@@ -1,0 +1,7 @@
+/* Estilos compartilhados das telas internas (padrões comuns). Telas específicas: admin-scr-*.css */
+/* Paginação padrão (admin-ui.js › pager) */
+.ui-pager{display:flex;align-items:center;justify-content:center;gap:16px;flex-wrap:wrap;padding:18px 0 6px;font-size:13px;color:var(--muted)}
+.ui-pager-more{font:inherit;font-weight:400;color:var(--label);background:var(--surface);border:1px solid var(--line-strong);border-radius:8px;padding:8px 16px;cursor:pointer}
+.ui-pager-more:hover{background:var(--subtle)}
+.ui-pager-top{font:inherit;color:var(--accent-ink);background:none;border:0;cursor:pointer;padding:4px}
+.ui-pager-more:focus-visible,.ui-pager-top:focus-visible{outline:2px solid var(--accent);outline-offset:2px}

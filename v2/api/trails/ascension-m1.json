@@ -1,0 +1,2768 @@
+{
+  "schemaVersion": 1,
+  "kind": "program",
+  "status": "published",
+  "accent": "#9ca3af",
+  "image": "journey-midjourney.svg",
+  "slug": "ascension-m1",
+  "order": 996,
+  "i18n": {
+    "es": {
+      "name": "Ascensión IA · Módulo 1",
+      "category": "CAMPAMENTO BASE",
+      "signature": "Todo gran viaje empieza aquí.",
+      "statusBadge": "Ruta activa",
+      "heroEyebrow": "Ascensión IA",
+      "heroTitle": "Campamento base: entender la IA y hablar bien con ella.",
+      "heroDescription": "Siete días para entender qué es la IA, qué puede crear y cómo hablarle para que te entienda a la primera.",
+      "overviewTitle": "Lo que vas a dominar",
+      "overviewItems": [
+        "Usar MidJourney con claridad en lugar de adivinar con prompts aleatorios.",
+        "Controlar luz, formato, camara y atmosfera con intencion visual.",
+        "Crear imagenes pensadas para feed, anuncios, stories, campanas y assets de marca."
+      ],
+      "labels": {
+        "module": "Modulo",
+        "keyPoints": "Puntos clave",
+        "prompt": "Prompt de referencia",
+        "practice": "Practica guiada",
+        "terms": "Terminos",
+        "solution": "Respuesta esperada",
+        "quiz": "Checkpoint",
+        "correct": "Respuesta correcta",
+        "takeaway": "Lectura final"
+      }
+    }
+  },
+  "modules": [
+    {
+      "id": "ascension-m1-d1",
+      "number": 1,
+      "status": "published",
+      "i18n": {
+        "es": {
+          "title": "Día 01 · ¿Qué es la inteligencia artificial?",
+          "summary": "Entender qué es la inteligencia artificial y reconocerla en tu día a día.",
+          "outcome": "Al terminar, sabrás qué es la IA, dónde la usas cada día y qué puede hacer por ti.",
+          "intro": "Hoy empieza tu viaje. En este primer día descubrirás qué es la inteligencia artificial, dónde la usas ya sin darte cuenta y qué puede hacer por ti.",
+          "keyPoints": [],
+          "promptExample": "",
+          "practice": null,
+          "quiz": null,
+          "takeaway": "La IA es un programa que aprendió de ejemplos: te ayuda, pero tú decides.",
+          "steps": [
+            {
+              "type": "text",
+              "title": "¿Qué es la inteligencia artificial?",
+              "content": "Hoy empieza tu viaje. En este primer día descubrirás qué es la inteligencia artificial, dónde la usas ya sin darte cuenta y qué puede hacer por ti.\n\nSeguro que has oído hablar de ella en las noticias, en el trabajo o en una conversación con amigos. A veces suena a algo complicado, lejano o incluso un poco inquietante.\n\nLa buena noticia es que no necesitas saber de tecnología para entenderla. Vamos a empezar desde cero, con ejemplos de tu día a día.\n\n**¡Nia te cuenta un secreto!** Es muy probable que hoy ya hayas usado inteligencia artificial antes del desayuno.\n\nAsí será tu camino de hoy:",
+              "flow": [
+                {
+                  "tag": "01 · LA ESCUCHAS",
+                  "title": "Está en todas partes",
+                  "text": "En las noticias, en el trabajo y en las conversaciones con amigos."
+                },
+                {
+                  "tag": "02 · LA USAS",
+                  "title": "Sin darte cuenta",
+                  "text": "Tu celular la usa cada día: al escribir, al buscar una ruta o al ver tus fotos."
+                },
+                {
+                  "tag": "03 · LA ENTIENDES",
+                  "title": "Desde hoy",
+                  "text": "Con ejemplos de tu día a día, sin palabras técnicas."
+                }
+              ],
+              "level": "Campamento base",
+              "objective": "Entender qué es la inteligencia artificial y reconocerla en tu día a día.",
+              "nia": "¡Hola! Soy Nia y voy a acompañarte en cada paso. Antes de crear nada, vamos a entender qué es eso que todo el mundo llama «IA». ¿Empezamos?",
+              "badge": "Primer paso",
+              "plan": [
+                "Descubre qué es la IA con palabras sencillas.",
+                "Encuentra la IA que ya usas cada día.",
+                "Distingue lo que usa IA de lo que no.",
+                "Mira cómo una frase se convierte en una imagen.",
+                "Conoce lo que la IA puede hacer y lo que no.",
+                "Elige en qué te gustaría que te ayudara."
+              ],
+              "id": "ascension-m1-d1-s1"
+            },
+            {
+              "type": "text",
+              "title": "La IA, en palabras sencillas",
+              "content": "La **inteligencia artificial (IA)** es un programa de computador que aprendió a hacer tareas que antes solo hacía una persona: entender lo que escribes, reconocer una cara en una foto, traducir un texto o recomendarte una canción.\n\n¿Cómo lo aprendió? Igual que tú aprendiste a reconocer a un perro de niño: nadie te dio una regla exacta, viste muchos perros distintos y tu cabeza encontró lo que tienen en común.\n\nLa IA hace algo parecido. Revisa muchísimos ejemplos, encuentra **patrones** (lo que se repite) y con eso responde a cosas nuevas.\n\n**Un consejo de Nia:** cuando escuches «IA», piensa en «un programa que aprendió de ejemplos». Con esa idea ya entiendes lo más importante.",
+              "flow": [
+                {
+                  "tag": "01 · APRENDE",
+                  "title": "Muchos ejemplos",
+                  "text": "Revisa miles de fotos, textos o canciones."
+                },
+                {
+                  "tag": "02 · RECONOCE",
+                  "title": "Patrones",
+                  "text": "Descubre lo que se repite: la forma de un perro, cómo se escribe un saludo."
+                },
+                {
+                  "tag": "03 · RESPONDE",
+                  "title": "Una tarea nueva",
+                  "text": "Reconoce a un perro que nunca había visto o te sugiere cómo terminar tu frase."
+                }
+              ],
+              "id": "ascension-m1-d1-s2"
+            },
+            {
+              "type": "quiz",
+              "title": "Pon a prueba lo aprendido",
+              "question": "¿Cuál de estas frases describe mejor a la inteligencia artificial?",
+              "options": [
+                "Un robot que piensa y siente como una persona.",
+                "Un programa que aprendió de muchos ejemplos para hacer tareas.",
+                "Un buscador que copia respuestas de internet.",
+                "Una persona escondida que responde por la computadora."
+              ],
+              "correctIndex": 1,
+              "explanation": "¡Lo conseguiste! La IA es un programa que aprendió de muchísimos ejemplos. No piensa ni siente: reconoce patrones y con ellos resuelve tareas.",
+              "niaHint": "¡Casi lo tienes! Recuerda cómo aprendiste a reconocer a un perro: viendo muchos ejemplos. ¡Inténtalo nuevamente!",
+              "id": "ascension-m1-d1-s3"
+            },
+            {
+              "type": "text",
+              "title": "La IA que ya usas cada día",
+              "content": "Ahora que sabes qué es, vas a descubrir algo curioso: la IA ya está en tu bolsillo. Muchas cosas que haces con tu celular funcionan gracias a ella.\n\nToca cada tarjeta y descubre dónde se esconde.",
+              "cardsHint": "Toca cada tarjeta para descubrir cómo te ayuda la IA.",
+              "cards": [
+                {
+                  "front": "El teclado de tu celular",
+                  "image": {
+                    "id": "asc-d1-teclado",
+                    "label": "El teclado de tu celular",
+                    "ratio": "4/3"
+                  },
+                  "back": "**Te sugiere la siguiente palabra.** Aprendió de cómo escribe la gente y adivina lo que vas a decir."
+                },
+                {
+                  "front": "Tu app de mapas",
+                  "image": {
+                    "id": "asc-d1-mapa",
+                    "label": "Tu app de mapas",
+                    "ratio": "4/3"
+                  },
+                  "back": "**Encuentra el camino más rápido.** Aprende cómo se mueve el tráfico y te avisa si hay un atasco."
+                },
+                {
+                  "front": "Tu galería de fotos",
+                  "image": {
+                    "id": "asc-d1-galeria",
+                    "label": "Tu galería de fotos",
+                    "ratio": "4/3"
+                  },
+                  "back": "**Reconoce caras.** Agrupa todas las fotos en las que aparece la misma persona."
+                },
+                {
+                  "front": "Tus series y canciones",
+                  "image": {
+                    "id": "asc-d1-series",
+                    "label": "Tus series y canciones",
+                    "ratio": "4/3"
+                  },
+                  "back": "**Te recomienda qué ver o escuchar.** Aprende de lo que te gusta y te sugiere algo parecido."
+                },
+                {
+                  "front": "El traductor",
+                  "image": {
+                    "id": "asc-d1-traductor",
+                    "label": "El traductor",
+                    "ratio": "4/3"
+                  },
+                  "back": "**Traduce un texto o un menú con una foto.** Aprendió de millones de frases en distintos idiomas."
+                },
+                {
+                  "front": "Tu correo",
+                  "image": {
+                    "id": "asc-d1-correo",
+                    "label": "Tu correo",
+                    "ratio": "4/3"
+                  },
+                  "back": "**Separa el correo basura.** Reconoce los mensajes sospechosos y los aparta de tu bandeja."
+                }
+              ],
+              "id": "ascension-m1-d1-s4"
+            },
+            {
+              "type": "text",
+              "title": "¿Usa IA o no?",
+              "content": "No todo lo que hace una máquina es inteligencia artificial. La diferencia está en si **aprendió de ejemplos** o solo **sigue una orden fija**. Lleva cada carta a su lado: arrástrala o usa los botones.",
+              "chip": "Práctica",
+              "swipe": {
+                "question": "¿Esto usa inteligencia artificial?",
+                "left": "Usa IA",
+                "right": "No usa IA",
+                "done": "Ya sabes reconocer la IA: aprende de ejemplos y no solo sigue una orden fija.",
+                "cards": [
+                  {
+                    "text": "Tu celular te sugiere la siguiente palabra mientras escribes",
+                    "side": "left",
+                    "ok": "Aprendió de cómo escribe la gente.",
+                    "why": "Nadie le dio una lista de frases: aprendió de muchísimos mensajes."
+                  },
+                  {
+                    "text": "Una calculadora suma 25 + 17",
+                    "side": "right",
+                    "ok": "Sigue una regla fija: siempre suma igual.",
+                    "why": "La calculadora no aprendió nada: aplica una regla que alguien le puso."
+                  },
+                  {
+                    "text": "Tu plataforma de series te recomienda una película parecida a la última que viste",
+                    "side": "left",
+                    "ok": "Aprende de tus gustos.",
+                    "why": "Mira lo que te gustó y lo compara con lo que les gustó a otras personas."
+                  },
+                  {
+                    "text": "Tu despertador suena a las 7:00 porque lo programaste",
+                    "side": "right",
+                    "ok": "Cumple una orden fija: tú le dijiste la hora.",
+                    "why": "El despertador hace exactamente lo que le dijiste, sin aprender nada."
+                  },
+                  {
+                    "text": "Tu galería encuentra todas las fotos en las que aparece tu mamá",
+                    "side": "left",
+                    "ok": "Reconoce caras: eso es IA.",
+                    "why": "Para reconocer una cara tuvo que aprender de muchas fotos."
+                  },
+                  {
+                    "text": "Un interruptor enciende la luz de la sala",
+                    "side": "right",
+                    "ok": "Solo cierra un circuito: no aprende.",
+                    "why": "Un interruptor siempre hace lo mismo cuando lo tocas."
+                  }
+                ]
+              },
+              "id": "ascension-m1-d1-s5"
+            },
+            {
+              "type": "text",
+              "title": "La IA que crea",
+              "content": "Hasta ahora viste una IA que **reconoce y recomienda**. Hay otra que va un paso más allá: **crea cosas nuevas**. Se llama **IA generativa**.\n\nLe escribes lo que necesitas con tus palabras, como si hablaras con alguien, y en segundos te responde con un texto, una idea o una imagen que no existía.\n\nLas más conocidas son asistentes como **ChatGPT, Claude o Gemini**. Mira esta conversación:",
+              "chat": {
+                "tool": "ChatGPT",
+                "messages": [
+                  {
+                    "role": "user",
+                    "text": "Tengo arroz, huevos y tomate. ¿Qué puedo cocinar hoy en menos de 20 minutos?"
+                  },
+                  {
+                    "role": "ai",
+                    "text": "¡Un arroz salteado con huevo y tomate!\n1. Sofríe el tomate picado con un poco de aceite.\n2. Agrega el arroz cocido y mezcla.\n3. Haz un hueco, rompe los huevos y revuelve hasta que cuajen.\n4. Sazona con sal y pimienta. ¡Listo!"
+                  }
+                ]
+              },
+              "id": "ascension-m1-d1-s6"
+            },
+            {
+              "type": "text",
+              "title": "De una frase a una imagen",
+              "content": "La IA generativa también crea imágenes. Escribes una frase que describe lo que imaginas y la herramienta la convierte en una imagen nueva.\n\nLo que le escribes a la IA se llama **prompt**. Es tu forma de decirle qué quieres. En los próximos días aprenderás a escribirlos muy bien; hoy solo mira la magia.",
+              "flow": [
+                {
+                  "tag": "01 · IMAGINA",
+                  "title": "Tu idea",
+                  "text": "Una cafetería frente al mar."
+                },
+                {
+                  "tag": "02 · DESCRIBE",
+                  "title": "Tu prompt",
+                  "text": "Una cafetería acogedora frente al mar, con grandes ventanales, plantas y luz natural."
+                },
+                {
+                  "tag": "03 · RECIBE",
+                  "title": "Una imagen nueva",
+                  "image": {
+                    "id": "mj-m1-cafeteria-mar",
+                    "label": "La cafetería frente al mar",
+                    "ratio": "4/3"
+                  }
+                }
+              ],
+              "id": "ascension-m1-d1-s7"
+            },
+            {
+              "type": "text",
+              "title": "Cada tarea con su IA",
+              "content": "La IA está detrás de muchas tareas distintas. Toca una tarea y después la IA que la resuelve.",
+              "chip": "Práctica",
+              "connect": {
+                "question": "Une cada tarea con la IA que la resuelve.",
+                "leftLabel": "La tarea",
+                "rightLabel": "La IA",
+                "done": "Ya sabes que hay una IA distinta para cada tarea.",
+                "left": [
+                  {
+                    "text": "Escribir un mensaje de cumpleaños para tu abuela",
+                    "ok": "Un asistente de IA escribe textos a partir de lo que le pides.",
+                    "why": "Piensa en la IA con la que conversas por escrito."
+                  },
+                  {
+                    "text": "Crear la imagen de una cafetería que no existe",
+                    "ok": "Un asistente como ChatGPT o Gemini también crea imágenes nuevas a partir de tu descripción.",
+                    "why": "Aquí se crea algo que no existía: una imagen."
+                  },
+                  {
+                    "text": "Llegar al trabajo esquivando el tráfico",
+                    "ok": "La IA del mapa aprende cómo se mueve el tráfico.",
+                    "why": "¿Qué app usas para encontrar el camino?"
+                  },
+                  {
+                    "text": "Encontrar todas las fotos de tu perro",
+                    "ok": "La galería reconoce lo que aparece en cada foto.",
+                    "why": "Busca la IA que reconoce lo que hay en tus fotos."
+                  }
+                ],
+                "right": [
+                  {
+                    "text": "La IA de tu app de mapas"
+                  },
+                  {
+                    "text": "Un asistente de IA que escribe"
+                  },
+                  {
+                    "text": "La IA de tu galería de fotos"
+                  },
+                  {
+                    "text": "Un asistente de IA que crea imágenes"
+                  }
+                ],
+                "pairs": [
+                  1,
+                  3,
+                  0,
+                  2
+                ]
+              },
+              "id": "ascension-m1-d1-s8"
+            },
+            {
+              "type": "text",
+              "title": "Lo que la IA puede y no puede hacer",
+              "content": "La IA es una gran ayudante, pero no es mágica ni lo sabe todo. Conocer sus límites te ayuda a usarla con confianza.\n\n**Sí puede:** escribir, resumir, explicarte un tema, darte ideas, traducir y crear imágenes en segundos.\n\n**No puede:** pensar ni sentir como una persona, ni conocer tu vida si tú no se la cuentas.\n\n**Puede equivocarse:** a veces responde algo falso con mucha seguridad. Por eso, lo importante siempre lo compruebas tú.\n\n**¡Nia te cuenta un secreto!** La IA no te reemplaza: te ayuda. Tú decides qué pedir y qué hacer con lo que responde.",
+              "id": "ascension-m1-d1-s9"
+            },
+            {
+              "type": "fill_blanks",
+              "title": "Tú tienes las bases",
+              "instruction": "Repasa lo que aprendiste hoy. Selecciona las palabras correctas y completa la frase.",
+              "sentence": "La inteligencia artificial aprende de muchos ___ para reconocer ___ y hacer tareas. Puede equivocarse, por eso lo importante siempre lo ___ tú. Lo que le escribes para pedirle algo se llama ___.",
+              "answers": [
+                "ejemplos",
+                "patrones",
+                "compruebas",
+                "prompt"
+              ],
+              "options": [
+                "ejemplos",
+                "patrones",
+                "compruebas",
+                "prompt",
+                "sentimientos",
+                "adivinas",
+                "contraseña"
+              ],
+              "explanation": "¡Lo hiciste genial! Ya entiendes cómo aprende la IA, por qué hay que revisar lo que dice y cómo se llama lo que le escribes.",
+              "niaHint": "¡Casi lo tienes! Recuerda: la IA aprende de ejemplos, encuentra lo que se repite y tú tienes la última palabra. ¡Inténtalo nuevamente!",
+              "id": "ascension-m1-d1-s10"
+            },
+            {
+              "type": "builder",
+              "title": "¿En qué te gustaría que te ayudara?",
+              "instruction": "Ahora piensa en tu vida. Elige dónde y en qué te gustaría que la IA te ayudara. No hay respuestas incorrectas: lo usaremos en los próximos días.",
+              "sentence": "Me gustaría que la IA me ayudara ___ a ___.",
+              "groups": [
+                {
+                  "label": "Dónde",
+                  "options": [
+                    "en casa",
+                    "en mi trabajo",
+                    "en mis estudios",
+                    "en mi emprendimiento"
+                  ],
+                  "key": "donde"
+                },
+                {
+                  "label": "En qué",
+                  "options": [
+                    "escribir mensajes y textos",
+                    "organizar mi semana",
+                    "crear imágenes",
+                    "aprender algo nuevo"
+                  ],
+                  "key": "tarea"
+                }
+              ],
+              "answers": [
+                "en casa",
+                "escribir mensajes y textos"
+              ],
+              "explanation": "¡Muy buena elección! Guarda esta idea: en los próximos días aprenderás a pedírselo a la IA paso a paso.",
+              "niaHint": "Elige una opción en cada grupo.",
+              "free": true,
+              "id": "ascension-m1-d1-s11"
+            },
+            {
+              "type": "text",
+              "title": "¡Diste tu primer paso!",
+              "content": "Hace unos minutos la inteligencia artificial era una palabra lejana. Hoy ya sabes qué es y dónde la usas cada día.",
+              "chip": "¡Misión cumplida!",
+              "closing": {
+                "lead": "Hace unos minutos la inteligencia artificial era una palabra lejana. Hoy ya sabes qué es y dónde la usas cada día.",
+                "skills": [
+                  "Explicar qué es la IA con tus palabras.",
+                  "Reconocer la IA que ya usas en tu celular.",
+                  "Distinguir lo que usa IA de lo que no.",
+                  "Saber que la IA puede crear textos e imágenes.",
+                  "Recordar que la IA puede equivocarse."
+                ],
+                "badge": "Primer paso",
+                "badgeText": "Reconocimiento por completar el primer día del Campamento base de Ascensión IA.",
+                "message": "**¡Esto apenas comienza!** Mañana descubrirás cómo funciona la IA por dentro y por qué a veces se equivoca.",
+                "button": "Continuar mi ruta"
+              },
+              "id": "ascension-m1-d1-s12"
+            }
+          ],
+          "hintAfter": 1,
+          "tutor": false
+        }
+      }
+    },
+    {
+      "id": "ascension-m1-d2",
+      "number": 2,
+      "status": "published",
+      "i18n": {
+        "es": {
+          "title": "Día 02 · La IA que crea",
+          "summary": "Reconocer los tipos de IA generativa y saber qué puedes pedirle a un asistente.",
+          "outcome": "Al terminar, sabrás qué es la IA generativa, qué puede crear y qué hace cada asistente.",
+          "intro": "Ayer descubriste que la IA ya vive en tu celular. Hoy conocerás a su versión más sorprendente: la que **crea cosas nuevas** a partir de lo que le pides.",
+          "keyPoints": [],
+          "promptExample": "",
+          "practice": null,
+          "quiz": null,
+          "takeaway": "Un solo asistente puede escribir, crear imágenes y mucho más: todo empieza con tu prompt.",
+          "steps": [
+            {
+              "type": "text",
+              "title": "La IA que crea",
+              "content": "Ayer descubriste que la IA ya vive en tu celular. Hoy conocerás a su versión más sorprendente: la que **crea cosas nuevas** a partir de lo que le pides.\n\nHoy verás qué tipos de creaciones puede hacer, qué puedes pedirle a un asistente como ChatGPT, Claude o Gemini y por qué todo empieza con tus palabras.\n\n**¡Nia te cuenta un secreto!** No necesitas instalar muchas aplicaciones. Con un solo asistente ya puedes escribir, crear imágenes y mucho más.\n\nMira la diferencia con un mismo ejemplo, las fotos de tu perro:",
+              "flow": [
+                {
+                  "tag": "AYER · LA IA QUE RECONOCE",
+                  "title": "Encuentra lo que ya existe",
+                  "text": "Tu galería busca entre tus fotos todas las que tienen a tu perro.",
+                  "image": {
+                    "id": "asc-d2-perro-galeria",
+                    "label": "Tu galería agrupa las fotos de tu perro",
+                    "ratio": "4/3"
+                  }
+                },
+                {
+                  "tag": "HOY · LA IA QUE CREA",
+                  "title": "Crea algo que no existía",
+                  "text": "Le escribes «mi perro vestido de astronauta, flotando en el espacio» y la IA crea esa imagen.",
+                  "image": {
+                    "id": "asc-d2-perro-astronauta",
+                    "label": "Tu perro vestido de astronauta",
+                    "ratio": "4/3"
+                  }
+                },
+                {
+                  "tag": "TÚ · QUIEN LA DIRIGE",
+                  "title": "Tus palabras mandan",
+                  "text": "En los dos casos la IA trabaja para ti. Pero para crear, necesita que le digas qué imaginas."
+                }
+              ],
+              "level": "Campamento base",
+              "objective": "Reconocer los tipos de IA generativa y saber qué puedes pedirle a un asistente.",
+              "nia": "Ayer viste la IA que reconoce y recomienda. Hoy te presento a la que crea. ¿Lista la curiosidad? ¡Vamos!",
+              "badge": "Mapa de la IA",
+              "plan": [
+                "Descubre qué es la IA generativa.",
+                "Conoce lo que puede crear.",
+                "Mira un asistente creando un texto y una imagen.",
+                "Distingue qué tipo de creación pide cada pedido.",
+                "Conoce lo que hace cada asistente.",
+                "Elige tu primer pedido creativo."
+              ],
+              "id": "ascension-m1-d2-s1"
+            },
+            {
+              "type": "text",
+              "title": "¿Qué es la IA generativa?",
+              "content": "La **IA generativa** es la que **genera**, es decir, crea contenido nuevo: un texto, una imagen, una voz o un vídeo que antes no existía.\n\nAprendió de muchísimos textos e imágenes, igual que la IA de tu celular. La diferencia es lo que hace con ese aprendizaje: en lugar de solo reconocer o recomendar, **produce algo nuevo** a partir de tu pedido.\n\nFunciona como una conversación. Tú le dices qué necesitas, la IA lo crea y tú decides si te sirve o si quieres ajustarlo.\n\n**Un consejo de Nia:** lo que le escribes a la IA se llama **prompt**. Cuanto más claro es tu prompt, más se parece el resultado a lo que imaginas.",
+              "flow": [
+                {
+                  "tag": "01 · PIDES",
+                  "title": "Tu prompt",
+                  "text": "Escribes con tus palabras lo que necesitas."
+                },
+                {
+                  "tag": "02 · LA IA CREA",
+                  "title": "Algo nuevo",
+                  "text": "En segundos te entrega un texto, una imagen o una tabla."
+                },
+                {
+                  "tag": "03 · TÚ DECIDES",
+                  "title": "Revisas y ajustas",
+                  "text": "Si no es lo que imaginabas, le pides un cambio."
+                }
+              ],
+              "id": "ascension-m1-d2-s2"
+            },
+            {
+              "type": "quiz",
+              "title": "Pon a prueba lo aprendido",
+              "question": "¿Qué hace diferente a la IA generativa de la IA que te sugiere la siguiente palabra en el teclado?",
+              "options": [
+                "Que busca las respuestas en internet y las copia.",
+                "Que crea contenido nuevo, como un texto o una imagen, a partir de lo que le pides.",
+                "Que funciona sin haber aprendido de ningún ejemplo.",
+                "Que siempre acierta a la primera."
+              ],
+              "correctIndex": 1,
+              "explanation": "¡Lo conseguiste! Las dos aprendieron de ejemplos, pero la IA generativa va más allá: crea algo nuevo a partir de tu prompt.",
+              "niaHint": "¡Casi lo tienes! Piensa en la palabra «generativa»: ¿qué hace con lo que aprendió? ¡Inténtalo nuevamente!",
+              "id": "ascension-m1-d2-s3"
+            },
+            {
+              "type": "text",
+              "title": "Todo lo que puede crear",
+              "content": "La IA generativa no solo escribe. Según lo que le pidas, puede crear distintos tipos de contenido.\n\nToca cada tarjeta y descubre qué puedes pedirle.",
+              "cardsHint": "Toca cada tarjeta para descubrir qué puede crear.",
+              "cards": [
+                {
+                  "front": "Textos",
+                  "image": {
+                    "id": "asc-d2-textos",
+                    "label": "Textos",
+                    "ratio": "4/3"
+                  },
+                  "back": "**Mensajes, correos, resúmenes, ideas y planes.** Por ejemplo, el mensaje para felicitar a tu hermana o el plan de comidas de la semana."
+                },
+                {
+                  "front": "Imágenes",
+                  "image": {
+                    "id": "asc-d2-imagenes",
+                    "label": "Imágenes",
+                    "ratio": "4/3"
+                  },
+                  "back": "**Ilustraciones y fotos que no existían.** También puede cambiar una foto tuya: el fondo, los colores o el estilo."
+                },
+                {
+                  "front": "Voz",
+                  "image": {
+                    "id": "asc-d2-voz",
+                    "label": "Voz",
+                    "ratio": "4/3"
+                  },
+                  "back": "**Te escucha y te responde en voz alta.** Puedes conversar con ella mientras cocinas o caminas."
+                },
+                {
+                  "front": "Tablas y documentos",
+                  "image": {
+                    "id": "asc-d2-tablas",
+                    "label": "Tablas y documentos",
+                    "ratio": "4/3"
+                  },
+                  "back": "**Ordena información.** Convierte tus gastos en una tabla o un texto largo en una lista clara."
+                },
+                {
+                  "front": "Vídeos",
+                  "image": {
+                    "id": "asc-d2-videos",
+                    "label": "Vídeos",
+                    "ratio": "4/3"
+                  },
+                  "back": "**Escenas a partir de una descripción.** Es la creación más nueva y, por ahora, suele requerir un plan de pago."
+                }
+              ],
+              "id": "ascension-m1-d2-s4"
+            },
+            {
+              "type": "text",
+              "title": "Un asistente, muchas creaciones",
+              "content": "Mira lo que pasa cuando una persona le pide dos cosas muy distintas al mismo asistente, una detrás de otra.\n\nPrimero pide un texto y después una imagen. No cambió de aplicación: solo cambió lo que pidió.",
+              "chat": {
+                "tool": "ChatGPT",
+                "messages": [
+                  {
+                    "role": "user",
+                    "text": "Escribe un mensaje corto y cariñoso para invitar a mi familia a tomar un café este domingo."
+                  },
+                  {
+                    "role": "ai",
+                    "text": "¡Hola, familia! Este domingo los invito a tomar un café juntos. Me encantaría pasar la tarde con ustedes, conversar y ponernos al día. ¿Les parece a las 4? ☕"
+                  },
+                  {
+                    "role": "user",
+                    "text": "Ahora crea una imagen de una cafetería acogedora frente al mar para acompañar el mensaje."
+                  },
+                  {
+                    "role": "ai",
+                    "text": "Aquí tienes tu imagen:",
+                    "image": {
+                      "id": "mj-m1-cafeteria-mar",
+                      "label": "Una cafetería acogedora frente al mar",
+                      "ratio": "4/3"
+                    }
+                  }
+                ]
+              },
+              "id": "ascension-m1-d2-s5"
+            },
+            {
+              "type": "text",
+              "title": "¿Texto o imagen?",
+              "content": "Cada pedido busca un tipo de creación distinto. Lleva cada carta a su lado: arrástrala o usa los botones.",
+              "chip": "Práctica",
+              "swipe": {
+                "question": "¿Qué estás pidiendo?",
+                "left": "Un texto",
+                "right": "Una imagen",
+                "done": "Ya sabes reconocer qué tipo de creación pide cada pedido.",
+                "cards": [
+                  {
+                    "text": "Un correo para pedir permiso en el trabajo",
+                    "side": "left",
+                    "ok": "Un correo se escribe: es un texto.",
+                    "why": "Un correo son palabras, no un dibujo."
+                  },
+                  {
+                    "text": "Una tarjeta de cumpleaños con globos y confeti",
+                    "side": "right",
+                    "ok": "Globos y confeti se ven: es una imagen.",
+                    "why": "Piensa en lo que vas a mirar, no a leer."
+                  },
+                  {
+                    "text": "Ideas para el menú de la semana",
+                    "side": "left",
+                    "ok": "Unas ideas en lista: es un texto.",
+                    "why": "El menú te llega escrito, plato por plato."
+                  },
+                  {
+                    "text": "Tu mascota disfrazada de astronauta",
+                    "side": "right",
+                    "ok": "Una escena para mirar: es una imagen.",
+                    "why": "Quieres ver a tu mascota, no leer sobre ella."
+                  },
+                  {
+                    "text": "El resumen de un documento largo",
+                    "side": "left",
+                    "ok": "Un resumen se lee: es un texto.",
+                    "why": "Un resumen convierte un texto largo en uno corto."
+                  },
+                  {
+                    "text": "Un dibujo sencillo para el letrero de tu emprendimiento",
+                    "side": "right",
+                    "ok": "Un dibujo para el letrero: es una imagen.",
+                    "why": "El letrero lleva un dibujo: algo que se ve."
+                  }
+                ]
+              },
+              "id": "ascension-m1-d2-s6"
+            },
+            {
+              "type": "text",
+              "title": "Lo que hace cada asistente",
+              "content": "Los asistentes más conocidos son **ChatGPT, Claude y Gemini**. Se parecen mucho, pero no hacen exactamente lo mismo.\n\n**Los tres:** conversan contigo por escrito y por voz, te explican un tema, resumen documentos que les envías y te ayudan a escribir.\n\n**ChatGPT y Gemini:** además crean imágenes a partir de tu descripción y pueden editar una foto tuya.\n\n**Claude:** no crea imágenes, pero puede ordenar información en gráficos y esquemas.\n\n**Vídeos:** algunos asistentes ya los crean, pero por ahora suele ser una función de pago.\n\n**Un consejo de Nia:** lo que aprendas en esta ruta sirve en los tres. Usa el que tengas más a mano.",
+              "id": "ascension-m1-d2-s7"
+            },
+            {
+              "type": "text",
+              "title": "Cada pedido con lo que recibes",
+              "content": "Ahora junta todo: toca un pedido y después lo que la IA te entrega.",
+              "chip": "Práctica",
+              "connect": {
+                "question": "Une cada pedido con lo que recibes.",
+                "leftLabel": "Tu pedido",
+                "rightLabel": "Lo que recibes",
+                "done": "Ya sabes qué tipo de creación pides en cada caso.",
+                "left": [
+                  {
+                    "text": "«Escribe un mensaje para felicitar a mi hermana»",
+                    "ok": "Te entrega un texto listo para enviar.",
+                    "why": "Un mensaje se escribe."
+                  },
+                  {
+                    "text": "«Crea la imagen de un pastel con velas»",
+                    "ok": "Te entrega una imagen nueva.",
+                    "why": "Un pastel con velas es algo que se ve."
+                  },
+                  {
+                    "text": "«Ordena mis gastos del mes»",
+                    "ok": "Te entrega una tabla con todo ordenado.",
+                    "why": "Ordenar gastos es ponerlos en filas y columnas."
+                  },
+                  {
+                    "text": "«Explícame esta receta mientras cocino»",
+                    "ok": "Te responde en voz alta.",
+                    "why": "Mientras cocinas, ¿leerías o escucharías?"
+                  }
+                ],
+                "right": [
+                  {
+                    "text": "Una tabla"
+                  },
+                  {
+                    "text": "Una respuesta en voz alta"
+                  },
+                  {
+                    "text": "Un texto"
+                  },
+                  {
+                    "text": "Una imagen"
+                  }
+                ],
+                "pairs": [
+                  2,
+                  3,
+                  0,
+                  1
+                ]
+              },
+              "id": "ascension-m1-d2-s8"
+            },
+            {
+              "type": "text",
+              "title": "El ingrediente secreto: tu prompt",
+              "content": "Texto, imagen, tabla o voz: todas las creaciones empiezan igual, con **tu prompt**.\n\nLa IA no adivina lo que tienes en la cabeza. Si le pides «una imagen de un pastel», te dará un pastel cualquiera. Si le pides «un pastel de chocolate con tres velas y flores amarillas, sobre una mesa de madera», te dará el que imaginas.\n\nMueve el deslizador y compara los dos resultados.\n\n**¡Nia te cuenta un secreto!** Mañana aprenderás a escribir prompts que funcionan a la primera. Es la habilidad más útil de toda esta ruta.",
+              "compare": {
+                "before": {
+                  "id": "asc-d2-pastel-simple",
+                  "label": "Antes: un prompt general",
+                  "ratio": "16/9",
+                  "caption": "«Una imagen de un pastel»"
+                },
+                "after": {
+                  "id": "asc-d2-pastel-detalle",
+                  "label": "Después: un prompt con detalles",
+                  "ratio": "16/9",
+                  "caption": "«Un pastel de chocolate con tres velas y flores amarillas, sobre una mesa de madera, con luz cálida de atardecer»"
+                }
+              },
+              "id": "ascension-m1-d2-s9"
+            },
+            {
+              "type": "fill_blanks",
+              "title": "Tú tienes el mapa",
+              "instruction": "Repasa lo que aprendiste hoy. Selecciona las palabras correctas y completa la frase.",
+              "sentence": "La IA generativa crea contenido ___ a partir de lo que le pides. Con un mismo ___, como ChatGPT o Gemini, puedes pedir textos e ___. Y todo empieza con tu ___.",
+              "answers": [
+                "nuevo",
+                "asistente",
+                "imágenes",
+                "prompt"
+              ],
+              "options": [
+                "nuevo",
+                "asistente",
+                "imágenes",
+                "prompt",
+                "copiado",
+                "buscador",
+                "contraseñas"
+              ],
+              "explanation": "¡Lo hiciste genial! Ya tienes el mapa: sabes qué crea la IA generativa y que todo empieza con tu prompt.",
+              "niaHint": "¡Casi lo tienes! Recuerda: la IA generativa crea algo que no existía, y un solo asistente puede escribir y crear imágenes. ¡Inténtalo nuevamente!",
+              "id": "ascension-m1-d2-s10"
+            },
+            {
+              "type": "builder",
+              "title": "Tu primer pedido creativo",
+              "instruction": "Piensa en algo que te gustaría crear con la IA. Elige qué pedirías y para quién. No hay respuestas incorrectas: mañana aprenderás a pedírselo bien.",
+              "sentence": "Me gustaría pedirle a la IA ___ para ___.",
+              "groups": [
+                {
+                  "label": "Qué",
+                  "options": [
+                    "un texto",
+                    "una imagen",
+                    "una tabla",
+                    "una explicación en voz alta"
+                  ],
+                  "key": "creacion"
+                },
+                {
+                  "label": "Para quién",
+                  "options": [
+                    "mi familia",
+                    "mi trabajo",
+                    "mis estudios",
+                    "mi emprendimiento"
+                  ],
+                  "key": "para"
+                }
+              ],
+              "answers": [
+                "un texto",
+                "mi familia"
+              ],
+              "explanation": "¡Muy buena idea! Guárdala: mañana la convertirás en tu primer prompt.",
+              "niaHint": "Elige una opción en cada grupo.",
+              "free": true,
+              "id": "ascension-m1-d2-s11"
+            },
+            {
+              "type": "text",
+              "title": "¡Ya tienes el mapa!",
+              "content": "Hoy descubriste que la IA no solo reconoce: también crea. Y que un solo asistente puede ayudarte con textos, imágenes y mucho más.",
+              "chip": "¡Misión cumplida!",
+              "closing": {
+                "lead": "Hoy descubriste que la IA no solo reconoce: también crea. Y que un solo asistente puede ayudarte con textos, imágenes y mucho más.",
+                "skills": [
+                  "Explicar qué es la IA generativa.",
+                  "Reconocer los tipos de contenido que puede crear.",
+                  "Saber qué hace cada asistente: ChatGPT, Claude y Gemini.",
+                  "Distinguir qué tipo de creación pide cada pedido.",
+                  "Entender que todo empieza con tu prompt."
+                ],
+                "badge": "Mapa de la IA",
+                "badgeText": "Reconocimiento por completar el segundo día del Campamento base de Ascensión IA.",
+                "message": "**¡Esto apenas comienza!** Mañana tendrás tu primera conversación con la IA y escribirás tu primer prompt.",
+                "button": "Continuar mi ruta"
+              },
+              "id": "ascension-m1-d2-s12"
+            }
+          ],
+          "hintAfter": 1,
+          "tutor": false
+        }
+      }
+    },
+    {
+      "id": "ascension-m1-d3",
+      "number": 3,
+      "status": "published",
+      "i18n": {
+        "es": {
+          "title": "Día 03 · Tu primera conversación",
+          "summary": "Escribir un prompt con tres piezas y mejorar la respuesta conversando.",
+          "outcome": "Al terminar, sabrás escribir un prompt con tres piezas.",
+          "intro": "Hasta ahora miraste cómo la IA ayuda a otras personas. Hoy te toca a ti: vas a tener tu **primera conversación** con un asistente y a escribir tu primer prompt.",
+          "keyPoints": [],
+          "promptExample": "",
+          "practice": null,
+          "quiz": null,
+          "takeaway": "Qué, para quién y cómo.",
+          "steps": [
+            {
+              "type": "text",
+              "title": "Tu primera conversación",
+              "content": "Hasta ahora miraste cómo la IA ayuda a otras personas. Hoy te toca a ti: vas a tener tu **primera conversación** con un asistente y a escribir tu primer prompt.\n\nVerás que pedir bien no es cuestión de palabras raras. Se parece a explicarle algo a una persona que quiere ayudarte, pero no te conoce.\n\n**¡Nia te cuenta un secreto!** Un buen prompt tiene tres piezas. Con ellas, la respuesta se parece mucho más a lo que imaginas.\n\nEstas son las tres piezas:",
+              "flow": [
+                {
+                  "tag": "01 · QUÉ",
+                  "title": "Lo que necesitas",
+                  "text": "«Escribe un mensaje para invitar a cenar»."
+                },
+                {
+                  "tag": "02 · PARA QUIÉN",
+                  "title": "A quién va dirigido",
+                  "text": "«…a mis amigas del colegio»."
+                },
+                {
+                  "tag": "03 · CÓMO",
+                  "title": "Cómo lo quieres",
+                  "text": "«…corto, alegre y con la fecha del sábado»."
+                }
+              ],
+              "level": "Campamento base",
+              "objective": "Escribir un prompt con tres piezas y mejorar la respuesta conversando.",
+              "nia": "Hoy no solo miras: hoy hablas con la IA. Tranquilidad, no hay forma de romperla. ¿Empezamos?",
+              "badge": "Primera conversación",
+              "plan": [
+                "Conoce las tres piezas de un buen prompt.",
+                "Compara un prompt vago con uno claro.",
+                "Descubre que la conversación sigue.",
+                "Detecta qué le falta a cada prompt.",
+                "Arma tu prompt.",
+                "Supera tu primer desafío con Nia."
+              ],
+              "id": "ascension-m1-d3-s1"
+            },
+            {
+              "type": "text",
+              "title": "Vago o claro",
+              "content": "Mira lo que pasa con un mismo pedido escrito de dos formas.\n\nCon un prompt vago, el asistente tiene que adivinar y te entrega algo para «cualquier persona». Con un prompt claro, te entrega algo pensado para ti.\n\n**Un consejo de Nia:** si la respuesta te parece genérica, casi nunca es culpa de la IA. Suele faltarle alguna de las tres piezas.",
+              "chats": [
+                {
+                  "tool": "ChatGPT",
+                  "messages": [
+                    {
+                      "role": "user",
+                      "text": "Escribe un mensaje de cumpleaños."
+                    },
+                    {
+                      "role": "ai",
+                      "text": "¡Feliz cumpleaños! Que este nuevo año de vida esté lleno de alegría, salud y éxitos. ¡Disfruta tu día!"
+                    }
+                  ],
+                  "label": "Prompt vago"
+                },
+                {
+                  "tool": "ChatGPT",
+                  "messages": [
+                    {
+                      "role": "user",
+                      "text": "Escribe un mensaje de cumpleaños para mi abuela, que cumple 80 años. Cariñoso, corto y que mencione sus empanadas."
+                    },
+                    {
+                      "role": "ai",
+                      "text": "¡Feliz cumpleaños, abuela! 80 años llenando la casa de cariño… y del olor de tus empanadas. Gracias por cada domingo juntos. ¡Te queremos muchísimo!"
+                    }
+                  ],
+                  "label": "Prompt claro",
+                  "tone": "strong"
+                }
+              ],
+              "id": "ascension-m1-d3-s2"
+            },
+            {
+              "type": "quiz",
+              "title": "Pon a prueba lo aprendido",
+              "question": "¿Cuál de estos prompts tiene las tres piezas: qué, para quién y cómo?",
+              "options": [
+                "Escribe algo bonito.",
+                "Escribe un mensaje para mi jefa pidiendo el viernes libre, formal y en tres líneas.",
+                "Un mensaje formal.",
+                "Mi jefa."
+              ],
+              "correctIndex": 1,
+              "explanation": "¡Lo conseguiste! Dice qué quieres (pedir el viernes libre), para quién (tu jefa) y cómo (formal y en tres líneas).",
+              "niaHint": "¡Casi lo tienes! Busca el prompt que dice qué quieres, a quién va dirigido y cómo lo quieres. ¡Inténtalo nuevamente!",
+              "id": "ascension-m1-d3-s3"
+            },
+            {
+              "type": "text",
+              "title": "La conversación sigue",
+              "content": "La primera respuesta no es la última. Puedes seguir conversando y pedir cambios, igual que harías con una persona.\n\nNo hace falta empezar de cero: el asistente recuerda lo que hablaron en esa misma conversación.",
+              "chat": {
+                "tool": "ChatGPT",
+                "messages": [
+                  {
+                    "role": "user",
+                    "text": "Escribe un mensaje para invitar a mis amigas del colegio a cenar el sábado. Alegre y corto."
+                  },
+                  {
+                    "role": "ai",
+                    "text": "¡Chicas! ¿Cena el sábado? Hace mucho que no nos vemos y ya toca ponernos al día. ¿Les parece a las 8? 🍝"
+                  },
+                  {
+                    "role": "user",
+                    "text": "Me gusta. Añade que yo cocino lasaña y que cada una traiga un postre."
+                  },
+                  {
+                    "role": "ai",
+                    "text": "¡Chicas! ¿Cena el sábado a las 8? Yo cocino lasaña 🍝 y cada una trae un postre para compartir. ¡Hace mucho que no nos vemos y ya toca ponernos al día!"
+                  },
+                  {
+                    "role": "user",
+                    "text": "Perfecto. Hazlo un poco más corto."
+                  },
+                  {
+                    "role": "ai",
+                    "text": "¡Chicas! Cena el sábado a las 8: yo pongo la lasaña 🍝 y ustedes el postre. ¿Se apuntan?"
+                  }
+                ]
+              },
+              "id": "ascension-m1-d3-s4"
+            },
+            {
+              "type": "text",
+              "title": "¿Le falta algo?",
+              "content": "Lee cada prompt y decide: ¿está claro o le falta alguna pieza? Arrastra la carta o usa los botones.",
+              "chip": "Práctica",
+              "swipe": {
+                "question": "¿Este prompt está claro?",
+                "left": "Le falta algo",
+                "right": "Está claro",
+                "done": "Ya sabes reconocer un prompt claro de uno vago.",
+                "cards": [
+                  {
+                    "text": "«Haz un correo.»",
+                    "side": "left",
+                    "ok": "No dice para quién ni sobre qué.",
+                    "why": "¿Un correo para quién y sobre qué?"
+                  },
+                  {
+                    "text": "«Escribe un correo para mi profesor pidiendo una semana más para el trabajo final. Respetuoso y breve.»",
+                    "side": "right",
+                    "ok": "Tiene qué, para quién y cómo.",
+                    "why": "Mira bien: dice qué, para quién y cómo."
+                  },
+                  {
+                    "text": "«Ideas de comida.»",
+                    "side": "left",
+                    "ok": "¿Para cuántas personas, qué día, con qué presupuesto?",
+                    "why": "Al asistente le toca adivinar casi todo."
+                  },
+                  {
+                    "text": "«Dame 5 ideas de almuerzos rápidos para llevar al trabajo, sin carne, en una lista.»",
+                    "side": "right",
+                    "ok": "Qué (almuerzos), para quién (tú, al trabajo) y cómo (5 ideas en lista).",
+                    "why": "Revisa: tiene las tres piezas."
+                  },
+                  {
+                    "text": "«Un mensaje para mi vecina.»",
+                    "side": "left",
+                    "ok": "Sabe para quién, pero no qué decir ni cómo.",
+                    "why": "¿Qué quieres decirle a tu vecina?"
+                  },
+                  {
+                    "text": "«Explícame qué es la inflación como si tuviera 12 años, en tres frases.»",
+                    "side": "right",
+                    "ok": "Qué (explicar la inflación), para quién (alguien que empieza) y cómo (tres frases sencillas).",
+                    "why": "Fíjate: dice qué, para quién y cómo."
+                  }
+                ]
+              },
+              "id": "ascension-m1-d3-s5"
+            },
+            {
+              "type": "text",
+              "title": "Cómo pedir un cambio",
+              "content": "Cuando la respuesta no te convence, pide el cambio con la misma claridad. Estas son las frases más útiles para seguir la conversación.\n\nToca cada tarjeta para descubrirlas.",
+              "cardsHint": "Toca cada tarjeta para ver cómo pedir el cambio.",
+              "cards": [
+                {
+                  "front": "Más corto",
+                  "image": {
+                    "id": "asc-d3-corto",
+                    "label": "Más corto",
+                    "ratio": "4/3"
+                  },
+                  "back": "**«Resúmelo en dos líneas.»** Ideal para mensajes que se leen en el celular."
+                },
+                {
+                  "front": "Otro tono",
+                  "image": {
+                    "id": "asc-d3-tono",
+                    "label": "Otro tono",
+                    "ratio": "4/3"
+                  },
+                  "back": "**«Hazlo más cercano y menos formal.»** O al revés, si es para tu trabajo."
+                },
+                {
+                  "front": "Más opciones",
+                  "image": {
+                    "id": "asc-d3-opciones",
+                    "label": "Más opciones",
+                    "ratio": "4/3"
+                  },
+                  "back": "**«Dame tres versiones distintas.»** Así eliges la que más te gusta."
+                },
+                {
+                  "front": "Más sencillo",
+                  "image": {
+                    "id": "asc-d3-sencillo",
+                    "label": "Más sencillo",
+                    "ratio": "4/3"
+                  },
+                  "back": "**«Explícamelo con palabras sencillas y un ejemplo.»** Perfecto cuando algo no se entiende."
+                },
+                {
+                  "front": "Añadir un dato",
+                  "image": {
+                    "id": "asc-d3-dato",
+                    "label": "Añadir un dato",
+                    "ratio": "4/3"
+                  },
+                  "back": "**«Añade que la reunión es a las 6.»** No hace falta repetir todo el prompt."
+                }
+              ],
+              "id": "ascension-m1-d3-s6"
+            },
+            {
+              "type": "text",
+              "title": "Cada prompt con lo que le falta",
+              "content": "Une cada prompt con la pieza que le falta para quedar claro.",
+              "chip": "Práctica",
+              "connect": {
+                "question": "¿Qué le falta a cada prompt?",
+                "leftLabel": "El prompt",
+                "rightLabel": "Le falta",
+                "done": "Ya sabes qué pieza añadir para que el asistente acierte.",
+                "left": [
+                  {
+                    "text": "«Escribe un mensaje de disculpa, corto y sincero.»",
+                    "ok": "Falta para quién: ¿tu amiga, tu jefe, un cliente?",
+                    "why": "Sabes qué y cómo, pero ¿a quién va dirigido?"
+                  },
+                  {
+                    "text": "«Escribe un mensaje para mi hermano.»",
+                    "ok": "Falta qué quieres decirle.",
+                    "why": "Sabes a quién, pero no qué decirle."
+                  },
+                  {
+                    "text": "«Escribe un correo para mi jefa pidiendo el lunes libre.»",
+                    "ok": "Falta cómo: formal, breve, con un motivo…",
+                    "why": "Tiene qué y para quién. ¿Cómo lo quieres?"
+                  }
+                ],
+                "right": [
+                  {
+                    "text": "Cómo lo quieres"
+                  },
+                  {
+                    "text": "Para quién es"
+                  },
+                  {
+                    "text": "Qué quieres decir"
+                  }
+                ],
+                "pairs": [
+                  1,
+                  2,
+                  0
+                ]
+              },
+              "id": "ascension-m1-d3-s7"
+            },
+            {
+              "type": "fill_blanks",
+              "title": "Las tres piezas",
+              "instruction": "Repasa lo que aprendiste hoy. Selecciona las palabras correctas y completa la frase.",
+              "sentence": "Un buen prompt dice ___ necesitas, para ___ es y ___ lo quieres. Si la respuesta no te convence, sigues la ___ y pides el cambio.",
+              "answers": [
+                "qué",
+                "quién",
+                "cómo",
+                "conversación"
+              ],
+              "options": [
+                "qué",
+                "quién",
+                "cómo",
+                "conversación",
+                "contraseña",
+                "cuándo",
+                "empiezas de cero"
+              ],
+              "explanation": "¡Lo hiciste genial! Ya conoces las tres piezas y sabes que siempre puedes pedir un cambio.",
+              "niaHint": "¡Casi lo tienes! Recuerda: qué, para quién y cómo. Y si no te convence, la conversación sigue. ¡Inténtalo nuevamente!",
+              "id": "ascension-m1-d3-s8"
+            },
+            {
+              "type": "builder",
+              "title": "Arma tu prompt",
+              "instruction": "Ayer elegiste qué te gustaría crear. Hoy arma un prompt completo, pieza por pieza.",
+              "sentence": "Escribe ___ para ___, ___.",
+              "groups": [
+                {
+                  "label": "Qué",
+                  "options": [
+                    "un mensaje de agradecimiento",
+                    "un correo para pedir información",
+                    "una lista de ideas para un regalo"
+                  ]
+                },
+                {
+                  "label": "Para quién",
+                  "options": [
+                    "mi profesora de yoga",
+                    "una tienda de muebles",
+                    "mi mejor amigo"
+                  ]
+                },
+                {
+                  "label": "Cómo",
+                  "options": [
+                    "cariñoso y en tres líneas",
+                    "formal y breve",
+                    "en una lista de 5 ideas"
+                  ]
+                }
+              ],
+              "answers": [
+                "un mensaje de agradecimiento",
+                "mi profesora de yoga",
+                "cariñoso y en tres líneas"
+              ],
+              "explanation": "¡Muy bien! Tu prompt tiene las tres piezas. Así el asistente sabe exactamente qué hacer.",
+              "niaHint": "Elige una opción en cada grupo para completar tu prompt.",
+              "free": true,
+              "id": "ascension-m1-d3-s9"
+            },
+            {
+              "type": "challenge",
+              "title": "Desafío: tu primer prompt",
+              "chip": "Desafío",
+              "niaIntro": "Piensa en un mensaje que tengas pendiente: para tu familia, tu trabajo o tus amistades. Escribe el prompt con las tres piezas: qué quieres, para quién es y cómo lo quieres.",
+              "checks": [
+                {
+                  "label": "Para quién",
+                  "lower": "para quién es",
+                  "pattern": "\\b(para|a|al) (mis?|tus?|el|la|los|las|un|una|nuestr\\w*)\\s+\\w+|\\b(clientes?|jef[ea]s?|companer\\w*|amig[oa]s?|familia\\w*|vecin\\w*|profesor\\w*|herman[oa]s?|hij[oa]s?|mama|papa|abuel[oa]s?|pareja|equipo)\\b"
+                },
+                {
+                  "label": "Cómo",
+                  "lower": "cómo lo quieres (corto, cariñoso, formal, en lista…)",
+                  "pattern": "\\b(lista|tabla|pasos|parrafos?|puntos|frases?|lineas|corto|corta|breve|maximo|tono|carin\\w*|cercan\\w*|formal|alegre|divertid\\w*|amable|sencill\\w*|\\d+\\s*(ideas|opciones|frases|puntos|pasos|lineas|palabras|dias))\\b"
+                }
+              ],
+              "suggestion": [
+                "Te propongo mejorarlo así: «Escribe un mensaje para mi hermana felicitándola por su nuevo trabajo. Cariñoso y corto, en tres líneas.»",
+                "¡Ahora inténtalo tú con algo de tu vida! Usa mi sugerencia como inspiración."
+              ],
+              "replies": {
+                "parts": [
+                  "Qué quieres"
+                ],
+                "partsLower": [
+                  "qué quieres que escriba"
+                ],
+                "complete": [
+                  "¡Lo hiciste increíble!",
+                  "Tu prompt es claro, completo y bien armado. Así el asistente entiende exactamente lo que necesitas.",
+                  "Mira abajo un ejemplo de lo que podrías recibir."
+                ],
+                "almost": [
+                  "¡Vamos por muy buen camino!",
+                  "Tu prompt ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
+                  "¡Dale tu toque y vuelve a intentarlo!"
+                ],
+                "start": [
+                  "¡Tenemos una buena idea para empezar!",
+                  "Ya dijiste qué quieres. Ahora sumemos algunos detalles para que el asistente acierte a la primera."
+                ],
+                "team": [
+                  "¡Vamos a construirlo en equipo!",
+                  "Ya diste el primer paso: tener una idea. Ahora vamos a ordenarla para que el asistente la entienda. Respóndete tres preguntas: ¿qué quieres?, ¿para quién es? y ¿cómo lo quieres?",
+                  "Responde esas preguntas en tu prompt y lo armamos juntos."
+                ]
+              },
+              "placeholder": "Escribe tu prompt aquí…",
+              "minWords": 4,
+              "answer": {
+                "tool": "ChatGPT",
+                "label": "Así podría responderte el asistente",
+                "text": "¡Felicidades, hermana! 🎉 Ese nuevo trabajo tiene mucha suerte de tenerte. Estoy muy orgullosa de ti. ¡A celebrarlo pronto!"
+              },
+              "id": "ascension-m1-d3-s10"
+            },
+            {
+              "type": "text",
+              "title": "¡Tuviste tu primera conversación!",
+              "content": "Hoy pasaste de mirar a hacer: escribiste tu primer prompt y aprendiste a mejorar la respuesta conversando.",
+              "chip": "¡Misión cumplida!",
+              "closing": {
+                "lead": "Hoy pasaste de mirar a hacer: escribiste tu primer prompt y aprendiste a mejorar la respuesta conversando.",
+                "skills": [
+                  "Escribir un prompt con tres piezas: qué, para quién y cómo.",
+                  "Reconocer un prompt vago.",
+                  "Pedir cambios sin empezar de cero.",
+                  "Usar frases útiles para ajustar una respuesta."
+                ],
+                "badge": "Primera conversación",
+                "badgeText": "Reconocimiento por escribir tu primer prompt en el Campamento base de Ascensión IA.",
+                "message": "**Mañana:** aprenderás a darle contexto y detalles para que te entienda a la primera.",
+                "button": "Continuar mi ruta"
+              },
+              "id": "ascension-m1-d3-s11"
+            }
+          ],
+          "hintAfter": 1,
+          "tutor": false
+        }
+      }
+    },
+    {
+      "id": "ascension-m1-d4",
+      "number": 4,
+      "status": "published",
+      "i18n": {
+        "es": {
+          "title": "Día 04 · Sé claro: dale contexto",
+          "summary": "Dar contexto y detalles a la IA, organizando tu semana.",
+          "outcome": "Al terminar, sabrás darle a la IA el contexto que necesita.",
+          "intro": "Cuanto más claro le hablas, mejor te ayuda la IA. Hoy aprenderás a darle **contexto y detalles**: tus horarios, tus gustos, para cuántas personas…",
+          "keyPoints": [],
+          "promptExample": "",
+          "practice": null,
+          "quiz": null,
+          "takeaway": "Contexto útil sí, datos privados no.",
+          "steps": [
+            {
+              "type": "text",
+              "title": "Sé claro: dale contexto",
+              "content": "Cuanto más claro le hablas, mejor te ayuda la IA. Hoy aprenderás a darle **contexto y detalles**: tus horarios, tus gustos, para cuántas personas…\n\nY lo practicarás con lo que más pesa en el día a día: organizar la semana.",
+              "flow": [
+                {
+                  "tag": "01 · CUÉNTALE",
+                  "title": "Tu semana",
+                  "text": "Trabajo, citas, comidas y pendientes."
+                },
+                {
+                  "tag": "02 · PÍDELE",
+                  "title": "Un plan",
+                  "text": "Agenda, menú o lista de compras."
+                },
+                {
+                  "tag": "03 · AJÚSTALO",
+                  "title": "A tu medida",
+                  "text": "«Muévelo al jueves», «sin carne»."
+                }
+              ],
+              "level": "Campamento base",
+              "objective": "Dar contexto y detalles a la IA, organizando tu semana.",
+              "nia": "¿Sientes que la semana se te escapa? Hoy la ordenamos juntos, en minutos.",
+              "badge": "Semana en orden",
+              "plan": [
+                "Descubre qué puede organizar por ti.",
+                "Mira un plan semanal en acción.",
+                "Decide qué contarle y qué no.",
+                "Une cada pedido con su resultado.",
+                "Arma tu prompt.",
+                "Supera el desafío con Nia."
+              ],
+              "id": "ascension-m1-d4-s1"
+            },
+            {
+              "type": "quiz",
+              "title": "¿Qué le cuentas?",
+              "question": "Quieres un menú para la semana. ¿Qué prompt dará el mejor resultado?",
+              "options": [
+                "«Menú.»",
+                "«Dame un menú de lunes a viernes para 2 personas, cenas rápidas y sin gluten.»",
+                "«¿Qué como?»",
+                "«Comida sana.»"
+              ],
+              "correctIndex": 1,
+              "explanation": "¡Exacto! Dice cuántos días, para cuántas personas y cómo lo quieres.",
+              "niaHint": "Busca el prompt que da más pistas: días, personas y gustos. ¡Inténtalo otra vez!",
+              "id": "ascension-m1-d4-s2"
+            },
+            {
+              "type": "text",
+              "title": "Tu semana, en un chat",
+              "content": "Mira cómo una persona organiza su semana en una sola conversación.\n\n**Un consejo de Nia:** cuéntale tus horarios reales. Cuanto más sepa, mejor encaja el plan.",
+              "chat": {
+                "tool": "ChatGPT",
+                "messages": [
+                  {
+                    "role": "user",
+                    "text": "Trabajo de 8 a 5. El martes tengo médico a las 6 y el jueves clase de inglés a las 7. Quiero ir al gimnasio 3 veces. Organízame la semana en una tabla."
+                  },
+                  {
+                    "role": "ai",
+                    "text": "Lunes: gimnasio 6:00 p. m.\nMartes: médico 6:00 p. m.\nMiércoles: gimnasio 6:00 p. m.\nJueves: inglés 7:00 p. m.\nViernes: gimnasio 6:00 p. m.\nSábado y domingo: libres para descansar.\n¿Quieres que añada la lista de compras?"
+                  },
+                  {
+                    "role": "user",
+                    "text": "Sí, y un menú de cenas rápidas."
+                  },
+                  {
+                    "role": "ai",
+                    "text": "¡Hecho! Te propongo 5 cenas de menos de 20 minutos y la lista de compras ordenada por secciones del supermercado."
+                  }
+                ]
+              },
+              "id": "ascension-m1-d4-s3"
+            },
+            {
+              "type": "text",
+              "title": "¿Se lo cuentas?",
+              "content": "Para organizarte, la IA necesita contexto, pero no tus datos privados. ¿Se lo cuentas o no?",
+              "chip": "Práctica",
+              "swipe": {
+                "question": "¿Se lo cuentas al asistente?",
+                "left": "Sí, ayuda",
+                "right": "Mejor no",
+                "done": "Le das contexto útil y guardas lo privado.",
+                "cards": [
+                  {
+                    "text": "Tu horario de trabajo",
+                    "side": "left",
+                    "ok": "Con eso arma un plan realista.",
+                    "why": "Sin tu horario, el plan no encaja."
+                  },
+                  {
+                    "text": "La clave de tu banco",
+                    "side": "right",
+                    "ok": "Nunca la compartas con nadie.",
+                    "why": "Una clave jamás se comparte."
+                  },
+                  {
+                    "text": "Que no comes carne",
+                    "side": "left",
+                    "ok": "Así el menú es para ti.",
+                    "why": "Tus gustos hacen el menú útil."
+                  },
+                  {
+                    "text": "El número de tu documento",
+                    "side": "right",
+                    "ok": "No lo necesita para organizarte.",
+                    "why": "No hace falta para planear tu semana."
+                  },
+                  {
+                    "text": "Cuántas personas viven en casa",
+                    "side": "left",
+                    "ok": "Así calcula cantidades.",
+                    "why": "Ayuda a calcular la lista de compras."
+                  }
+                ]
+              },
+              "id": "ascension-m1-d4-s4"
+            },
+            {
+              "type": "text",
+              "title": "Tres pedidos, tres resultados",
+              "content": "Une cada pedido con lo que te devuelve el asistente.",
+              "chip": "Práctica",
+              "connect": {
+                "question": "¿Qué recibes con cada pedido?",
+                "leftLabel": "Pides",
+                "rightLabel": "Recibes",
+                "done": "Ya sabes qué pedir para cada necesidad.",
+                "left": [
+                  {
+                    "text": "«Organiza mis pendientes por urgencia.»",
+                    "ok": "Una lista ordenada de lo más urgente a lo menos.",
+                    "why": "Piensa en el orden."
+                  },
+                  {
+                    "text": "«Lista de compras para este menú.»",
+                    "ok": "Los ingredientes que necesitas.",
+                    "why": "Piensa en el supermercado."
+                  },
+                  {
+                    "text": "«Reparte las tareas de la casa entre 3 personas.»",
+                    "ok": "Un reparto justo por persona.",
+                    "why": "Piensa en quién hace qué."
+                  }
+                ],
+                "right": [
+                  {
+                    "text": "Ingredientes por secciones"
+                  },
+                  {
+                    "text": "Tareas por persona"
+                  },
+                  {
+                    "text": "Pendientes de urgente a menos urgente"
+                  }
+                ],
+                "pairs": [
+                  2,
+                  0,
+                  1
+                ]
+              },
+              "id": "ascension-m1-d4-s5"
+            },
+            {
+              "type": "fill_blanks",
+              "title": "Tu semana en orden",
+              "instruction": "Completa la frase.",
+              "sentence": "Para organizarte, cuéntale tus ___ y tus gustos, pero nunca tus ___. Si el plan no te convence, pide un ___.",
+              "answers": [
+                "horarios",
+                "claves",
+                "cambio"
+              ],
+              "options": [
+                "horarios",
+                "claves",
+                "cambio",
+                "secretos de cocina",
+                "empiezas de cero"
+              ],
+              "explanation": "¡Perfecto! Contexto útil, datos privados guardados y ajustes conversando.",
+              "niaHint": "Recuerda: horarios sí, claves nunca. ¡Inténtalo otra vez!",
+              "id": "ascension-m1-d4-s6"
+            },
+            {
+              "type": "builder",
+              "title": "Arma tu prompt",
+              "instruction": "Elige una pieza de cada grupo.",
+              "sentence": "Organiza ___ para ___, ___.",
+              "groups": [
+                {
+                  "label": "Qué",
+                  "options": [
+                    "mi semana",
+                    "las cenas de la semana",
+                    "las tareas de la casa"
+                  ]
+                },
+                {
+                  "label": "Para quién",
+                  "options": [
+                    "mí, que trabajo de 8 a 5",
+                    "una familia de 4",
+                    "2 personas que comparten piso"
+                  ]
+                },
+                {
+                  "label": "Cómo",
+                  "options": [
+                    "en una tabla por días",
+                    "en una lista corta",
+                    "con lo más urgente primero"
+                  ]
+                }
+              ],
+              "answers": [
+                "mi semana",
+                "mí, que trabajo de 8 a 5",
+                "en una tabla por días"
+              ],
+              "explanation": "¡Listo para usar! Pruébalo hoy en tu asistente.",
+              "niaHint": "Elige una opción en cada grupo.",
+              "free": true,
+              "id": "ascension-m1-d4-s7"
+            },
+            {
+              "type": "challenge",
+              "title": "Desafío: tu semana",
+              "chip": "Desafío",
+              "niaIntro": "Escribe el prompt para organizar algo real de tu semana. Incluye tus días u horarios y cómo quieres el resultado.",
+              "checks": [
+                {
+                  "label": "Tus días u horarios",
+                  "lower": "tus días u horarios",
+                  "pattern": "\\b(semana|lunes|martes|miercoles|jueves|viernes|sabado|domingo|dias?|horario|agenda|tiempo|horas?|manana|tarde|noche)\\b"
+                },
+                {
+                  "label": "Cómo lo quieres",
+                  "lower": "cómo lo quieres (tabla, lista…)",
+                  "pattern": "\\b(lista|tabla|pasos|parrafos?|puntos|frases?|lineas|corto|corta|breve|maximo|tono|carin\\w*|cercan\\w*|formal|alegre|divertid\\w*|amable|sencill\\w*|\\d+\\s*(ideas|opciones|frases|puntos|pasos|lineas|palabras|dias))\\b"
+                }
+              ],
+              "suggestion": [
+                "Te propongo: «Trabajo de lunes a viernes de 9 a 6 y quiero caminar 3 días. Organízame la semana en una tabla por días.»",
+                "¡Ahora inténtalo tú con algo de tu vida! Usa mi sugerencia como inspiración."
+              ],
+              "replies": {
+                "parts": [
+                  "Qué organizar"
+                ],
+                "partsLower": [
+                  "qué quieres organizar"
+                ],
+                "complete": [
+                  "¡Lo hiciste increíble!",
+                  "Tu prompt es claro, completo y bien armado. Así el asistente entiende exactamente lo que necesitas.",
+                  "Mira abajo un ejemplo de lo que podrías recibir."
+                ],
+                "almost": [
+                  "¡Vamos por muy buen camino!",
+                  "Tu prompt ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
+                  "¡Dale tu toque y vuelve a intentarlo!"
+                ],
+                "start": [
+                  "¡Tenemos una buena idea para empezar!",
+                  "Ya dijiste qué quieres. Ahora sumemos algunos detalles para que el asistente acierte a la primera."
+                ],
+                "team": [
+                  "¡Vamos a construirlo en equipo!",
+                  "Ya diste el primer paso: tener una idea. Ahora vamos a ordenarla para que el asistente la entienda. ¿Qué quieres organizar?, ¿qué días u horarios tienes? y ¿cómo lo quieres ver?",
+                  "Responde esas preguntas en tu prompt y lo armamos juntos."
+                ]
+              },
+              "placeholder": "Escribe tu prompt aquí…",
+              "minWords": 4,
+              "answer": {
+                "tool": "ChatGPT",
+                "label": "Así podría responderte el asistente",
+                "text": "Lunes: caminar 7:00 p. m.\nMiércoles: caminar 7:00 p. m.\nViernes: caminar 7:00 p. m.\nMartes y jueves: libres para descansar o hacer recados.\n¿Te preparo también un menú de cenas rápidas?"
+              },
+              "id": "ascension-m1-d4-s8"
+            },
+            {
+              "type": "text",
+              "title": "¡Tu semana tiene plan!",
+              "content": "Hoy la IA te devolvió tiempo: un plan, un menú y una lista en minutos.",
+              "chip": "¡Misión cumplida!",
+              "closing": {
+                "lead": "Hoy la IA te devolvió tiempo: un plan, un menú y una lista en minutos.",
+                "skills": [
+                  "Organizar la semana con un asistente.",
+                  "Dar contexto útil sin datos privados.",
+                  "Pedir el formato que te sirve."
+                ],
+                "badge": "Semana en orden",
+                "badgeText": "Reconocimiento por organizar tu semana con IA en el Campamento base de Ascensión IA.",
+                "message": "**Mañana:** aprenderás a conversar con la IA: pedir cambios, opciones y que te pregunte.",
+                "button": "Continuar mi ruta"
+              },
+              "id": "ascension-m1-d4-s9"
+            }
+          ],
+          "hintAfter": 1,
+          "tutor": false
+        }
+      }
+    },
+    {
+      "id": "ascension-m1-d5",
+      "number": 5,
+      "status": "published",
+      "i18n": {
+        "es": {
+          "title": "Día 05 · Conversa: pide cambios y sigue preguntando",
+          "summary": "Mejorar una respuesta conversando: pedir cambios, opciones y preguntas.",
+          "outcome": "Al terminar, sabrás mejorar una respuesta conversando.",
+          "intro": "La primera respuesta casi nunca es la última. Quienes mejor usan la IA **conversan**: piden cambios, piden opciones y dejan que la IA les pregunte.",
+          "keyPoints": [],
+          "promptExample": "",
+          "practice": null,
+          "quiz": null,
+          "takeaway": "La primera respuesta es solo el comienzo.",
+          "steps": [
+            {
+              "type": "text",
+              "title": "Conversa: pide cambios y sigue preguntando",
+              "content": "La primera respuesta casi nunca es la última. Quienes mejor usan la IA **conversan**: piden cambios, piden opciones y dejan que la IA les pregunte.\n\nHoy aprenderás a llevar la conversación hasta el resultado que quieres.",
+              "flow": [
+                {
+                  "tag": "01 · AJUSTA",
+                  "title": "Pide el cambio",
+                  "text": "«Más corto», «más cercano»."
+                },
+                {
+                  "tag": "02 · ELIGE",
+                  "title": "Pide opciones",
+                  "text": "«Dame tres y elijo»."
+                },
+                {
+                  "tag": "03 · DEJA QUE TE PREGUNTE",
+                  "title": "Antes de empezar",
+                  "text": "«¿Qué necesitas saber?»"
+                }
+              ],
+              "level": "Campamento base",
+              "objective": "Mejorar una respuesta conversando: pedir cambios, opciones y preguntas.",
+              "nia": "Hablar con la IA se parece a hablar con una persona: si algo no te convence, se lo dices. ¡Vamos a practicarlo!",
+              "badge": "Buena conversación",
+              "plan": [
+                "Elige el mejor ajuste.",
+                "Mira una conversación que mejora.",
+                "Decide qué conviene en cada caso.",
+                "Une cada problema con su pedido.",
+                "Arma tu pedido de cambio.",
+                "Supera el desafío con Nia."
+              ],
+              "id": "ascension-m1-d5-s1"
+            },
+            {
+              "type": "quiz",
+              "title": "La respuesta es muy larga",
+              "question": "Pediste un mensaje de cumpleaños y te llegó un texto enorme. ¿Qué haces?",
+              "options": [
+                "Empiezo otra conversación desde cero.",
+                "Escribo: «Hazlo más corto, en dos líneas, y más cercano».",
+                "Lo copio tal cual: ya está hecho.",
+                "Cierro la aplicación."
+              ],
+              "correctIndex": 1,
+              "explanation": "¡Exacto! Pides el cambio concreto y la conversación sigue. La IA recuerda lo anterior.",
+              "niaHint": "No hace falta empezar de cero: basta con decir qué cambiar. ¡Inténtalo otra vez!",
+              "id": "ascension-m1-d5-s2"
+            },
+            {
+              "type": "text",
+              "title": "Una conversación que mejora",
+              "content": "Mira cómo una persona llega al mensaje perfecto en tres pasos, sin volver a empezar.",
+              "chat": {
+                "tool": "Gemini",
+                "messages": [
+                  {
+                    "role": "user",
+                    "text": "Quiero pedirle a mi jefa el viernes libre. Antes de escribir el mensaje, pregúntame lo que necesites saber."
+                  },
+                  {
+                    "role": "ai",
+                    "text": "¡Claro! 1. ¿Es por un motivo que quieras contar? 2. ¿Tu jefa prefiere un tono formal o cercano? 3. ¿Puedes ofrecer algo, como adelantar trabajo?"
+                  },
+                  {
+                    "role": "user",
+                    "text": "Es por una cita médica, el tono es cercano y puedo dejar listo el informe el jueves."
+                  },
+                  {
+                    "role": "ai",
+                    "text": "«Hola, Ana. ¿Podría tomarme el viernes libre? Tengo una cita médica. Dejo el informe listo el jueves para que no se retrase nada. ¡Gracias!»"
+                  },
+                  {
+                    "role": "user",
+                    "text": "Perfecto. Dame dos opciones más, una un poco más formal."
+                  }
+                ]
+              },
+              "id": "ascension-m1-d5-s3"
+            },
+            {
+              "type": "text",
+              "title": "¿Qué conviene?",
+              "content": "Para cada situación, ¿sigues en la misma conversación o abres una nueva?",
+              "chip": "Práctica",
+              "swipe": {
+                "question": "¿Sigues o empiezas de nuevo?",
+                "left": "Sigo aquí",
+                "right": "Conversación nueva",
+                "done": "Sigues cuando es el mismo tema; abres otra cuando cambias de tema.",
+                "cards": [
+                  {
+                    "text": "Quieres el mismo correo, pero más corto",
+                    "side": "left",
+                    "ok": "La IA ya sabe de qué hablas.",
+                    "why": "Es el mismo trabajo: sigue ahí."
+                  },
+                  {
+                    "text": "Ahora quieres una receta de cena",
+                    "side": "right",
+                    "ok": "Tema nuevo, conversación nueva.",
+                    "why": "Cambiaste de tema: empieza otra."
+                  },
+                  {
+                    "text": "Te gustó la segunda opción y quieres ajustarla",
+                    "side": "left",
+                    "ok": "Dile cuál y qué cambiar.",
+                    "why": "Sigue: la opción está ahí arriba."
+                  },
+                  {
+                    "text": "La conversación se volvió larga y confusa",
+                    "side": "right",
+                    "ok": "Empieza otra con un resumen de lo que quieres.",
+                    "why": "Cuando se enreda, empieza limpio."
+                  },
+                  {
+                    "text": "Quieres que te explique una palabra de su respuesta",
+                    "side": "left",
+                    "ok": "Pregúntale ahí mismo.",
+                    "why": "Es sobre lo que acaba de decir."
+                  }
+                ]
+              },
+              "id": "ascension-m1-d5-s4"
+            },
+            {
+              "type": "text",
+              "title": "Cada problema con su pedido",
+              "content": "Une cada problema con lo que le pedirías a la IA.",
+              "chip": "Práctica",
+              "connect": {
+                "question": "¿Qué le pides?",
+                "leftLabel": "El problema",
+                "rightLabel": "Tu pedido",
+                "done": "Ya sabes cómo pedir cada ajuste.",
+                "left": [
+                  {
+                    "text": "Suena muy serio",
+                    "ok": "«Hazlo más cercano y alegre».",
+                    "why": "Es un problema de tono."
+                  },
+                  {
+                    "text": "No sabes cuál elegir",
+                    "ok": "«Dame tres opciones distintas».",
+                    "why": "Con opciones, eliges tú."
+                  },
+                  {
+                    "text": "Usa palabras que no entiendes",
+                    "ok": "«Explícalo con palabras sencillas».",
+                    "why": "Pide que lo simplifique."
+                  },
+                  {
+                    "text": "No sabes qué datos darle",
+                    "ok": "«Pregúntame lo que necesites saber».",
+                    "why": "Deja que la IA te pregunte."
+                  }
+                ],
+                "right": [
+                  {
+                    "text": "«Dame tres opciones distintas»"
+                  },
+                  {
+                    "text": "«Pregúntame lo que necesites saber»"
+                  },
+                  {
+                    "text": "«Hazlo más cercano y alegre»"
+                  },
+                  {
+                    "text": "«Explícalo con palabras sencillas»"
+                  }
+                ],
+                "pairs": [
+                  2,
+                  0,
+                  3,
+                  1
+                ]
+              },
+              "id": "ascension-m1-d5-s5"
+            },
+            {
+              "type": "fill_blanks",
+              "title": "Conversar es la clave",
+              "instruction": "Completa la frase.",
+              "sentence": "Si la respuesta no te convence, pide un ___ concreto. Si no sabes cuál elegir, pide ___. Y si no sabes qué contarle, dile: «___».",
+              "answers": [
+                "cambio",
+                "opciones",
+                "pregúntame"
+              ],
+              "options": [
+                "cambio",
+                "opciones",
+                "pregúntame",
+                "contraseña",
+                "empieza de cero"
+              ],
+              "explanation": "¡Muy bien! Cambio, opciones y preguntas: así se conversa con la IA.",
+              "niaHint": "Piensa en los tres trucos del día. ¡Inténtalo otra vez!",
+              "id": "ascension-m1-d5-s6"
+            },
+            {
+              "type": "builder",
+              "title": "Arma tu pedido de cambio",
+              "instruction": "Elige una pieza de cada grupo.",
+              "sentence": "Me gusta, pero hazlo ___ y ___. Después dame ___.",
+              "groups": [
+                {
+                  "label": "Largo",
+                  "options": [
+                    "más corto",
+                    "un poco más largo",
+                    "en tres líneas"
+                  ]
+                },
+                {
+                  "label": "Tono",
+                  "options": [
+                    "más cercano",
+                    "más formal",
+                    "más alegre"
+                  ]
+                },
+                {
+                  "label": "Opciones",
+                  "options": [
+                    "dos opciones más",
+                    "una versión para WhatsApp",
+                    "una versión con emojis"
+                  ]
+                }
+              ],
+              "answers": [
+                "más corto",
+                "más cercano",
+                "dos opciones más"
+              ],
+              "explanation": "¡Así se ajusta una respuesta sin empezar de cero!",
+              "niaHint": "Elige una opción en cada grupo.",
+              "free": true,
+              "id": "ascension-m1-d5-s7"
+            },
+            {
+              "type": "challenge",
+              "title": "Desafío: conversa con la IA",
+              "chip": "Desafío",
+              "niaIntro": "Piensa en un mensaje que tengas que escribir. Escribe tu primer prompt y pídele a la IA que te pregunte lo que necesite antes de escribirlo.",
+              "checks": [
+                {
+                  "label": "Que te pregunte",
+                  "lower": "que te pregunte antes de escribir",
+                  "pattern": "\\b(preguntame|hazme preguntas|pregunta(s)? antes|antes de (responder|empezar)|que necesitas saber|que te falta)\\b"
+                },
+                {
+                  "label": "Para quién",
+                  "lower": "para quién es el mensaje",
+                  "pattern": "\\b(para|a|al) (mis?|tus?|el|la|los|las|un|una|nuestr\\w*)\\s+\\w+|\\b(clientes?|jef[ea]s?|companer\\w*|amig[oa]s?|familia\\w*|vecin\\w*|profesor\\w*|herman[oa]s?|hij[oa]s?|mama|papa|abuel[oa]s?|pareja|equipo)\\b"
+                }
+              ],
+              "suggestion": [
+                "Te propongo: «Quiero escribirle a mi vecino para pedirle que baje la música por las noches. Antes de escribirlo, pregúntame lo que necesites saber.»",
+                "¡Ahora inténtalo tú con algo de tu vida! Usa mi sugerencia como inspiración."
+              ],
+              "replies": {
+                "parts": [
+                  "Qué mensaje"
+                ],
+                "partsLower": [
+                  "qué mensaje quieres escribir"
+                ],
+                "complete": [
+                  "¡Lo hiciste increíble!",
+                  "Tu prompt es claro, completo y bien armado. Así el asistente entiende exactamente lo que necesitas.",
+                  "Mira abajo un ejemplo de lo que podrías recibir."
+                ],
+                "almost": [
+                  "¡Vamos por muy buen camino!",
+                  "Tu prompt ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
+                  "¡Dale tu toque y vuelve a intentarlo!"
+                ],
+                "start": [
+                  "¡Tenemos una buena idea para empezar!",
+                  "Ya dijiste qué quieres. Ahora sumemos algunos detalles para que el asistente acierte a la primera."
+                ],
+                "team": [
+                  "¡Vamos a construirlo en equipo!",
+                  "Ya diste el primer paso: tener una idea. Ahora vamos a ordenarla para que el asistente la entienda. ¿Qué mensaje quieres escribir?, ¿para quién es? y ¿le pides que te pregunte antes?",
+                  "Responde esas preguntas en tu prompt y lo armamos juntos."
+                ]
+              },
+              "placeholder": "Escribe tu prompt aquí…",
+              "minWords": 4,
+              "answer": {
+                "tool": "Gemini",
+                "label": "Así podría responderte el asistente",
+                "text": "¡Con gusto! Antes de escribirlo: 1. ¿Tienes buena relación con tu vecino? 2. ¿Prefieres un mensaje escrito o algo para decírselo en persona? 3. ¿Desde qué hora te molesta la música?"
+              },
+              "id": "ascension-m1-d5-s8"
+            },
+            {
+              "type": "text",
+              "title": "¡Ya conversas con la IA!",
+              "content": "Hoy aprendiste que la primera respuesta es solo el comienzo.",
+              "chip": "¡Misión cumplida!",
+              "closing": {
+                "lead": "Hoy aprendiste que la primera respuesta es solo el comienzo.",
+                "skills": [
+                  "Pedir cambios concretos sin empezar de cero.",
+                  "Pedir opciones para elegir.",
+                  "Dejar que la IA te pregunte lo que necesita."
+                ],
+                "badge": "Buena conversación",
+                "badgeText": "Reconocimiento por conversar con la IA en el Campamento base de Ascensión IA.",
+                "message": "**Mañana:** la IA entenderá también lo que le envías: fotos, documentos y tu voz.",
+                "button": "Continuar mi ruta"
+              },
+              "id": "ascension-m1-d5-s9"
+            }
+          ],
+          "hintAfter": 1,
+          "tutor": false
+        }
+      }
+    },
+    {
+      "id": "ascension-m1-d6",
+      "number": 6,
+      "status": "published",
+      "i18n": {
+        "es": {
+          "title": "Día 06 · La IA que entiende lo que le das",
+          "summary": "Pedir ayuda a la IA enviándole una foto, un documento o hablándole en voz alta.",
+          "outcome": "Al terminar, sabrás pedir ayuda enviando fotos, documentos o hablando en voz alta.",
+          "intro": "Hasta ahora le has escrito a la IA. Hoy descubrirás que también puedes **enseñarle una foto, enviarle un documento o hablarle en voz alta**.",
+          "keyPoints": [],
+          "promptExample": "",
+          "practice": null,
+          "quiz": null,
+          "takeaway": "Envía lo que tienes y di qué quieres que haga con eso.",
+          "steps": [
+            {
+              "type": "text",
+              "title": "La IA que entiende lo que le das",
+              "content": "Hasta ahora le has escrito a la IA. Hoy descubrirás que también puedes **enseñarle una foto, enviarle un documento o hablarle en voz alta**.\n\nChatGPT, Claude y Gemini pueden leer lo que les envías y ayudarte con eso: explicártelo, resumirlo o decirte qué hacer.\n\n**¡Nia te cuenta un secreto!** Para enviarle algo, busca el botón **+** o el clip junto a donde escribes. Para hablarle, toca el micrófono.\n\nTres formas nuevas de pedir ayuda:",
+              "flow": [
+                {
+                  "tag": "01 · UNA FOTO",
+                  "title": "Le enseñas algo",
+                  "text": "Tu nevera, una planta o una etiqueta que no entiendes."
+                },
+                {
+                  "tag": "02 · UN DOCUMENTO",
+                  "title": "Le das a leer",
+                  "text": "Un contrato, una factura o un texto largo."
+                },
+                {
+                  "tag": "03 · TU VOZ",
+                  "title": "Le hablas",
+                  "text": "Conversas con ella mientras cocinas o caminas."
+                }
+              ],
+              "level": "Campamento base",
+              "objective": "Pedir ayuda a la IA enviándole una foto, un documento o hablándole en voz alta.",
+              "nia": "Imagina tener a alguien que lee la letra pequeña por ti. Hoy lo vas a conocer.",
+              "badge": "Mil maneras",
+              "plan": [
+                "Descubre qué puedes enviarle.",
+                "Mira cómo resume un documento.",
+                "Decide qué enviar en cada caso.",
+                "Une cada situación con lo que envías.",
+                "Arma tu pedido.",
+                "Supera el desafío con Nia."
+              ],
+              "id": "ascension-m1-d6-s1"
+            },
+            {
+              "type": "text",
+              "title": "Lo que puedes enviarle",
+              "content": "Cuando le envías algo a la IA, no basta con mandarlo: dile también **qué quieres que haga con eso**.\n\nToca cada tarjeta y descubre ejemplos de tu día a día.",
+              "cardsHint": "Toca cada tarjeta para ver un ejemplo.",
+              "cards": [
+                {
+                  "front": "La foto de tu nevera",
+                  "image": {
+                    "id": "asc-d5-nevera",
+                    "label": "La foto de tu nevera",
+                    "ratio": "4/3"
+                  },
+                  "back": "**«¿Qué cena rápida puedo hacer con esto?»** Te propone recetas con lo que tienes."
+                },
+                {
+                  "front": "La foto de una planta",
+                  "image": {
+                    "id": "asc-d5-planta",
+                    "label": "La foto de una planta",
+                    "ratio": "4/3"
+                  },
+                  "back": "**«¿Qué planta es y cómo la cuido?»** Te dice su nombre y cada cuánto regarla."
+                },
+                {
+                  "front": "Un contrato o una factura",
+                  "image": {
+                    "id": "asc-d5-factura",
+                    "label": "Un contrato o una factura",
+                    "ratio": "4/3"
+                  },
+                  "back": "**«Explícame los puntos importantes con palabras sencillas.»** Te resume fechas, pagos y condiciones."
+                },
+                {
+                  "front": "Una captura de pantalla",
+                  "image": {
+                    "id": "asc-d5-captura",
+                    "label": "Una captura de pantalla",
+                    "ratio": "4/3"
+                  },
+                  "back": "**«Mi celular muestra este mensaje. ¿Qué significa?»** Te explica qué pasa y qué hacer."
+                },
+                {
+                  "front": "Tu voz",
+                  "image": {
+                    "id": "asc-d5-voz",
+                    "label": "Tu voz",
+                    "ratio": "4/3"
+                  },
+                  "back": "**«Ayúdame a practicar una entrevista de trabajo.»** Conversan en voz alta, como con una persona."
+                }
+              ],
+              "id": "ascension-m1-d6-s2"
+            },
+            {
+              "type": "quiz",
+              "title": "Pon a prueba lo aprendido",
+              "question": "Envías la foto de una etiqueta de ropa. ¿Qué prompt la acompaña mejor?",
+              "options": [
+                "«Mira.»",
+                "«Foto.»",
+                "«¿Qué significan estos símbolos? Dime cómo debo lavar esta prenda.»",
+                "No hace falta escribir nada."
+              ],
+              "correctIndex": 2,
+              "explanation": "¡Lo conseguiste! Además de enviar la foto, dices qué quieres que haga con ella.",
+              "niaHint": "¡Casi lo tienes! La foto sola no basta: dile qué quieres saber. ¡Inténtalo nuevamente!",
+              "id": "ascension-m1-d6-s3"
+            },
+            {
+              "type": "text",
+              "title": "Un documento, en palabras sencillas",
+              "content": "Mira cómo una persona le envía a Claude el contrato de arriendo de su apartamento y le pide los puntos importantes.\n\n**Un consejo de Nia:** antes de enviar un documento, tapa o borra los datos privados, como tu número de documento o tu cuenta bancaria. Mañana verás por qué.",
+              "chat": {
+                "tool": "Claude",
+                "messages": [
+                  {
+                    "role": "user",
+                    "text": "📄 contrato-arriendo.pdf\n\nResume los puntos importantes de este contrato con palabras sencillas: fechas, pagos y qué pasa si me voy antes."
+                  },
+                  {
+                    "role": "ai",
+                    "text": "Estos son los puntos clave:\n• Duración: un año, del 1 de febrero al 31 de enero.\n• Pago: el arriendo se paga los primeros 5 días de cada mes.\n• Aumento: sube una vez al año, al renovar.\n• Si te vas antes: debes avisar con 3 meses y pagar una multa de un mes de arriendo.\n¿Quieres que te explique alguno con más detalle?"
+                  }
+                ]
+              },
+              "id": "ascension-m1-d6-s4"
+            },
+            {
+              "type": "text",
+              "title": "¿Foto o documento?",
+              "content": "Lee cada situación y decide qué le enviarías al asistente. Arrastra la carta o usa los botones.",
+              "chip": "Práctica",
+              "swipe": {
+                "question": "¿Qué le envías?",
+                "left": "Una foto",
+                "right": "Un documento",
+                "done": "Ya sabes qué enviarle en cada caso.",
+                "cards": [
+                  {
+                    "text": "Quieres saber qué planta tienes en el balcón",
+                    "side": "left",
+                    "ok": "Una foto de la planta basta.",
+                    "why": "La planta se ve: le envías una foto."
+                  },
+                  {
+                    "text": "Necesitas entender el reglamento de tu edificio",
+                    "side": "right",
+                    "ok": "El reglamento es un documento para leer.",
+                    "why": "Es un texto largo: le envías el documento."
+                  },
+                  {
+                    "text": "Te preguntas qué cocinar con lo que hay en la nevera",
+                    "side": "left",
+                    "ok": "Una foto de la nevera muestra todo.",
+                    "why": "Lo que hay en la nevera se ve: una foto."
+                  },
+                  {
+                    "text": "Quieres revisar las condiciones de tu seguro",
+                    "side": "right",
+                    "ok": "Las condiciones están en un documento.",
+                    "why": "Son páginas de texto: el documento."
+                  },
+                  {
+                    "text": "No entiendes los símbolos de una etiqueta",
+                    "side": "left",
+                    "ok": "Una foto de la etiqueta es suficiente.",
+                    "why": "Los símbolos se ven: una foto."
+                  },
+                  {
+                    "text": "Te enviaron un informe de 20 páginas para la reunión",
+                    "side": "right",
+                    "ok": "El informe completo es un documento.",
+                    "why": "Veinte páginas: le envías el documento."
+                  }
+                ]
+              },
+              "id": "ascension-m1-d6-s5"
+            },
+            {
+              "type": "text",
+              "title": "Hablarle en voz alta",
+              "content": "Los tres asistentes tienen **modo de voz**: tocas el micrófono o el botón de voz y conversas en voz alta, sin escribir.\n\nEs útil cuando tienes las manos ocupadas o cuando te resulta más fácil explicarte hablando.\n\n- **Mientras cocinas:** «Léeme el siguiente paso de la receta».\n- **Para practicar:** «Hazme preguntas como en una entrevista de trabajo».\n- **Para aprender un idioma:** «Conversemos en inglés, despacio, y corrígeme».\n\n**¡Nia te cuenta un secreto!** Las tres piezas también funcionan en voz alta: di qué quieres, para quién es y cómo lo quieres.",
+              "id": "ascension-m1-d6-s6"
+            },
+            {
+              "type": "text",
+              "title": "Cada situación con lo que envías",
+              "content": "Une cada situación con lo que le enviarías al asistente.",
+              "chip": "Práctica",
+              "connect": {
+                "question": "¿Qué le envías en cada situación?",
+                "leftLabel": "La situación",
+                "rightLabel": "Lo que envías",
+                "done": "Ya sabes elegir la mejor forma de pedir ayuda.",
+                "left": [
+                  {
+                    "text": "Tu celular muestra un mensaje de error",
+                    "ok": "Una captura de pantalla lo muestra tal cual.",
+                    "why": "Lo que ves en la pantalla se captura."
+                  },
+                  {
+                    "text": "Estás cocinando con las manos llenas de harina",
+                    "ok": "Le hablas en voz alta.",
+                    "why": "Con las manos ocupadas, ¿escribirías?"
+                  },
+                  {
+                    "text": "Quieres entender tu factura de la luz",
+                    "ok": "Le envías la factura.",
+                    "why": "La factura es un documento."
+                  },
+                  {
+                    "text": "Quieres saber qué planta te regalaron",
+                    "ok": "Le envías una foto de la planta.",
+                    "why": "La planta se ve: una foto."
+                  }
+                ],
+                "right": [
+                  {
+                    "text": "Un documento"
+                  },
+                  {
+                    "text": "Una foto"
+                  },
+                  {
+                    "text": "Una captura de pantalla"
+                  },
+                  {
+                    "text": "Tu voz"
+                  }
+                ],
+                "pairs": [
+                  2,
+                  3,
+                  0,
+                  1
+                ]
+              },
+              "id": "ascension-m1-d6-s7"
+            },
+            {
+              "type": "fill_blanks",
+              "title": "Lo que le das",
+              "instruction": "Repasa lo que aprendiste hoy. Selecciona las palabras correctas y completa la frase.",
+              "sentence": "Puedes enviarle al asistente una ___, un documento o hablarle con tu ___. Para enviar algo, toca el botón ___. Y no olvides decirle qué quieres que ___ con eso.",
+              "answers": [
+                "foto",
+                "voz",
+                "+",
+                "haga"
+              ],
+              "options": [
+                "foto",
+                "voz",
+                "+",
+                "haga",
+                "contraseña",
+                "borrar",
+                "nada"
+              ],
+              "explanation": "¡Lo hiciste genial! Ya sabes pedir ayuda con fotos, documentos y tu voz.",
+              "niaHint": "¡Casi lo tienes! Recuerda: foto, documento o voz, con el botón + o el micrófono, y siempre di qué quieres. ¡Inténtalo nuevamente!",
+              "id": "ascension-m1-d6-s8"
+            },
+            {
+              "type": "builder",
+              "title": "Arma tu pedido",
+              "instruction": "Combina lo que envías con lo que quieres que haga el asistente.",
+              "sentence": "Te envío ___. ___.",
+              "groups": [
+                {
+                  "label": "Lo que envías",
+                  "options": [
+                    "la foto de mi nevera",
+                    "el reglamento de mi edificio",
+                    "la foto de una etiqueta de ropa"
+                  ]
+                },
+                {
+                  "label": "Lo que quieres",
+                  "options": [
+                    "Dame tres ideas de cena rápida",
+                    "Resume las reglas más importantes en una lista",
+                    "Explícame cómo lavar la prenda"
+                  ]
+                }
+              ],
+              "answers": [
+                "la foto de mi nevera",
+                "Dame tres ideas de cena rápida"
+              ],
+              "explanation": "¡Muy bien! Envías algo y dices qué quieres. Así el asistente sabe cómo ayudarte.",
+              "niaHint": "Elige una opción en cada grupo para completar tu pedido.",
+              "free": true,
+              "id": "ascension-m1-d6-s9"
+            },
+            {
+              "type": "challenge",
+              "title": "Desafío: pide ayuda con lo que tienes",
+              "chip": "Desafío",
+              "niaIntro": "Piensa en una foto o un documento de tu vida que te gustaría entender mejor: una factura, una receta médica, una etiqueta o un mensaje en tu pantalla. Escribe el prompt que lo acompañaría: qué le envías y qué quieres que haga.",
+              "checks": [
+                {
+                  "label": "Lo que envías",
+                  "lower": "qué le envías (una foto, un documento o una captura)",
+                  "pattern": "\\b(foto\\w*|imagen|documento|pdf|archivo|captura|contrato|factura|recibo|carta|audio|adjunt\\w*|te (envio|mando|paso|comparto)|aqui tienes)\\b"
+                },
+                {
+                  "label": "Lo que quieres",
+                  "lower": "qué quieres que haga (resumir, explicar, identificar…)",
+                  "pattern": "\\b(resum\\w*|explica\\w*|dime|identifica\\w*|revisa\\w*|traduc\\w*|que (es|significa|dice)|ayudame|extrae|encuentra|ordena\\w*|corrige\\w*|compara\\w*)\\b"
+                }
+              ],
+              "suggestion": [
+                "Te propongo mejorarlo así: «Te envío la foto de mi factura de la luz. Explícame con palabras sencillas por qué este mes pagué más que el anterior.»",
+                "¡Ahora inténtalo tú con algo de tu vida! Usa mi sugerencia como inspiración."
+              ],
+              "replies": {
+                "parts": [
+                  "Tu pedido"
+                ],
+                "partsLower": [
+                  "tu pedido"
+                ],
+                "complete": [
+                  "¡Lo hiciste increíble!",
+                  "Tu prompt es claro, completo y bien armado. Así el asistente entiende exactamente lo que necesitas.",
+                  "Mira abajo un ejemplo de lo que podrías recibir."
+                ],
+                "almost": [
+                  "¡Vamos por muy buen camino!",
+                  "Tu prompt ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
+                  "¡Dale tu toque y vuelve a intentarlo!"
+                ],
+                "start": [
+                  "¡Tenemos una buena idea para empezar!",
+                  "Ya dijiste qué quieres. Ahora sumemos algunos detalles para que el asistente acierte a la primera."
+                ],
+                "team": [
+                  "¡Vamos a construirlo en equipo!",
+                  "Ya diste el primer paso: tener una idea. Ahora vamos a ordenarla para que el asistente la entienda. Cuéntale qué le envías, qué quieres que haga con eso y cómo quieres la respuesta.",
+                  "Responde esas preguntas en tu prompt y lo armamos juntos."
+                ]
+              },
+              "placeholder": "Escribe tu prompt aquí…",
+              "minWords": 6,
+              "answer": {
+                "tool": "ChatGPT",
+                "label": "Así podría responderte el asistente",
+                "text": "Mirando tu factura, pagaste más por dos razones:\n• Consumiste más energía: 180 kWh este mes frente a 140 kWh el anterior.\n• La tarifa por kWh subió un poco.\nUn consejo: revisa si usaste más algún aparato, como un calentador o la plancha."
+              },
+              "id": "ascension-m1-d6-s10"
+            },
+            {
+              "type": "text",
+              "title": "¡Ya le enseñas lo que ves!",
+              "content": "Hoy descubriste que la IA no solo lee lo que escribes: también entiende tus fotos, tus documentos y tu voz.",
+              "chip": "¡Misión cumplida!",
+              "closing": {
+                "lead": "Hoy descubriste que la IA no solo lee lo que escribes: también entiende tus fotos, tus documentos y tu voz.",
+                "skills": [
+                  "Enviarle una foto o un documento al asistente.",
+                  "Decir qué quieres que haga con lo que envías.",
+                  "Conversar en voz alta con el modo de voz.",
+                  "Elegir la mejor forma de pedir ayuda en cada situación."
+                ],
+                "badge": "Mil maneras",
+                "badgeText": "Reconocimiento por pedir ayuda con fotos, documentos y voz en Ascensión IA.",
+                "message": "**Mañana es el gran día.** Unirás todo lo aprendido para crear algo tuyo, de principio a fin.",
+                "button": "Continuar mi ruta"
+              },
+              "id": "ascension-m1-d6-s11"
+            }
+          ],
+          "hintAfter": 1,
+          "tutor": false
+        }
+      }
+    },
+    {
+      "id": "ascension-m1-d7",
+      "number": 7,
+      "status": "published",
+      "i18n": {
+        "es": {
+          "title": "Día 07 · Tu primera creación",
+          "summary": "Crear una invitación completa, texto e imagen, usando todo lo aprendido.",
+          "outcome": "Al terminar, habrás creado algo tuyo con texto e imagen, de principio a fin.",
+          "intro": "Llegaste al último día del Campamento base. Hoy vas a **unir todo lo aprendido** para crear algo tuyo de principio a fin: una invitación con su texto y su imagen.",
+          "keyPoints": [],
+          "promptExample": "",
+          "practice": null,
+          "quiz": null,
+          "takeaway": "Pedir, ajustar, crear y revisar.",
+          "steps": [
+            {
+              "type": "text",
+              "title": "Tu primera creación",
+              "content": "Llegaste al último día del Campamento base. Hoy vas a **unir todo lo aprendido** para crear algo tuyo de principio a fin: una invitación con su texto y su imagen.\n\nUsarás las tres piezas del prompt, pedirás cambios conversando, crearás una imagen y lo revisarás todo antes de compartirlo.\n\n**¡Nia te cuenta un secreto!** Así trabajan quienes más aprovechan la IA: no buscan el prompt perfecto a la primera, sino que conversan hasta llegar.\n\nTu creación, en cuatro momentos:",
+              "flow": [
+                {
+                  "tag": "01 · IMAGINA",
+                  "title": "Tu idea",
+                  "text": "Una invitación para una reunión especial."
+                },
+                {
+                  "tag": "02 · PIDE",
+                  "title": "Texto e imagen",
+                  "text": "Con prompts claros y completos."
+                },
+                {
+                  "tag": "03 · REVISA",
+                  "title": "Ajusta y decide",
+                  "text": "Pide cambios y elige lo que te gusta.",
+                  "image": {
+                    "id": "mj-m1-cafeteria-mar",
+                    "label": "Una cafetería acogedora frente al mar",
+                    "ratio": "4/3"
+                  }
+                }
+              ],
+              "level": "Campamento base",
+              "objective": "Crear una invitación completa, texto e imagen, usando todo lo aprendido.",
+              "nia": "Mira hasta dónde llegaste: hace seis días quizá no sabías qué era la IA. Hoy vas a crear con ella. ¡Vamos!",
+              "badge": "Campamento base",
+              "plan": [
+                "Repasa lo que aprendiste.",
+                "Mira una creación de principio a fin.",
+                "Separa los mitos de la realidad.",
+                "Une cada día con lo que aprendiste.",
+                "Arma tu creación.",
+                "Supera el desafío final con Nia."
+              ],
+              "id": "ascension-m1-d7-s1"
+            },
+            {
+              "type": "text",
+              "title": "Tu mochila de la semana",
+              "content": "Antes de crear, mira todo lo que llevas en la mochila. Toca cada tarjeta para recordarlo.",
+              "cardsHint": "Toca cada tarjeta para recordar lo aprendido.",
+              "cards": [
+                {
+                  "front": "Día 01 · Qué es la IA",
+                  "image": {
+                    "id": "asc-d1-teclado",
+                    "label": "Día 01 · Qué es la IA",
+                    "ratio": "4/3"
+                  },
+                  "back": "**Un programa que aprendió de ejemplos.** Ya la usas en tu celular cada día."
+                },
+                {
+                  "front": "Día 02 · La IA que crea",
+                  "image": {
+                    "id": "asc-d2-imagenes",
+                    "label": "Día 02 · La IA que crea",
+                    "ratio": "4/3"
+                  },
+                  "back": "**Textos, imágenes, voz y más.** Un solo asistente puede hacerlo casi todo."
+                },
+                {
+                  "front": "Día 03 · Tu prompt",
+                  "image": {
+                    "id": "asc-d3-opciones",
+                    "label": "Día 03 · Tu prompt",
+                    "ratio": "4/3"
+                  },
+                  "back": "**Qué, para quién y cómo.** Y si no te convence, la conversación sigue."
+                },
+                {
+                  "front": "Día 04 · Sé claro",
+                  "image": {
+                    "id": "asc-d3-dato",
+                    "label": "Día 04 · Sé claro",
+                    "ratio": "4/3"
+                  },
+                  "back": "**Contexto y detalles.** Tus horarios, tus gustos, para cuántas personas."
+                },
+                {
+                  "front": "Día 05 · Conversa",
+                  "image": {
+                    "id": "asc-d3-tono",
+                    "label": "Día 05 · Conversa",
+                    "ratio": "4/3"
+                  },
+                  "back": "**Pide cambios, opciones y preguntas.** La primera respuesta es solo el comienzo."
+                },
+                {
+                  "front": "Día 06 · Lo que le das",
+                  "image": {
+                    "id": "asc-d5-nevera",
+                    "label": "Día 06 · Lo que le das",
+                    "ratio": "4/3"
+                  },
+                  "back": "**Fotos, documentos y tu voz.** Siempre diciendo qué quieres."
+                }
+              ],
+              "id": "ascension-m1-d7-s2"
+            },
+            {
+              "type": "text",
+              "title": "Una creación, de principio a fin",
+              "content": "Mira cómo una persona crea la invitación para el cumpleaños de su madre, conversando con ChatGPT.\n\nFíjate en cómo usa todo lo aprendido: las tres piezas, el ajuste sin empezar de cero y la imagen descrita con detalle.",
+              "chat": {
+                "tool": "ChatGPT",
+                "messages": [
+                  {
+                    "role": "user",
+                    "text": "Escribe una invitación para el cumpleaños número 60 de mi mamá, para la familia y sus amigas. Cálida y breve. Es el sábado 14 a las 4 de la tarde, en casa."
+                  },
+                  {
+                    "role": "ai",
+                    "text": "¡Celebremos juntos los 60 años de mamá! 🎉\nTe esperamos el sábado 14 a las 4 de la tarde, en casa, para compartir una tarde llena de cariño, risas y pastel.\n¡Tu presencia será el mejor regalo!"
+                  },
+                  {
+                    "role": "user",
+                    "text": "Me encanta. Añade que es una sorpresa y que no le cuenten nada."
+                  },
+                  {
+                    "role": "ai",
+                    "text": "¡Celebremos juntos los 60 años de mamá! 🎉\nTe esperamos el sábado 14 a las 4 de la tarde, en casa.\n🤫 Es una sorpresa: ¡no le cuentes nada!\n¡Tu presencia será el mejor regalo!"
+                  },
+                  {
+                    "role": "user",
+                    "text": "Ahora crea una imagen para acompañarla: un pastel de chocolate con velas y flores amarillas, sobre una mesa de madera, foto realista con luz cálida."
+                  },
+                  {
+                    "role": "ai",
+                    "text": "Aquí tienes la imagen para tu invitación:",
+                    "image": {
+                      "id": "asc-d2-pastel-detalle",
+                      "label": "Un pastel de chocolate con tres velas y flores amarillas",
+                      "ratio": "16/9"
+                    }
+                  }
+                ]
+              },
+              "id": "ascension-m1-d7-s3"
+            },
+            {
+              "type": "quiz",
+              "title": "Pon a prueba lo aprendido",
+              "question": "Antes de enviar la invitación, ¿qué deberías hacer?",
+              "options": [
+                "Enviarla tal cual: la IA no se equivoca.",
+                "Revisar que la fecha, la hora y el lugar sean correctos.",
+                "Pedirle a la IA que la envíe por ti a todos tus contactos.",
+                "Borrar la conversación sin leerla."
+              ],
+              "correctIndex": 1,
+              "explanation": "¡Lo conseguiste! Los datos exactos, como la fecha y la hora, siempre se revisan. La última palabra es tuya.",
+              "niaHint": "¡Casi lo tienes! Piensa en los datos exactos: ¿quién los revisa? ¡Inténtalo nuevamente!",
+              "id": "ascension-m1-d7-s4"
+            },
+            {
+              "type": "text",
+              "title": "¿Mito o realidad?",
+              "content": "Ya sabes mucho sobre la IA. Decide si cada frase es un mito o es realidad. Arrastra la carta o usa los botones.",
+              "chip": "Práctica",
+              "swipe": {
+                "question": "¿Mito o realidad?",
+                "left": "Mito",
+                "right": "Realidad",
+                "done": "Ya separas los mitos de la realidad.",
+                "cards": [
+                  {
+                    "text": "Para usar la IA hay que saber programar",
+                    "side": "left",
+                    "ok": "Es un mito: basta con escribir o hablar con claridad.",
+                    "why": "¿Tú programaste algo esta semana? Basta con escribir."
+                  },
+                  {
+                    "text": "Un mismo asistente puede escribir y crear imágenes",
+                    "side": "right",
+                    "ok": "Realidad: ChatGPT y Gemini hacen las dos cosas.",
+                    "why": "Recuerda el día 02: un solo asistente hace mucho."
+                  },
+                  {
+                    "text": "La IA siempre dice la verdad",
+                    "side": "left",
+                    "ok": "Es un mito: puede equivocarse y sonar segura.",
+                    "why": "Recuerda el día 01: puede equivocarse."
+                  },
+                  {
+                    "text": "Un prompt claro da mejores resultados",
+                    "side": "right",
+                    "ok": "Realidad: qué, para quién y cómo marcan la diferencia.",
+                    "why": "Recuerda el día 03: el prompt claro gana."
+                  },
+                  {
+                    "text": "Si la respuesta no me gusta, tengo que empezar de cero",
+                    "side": "left",
+                    "ok": "Es un mito: pides el cambio y la conversación sigue.",
+                    "why": "Puedes pedir solo el cambio."
+                  },
+                  {
+                    "text": "La IA puede leer una foto o un documento que le envío",
+                    "side": "right",
+                    "ok": "Realidad: los tres asistentes lo hacen.",
+                    "why": "Recuerda el día 06: entiende lo que le das."
+                  }
+                ]
+              },
+              "id": "ascension-m1-d7-s5"
+            },
+            {
+              "type": "text",
+              "title": "Cada día con lo que aprendiste",
+              "content": "Une cada día del Campamento base con lo que aprendiste en él.",
+              "chip": "Práctica",
+              "connect": {
+                "question": "¿Qué aprendiste cada día?",
+                "leftLabel": "El día",
+                "rightLabel": "Lo que aprendiste",
+                "done": "Tienes todo el Campamento base en la cabeza.",
+                "left": [
+                  {
+                    "text": "La IA que crea",
+                    "ok": "Lo que puede crear un asistente.",
+                    "why": "Ese día viste textos, imágenes y más."
+                  },
+                  {
+                    "text": "Tu primera conversación",
+                    "ok": "Las tres piezas del prompt.",
+                    "why": "Ese día escribiste tu primer prompt."
+                  },
+                  {
+                    "text": "Sé claro",
+                    "ok": "Dar contexto y detalles.",
+                    "why": "Ese día organizaste tu semana."
+                  },
+                  {
+                    "text": "Conversa",
+                    "ok": "Pedir cambios, opciones y preguntas.",
+                    "why": "Ese día mejoraste una respuesta conversando."
+                  }
+                ],
+                "right": [
+                  {
+                    "text": "Pedir cambios, opciones y preguntas"
+                  },
+                  {
+                    "text": "Dar contexto y detalles"
+                  },
+                  {
+                    "text": "Textos, imágenes, voz y más"
+                  },
+                  {
+                    "text": "Qué, para quién y cómo"
+                  }
+                ],
+                "pairs": [
+                  2,
+                  3,
+                  1,
+                  0
+                ]
+              },
+              "id": "ascension-m1-d7-s6"
+            },
+            {
+              "type": "fill_blanks",
+              "title": "El Campamento base",
+              "instruction": "Repasa todo lo aprendido. Selecciona las palabras correctas y completa la frase.",
+              "sentence": "Para crear con la IA, escribes un ___ claro, pides los ___ conversando, describes la ___ con detalle y ___ todo antes de compartirlo.",
+              "answers": [
+                "prompt",
+                "cambios",
+                "imagen",
+                "revisas"
+              ],
+              "options": [
+                "prompt",
+                "cambios",
+                "imagen",
+                "revisas",
+                "contraseña",
+                "adivinas",
+                "borras"
+              ],
+              "explanation": "¡Lo hiciste genial! Ese es el camino completo para crear con la IA.",
+              "niaHint": "¡Casi lo tienes! Piensa en los cuatro momentos: pedir, ajustar, crear la imagen y revisar. ¡Inténtalo nuevamente!",
+              "id": "ascension-m1-d7-s7"
+            },
+            {
+              "type": "builder",
+              "title": "Arma tu creación",
+              "instruction": "Elige qué vas a crear para el desafío final. Mezcla las piezas a tu gusto.",
+              "sentence": "Quiero crear ___ para ___, con una imagen de ___.",
+              "groups": [
+                {
+                  "label": "Qué",
+                  "options": [
+                    "una invitación",
+                    "una tarjeta de agradecimiento",
+                    "un anuncio para mi emprendimiento"
+                  ],
+                  "key": "creacion"
+                },
+                {
+                  "label": "Para quién",
+                  "options": [
+                    "mi familia",
+                    "mis compañeros de trabajo",
+                    "mis clientes"
+                  ],
+                  "key": "para"
+                },
+                {
+                  "label": "La imagen",
+                  "options": [
+                    "un pastel con velas",
+                    "un ramo de flores",
+                    "una mesa con café y pan"
+                  ],
+                  "key": "imagen"
+                }
+              ],
+              "answers": [
+                "una invitación",
+                "mi familia",
+                "un pastel con velas"
+              ],
+              "explanation": "¡Gran idea! Ahora conviértela en tu prompt en el desafío final.",
+              "niaHint": "Elige una opción en cada grupo.",
+              "free": true,
+              "id": "ascension-m1-d7-s8"
+            },
+            {
+              "type": "challenge",
+              "title": "Desafío final: tu creación",
+              "chip": "Desafío",
+              "niaIntro": "Escribe el prompt para crear lo que elegiste: el texto con las tres piezas (qué, para quién y cómo) y, si quieres, también la imagen que lo acompaña.",
+              "checks": [
+                {
+                  "label": "Para quién",
+                  "lower": "para quién es",
+                  "pattern": "\\b(para|a|al) (mis?|tus?|el|la|los|las|un|una|nuestr\\w*)\\s+\\w+|\\b(clientes?|jef[ea]s?|companer\\w*|amig[oa]s?|familia\\w*|vecin\\w*|profesor\\w*|herman[oa]s?|hij[oa]s?|mama|papa|abuel[oa]s?|pareja|equipo)\\b"
+                },
+                {
+                  "label": "Cómo",
+                  "lower": "cómo lo quieres (cálido, breve, formal…)",
+                  "pattern": "\\b(lista|tabla|pasos|parrafos?|puntos|frases?|lineas|corto|corta|breve|maximo|tono|carin\\w*|cercan\\w*|formal|alegre|divertid\\w*|amable|sencill\\w*|\\d+\\s*(ideas|opciones|frases|puntos|pasos|lineas|palabras|dias))\\b"
+                }
+              ],
+              "suggestion": [
+                "Te propongo mejorarlo así: «Escribe una tarjeta de agradecimiento para mis compañeros de trabajo por su apoyo este año. Cálida y breve, en cuatro líneas. Después crea una imagen de un ramo de flores sobre un escritorio, foto realista con luz suave.»",
+                "¡Ahora inténtalo tú con algo de tu vida! Usa mi sugerencia como inspiración."
+              ],
+              "replies": {
+                "parts": [
+                  "Qué quieres crear"
+                ],
+                "partsLower": [
+                  "qué quieres crear"
+                ],
+                "complete": [
+                  "¡Lo hiciste increíble!",
+                  "Tu prompt es claro, completo y bien armado. Así el asistente entiende exactamente lo que necesitas.",
+                  "Mira abajo un ejemplo de lo que podrías recibir."
+                ],
+                "almost": [
+                  "¡Vamos por muy buen camino!",
+                  "Tu prompt ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
+                  "¡Dale tu toque y vuelve a intentarlo!"
+                ],
+                "start": [
+                  "¡Tenemos una buena idea para empezar!",
+                  "Ya dijiste qué quieres. Ahora sumemos algunos detalles para que el asistente acierte a la primera."
+                ],
+                "team": [
+                  "¡Vamos a construirlo en equipo!",
+                  "Ya diste el primer paso: tener una idea. Ahora vamos a ordenarla para que el asistente la entienda. Respóndete: ¿qué quieres crear?, ¿para quién es? y ¿cómo lo quieres? Si quieres imagen, describe qué aparece, dónde y cómo se ve.",
+                  "Responde esas preguntas en tu prompt y lo armamos juntos."
+                ]
+              },
+              "placeholder": "Escribe tu prompt aquí…",
+              "minWords": 8,
+              "answer": {
+                "tool": "ChatGPT",
+                "label": "Así podría responderte el asistente",
+                "text": "¡Gracias, equipo! 💛\nEste año no habría sido igual sin su apoyo, sus ideas y su buen humor.\nCada logro fue de todos.\n¡Por muchos más juntos!"
+              },
+              "id": "ascension-m1-d7-s9"
+            },
+            {
+              "type": "text",
+              "title": "¡Completaste el Campamento base!",
+              "content": "En siete días pasaste de preguntarte qué es la IA a crear con ella. Eso tiene mucho mérito.",
+              "chip": "¡Misión cumplida!",
+              "closing": {
+                "lead": "En siete días pasaste de preguntarte qué es la IA a crear con ella. Eso tiene mucho mérito.",
+                "skills": [
+                  "Explicar qué es la IA y dónde la usas.",
+                  "Escribir prompts claros y conversar para mejorarlos.",
+                  "Crear textos e imágenes con un asistente.",
+                  "Pedir ayuda con fotos, documentos y tu voz.",
+                  "Dar contexto y conversar hasta el resultado."
+                ],
+                "badge": "Campamento base",
+                "badgeText": "Reconocimiento por completar el Módulo 1 de Ascensión IA.",
+                "message": "**Siguiente etapa: El sendero.** Aprenderás a pedir como quienes más aprovechan la IA y a cuidar tus datos.",
+                "button": "Continuar mi ruta"
+              },
+              "id": "ascension-m1-d7-s10"
+            }
+          ],
+          "hintAfter": 1,
+          "tutor": false
+        }
+      }
+    }
+  ]
+}

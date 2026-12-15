@@ -1,0 +1,131 @@
+<!doctype html>
+<html data-admin-email="__ADMIN_EMAIL__" lang="pt-BR" data-menu="side">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin · Golden Life Academy</title>
+  <link rel="icon" href="/assets/brand/logo/gi-isotype.svg">
+  <script>try{var d=document.documentElement,s=localStorage;if(s.getItem('golden-life-theme')==='dark')d.dataset.theme='dark';d.dataset.menu=s.getItem('golden-life-admin-menu')==='top'&&!matchMedia('(max-width: 560px)').matches?'top':'side';if(s.getItem('golden-life-admin-collapsed')==='1')d.dataset.collapsed='true';var z=+s.getItem('golden-life-admin-zoom');if(z>=70&&z<=130&&z!==100)d.style.zoom=z/100;}catch(e){}</script>
+  <link rel="stylesheet" href="/admin.css">
+  <link rel="stylesheet" href="/admin-shell.css">
+  <link rel="stylesheet" href="/admin-screens.css">
+  <link rel="stylesheet" href="/admin-scr-catalog.css">
+  <link rel="stylesheet" href="/admin-scr-ops.css">
+  <link rel="stylesheet" href="/admin-scr-admin.css">
+  <script type="module" src="/admin.js"></script>
+</head>
+<body>
+  <div class="sh-app">
+    <aside class="sh-side" id="sh-side" aria-label="Menu lateral">
+      <a class="sh-brand" href="#/dashboard" aria-label="Golden Life Academy — Painel de controle">
+        <img class="sh-logo" src="/assets/brand/logo/academy-gold-horizontal.png" alt="Golden Life Academy">
+        <img class="sh-mark" src="/assets/brand/logo/gi-isotype.svg" alt="">
+      </a>
+      <nav class="sh-nav" id="admin-nav" aria-label="Seções do painel"></nav>
+      <div class="sh-foot">
+        <button class="sh-foot-item" id="sh-collapse-foot" type="button" aria-pressed="false">
+          <span class="sh-ico" data-icon="panel"></span><span class="sh-foot-label">Contrair menu</span>
+        </button>
+        <div class="sh-foot-links">
+          <a class="sh-foot-item" href="https://wa.me/" target="_blank" rel="noopener" title="WhatsApp">
+            <span class="sh-ico" data-icon="whatsapp"></span><span class="sh-foot-label">WhatsApp</span>
+          </a>
+          <a class="sh-foot-item" href="/ajuda-acesso" target="_blank" rel="noopener" title="Ajuda">
+            <span class="sh-ico" data-icon="help"></span><span class="sh-foot-label">Ajuda</span>
+          </a>
+        </div>
+      </div>
+    </aside>
+
+    <div class="sh-body">
+      <header class="sh-top">
+        <div class="sh-top-left">
+          <button class="sh-iconbtn" id="sh-collapse" type="button" aria-label="Contrair menu" title="Contrair menu"><span class="sh-ico" data-icon="panel"></span></button>
+          <a class="sh-top-brand" href="#/dashboard" aria-label="Golden Life Academy — Painel de controle">
+            <img src="/assets/brand/logo/academy-gold-horizontal.png" alt="Golden Life Academy">
+          </a>
+          <nav class="sh-crumbs" id="sh-crumbs" aria-label="Você está em"></nav>
+        </div>
+        <nav class="sh-topnav" id="sh-topnav" aria-label="Seções do painel"></nav>
+        <div class="sh-top-right">
+          <button class="sh-search" id="sh-search" type="button" aria-label="Buscar (⌘K)" title="Buscar">
+            <span class="sh-ico" data-icon="search"></span><kbd class="sh-kbd" id="sh-search-kbd">⌘+K</kbd>
+          </button>
+          <div class="sh-user">
+            <button class="sh-avatar-btn" id="sh-avatar" type="button" aria-haspopup="menu" aria-expanded="false" aria-controls="sh-menu" aria-label="Conta: __ADMIN_EMAIL__">
+              <span class="sh-avatar">__ADMIN_INICIAL__</span><span class="sh-ico sh-chev" data-icon="chevron-down"></span>
+            </button>
+            <div class="sh-menu" id="sh-menu" role="menu" aria-label="Conta" hidden>
+              <div class="sh-menu-head">
+                <span class="sh-avatar">__ADMIN_INICIAL__</span>
+                <span class="sh-menu-who"><strong>__ADMIN_EMAIL__</strong><small>__ADMIN_EMAIL__</small></span>
+              </div>
+              <div class="sh-menu-sec">
+                <a class="sh-menu-item" role="menuitem" href="/paths" target="_blank" rel="noopener" id="sh-student">
+                  <span class="sh-ico" data-icon="external"></span><span class="sh-menu-label">Acessar como aluno</span><kbd class="sh-kbd">⌥+4</kbd>
+                </a>
+              </div>
+              <div class="sh-menu-sec">
+                <div class="sh-menu-row">
+                  <span class="sh-ico" data-icon="sun" id="sh-theme-ico"></span><span class="sh-menu-label" id="sh-theme-label">Modo claro</span>
+                  <span class="sh-seg" role="group" aria-label="Tema">
+                    <button type="button" role="menuitemradio" data-theme-set="light" aria-label="Modo claro" title="Modo claro"><span class="sh-ico" data-icon="sun"></span></button>
+                    <button type="button" role="menuitemradio" data-theme-set="dark" aria-label="Modo escuro" title="Modo escuro"><span class="sh-ico" data-icon="moon"></span></button>
+                  </span>
+                </div>
+                <div class="sh-menu-row">
+                  <span class="sh-ico" data-icon="card"></span><span class="sh-menu-label" id="sh-menu-label">Menu lateral</span>
+                  <span class="sh-seg" role="group" aria-label="Posição do menu">
+                    <button type="button" role="menuitemradio" data-menu-set="top" aria-label="Menu no topo" title="Menu no topo"><span class="sh-ico" data-icon="layout-top"></span></button>
+                    <button type="button" role="menuitemradio" data-menu-set="side" aria-label="Menu lateral" title="Menu lateral"><span class="sh-ico" data-icon="layout-side"></span></button>
+                  </span>
+                </div>
+                <div class="sh-menu-row">
+                  <span class="sh-ico" data-icon="maximize"></span><span class="sh-menu-label">Tamanho</span>
+                  <span class="sh-zoom" role="group" aria-label="Tamanho da interface">
+                    <button type="button" id="sh-zoom-out" aria-label="Diminuir tamanho">−</button>
+                    <output id="sh-zoom-val" aria-live="polite">100%</output>
+                    <button type="button" id="sh-zoom-in" aria-label="Aumentar tamanho">+</button>
+                  </span>
+                </div>
+              </div>
+              <div class="sh-menu-sec">
+                <a class="sh-menu-item" role="menuitem" href="#/account?tab=profile"><span class="sh-ico" data-icon="user-circle"></span><span class="sh-menu-label">Perfil</span></a>
+                <a class="sh-menu-item" role="menuitem" href="#/account?tab=billing"><span class="sh-ico" data-icon="card"></span><span class="sh-menu-label">Faturamento</span></a>
+                <a class="sh-menu-item" role="menuitem" href="#/account?tab=plan"><span class="sh-ico" data-icon="gauge"></span><span class="sh-menu-label">Plano</span></a>
+                <button class="sh-menu-item" role="menuitem" type="button" id="sh-logout"><span class="sh-ico" data-icon="logout"></span><span class="sh-menu-label">Sair</span></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </header>
+      <main class="admin-main sh-view" id="admin-view" aria-live="polite"><p class="muted">Carregando…</p></main>
+    </div>
+  </div>
+
+  <div class="sh-palette" id="sh-palette" hidden>
+    <div class="sh-palette-box" role="dialog" aria-modal="true" aria-label="Buscar no painel">
+      <div class="sh-palette-input">
+        <span class="sh-ico" data-icon="search"></span>
+        <input id="sh-palette-q" type="text" placeholder="Buscar telas, produtos, aulas…" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="true" aria-controls="sh-palette-list" aria-autocomplete="list">
+        <kbd class="sh-kbd">Esc</kbd>
+      </div>
+      <ul class="sh-palette-list" id="sh-palette-list" role="listbox" aria-label="Resultados"></ul>
+      <div class="sh-palette-foot"><span><kbd class="sh-kbd">↑</kbd><kbd class="sh-kbd">↓</kbd> navegar</span><span><kbd class="sh-kbd">Enter</kbd> abrir</span><span><kbd class="sh-kbd">Esc</kbd> fechar</span></div>
+    </div>
+  </div>
+
+  <dialog id="progress-confirmation" class="progress-confirmation" aria-labelledby="progress-confirm-title" aria-describedby="progress-confirm-message">
+    <form method="dialog">
+      <span class="eyebrow">PROGRESSO DOS ALUNOS</span>
+      <h2 id="progress-confirm-title"></h2>
+      <p id="progress-confirm-message"></p>
+      <div class="actions">
+        <button type="submit" value="cancel" autofocus>Cancelar</button>
+        <button type="submit" value="confirm" class="primary" id="progress-confirm-action"></button>
+      </div>
+    </form>
+  </dialog>
+  <div id="notice" role="status" aria-live="polite"></div>
+</body>
+</html>

@@ -1,0 +1,16 @@
+# Base de datos local (en producción: servicio Postgres de Easypanel, formulariogolden_db).
+services:
+  db:
+    image: postgres:17
+    container_name: goldenlife-db-local
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: goldenlife
+      POSTGRES_PASSWORD: goldenlife_local
+      POSTGRES_DB: goldenlife
+    ports:
+      - "127.0.0.1:5435:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+volumes:
+  pgdata:

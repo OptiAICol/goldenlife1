@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="dark">
+    <title>Golden Life Academy · Entrar</title>
+    <link rel="icon" type="image/svg+xml" href="/assets/brand/logo/gi-isotype.svg">
+    <link rel="stylesheet" href="/portada/portada.css">
+  </head>
+  <body>
+    <img class="logo" src="/assets/brand/logo/academy-gold-horizontal.png" alt="Golden Life Academy">
+    <h1>Bienvenida a <em>Golden Life</em></h1>
+    <p class="lema">Crea tu cuenta gratis o entra con la que ya tienes. Tu progreso se guarda y sirve para todas las versiones.</p>
+    <section class="tarjeta">
+      <div class="pestanas" role="tablist">
+        <button type="button" role="tab" aria-selected="true" data-modo="entrar">Entrar</button>
+        <button type="button" role="tab" aria-selected="false" data-modo="registro">Crear cuenta</button>
+      </div>
+      <form id="formulario" novalidate>
+        <div class="campo-nombre oculto">
+          <label for="nombre">Tu nombre</label>
+          <input id="nombre" name="nombre" autocomplete="name" maxlength="80">
+        </div>
+        <label for="email">Correo</label>
+        <input id="email" name="email" type="email" autocomplete="email" required>
+        <label for="clave">Contraseña</label>
+        <input id="clave" name="clave" type="password" autocomplete="current-password" minlength="6" required>
+        <button class="enviar" type="submit">Entrar</button>
+        <p class="error" role="alert"></p>
+      </form>
+    </section>
+    <p class="volver"><a href="/versiones">← Volver al inicio</a></p>
+    <script>
+      let modo = 'entrar';
+      addEventListener('DOMContentLoaded', () => { if (new URLSearchParams(location.search).get('modo') === 'registro') document.querySelector('[data-modo="registro"]').click(); });
+      const form = document.getElementById('formulario');
+      const boton = form.querySelector('.enviar');
+      const error = form.querySelector('.error');
+      for (const b of document.querySelectorAll('[data-modo]')) b.addEventListener('click', () => {
+        modo = b.dataset.modo;
+        for (const x of document.querySelectorAll('[data-modo]')) x.setAttribute('aria-selected', String(x === b));
+        document.querySelector('.campo-nombre').classList.toggle('oculto', modo !== 'registro');
+        document.getElementById('clave').autocomplete = modo === 'registro' ? 'new-password' : 'current-password';
+        boton.textContent = modo === 'registro' ? 'Crear mi cuenta' : 'Entrar';
+        error.textContent = '';
+      });
+      form.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        error.textContent = '';
+        const datos = Object.fromEntries(new FormData(form));
+        boton.disabled = true;
+        try {
+          const r = await fetch(modo === 'registro' ? '/api/cuenta/registro' : '/api/cuenta/entrar', {
+            method: 'POST', headers: { 'content-type': 'application/json' }, credentials: 'same-origin', body: JSON.stringify(datos),
+          });
+          const res = await r.json().catch(() => ({}));
+          if (!r.ok) throw new Error(res.error || 'No se pudo entrar. Inténtalo de nuevo.');
+          const siguiente = new URLSearchParams(location.search).get('next');
+          location.replace(siguiente === '/admin' ? '/admin' : '/'); // /admin si vino del panel; si no, la versión elegida o la portada
+        } catch (err) {
+          error.textContent = err.message === 'Failed to fetch' ? 'Sin conexión. Inténtalo de nuevo.' : err.message;
+        } finally {
+          boton.disabled = false;
+        }
+      });
+    </script>
+  </body>
+</html>

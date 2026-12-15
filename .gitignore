@@ -1,0 +1,6 @@
+node_modules/
+.env*
+!.env.example
+deploy.env
+v1/videos-reales/
+v2/imagenes-ingenia/

@@ -1,0 +1,14 @@
+{
+  "name": "goldenlife-plataforma",
+  "private": true,
+  "type": "module",
+  "description": "Portada de versiones de Golden Life Academy (V1 = demo de Vercel con cuentas de alumna).",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node servidor.mjs",
+    "dev": "node --env-file=.env.local --watch servidor.mjs"
+  },
+  "dependencies": {
+    "pg": "^8.16.0"
+  }
+}

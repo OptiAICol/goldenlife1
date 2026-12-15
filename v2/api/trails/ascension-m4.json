@@ -1,0 +1,2288 @@
+{
+  "schemaVersion": 1,
+  "kind": "program",
+  "status": "published",
+  "accent": "#9ca3af",
+  "image": "journey-midjourney.svg",
+  "slug": "ascension-m4",
+  "order": 999,
+  "i18n": {
+    "es": {
+      "name": "Ascensión IA · Módulo 4",
+      "category": "LA CUMBRE",
+      "signature": "Mira hasta dónde llegaste.",
+      "statusBadge": "Ruta activa",
+      "heroEyebrow": "Ascensión IA",
+      "heroTitle": "La cumbre: tu propio proyecto con IA.",
+      "heroDescription": "Siete días para dirigir tu propio proyecto con la IA como equipo: definirlo, planificarlo, darle marca, contenido y automatización.",
+      "overviewTitle": "Lo que vas a dominar",
+      "overviewItems": [
+        "Usar MidJourney con claridad en lugar de adivinar con prompts aleatorios.",
+        "Controlar luz, formato, camara y atmosfera con intencion visual.",
+        "Crear imagenes pensadas para feed, anuncios, stories, campanas y assets de marca."
+      ],
+      "labels": {
+        "module": "Modulo",
+        "keyPoints": "Puntos clave",
+        "prompt": "Prompt de referencia",
+        "practice": "Practica guiada",
+        "terms": "Terminos",
+        "solution": "Respuesta esperada",
+        "quiz": "Checkpoint",
+        "correct": "Respuesta correcta",
+        "takeaway": "Lectura final"
+      }
+    }
+  },
+  "modules": [
+    {
+      "id": "ascension-m4-d22",
+      "number": 1,
+      "status": "published",
+      "i18n": {
+        "es": {
+          "title": "Día 22 · Elige tu proyecto",
+          "summary": "Elegir tu proyecto y definirlo en una frase con ayuda de la IA.",
+          "outcome": "Al terminar, tendrás tu proyecto definido.",
+          "intro": "Te damos la bienvenida a la cumbre. Esta semana dejas de practicar con ejemplos: vas a **dirigir tu propio proyecto** con la IA como equipo.",
+          "keyPoints": [],
+          "promptExample": "",
+          "practice": null,
+          "quiz": null,
+          "takeaway": "Qué, para quién y por qué.",
+          "steps": [
+            {
+              "type": "text",
+              "title": "Elige tu proyecto",
+              "content": "Te damos la bienvenida a la cumbre. Esta semana dejas de practicar con ejemplos: vas a **dirigir tu propio proyecto** con la IA como equipo.",
+              "flow": [
+                {
+                  "tag": "01 · TU IDEA",
+                  "title": "Algo tuyo",
+                  "text": "Un emprendimiento, tu marca personal, una causa."
+                },
+                {
+                  "tag": "02 · PREGUNTAS",
+                  "title": "Que la IA te entreviste",
+                  "text": "Para aclarar la idea."
+                },
+                {
+                  "tag": "03 · DEFINIDO",
+                  "title": "En una frase",
+                  "text": "Qué haces, para quién y por qué."
+                }
+              ],
+              "level": "La cumbre",
+              "objective": "Elegir tu proyecto y definirlo en una frase con ayuda de la IA.",
+              "nia": "Llegaste a la cumbre. Desde aquí se ve todo lo que puedes construir. ¿Qué proyecto te sueñas?",
+              "badge": "Primera bandera",
+              "plan": [
+                "Reconoce una idea bien definida.",
+                "Mira cómo la IA te entrevista.",
+                "Decide si la idea está clara.",
+                "Une cada pregunta con su respuesta.",
+                "Arma tu frase.",
+                "Supera el desafío con Nia."
+              ],
+              "id": "ascension-m4-d22-s1"
+            },
+            {
+              "type": "quiz",
+              "title": "Una idea clara",
+              "question": "¿Cuál de estas ideas está mejor definida?",
+              "options": [
+                "«Quiero vender cosas.»",
+                "«Vendo tortas caseras sin azúcar para personas con diabetes en mi barrio.»",
+                "«Algo con internet.»",
+                "«Ser emprendedor.»"
+              ],
+              "correctIndex": 1,
+              "explanation": "¡Eso es! Dice qué hace, para quién y qué la hace especial.",
+              "niaHint": "Busca la idea que dice qué, para quién y por qué es distinta. ¡Inténtalo otra vez!",
+              "id": "ascension-m4-d22-s2"
+            },
+            {
+              "type": "text",
+              "title": "Que la IA te entreviste",
+              "content": "El mejor truco para aclarar una idea: pídele que te haga preguntas **antes** de responder.\n\n**¡Nia te cuenta un secreto!** «Hazme preguntas una por una» convierte a la IA en tu mentora.",
+              "chat": {
+                "tool": "Claude",
+                "messages": [
+                  {
+                    "role": "user",
+                    "text": "Quiero empezar un proyecto con mis plantas pero no sé qué. Hazme 3 preguntas, una por una, para ayudarme a definirlo."
+                  },
+                  {
+                    "role": "ai",
+                    "text": "Primera pregunta: ¿qué es lo que más disfrutas de tus plantas: cuidarlas, enseñar a otros o decorar espacios?"
+                  },
+                  {
+                    "role": "user",
+                    "text": "Enseñar. Mis amigas siempre me preguntan cómo las cuido."
+                  },
+                  {
+                    "role": "ai",
+                    "text": "¡Buena pista! Segunda: ¿a quién te gustaría enseñar? ¿Personas que empiezan, gente con poco espacio…?"
+                  },
+                  {
+                    "role": "user",
+                    "text": "A personas que viven en apartamentos pequeños."
+                  },
+                  {
+                    "role": "ai",
+                    "text": "Tu proyecto podría ser: «Enseño a cuidar plantas a personas que viven en apartamentos pequeños, con trucos fáciles y baratos.» ¿Lo afinamos?"
+                  }
+                ]
+              },
+              "id": "ascension-m4-d22-s3"
+            },
+            {
+              "type": "text",
+              "title": "¿Está clara?",
+              "content": "¿Esta idea de proyecto está clara o le falta algo?",
+              "chip": "Práctica",
+              "swipe": {
+                "question": "¿Está clara?",
+                "left": "Clara",
+                "right": "Le falta",
+                "done": "Una idea clara dice qué, para quién y por qué.",
+                "cards": [
+                  {
+                    "text": "«Clases de guitarra en línea para adultos que nunca tocaron.»",
+                    "side": "left",
+                    "ok": "Qué, para quién y cómo.",
+                    "why": "Tiene todo."
+                  },
+                  {
+                    "text": "«Algo de cocina.»",
+                    "side": "right",
+                    "ok": "¿Qué, para quién?",
+                    "why": "Es muy vaga."
+                  },
+                  {
+                    "text": "«Ropa tejida a mano para bebés, con lana natural.»",
+                    "side": "left",
+                    "ok": "Clara y con algo especial.",
+                    "why": "Dice qué la hace distinta."
+                  },
+                  {
+                    "text": "«Ayudar a la gente.»",
+                    "side": "right",
+                    "ok": "¿A quién y cómo?",
+                    "why": "Falta concretar."
+                  }
+                ]
+              },
+              "id": "ascension-m4-d22-s4"
+            },
+            {
+              "type": "text",
+              "title": "Las preguntas de tu proyecto",
+              "content": "Une cada pregunta con la parte del proyecto que aclara.",
+              "chip": "Práctica",
+              "connect": {
+                "question": "¿Qué aclara cada pregunta?",
+                "leftLabel": "Pregunta",
+                "rightLabel": "Aclara",
+                "done": "Ya sabes qué preguntas definen un proyecto.",
+                "left": [
+                  {
+                    "text": "¿Qué ofreces?",
+                    "ok": "Tu producto o servicio.",
+                    "why": "Lo que haces."
+                  },
+                  {
+                    "text": "¿Para quién?",
+                    "ok": "Tu público.",
+                    "why": "A quién ayudas."
+                  },
+                  {
+                    "text": "¿Qué te hace distinta o distinto?",
+                    "ok": "Tu toque especial.",
+                    "why": "Por qué te eligen."
+                  }
+                ],
+                "right": [
+                  {
+                    "text": "Tu público"
+                  },
+                  {
+                    "text": "Tu toque especial"
+                  },
+                  {
+                    "text": "Tu producto o servicio"
+                  }
+                ],
+                "pairs": [
+                  2,
+                  0,
+                  1
+                ]
+              },
+              "id": "ascension-m4-d22-s5"
+            },
+            {
+              "type": "fill_blanks",
+              "title": "Tu proyecto",
+              "instruction": "Completa la frase.",
+              "sentence": "Un proyecto claro dice ___ ofreces, para ___ y qué lo hace ___. Si no lo tienes claro, pide que te haga ___.",
+              "answers": [
+                "qué",
+                "quién",
+                "especial",
+                "preguntas"
+              ],
+              "options": [
+                "qué",
+                "quién",
+                "especial",
+                "preguntas",
+                "cuánto",
+                "contraseñas"
+              ],
+              "explanation": "¡Perfecto! Ya tienes el método para definir cualquier idea.",
+              "niaHint": "Recuerda: qué, para quién, qué lo hace especial y preguntas. ¡Inténtalo otra vez!",
+              "id": "ascension-m4-d22-s6"
+            },
+            {
+              "type": "builder",
+              "title": "Arma tu frase",
+              "instruction": "Elige las piezas de tu proyecto.",
+              "sentence": "___ para ___, ___.",
+              "groups": [
+                {
+                  "label": "Qué ofreces",
+                  "options": [
+                    "Enseño a cuidar plantas",
+                    "Vendo postres caseros",
+                    "Comparto recetas saludables"
+                  ]
+                },
+                {
+                  "label": "Para quién",
+                  "options": [
+                    "personas que viven en apartamentos",
+                    "familias de mi barrio",
+                    "mamás y papás con poco tiempo"
+                  ]
+                },
+                {
+                  "label": "Tu toque",
+                  "options": [
+                    "con trucos fáciles y baratos",
+                    "sin azúcar y con ingredientes naturales",
+                    "en menos de 20 minutos"
+                  ]
+                }
+              ],
+              "answers": [
+                "Enseño a cuidar plantas",
+                "personas que viven en apartamentos",
+                "con trucos fáciles y baratos"
+              ],
+              "explanation": "¡Tu proyecto tiene frase! Guárdala: la usarás toda la semana.",
+              "niaHint": "Elige una opción en cada grupo.",
+              "free": true,
+              "id": "ascension-m4-d22-s7"
+            },
+            {
+              "type": "challenge",
+              "title": "Desafío: tu proyecto",
+              "chip": "Desafío",
+              "niaIntro": "Escribe la frase de tu proyecto real (o el que te gustaría empezar): qué ofreces y para quién.",
+              "checks": [
+                {
+                  "label": "Qué ofreces",
+                  "lower": "qué ofreces",
+                  "pattern": "\\b(emprendimiento|negocio|tienda|marca|proyecto|blog|canal|curso|servicio|venta\\w*|vender|ensenar|clases|taller|fundacion|causa)\\b|\\b(vendo|ensen\\w*|ofrezco|comparto|ayudo|hago|creo|cocino|tejo|disen\\w*)\\b"
+                },
+                {
+                  "label": "Para quién",
+                  "lower": "para quién es",
+                  "pattern": "\\b(para|a|al) (mis?|tus?|el|la|los|las|un|una|nuestr\\w*)\\s+\\w+|\\b(clientes?|jef[ea]s?|companer\\w*|amig[oa]s?|familia\\w*|vecin\\w*|profesor\\w*|herman[oa]s?|hij[oa]s?|mama|papa|abuel[oa]s?|pareja|equipo)\\b|\\b(personas|mujeres|jovenes|madres|padres|estudiantes|clientes|vecinos|mayores|ninos|emprendedor\\w*)\\b"
+                }
+              ],
+              "suggestion": [
+                "Te propongo: «Vendo postres caseros sin azúcar para personas que cuidan su salud en mi ciudad.»",
+                "¡Ahora inténtalo tú con algo de tu vida! Usa mi sugerencia como inspiración."
+              ],
+              "replies": {
+                "parts": [
+                  "Qué ofreces"
+                ],
+                "partsLower": [
+                  "qué ofreces"
+                ],
+                "complete": [
+                  "¡Lo hiciste increíble!",
+                  "Tu prompt es claro, completo y bien armado. Así el asistente entiende exactamente lo que necesitas.",
+                  "Mira abajo un ejemplo de lo que podrías recibir."
+                ],
+                "almost": [
+                  "¡Vamos por muy buen camino!",
+                  "Tu prompt ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
+                  "¡Dale tu toque y vuelve a intentarlo!"
+                ],
+                "start": [
+                  "¡Tenemos una buena idea para empezar!",
+                  "Ya dijiste qué quieres. Ahora sumemos algunos detalles para que el asistente acierte a la primera."
+                ],
+                "team": [
+                  "¡Vamos a construirlo en equipo!",
+                  "Ya diste el primer paso: tener una idea. Ahora vamos a ordenarla para que el asistente la entienda. ¿Qué ofreces?, ¿para quién? y ¿qué lo hace especial?",
+                  "Responde esas preguntas en tu prompt y lo armamos juntos."
+                ]
+              },
+              "placeholder": "Escribe tu prompt aquí…",
+              "minWords": 4,
+              "answer": {
+                "tool": "Claude",
+                "label": "Así podría ayudarte Claude",
+                "text": "¡Gran punto de partida! Para afinarlo: ¿qué postre sería tu favorito para empezar? ¿Y venderías por pedido o en un lugar fijo? Con eso armamos el plan."
+              },
+              "id": "ascension-m4-d22-s8"
+            },
+            {
+              "type": "text",
+              "title": "¡Plantaste tu bandera!",
+              "content": "Hoy tu idea dejó de ser un sueño difuso: ya tiene frase.",
+              "chip": "¡Misión cumplida!",
+              "closing": {
+                "lead": "Hoy tu idea dejó de ser un sueño difuso: ya tiene frase.",
+                "skills": [
+                  "Definir un proyecto en una frase.",
+                  "Usar la IA como mentora con preguntas.",
+                  "Reconocer una idea clara."
+                ],
+                "badge": "Primera bandera",
+                "badgeText": "Reconocimiento por definir tu proyecto en La cumbre de Ascensión IA.",
+                "message": "**Mañana:** convertirás tu idea en un plan.",
+                "button": "Continuar mi ruta"
+              },
+              "id": "ascension-m4-d22-s9"
+            }
+          ],
+          "hintAfter": 1,
+          "tutor": false
+        }
+      }
+    },
+    {
+      "id": "ascension-m4-d23",
+      "number": 2,
+      "status": "published",
+      "i18n": {
+        "es": {
+          "title": "Día 23 · Planifícalo",
+          "summary": "Convertir tu proyecto en un plan con pasos, fechas y presupuesto.",
+          "outcome": "Al terminar, tendrás un plan para tu proyecto.",
+          "intro": "Una idea sin plan se queda en idea. Hoy la IA te ayuda a convertirla en **pasos, fechas y presupuesto**.",
+          "keyPoints": [],
+          "promptExample": "",
+          "practice": null,
+          "quiz": null,
+          "takeaway": "Pasos pequeños y fechas.",
+          "steps": [
+            {
+              "type": "text",
+              "title": "Planifícalo",
+              "content": "Una idea sin plan se queda en idea. Hoy la IA te ayuda a convertirla en **pasos, fechas y presupuesto**.",
+              "flow": [
+                {
+                  "tag": "01 · PASOS",
+                  "title": "Qué hacer",
+                  "text": "De lo primero a lo último."
+                },
+                {
+                  "tag": "02 · FECHAS",
+                  "title": "Cuándo",
+                  "text": "Un calendario realista."
+                },
+                {
+                  "tag": "03 · DINERO",
+                  "title": "Cuánto",
+                  "text": "Un presupuesto sencillo."
+                }
+              ],
+              "level": "La cumbre",
+              "objective": "Convertir tu proyecto en un plan con pasos, fechas y presupuesto.",
+              "nia": "Los grandes proyectos se hacen con pasos pequeños. ¡Vamos a dibujar los tuyos!",
+              "badge": "Mapa de ruta",
+              "plan": [
+                "Elige qué pedir.",
+                "Mira un plan en 4 semanas.",
+                "Decide si el plan es realista.",
+                "Une cada parte del plan.",
+                "Arma tu prompt.",
+                "Supera el desafío con Nia."
+              ],
+              "id": "ascension-m4-d23-s1"
+            },
+            {
+              "type": "quiz",
+              "title": "¿Qué le cuentas?",
+              "question": "Para que tu plan sea realista, ¿qué le dices a la IA?",
+              "options": [
+                "Nada más que la idea.",
+                "Cuánto tiempo y dinero tienes.",
+                "Tu color favorito.",
+                "Tu contraseña."
+              ],
+              "correctIndex": 1,
+              "explanation": "¡Exacto! Con tu tiempo y tu dinero, el plan se ajusta a tu vida real.",
+              "niaHint": "Piensa en lo que limita un plan. ¡Inténtalo otra vez!",
+              "id": "ascension-m4-d23-s2"
+            },
+            {
+              "type": "text",
+              "title": "Tu plan en 4 semanas",
+              "content": "Mira cómo un proyecto se convierte en plan.\n\n**Un consejo de Nia:** si un paso te parece enorme, pide que lo divida en pasos más pequeños.",
+              "chat": {
+                "tool": "ChatGPT",
+                "messages": [
+                  {
+                    "role": "user",
+                    "text": "Mi proyecto: enseño a cuidar plantas a personas que viven en apartamentos. Tengo 5 horas a la semana y poco dinero. Hazme un plan de 4 semanas en una tabla."
+                  },
+                  {
+                    "role": "ai",
+                    "text": "Semana | Pasos\n1 | Elige 5 plantas fáciles y escribe un consejo para cada una.\n2 | Crea tu perfil en redes y tu foto de perfil.\n3 | Publica 3 consejos y pide opiniones a tus amistades.\n4 | Ofrece tu primer taller gratuito en línea.\nPresupuesto: casi cero; solo tu celular y tus plantas."
+                  }
+                ]
+              },
+              "id": "ascension-m4-d23-s3"
+            },
+            {
+              "type": "text",
+              "title": "¿Es realista?",
+              "content": "¿Este paso es realista para alguien con 5 horas a la semana?",
+              "chip": "Práctica",
+              "swipe": {
+                "question": "¿Es realista?",
+                "left": "Realista",
+                "right": "Demasiado",
+                "done": "Un buen plan cabe en tu vida.",
+                "cards": [
+                  {
+                    "text": "Escribir 3 consejos esta semana",
+                    "side": "left",
+                    "ok": "Cabe en pocas horas.",
+                    "why": "Es un paso pequeño."
+                  },
+                  {
+                    "text": "Abrir una tienda física este mes",
+                    "side": "right",
+                    "ok": "Requiere mucho tiempo y dinero.",
+                    "why": "Es demasiado para empezar."
+                  },
+                  {
+                    "text": "Crear tu perfil en redes",
+                    "side": "left",
+                    "ok": "Se hace en una tarde.",
+                    "why": "Es sencillo."
+                  },
+                  {
+                    "text": "Tener mil clientes en una semana",
+                    "side": "right",
+                    "ok": "No es realista al empezar.",
+                    "why": "Las metas grandes llevan tiempo."
+                  }
+                ]
+              },
+              "id": "ascension-m4-d23-s4"
+            },
+            {
+              "type": "text",
+              "title": "Las partes de un plan",
+              "content": "Une cada parte del plan con lo que responde.",
+              "chip": "Práctica",
+              "connect": {
+                "question": "¿Qué responde cada parte?",
+                "leftLabel": "Parte",
+                "rightLabel": "Responde",
+                "done": "Ya sabes armar un plan completo.",
+                "left": [
+                  {
+                    "text": "Pasos",
+                    "ok": "Qué hay que hacer.",
+                    "why": "Las acciones."
+                  },
+                  {
+                    "text": "Calendario",
+                    "ok": "Cuándo lo haces.",
+                    "why": "Las fechas."
+                  },
+                  {
+                    "text": "Presupuesto",
+                    "ok": "Cuánto cuesta.",
+                    "why": "El dinero."
+                  }
+                ],
+                "right": [
+                  {
+                    "text": "¿Cuánto cuesta?"
+                  },
+                  {
+                    "text": "¿Qué hago?"
+                  },
+                  {
+                    "text": "¿Cuándo lo hago?"
+                  }
+                ],
+                "pairs": [
+                  1,
+                  2,
+                  0
+                ]
+              },
+              "id": "ascension-m4-d23-s5"
+            },
+            {
+              "type": "fill_blanks",
+              "title": "Tu plan",
+              "instruction": "Completa la frase.",
+              "sentence": "Cuéntale a la IA tu ___ y tu dinero. Pide ___, fechas y presupuesto. Si un paso es enorme, pide que lo ___.",
+              "answers": [
+                "tiempo",
+                "pasos",
+                "divida"
+              ],
+              "options": [
+                "tiempo",
+                "pasos",
+                "divida",
+                "contraseña",
+                "borre"
+              ],
+              "explanation": "¡Así se planifica con IA!",
+              "niaHint": "Recuerda: tiempo, pasos y dividir. ¡Inténtalo otra vez!",
+              "id": "ascension-m4-d23-s6"
+            },
+            {
+              "type": "builder",
+              "title": "Arma tu prompt",
+              "instruction": "Elige las piezas.",
+              "sentence": "Mi proyecto: [tu frase]. Tengo ___ y ___. Hazme ___.",
+              "groups": [
+                {
+                  "label": "Tiempo",
+                  "options": [
+                    "5 horas a la semana",
+                    "los fines de semana",
+                    "una hora al día"
+                  ]
+                },
+                {
+                  "label": "Dinero",
+                  "options": [
+                    "poco dinero",
+                    "un presupuesto de 100 dólares",
+                    "nada de presupuesto"
+                  ]
+                },
+                {
+                  "label": "Plan",
+                  "options": [
+                    "un plan de 4 semanas en una tabla",
+                    "una lista de los 10 primeros pasos",
+                    "un calendario de 2 meses"
+                  ]
+                }
+              ],
+              "answers": [
+                "5 horas a la semana",
+                "poco dinero",
+                "un plan de 4 semanas en una tabla"
+              ],
+              "explanation": "¡Listo! Pega tu frase en el hueco y pídelo.",
+              "niaHint": "Elige una opción en cada grupo.",
+              "free": true,
+              "id": "ascension-m4-d23-s7"
+            },
+            {
+              "type": "challenge",
+              "title": "Desafío: tu plan",
+              "chip": "Desafío",
+              "niaIntro": "Escribe el prompt para planificar tu proyecto: incluye cuánto tiempo o dinero tienes y el plazo o formato que quieres.",
+              "checks": [
+                {
+                  "label": "Tiempo o dinero",
+                  "lower": "cuánto tiempo o dinero tienes",
+                  "pattern": "\\b(horas?|tiempo|dinero|presupuesto|fines de semana|dolares|pesos|\\d+)\\b"
+                },
+                {
+                  "label": "Plazo o formato",
+                  "lower": "el plazo o el formato (4 semanas, tabla…)",
+                  "pattern": "\\b(\\d+\\s*(semanas?|meses|dias)|semana|mes|fecha|calendario|plazo|cronograma|presupuesto|pasos)\\b|\\b(lista|tabla|pasos|parrafos?|puntos|frases?|lineas|corto|corta|breve|maximo|tono|carin\\w*|cercan\\w*|formal|alegre|divertid\\w*|amable|sencill\\w*|\\d+\\s*(ideas|opciones|frases|puntos|pasos|lineas|palabras|dias))\\b"
+                }
+              ],
+              "suggestion": [
+                "Te propongo: «Mi proyecto: vendo postres sin azúcar. Tengo los fines de semana y 100 dólares. Hazme un plan de 4 semanas en una tabla.»",
+                "¡Ahora inténtalo tú con algo de tu vida! Usa mi sugerencia como inspiración."
+              ],
+              "replies": {
+                "parts": [
+                  "Tu proyecto"
+                ],
+                "partsLower": [
+                  "cuál es tu proyecto"
+                ],
+                "complete": [
+                  "¡Lo hiciste increíble!",
+                  "Tu prompt es claro, completo y bien armado. Así el asistente entiende exactamente lo que necesitas.",
+                  "Mira abajo un ejemplo de lo que podrías recibir."
+                ],
+                "almost": [
+                  "¡Vamos por muy buen camino!",
+                  "Tu prompt ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
+                  "¡Dale tu toque y vuelve a intentarlo!"
+                ],
+                "start": [
+                  "¡Tenemos una buena idea para empezar!",
+                  "Ya dijiste qué quieres. Ahora sumemos algunos detalles para que el asistente acierte a la primera."
+                ],
+                "team": [
+                  "¡Vamos a construirlo en equipo!",
+                  "Ya diste el primer paso: tener una idea. Ahora vamos a ordenarla para que el asistente la entienda. ¿Cuál es tu proyecto?, ¿qué tiempo y dinero tienes? y ¿en qué plazo?",
+                  "Responde esas preguntas en tu prompt y lo armamos juntos."
+                ]
+              },
+              "placeholder": "Escribe tu prompt aquí…",
+              "minWords": 4,
+              "answer": {
+                "tool": "ChatGPT",
+                "label": "Así podría responderte el asistente",
+                "text": "Semana | Pasos\n1 | Elige 3 postres y prueba recetas.\n2 | Calcula costos y precio.\n3 | Fotos y perfil en redes.\n4 | Primera venta a conocidos.\nPresupuesto: 60 en ingredientes, 40 en empaques."
+              },
+              "id": "ascension-m4-d23-s8"
+            },
+            {
+              "type": "text",
+              "title": "¡Tienes mapa de ruta!",
+              "content": "Tu proyecto ya tiene pasos, fechas y presupuesto. Sabes qué hacer mañana.",
+              "chip": "¡Misión cumplida!",
+              "closing": {
+                "lead": "Tu proyecto ya tiene pasos, fechas y presupuesto. Sabes qué hacer mañana.",
+                "skills": [
+                  "Convertir una idea en un plan.",
+                  "Ajustar el plan a tu tiempo y tu dinero.",
+                  "Dividir pasos grandes."
+                ],
+                "badge": "Mapa de ruta",
+                "badgeText": "Reconocimiento por planificar tu proyecto en La cumbre de Ascensión IA.",
+                "message": "**Mañana:** le darás una imagen a tu proyecto: tu marca y tu avatar.",
+                "button": "Continuar mi ruta"
+              },
+              "id": "ascension-m4-d23-s9"
+            }
+          ],
+          "hintAfter": 1,
+          "tutor": false
+        }
+      }
+    },
+    {
+      "id": "ascension-m4-d24",
+      "number": 3,
+      "status": "published",
+      "i18n": {
+        "es": {
+          "title": "Día 24 · Tu imagen de marca y tu avatar",
+          "summary": "Crear el avatar, un logo sencillo y un estilo visual coherente para tu proyecto.",
+          "outcome": "Al terminar, tu proyecto tendrá marca, logo y avatar.",
+          "intro": "Tu proyecto ya tiene frase y plan. Hoy le das **una cara**: avatar, logo sencillo y un estilo para todas tus imágenes, en ChatGPT o Gemini.",
+          "keyPoints": [],
+          "promptExample": "",
+          "practice": null,
+          "quiz": null,
+          "takeaway": "Un estilo, siempre el mismo.",
+          "steps": [
+            {
+              "type": "text",
+              "title": "Tu imagen de marca y tu avatar",
+              "content": "Tu proyecto ya tiene frase y plan. Hoy le das **una cara**: avatar, logo sencillo y un estilo para todas tus imágenes, en ChatGPT o Gemini.",
+              "flow": [
+                {
+                  "tag": "01 · TU AVATAR",
+                  "title": "Tu foto de perfil",
+                  "text": "Una ilustración tuya o de tu marca."
+                },
+                {
+                  "tag": "02 · TU LOGO",
+                  "title": "Sencillo",
+                  "text": "Un símbolo y el nombre."
+                },
+                {
+                  "tag": "03 · TU ESTILO",
+                  "title": "Siempre igual",
+                  "text": "Mismos colores y estilo en todo."
+                }
+              ],
+              "level": "La cumbre",
+              "objective": "Crear el avatar, un logo sencillo y un estilo visual coherente para tu proyecto.",
+              "nia": "La gente recuerda lo que ve. Hoy tu proyecto se vuelve reconocible.",
+              "badge": "Marca propia",
+              "plan": [
+                "Reconoce un estilo coherente.",
+                "Mira una marca nacer.",
+                "Decide qué mantiene el estilo.",
+                "Une cada pieza con su uso.",
+                "Arma tu prompt de marca.",
+                "Supera el desafío con Nia."
+              ],
+              "id": "ascension-m4-d24-s1"
+            },
+            {
+              "type": "quiz",
+              "title": "Un estilo coherente",
+              "question": "¿Qué hace que tus imágenes se vean de la misma marca?",
+              "options": [
+                "Cambiar de estilo en cada publicación.",
+                "Repetir siempre los mismos colores y el mismo estilo.",
+                "Usar fotos de otras marcas.",
+                "Poner muchos emojis."
+              ],
+              "correctIndex": 1,
+              "explanation": "¡Exacto! Mismos colores y estilo: así te reconocen.",
+              "niaHint": "Piensa en las marcas que reconoces al instante. ¡Inténtalo otra vez!",
+              "id": "ascension-m4-d24-s2"
+            },
+            {
+              "type": "text",
+              "title": "Una marca nace",
+              "content": "Mira las piezas de «Verde en Casa», el proyecto de plantas. Todas usan los mismos colores (verde suave y beige) y el mismo estilo ilustrado.\n\n**¡Nia te cuenta un secreto!** Escribe tu estilo una vez («ilustración plana, verde suave y beige») y añádelo al final de cada prompt. Mejor aún: guárdalo en tus instrucciones (día 11).",
+              "gallery": [
+                {
+                  "id": "asc-d24-avatar",
+                  "label": "Avatar ilustrado para una foto de perfil",
+                  "ratio": "1/1",
+                  "caption": "Avatar"
+                },
+                {
+                  "id": "asc-d24-logo",
+                  "label": "Logo sencillo con una hoja",
+                  "ratio": "1/1",
+                  "caption": "Logo"
+                },
+                {
+                  "id": "asc-d24-pub1",
+                  "label": "Publicación con el estilo de la marca: plantas en una ventana",
+                  "ratio": "1/1",
+                  "caption": "Publicación 1"
+                },
+                {
+                  "id": "asc-d24-pub2",
+                  "label": "Publicación con el estilo de la marca: regadera",
+                  "ratio": "1/1",
+                  "caption": "Publicación 2"
+                }
+              ],
+              "id": "ascension-m4-d24-s3"
+            },
+            {
+              "type": "text",
+              "title": "¿Mantiene el estilo?",
+              "content": "La marca es «ilustración plana, verde suave y beige». ¿Esta imagen mantiene el estilo?",
+              "chip": "Práctica",
+              "swipe": {
+                "question": "¿Mantiene el estilo?",
+                "left": "Sí",
+                "right": "No",
+                "done": "Un estilo repetido = una marca reconocible.",
+                "cards": [
+                  {
+                    "text": "Ilustración plana de una maceta, en verde suave y beige",
+                    "side": "left",
+                    "ok": "Mismo estilo y colores.",
+                    "why": "Coincide con la marca."
+                  },
+                  {
+                    "text": "Foto realista en blanco y negro",
+                    "side": "right",
+                    "ok": "Otro estilo y otros colores.",
+                    "why": "No se parece a la marca."
+                  },
+                  {
+                    "text": "Ilustración plana de una regadera, verde y beige",
+                    "side": "left",
+                    "ok": "Coherente con la marca.",
+                    "why": "Mismo estilo."
+                  },
+                  {
+                    "text": "Dibujo animado con colores neón",
+                    "side": "right",
+                    "ok": "Rompe el estilo.",
+                    "why": "Los colores no coinciden."
+                  }
+                ]
+              },
+              "id": "ascension-m4-d24-s4"
+            },
+            {
+              "type": "text",
+              "title": "Cada pieza, su uso",
+              "content": "Une cada pieza de la marca con dónde la usas.",
+              "chip": "Práctica",
+              "connect": {
+                "question": "¿Dónde la usas?",
+                "leftLabel": "Pieza",
+                "rightLabel": "Uso",
+                "done": "Ya sabes dónde va cada pieza de tu marca.",
+                "left": [
+                  {
+                    "text": "Avatar",
+                    "ok": "Tu foto de perfil en redes.",
+                    "why": "El círculo con tu cara o marca."
+                  },
+                  {
+                    "text": "Logo",
+                    "ok": "Etiquetas, tarjetas y firma.",
+                    "why": "Lo que identifica tu marca."
+                  },
+                  {
+                    "text": "Estilo de imágenes",
+                    "ok": "Todas tus publicaciones.",
+                    "why": "Lo que repites siempre."
+                  }
+                ],
+                "right": [
+                  {
+                    "text": "Todas tus publicaciones"
+                  },
+                  {
+                    "text": "Foto de perfil"
+                  },
+                  {
+                    "text": "Etiquetas y tarjetas"
+                  }
+                ],
+                "pairs": [
+                  1,
+                  2,
+                  0
+                ]
+              },
+              "id": "ascension-m4-d24-s5"
+            },
+            {
+              "type": "fill_blanks",
+              "title": "Tu marca",
+              "instruction": "Completa la frase.",
+              "sentence": "Tu ___ va en tu perfil, tu ___ en etiquetas y tarjetas. Repite los mismos ___ y el mismo estilo en todas tus imágenes.",
+              "answers": [
+                "avatar",
+                "logo",
+                "colores"
+              ],
+              "options": [
+                "avatar",
+                "logo",
+                "colores",
+                "contraseña",
+                "precios"
+              ],
+              "explanation": "¡Tu marca ya tiene cara!",
+              "niaHint": "Recuerda: avatar, logo y los mismos colores. ¡Inténtalo otra vez!",
+              "id": "ascension-m4-d24-s6"
+            },
+            {
+              "type": "builder",
+              "title": "Arma tu prompt de marca",
+              "instruction": "Elige las piezas.",
+              "sentence": "Crea ___ para mi proyecto «[nombre]», ___, en ___.",
+              "groups": [
+                {
+                  "label": "Qué",
+                  "options": [
+                    "un avatar para mi foto de perfil",
+                    "un logo sencillo",
+                    "una imagen para mi primera publicación"
+                  ]
+                },
+                {
+                  "label": "Estilo",
+                  "options": [
+                    "ilustración plana",
+                    "acuarela suave",
+                    "foto realista con luz natural"
+                  ]
+                },
+                {
+                  "label": "Colores",
+                  "options": [
+                    "verde suave y beige",
+                    "tonos rosados y dorados",
+                    "azul y blanco"
+                  ]
+                }
+              ],
+              "answers": [
+                "un avatar para mi foto de perfil",
+                "ilustración plana",
+                "verde suave y beige"
+              ],
+              "explanation": "¡Muy bien! Repite ese estilo y esos colores en todas tus imágenes.",
+              "niaHint": "Elige una opción en cada grupo.",
+              "free": true,
+              "id": "ascension-m4-d24-s7"
+            },
+            {
+              "type": "challenge",
+              "title": "Desafío: tu marca",
+              "chip": "Desafío",
+              "niaIntro": "Escribe el prompt para crear una pieza de tu marca (avatar, logo o imagen) con el estilo y los colores de tu proyecto.",
+              "checks": [
+                {
+                  "label": "La pieza",
+                  "lower": "qué pieza (avatar, logo, imagen…)",
+                  "pattern": "\\b(avatar|logo|perfil|imagen|ilustraci\\w*|publicacion|etiqueta|portada)\\b"
+                },
+                {
+                  "label": "Estilo o colores",
+                  "lower": "el estilo o los colores",
+                  "pattern": "\\b(logo|avatar|perfil|colores?|tipografia|letra|estilo|marca|identidad|nombre|ilustraci\\w*|minimalista|acuarela|realista|tonos?)\\b|\\b(estilo|ilustraci\\w*|acuarela|realista|foto\\w*|dibujo|caricatura|3d|luz|luminos\\w*|atardecer|anochecer|amanecer|noche|colores?|tonos?|calid\\w*|suave|pastel|vintage|minimalista|vertical|horizontal|cuadrad\\w*)\\b"
+                }
+              ],
+              "suggestion": [
+                "Te propongo: «Crea un logo sencillo para mi proyecto «Dulce Hogar»: un cupcake en un círculo, ilustración plana en tonos rosados y dorados.»",
+                "¡Ahora inténtalo tú con algo de tu vida! Usa mi sugerencia como inspiración."
+              ],
+              "replies": {
+                "parts": [
+                  "La pieza"
+                ],
+                "partsLower": [
+                  "qué pieza quieres crear"
+                ],
+                "complete": [
+                  "¡Lo hiciste increíble!",
+                  "Tu prompt es claro, completo y bien armado. Así el asistente entiende exactamente lo que necesitas.",
+                  "Mira abajo un ejemplo de lo que podrías recibir."
+                ],
+                "almost": [
+                  "¡Vamos por muy buen camino!",
+                  "Tu prompt ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
+                  "¡Dale tu toque y vuelve a intentarlo!"
+                ],
+                "start": [
+                  "¡Tenemos una buena idea para empezar!",
+                  "Ya dijiste qué quieres. Ahora sumemos algunos detalles para que el asistente acierte a la primera."
+                ],
+                "team": [
+                  "¡Vamos a construirlo en equipo!",
+                  "Ya diste el primer paso: tener una idea. Ahora vamos a ordenarla para que el asistente la entienda. ¿Qué pieza quieres?, ¿qué estilo? y ¿qué colores?",
+                  "Responde esas preguntas en tu prompt y lo armamos juntos."
+                ]
+              },
+              "placeholder": "Escribe tu prompt aquí…",
+              "minWords": 4,
+              "answer": {
+                "tool": "Gemini",
+                "label": "Así podría responderte Gemini",
+                "text": "Aquí tienes tu logo:",
+                "image": {
+                  "id": "asc-d24-logo",
+                  "label": "Logo sencillo con una hoja",
+                  "ratio": "1/1",
+                  "caption": "Logo"
+                }
+              },
+              "id": "ascension-m4-d24-s8"
+            },
+            {
+              "type": "text",
+              "title": "¡Tu proyecto tiene marca!",
+              "content": "Hoy tu proyecto se volvió reconocible: avatar, logo y un estilo propio.",
+              "chip": "¡Misión cumplida!",
+              "closing": {
+                "lead": "Hoy tu proyecto se volvió reconocible: avatar, logo y un estilo propio.",
+                "skills": [
+                  "Crear un avatar y un logo sencillo.",
+                  "Mantener un estilo coherente.",
+                  "Guardar tu estilo para reutilizarlo."
+                ],
+                "badge": "Marca propia",
+                "badgeText": "Reconocimiento por crear tu imagen de marca en La cumbre de Ascensión IA.",
+                "message": "**¿Quieres crear avatares e imágenes con más detalle?** Las especialidades te esperan. **Mañana:** tu contenido de una semana.",
+                "button": "Continuar mi ruta"
+              },
+              "id": "ascension-m4-d24-s9"
+            }
+          ],
+          "hintAfter": 1,
+          "tutor": false
+        }
+      }
+    },
+    {
+      "id": "ascension-m4-d25",
+      "number": 4,
+      "status": "published",
+      "i18n": {
+        "es": {
+          "title": "Día 25 · Tu contenido de una semana",
+          "summary": "Planificar una semana de contenido y escribir el guion de un vídeo corto.",
+          "outcome": "Al terminar, tendrás el contenido de tu semana.",
+          "intro": "Tu proyecto ya tiene marca. Ahora hay que **contarlo**: hoy preparas una semana de publicaciones y el guion de un vídeo corto.",
+          "keyPoints": [],
+          "promptExample": "",
+          "practice": null,
+          "quiz": null,
+          "takeaway": "Calendario, textos y guion.",
+          "steps": [
+            {
+              "type": "text",
+              "title": "Tu contenido de una semana",
+              "content": "Tu proyecto ya tiene marca. Ahora hay que **contarlo**: hoy preparas una semana de publicaciones y el guion de un vídeo corto.",
+              "flow": [
+                {
+                  "tag": "01 · CALENDARIO",
+                  "title": "Qué y cuándo",
+                  "text": "Un tema para cada día."
+                },
+                {
+                  "tag": "02 · TEXTOS",
+                  "title": "Con tu tono",
+                  "text": "Gracias a tus instrucciones."
+                },
+                {
+                  "tag": "03 · VÍDEO",
+                  "title": "Un guion corto",
+                  "text": "Gancho, idea y cierre."
+                }
+              ],
+              "level": "La cumbre",
+              "objective": "Planificar una semana de contenido y escribir el guion de un vídeo corto.",
+              "nia": "Una semana de contenido en una tarde. ¿Te lo crees? ¡Vamos a demostrarlo!",
+              "badge": "Voz propia",
+              "plan": [
+                "Reconoce un buen gancho.",
+                "Mira un calendario de contenido.",
+                "Decide qué publicar.",
+                "Une cada parte del guion.",
+                "Arma tu prompt.",
+                "Supera el desafío con Nia."
+              ],
+              "id": "ascension-m4-d25-s1"
+            },
+            {
+              "type": "quiz",
+              "title": "El gancho",
+              "question": "¿Qué frase engancha mejor al inicio de un vídeo corto sobre plantas?",
+              "options": [
+                "«Hola, hoy voy a hablar de plantas.»",
+                "«¿Tu planta tiene hojas amarillas? Esto es lo que pasa.»",
+                "«Bienvenidos a mi canal número uno.»",
+                "«Bueno, empecemos.»"
+              ],
+              "correctIndex": 1,
+              "explanation": "¡Bien! Una pregunta que toca un problema real atrapa en el primer segundo.",
+              "niaHint": "Busca la frase que despierta curiosidad. ¡Inténtalo otra vez!",
+              "id": "ascension-m4-d25-s2"
+            },
+            {
+              "type": "text",
+              "title": "Una semana en una tarde",
+              "content": "Mira cómo nace un calendario de contenido y un guion.\n\n**Un consejo de Nia:** para los vídeos, pide el guion **con tiempos**: así sabes cuánto dura cada parte.",
+              "chat": {
+                "tool": "ChatGPT",
+                "messages": [
+                  {
+                    "role": "user",
+                    "text": "Proyecto: enseño a cuidar plantas en apartamentos. Hazme un calendario de 5 publicaciones para esta semana, con tema y formato."
+                  },
+                  {
+                    "role": "ai",
+                    "text": "Lunes: 3 plantas que sobreviven con poca luz (carrusel).\nMartes: error n.º 1 al regar (vídeo corto).\nMiércoles: antes y después de mi balcón (imagen).\nJueves: pregunta a tus seguidores (historia).\nViernes: truco del día (vídeo corto)."
+                  },
+                  {
+                    "role": "user",
+                    "text": "Escribe el guion del vídeo del martes, de 30 segundos, con tiempos."
+                  },
+                  {
+                    "role": "ai",
+                    "text": "0-3 s: «¿Tu planta tiene hojas amarillas?»\n3-20 s: «Casi siempre es por regar de más. Toca la tierra: si está húmeda, no riegues.»\n20-30 s: «Guarda este vídeo y sígueme para más trucos.»"
+                  }
+                ]
+              },
+              "id": "ascension-m4-d25-s3"
+            },
+            {
+              "type": "text",
+              "title": "¿Lo publicas?",
+              "content": "¿Esta publicación suma a tu proyecto de plantas?",
+              "chip": "Práctica",
+              "swipe": {
+                "question": "¿Suma a tu proyecto?",
+                "left": "Suma",
+                "right": "No suma",
+                "done": "Publica lo que ayuda a tu público.",
+                "cards": [
+                  {
+                    "text": "Un truco para regar en vacaciones",
+                    "side": "left",
+                    "ok": "Útil para tu público.",
+                    "why": "Resuelve un problema."
+                  },
+                  {
+                    "text": "Una foto borrosa sin texto ni contexto",
+                    "side": "right",
+                    "ok": "No dice nada a nadie.",
+                    "why": "No ayuda ni engancha."
+                  },
+                  {
+                    "text": "Pregunta: «¿Qué planta te gustaría aprender a cuidar?»",
+                    "side": "left",
+                    "ok": "Te conecta con tu público.",
+                    "why": "Genera conversación."
+                  },
+                  {
+                    "text": "Un texto copiado de otra cuenta",
+                    "side": "right",
+                    "ok": "No es tuyo ni honesto.",
+                    "why": "Crea contenido propio."
+                  }
+                ]
+              },
+              "id": "ascension-m4-d25-s4"
+            },
+            {
+              "type": "text",
+              "title": "Las partes de un guion",
+              "content": "Une cada parte del guion con su función.",
+              "chip": "Práctica",
+              "connect": {
+                "question": "¿Para qué sirve cada parte?",
+                "leftLabel": "Parte",
+                "rightLabel": "Sirve para",
+                "done": "Ya sabes armar un guion que engancha.",
+                "left": [
+                  {
+                    "text": "Gancho (0-3 s)",
+                    "ok": "Atrapar la atención.",
+                    "why": "El primer segundo."
+                  },
+                  {
+                    "text": "Idea (3-20 s)",
+                    "ok": "Dar el consejo o la información.",
+                    "why": "El centro del vídeo."
+                  },
+                  {
+                    "text": "Cierre (20-30 s)",
+                    "ok": "Pedir que te sigan o guarden.",
+                    "why": "El final."
+                  }
+                ],
+                "right": [
+                  {
+                    "text": "Pedir una acción"
+                  },
+                  {
+                    "text": "Atrapar la atención"
+                  },
+                  {
+                    "text": "Dar el consejo"
+                  }
+                ],
+                "pairs": [
+                  1,
+                  2,
+                  0
+                ]
+              },
+              "id": "ascension-m4-d25-s5"
+            },
+            {
+              "type": "fill_blanks",
+              "title": "Tu contenido",
+              "instruction": "Completa la frase.",
+              "sentence": "Pide un ___ con un tema para cada día. Un vídeo corto tiene ___, idea y cierre. Pide el guion con ___.",
+              "answers": [
+                "calendario",
+                "gancho",
+                "tiempos"
+              ],
+              "options": [
+                "calendario",
+                "gancho",
+                "tiempos",
+                "contraseña",
+                "saludo largo"
+              ],
+              "explanation": "¡Ya tienes tu fábrica de contenido!",
+              "niaHint": "Recuerda: calendario, gancho y tiempos. ¡Inténtalo otra vez!",
+              "id": "ascension-m4-d25-s6"
+            },
+            {
+              "type": "builder",
+              "title": "Arma tu prompt",
+              "instruction": "Elige las piezas.",
+              "sentence": "Proyecto: [tu frase]. Hazme ___ y ___.",
+              "groups": [
+                {
+                  "label": "Calendario",
+                  "options": [
+                    "5 publicaciones para esta semana",
+                    "un calendario de 2 semanas",
+                    "10 ideas de vídeos cortos"
+                  ]
+                },
+                {
+                  "label": "Extra",
+                  "options": [
+                    "el guion de un vídeo de 30 segundos con tiempos",
+                    "los textos de cada publicación",
+                    "3 ganchos para el primer vídeo"
+                  ]
+                }
+              ],
+              "answers": [
+                "5 publicaciones para esta semana",
+                "el guion de un vídeo de 30 segundos con tiempos"
+              ],
+              "explanation": "¡Tu semana de contenido está en camino!",
+              "niaHint": "Elige una opción en cada grupo.",
+              "free": true,
+              "id": "ascension-m4-d25-s7"
+            },
+            {
+              "type": "challenge",
+              "title": "Desafío: tu semana de contenido",
+              "chip": "Desafío",
+              "niaIntro": "Escribe el prompt para tu contenido: tu proyecto, cuántas publicaciones o vídeos, y si quieres un guion.",
+              "checks": [
+                {
+                  "label": "Contenido",
+                  "lower": "qué contenido (publicaciones, vídeos, guion…)",
+                  "pattern": "\\b(publicacion\\w*|posts?|historias|reels?|videos?|guion|calendario|semana|lunes|martes|miercoles|jueves|viernes|\\d+\\s*(publicaciones|ideas|dias))\\b"
+                },
+                {
+                  "label": "Tu proyecto",
+                  "lower": "de qué trata tu proyecto",
+                  "pattern": "\\b(emprendimiento|negocio|tienda|marca|proyecto|blog|canal|curso|servicio|venta\\w*|vender|ensenar|clases|taller|fundacion|causa)\\b|\\b(vendo|ensen\\w*|plantas|postres|ropa|recetas|clases)\\b"
+                }
+              ],
+              "suggestion": [
+                "Te propongo: «Proyecto: vendo postres sin azúcar. Hazme 5 publicaciones para esta semana y el guion de un vídeo de 30 segundos con tiempos.»",
+                "¡Ahora inténtalo tú con algo de tu vida! Usa mi sugerencia como inspiración."
+              ],
+              "replies": {
+                "parts": [
+                  "Tu proyecto"
+                ],
+                "partsLower": [
+                  "de qué trata tu proyecto"
+                ],
+                "complete": [
+                  "¡Lo hiciste increíble!",
+                  "Tu prompt es claro, completo y bien armado. Así el asistente entiende exactamente lo que necesitas.",
+                  "Mira abajo un ejemplo de lo que podrías recibir."
+                ],
+                "almost": [
+                  "¡Vamos por muy buen camino!",
+                  "Tu prompt ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
+                  "¡Dale tu toque y vuelve a intentarlo!"
+                ],
+                "start": [
+                  "¡Tenemos una buena idea para empezar!",
+                  "Ya dijiste qué quieres. Ahora sumemos algunos detalles para que el asistente acierte a la primera."
+                ],
+                "team": [
+                  "¡Vamos a construirlo en equipo!",
+                  "Ya diste el primer paso: tener una idea. Ahora vamos a ordenarla para que el asistente la entienda. ¿De qué trata tu proyecto?, ¿cuántas publicaciones? y ¿quieres un guion?",
+                  "Responde esas preguntas en tu prompt y lo armamos juntos."
+                ]
+              },
+              "placeholder": "Escribe tu prompt aquí…",
+              "minWords": 4,
+              "answer": {
+                "tool": "ChatGPT",
+                "label": "Así podría responderte el asistente",
+                "text": "Lunes: el postre de la semana (imagen).\nMartes: por qué sin azúcar (vídeo).\nMiércoles: detrás de cámaras (historia).\nJueves: opinión de una clienta (imagen).\nViernes: pedidos del fin de semana (vídeo).\nGuion martes: 0-3 s «¿Postre sin culpa?»…"
+              },
+              "id": "ascension-m4-d25-s8"
+            },
+            {
+              "type": "text",
+              "title": "¡Tu proyecto tiene voz!",
+              "content": "Hoy preparaste una semana de contenido y el guion de un vídeo, en una tarde.",
+              "chip": "¡Misión cumplida!",
+              "closing": {
+                "lead": "Hoy preparaste una semana de contenido y el guion de un vídeo, en una tarde.",
+                "skills": [
+                  "Crear un calendario de contenido.",
+                  "Escribir un guion corto con gancho.",
+                  "Publicar lo que ayuda a tu público."
+                ],
+                "badge": "Voz propia",
+                "badgeText": "Reconocimiento por crear tu contenido en La cumbre de Ascensión IA.",
+                "message": "**Mañana:** conectarás la IA a tu correo y tu calendario.",
+                "button": "Continuar mi ruta"
+              },
+              "id": "ascension-m4-d25-s9"
+            }
+          ],
+          "hintAfter": 1,
+          "tutor": false
+        }
+      }
+    },
+    {
+      "id": "ascension-m4-d26",
+      "number": 5,
+      "status": "published",
+      "i18n": {
+        "es": {
+          "title": "Día 26 · Conecta la IA a tu día",
+          "summary": "Entender qué son los conectores y usarlos con cuidado.",
+          "outcome": "Al terminar, la IA trabajará con tus apps.",
+          "intro": "Hasta ahora copiabas y pegabas. Con los **conectores**, la IA puede consultar tu correo, tu calendario y tus documentos, **si tú le das permiso**.",
+          "keyPoints": [],
+          "promptExample": "",
+          "practice": null,
+          "quiz": null,
+          "takeaway": "Conectada, con tu permiso.",
+          "steps": [
+            {
+              "type": "text",
+              "title": "Conecta la IA a tu día",
+              "content": "Hasta ahora copiabas y pegabas. Con los **conectores**, la IA puede consultar tu correo, tu calendario y tus documentos, **si tú le das permiso**.",
+              "flow": [
+                {
+                  "tag": "01 · CONECTA",
+                  "title": "Das permiso",
+                  "text": "Correo, calendario o documentos."
+                },
+                {
+                  "tag": "02 · PREGUNTA",
+                  "title": "En lenguaje normal",
+                  "text": "«¿Qué tengo mañana?»."
+                },
+                {
+                  "tag": "03 · CONTROLA",
+                  "title": "Tú decides",
+                  "text": "Puedes quitar el permiso cuando quieras."
+                }
+              ],
+              "level": "La cumbre",
+              "objective": "Entender qué son los conectores y usarlos con cuidado.",
+              "nia": "Imagina preguntar «¿qué tengo pendiente?» y que la IA mire tu correo por ti. Eso es hoy.",
+              "badge": "Todo conectado",
+              "plan": [
+                "Descubre qué son los conectores.",
+                "Mira la IA leer tu agenda.",
+                "Decide qué conectar.",
+                "Une cada asistente con sus conectores.",
+                "Arma tu pedido.",
+                "Supera el desafío con Nia."
+              ],
+              "id": "ascension-m4-d26-s1"
+            },
+            {
+              "type": "quiz",
+              "title": "¿Qué es un conector?",
+              "question": "¿Qué hace un conector?",
+              "options": [
+                "Le da a la IA tu contraseña.",
+                "Permite que la IA consulte una app tuya, con tu permiso.",
+                "Borra tus correos.",
+                "Publica por ti sin preguntar."
+              ],
+              "correctIndex": 1,
+              "explanation": "¡Exacto! Tú das el permiso y lo puedes quitar cuando quieras.",
+              "niaHint": "Piensa en un permiso que tú controlas. ¡Inténtalo otra vez!",
+              "id": "ascension-m4-d26-s2"
+            },
+            {
+              "type": "text",
+              "title": "¿Qué tengo mañana?",
+              "content": "Así se ve cuando la IA consulta tu calendario y tu correo.\n\n- **Gemini:** se conecta con Gmail, Google Calendar y Drive.\n- **ChatGPT y Claude:** también ofrecen conectores con Gmail, Google Calendar, Drive y más.\n\n**Un consejo de Nia:** conecta solo lo que vas a usar y revisa los permisos de vez en cuando.",
+              "chat": {
+                "tool": "Gemini",
+                "messages": [
+                  {
+                    "role": "user",
+                    "text": "¿Qué tengo mañana en el calendario? Y busca en mi correo si alguien me pidió algo urgente."
+                  },
+                  {
+                    "role": "ai",
+                    "text": "Mañana tienes: reunión con Carla a las 10:00 y dentista a las 4:00 p. m.\nEn tu correo: Juan te pidió el presupuesto antes del viernes. ¿Quieres que te ayude a responderle?"
+                  }
+                ]
+              },
+              "id": "ascension-m4-d26-s3"
+            },
+            {
+              "type": "text",
+              "title": "¿Lo conectas?",
+              "content": "¿Conectarías esto a tu asistente?",
+              "chip": "Práctica",
+              "swipe": {
+                "question": "¿Lo conectas?",
+                "left": "Sí, me ayuda",
+                "right": "Mejor no",
+                "done": "Conecta lo útil y en lo que confías.",
+                "cards": [
+                  {
+                    "text": "Tu calendario personal, para organizar la semana",
+                    "side": "left",
+                    "ok": "Útil y bajo tu control.",
+                    "why": "Te ayuda a organizarte."
+                  },
+                  {
+                    "text": "Una cuenta del trabajo sin preguntar a tu empresa",
+                    "side": "right",
+                    "ok": "Pregunta antes: hay reglas.",
+                    "why": "No es solo tuya."
+                  },
+                  {
+                    "text": "Tu correo, para encontrar mensajes rápido",
+                    "side": "left",
+                    "ok": "Ahorra tiempo.",
+                    "why": "Es tuyo y útil."
+                  },
+                  {
+                    "text": "Una app que no usas nunca",
+                    "side": "right",
+                    "ok": "No suma nada.",
+                    "why": "Conecta solo lo que usas."
+                  }
+                ]
+              },
+              "id": "ascension-m4-d26-s4"
+            },
+            {
+              "type": "text",
+              "title": "Pide con tus apps",
+              "content": "Une cada pedido con la app que la IA consulta.",
+              "chip": "Práctica",
+              "connect": {
+                "question": "¿Qué app consulta?",
+                "leftLabel": "Pedido",
+                "rightLabel": "App",
+                "done": "Ya sabes qué pedir a cada conector.",
+                "left": [
+                  {
+                    "text": "«¿Qué reuniones tengo el lunes?»",
+                    "ok": "Tu calendario.",
+                    "why": "Habla de reuniones."
+                  },
+                  {
+                    "text": "«Busca el correo de la reserva del hotel.»",
+                    "ok": "Tu correo.",
+                    "why": "Habla de un correo."
+                  },
+                  {
+                    "text": "«Resume el documento del proyecto que tengo en Drive.»",
+                    "ok": "Tus documentos.",
+                    "why": "Habla de un documento."
+                  }
+                ],
+                "right": [
+                  {
+                    "text": "Documentos (Drive)"
+                  },
+                  {
+                    "text": "Calendario"
+                  },
+                  {
+                    "text": "Correo"
+                  }
+                ],
+                "pairs": [
+                  1,
+                  2,
+                  0
+                ]
+              },
+              "id": "ascension-m4-d26-s5"
+            },
+            {
+              "type": "fill_blanks",
+              "title": "Conectores",
+              "instruction": "Completa la frase.",
+              "sentence": "Con un conector, la IA consulta tu correo o tu ___ con tu ___. Conecta solo lo que ___ y quita el permiso cuando quieras.",
+              "answers": [
+                "calendario",
+                "permiso",
+                "usas"
+              ],
+              "options": [
+                "calendario",
+                "permiso",
+                "usas",
+                "contraseña",
+                "olvidas"
+              ],
+              "explanation": "¡Perfecto! Conectado y con control.",
+              "niaHint": "Recuerda: calendario, permiso y solo lo que usas. ¡Inténtalo otra vez!",
+              "id": "ascension-m4-d26-s6"
+            },
+            {
+              "type": "builder",
+              "title": "Arma tu pedido",
+              "instruction": "Elige las piezas.",
+              "sentence": "___ y ___.",
+              "groups": [
+                {
+                  "label": "Consulta",
+                  "options": [
+                    "Mira mi calendario de esta semana",
+                    "Busca en mi correo los mensajes de clientes",
+                    "Revisa mis documentos del proyecto"
+                  ]
+                },
+                {
+                  "label": "Pedido",
+                  "options": [
+                    "dime qué tengo libre para mi proyecto",
+                    "resume lo pendiente",
+                    "prepárame una lista de tareas"
+                  ]
+                }
+              ],
+              "answers": [
+                "Mira mi calendario de esta semana",
+                "dime qué tengo libre para mi proyecto"
+              ],
+              "explanation": "¡Así se usa la IA conectada!",
+              "niaHint": "Elige una opción en cada grupo.",
+              "free": true,
+              "id": "ascension-m4-d26-s7"
+            },
+            {
+              "type": "challenge",
+              "title": "Desafío: tu asistente conectado",
+              "chip": "Desafío",
+              "niaIntro": "Escribe el pedido que le harías a una IA conectada: qué app consulta (correo, calendario, documentos) y qué quieres que haga.",
+              "checks": [
+                {
+                  "label": "La app",
+                  "lower": "qué app consulta (correo, calendario…)",
+                  "pattern": "\\b(correo|gmail|calendario|calendar|agenda|drive|documentos?|reuniones?|eventos?|citas?)\\b"
+                },
+                {
+                  "label": "Qué hacer",
+                  "lower": "qué quieres que haga",
+                  "pattern": "\\b(resum\\w*|busca\\w*|encuentra\\w*|revisa\\w*|dime|crea\\w*|agenda\\w*|prepara\\w*|organiza\\w*|lista\\w*)\\b"
+                }
+              ],
+              "suggestion": [
+                "Te propongo: «Mira mi calendario de esta semana y dime qué tardes tengo libres para trabajar en mi proyecto.»",
+                "¡Ahora inténtalo tú con algo de tu vida! Usa mi sugerencia como inspiración."
+              ],
+              "replies": {
+                "parts": [
+                  "Qué consultar"
+                ],
+                "partsLower": [
+                  "qué quieres consultar"
+                ],
+                "complete": [
+                  "¡Lo hiciste increíble!",
+                  "Tu prompt es claro, completo y bien armado. Así el asistente entiende exactamente lo que necesitas.",
+                  "Mira abajo un ejemplo de lo que podrías recibir."
+                ],
+                "almost": [
+                  "¡Vamos por muy buen camino!",
+                  "Tu prompt ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
+                  "¡Dale tu toque y vuelve a intentarlo!"
+                ],
+                "start": [
+                  "¡Tenemos una buena idea para empezar!",
+                  "Ya dijiste qué quieres. Ahora sumemos algunos detalles para que el asistente acierte a la primera."
+                ],
+                "team": [
+                  "¡Vamos a construirlo en equipo!",
+                  "Ya diste el primer paso: tener una idea. Ahora vamos a ordenarla para que el asistente la entienda. ¿Qué app consulta?, ¿qué debe buscar? y ¿qué quieres que haga después?",
+                  "Responde esas preguntas en tu prompt y lo armamos juntos."
+                ]
+              },
+              "placeholder": "Escribe tu prompt aquí…",
+              "minWords": 4,
+              "answer": {
+                "tool": "Gemini",
+                "label": "Así podría responderte el asistente",
+                "text": "Esta semana tienes libres el martes y el jueves desde las 5:00 p. m. ¿Quieres que bloquee esas tardes en tu calendario como «Mi proyecto»?"
+              },
+              "id": "ascension-m4-d26-s8"
+            },
+            {
+              "type": "text",
+              "title": "¡Todo conectado!",
+              "content": "Hoy la IA dejó de estar aislada: ahora puede ayudarte con tu correo, tu calendario y tus documentos.",
+              "chip": "¡Misión cumplida!",
+              "closing": {
+                "lead": "Hoy la IA dejó de estar aislada: ahora puede ayudarte con tu correo, tu calendario y tus documentos.",
+                "skills": [
+                  "Entender qué es un conector.",
+                  "Pedir cosas que usan tus apps.",
+                  "Controlar los permisos."
+                ],
+                "badge": "Todo conectado",
+                "badgeText": "Reconocimiento por conectar la IA a tu día en La cumbre de Ascensión IA.",
+                "message": "**Mañana:** la IA hará tareas sola, cuando tú lo digas.",
+                "button": "Continuar mi ruta"
+              },
+              "id": "ascension-m4-d26-s9"
+            }
+          ],
+          "hintAfter": 1,
+          "tutor": false
+        }
+      }
+    },
+    {
+      "id": "ascension-m4-d27",
+      "number": 6,
+      "status": "published",
+      "i18n": {
+        "es": {
+          "title": "Día 27 · Tareas que la IA hace sola",
+          "summary": "Programar tareas para que la IA las haga sola en el momento que elijas.",
+          "outcome": "Al terminar, tendrás tareas que corren solas.",
+          "intro": "¿Y si la IA te enviara cada lunes ideas para tu proyecto sin que se lo pidas? Eso son las **tareas programadas**: le dices qué hacer y cuándo, y ella lo hace sola.",
+          "keyPoints": [],
+          "promptExample": "",
+          "practice": null,
+          "quiz": null,
+          "takeaway": "Programa lo que se repite.",
+          "steps": [
+            {
+              "type": "text",
+              "title": "Tareas que la IA hace sola",
+              "content": "¿Y si la IA te enviara cada lunes ideas para tu proyecto sin que se lo pidas? Eso son las **tareas programadas**: le dices qué hacer y cuándo, y ella lo hace sola.",
+              "flow": [
+                {
+                  "tag": "01 · QUÉ",
+                  "title": "La tarea",
+                  "text": "«Dame 3 ideas de publicación»."
+                },
+                {
+                  "tag": "02 · CUÁNDO",
+                  "title": "La frecuencia",
+                  "text": "«Cada lunes a las 8»."
+                },
+                {
+                  "tag": "03 · RECIBES",
+                  "title": "El resultado",
+                  "text": "Te avisa cuando está listo."
+                }
+              ],
+              "level": "La cumbre",
+              "objective": "Programar tareas para que la IA las haga sola en el momento que elijas.",
+              "nia": "Tu primer «equipo» que trabaja mientras duermes. ¡Vamos a darle trabajo!",
+              "badge": "Piloto automático",
+              "plan": [
+                "Descubre qué es una tarea programada.",
+                "Mira cómo se programa.",
+                "Decide qué automatizar.",
+                "Une cada tarea con su frecuencia.",
+                "Arma tu tarea.",
+                "Supera el desafío con Nia."
+              ],
+              "id": "ascension-m4-d27-s1"
+            },
+            {
+              "type": "quiz",
+              "title": "¿Qué necesita?",
+              "question": "Para programar una tarea, ¿qué le dices a la IA?",
+              "options": [
+                "Solo «hazlo».",
+                "Qué hacer y cuándo repetirlo.",
+                "Tu contraseña.",
+                "Nada, adivina."
+              ],
+              "correctIndex": 1,
+              "explanation": "¡Bien! Qué hacer y cuándo: las dos piezas de una tarea programada.",
+              "niaHint": "Piensa en una alarma con mensaje. ¡Inténtalo otra vez!",
+              "id": "ascension-m4-d27-s2"
+            },
+            {
+              "type": "text",
+              "title": "Así se programa",
+              "content": "En ChatGPT se llaman **tareas** y en Gemini **acciones programadas**. Por ahora están en algunos planes de pago.\n\n**¡Nia te cuenta un secreto!** Si tu plan no las tiene, guarda la tarea como plantilla (día 09) y ponte una alarma: el resultado es casi el mismo.",
+              "chat": {
+                "tool": "ChatGPT",
+                "messages": [
+                  {
+                    "role": "user",
+                    "text": "Cada lunes a las 8 de la mañana, dame 3 ideas de publicación para mi proyecto de plantas, con un gancho para cada una."
+                  },
+                  {
+                    "role": "ai",
+                    "text": "¡Listo! Programé la tarea: cada lunes a las 8:00 a. m. recibirás 3 ideas de publicación con su gancho. Puedes cambiarla o pausarla cuando quieras."
+                  }
+                ]
+              },
+              "id": "ascension-m4-d27-s3"
+            },
+            {
+              "type": "text",
+              "title": "¿La automatizas?",
+              "content": "¿Esta tarea vale la pena dejarla en piloto automático?",
+              "chip": "Práctica",
+              "swipe": {
+                "question": "¿La automatizas?",
+                "left": "Sí",
+                "right": "No",
+                "done": "Automatiza lo que se repite; decide tú lo importante.",
+                "cards": [
+                  {
+                    "text": "Un resumen de noticias de tu sector cada mañana",
+                    "side": "left",
+                    "ok": "Se repite y te ahorra tiempo.",
+                    "why": "Es diaria."
+                  },
+                  {
+                    "text": "Decidir a quién contratar",
+                    "side": "right",
+                    "ok": "Es una decisión tuya.",
+                    "why": "Lo importante lo decides tú."
+                  },
+                  {
+                    "text": "Ideas de menú cada domingo",
+                    "side": "left",
+                    "ok": "Perfecta para repetir.",
+                    "why": "Es semanal."
+                  },
+                  {
+                    "text": "Recordatorio para revisar tus gastos cada viernes",
+                    "side": "left",
+                    "ok": "Constancia sin esfuerzo.",
+                    "why": "Se repite."
+                  }
+                ]
+              },
+              "id": "ascension-m4-d27-s4"
+            },
+            {
+              "type": "text",
+              "title": "Cada tarea, su frecuencia",
+              "content": "Une cada tarea con la frecuencia que mejor le va.",
+              "chip": "Práctica",
+              "connect": {
+                "question": "¿Cada cuánto?",
+                "leftLabel": "Tarea",
+                "rightLabel": "Frecuencia",
+                "done": "Ya sabes programar con buen ritmo.",
+                "left": [
+                  {
+                    "text": "Resumen de tu agenda del día",
+                    "ok": "Cada mañana.",
+                    "why": "Es del día."
+                  },
+                  {
+                    "text": "Ideas para tus publicaciones",
+                    "ok": "Cada lunes.",
+                    "why": "Para planear la semana."
+                  },
+                  {
+                    "text": "Revisar el avance de tu plan",
+                    "ok": "Una vez al mes.",
+                    "why": "Es un repaso grande."
+                  }
+                ],
+                "right": [
+                  {
+                    "text": "Una vez al mes"
+                  },
+                  {
+                    "text": "Cada mañana"
+                  },
+                  {
+                    "text": "Cada lunes"
+                  }
+                ],
+                "pairs": [
+                  1,
+                  2,
+                  0
+                ]
+              },
+              "id": "ascension-m4-d27-s5"
+            },
+            {
+              "type": "fill_blanks",
+              "title": "Piloto automático",
+              "instruction": "Completa la frase.",
+              "sentence": "Una tarea programada dice ___ hacer y ___. Automatiza lo que se ___ y decide tú lo ___.",
+              "answers": [
+                "qué",
+                "cuándo",
+                "repite",
+                "importante"
+              ],
+              "options": [
+                "qué",
+                "cuándo",
+                "repite",
+                "importante",
+                "contraseña",
+                "olvida"
+              ],
+              "explanation": "¡Tu piloto automático está listo!",
+              "niaHint": "Recuerda: qué y cuándo; lo repetido sí, lo importante tú. ¡Inténtalo otra vez!",
+              "id": "ascension-m4-d27-s6"
+            },
+            {
+              "type": "builder",
+              "title": "Arma tu tarea",
+              "instruction": "Elige las piezas.",
+              "sentence": "___, ___.",
+              "groups": [
+                {
+                  "label": "Cuándo",
+                  "options": [
+                    "Cada lunes a las 8",
+                    "Cada mañana a las 7",
+                    "El primer día de cada mes"
+                  ]
+                },
+                {
+                  "label": "Qué",
+                  "options": [
+                    "dame 3 ideas de publicación para mi proyecto",
+                    "resúmeme mi agenda del día",
+                    "recuérdame revisar mi plan y mis gastos"
+                  ]
+                }
+              ],
+              "answers": [
+                "Cada lunes a las 8",
+                "dame 3 ideas de publicación para mi proyecto"
+              ],
+              "explanation": "¡Tarea lista para programar!",
+              "niaHint": "Elige una opción en cada grupo.",
+              "free": true,
+              "id": "ascension-m4-d27-s7"
+            },
+            {
+              "type": "challenge",
+              "title": "Desafío: tu tarea programada",
+              "chip": "Desafío",
+              "niaIntro": "Escribe una tarea programada para tu proyecto o tu vida: qué debe hacer la IA y cada cuánto.",
+              "checks": [
+                {
+                  "label": "Cuándo",
+                  "lower": "cada cuánto (cada lunes, cada mañana…)",
+                  "pattern": "\\b(cada|todos los|todas las|diari\\w*|semanal\\w*|lunes|martes|miercoles|jueves|viernes|sabado|domingo|a las|\\d+\\s*(am|pm|a\\. ?m\\.|p\\. ?m\\.))\\b"
+                },
+                {
+                  "label": "Qué hacer",
+                  "lower": "qué debe hacer",
+                  "pattern": "\\b(resum\\w*|busca\\w*|encuentra\\w*|revisa\\w*|dime|crea\\w*|agenda\\w*|prepara\\w*|organiza\\w*|lista\\w*)\\b|\\b(dame|recuerdame|envia\\w*|ideas)\\b"
+                }
+              ],
+              "suggestion": [
+                "Te propongo: «Cada domingo a las 6 de la tarde, dame un menú de cenas para la semana y la lista de compras.»",
+                "¡Ahora inténtalo tú con algo de tu vida! Usa mi sugerencia como inspiración."
+              ],
+              "replies": {
+                "parts": [
+                  "Qué tarea"
+                ],
+                "partsLower": [
+                  "qué tarea quieres programar"
+                ],
+                "complete": [
+                  "¡Lo hiciste increíble!",
+                  "Tu prompt es claro, completo y bien armado. Así el asistente entiende exactamente lo que necesitas.",
+                  "Mira abajo un ejemplo de lo que podrías recibir."
+                ],
+                "almost": [
+                  "¡Vamos por muy buen camino!",
+                  "Tu prompt ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
+                  "¡Dale tu toque y vuelve a intentarlo!"
+                ],
+                "start": [
+                  "¡Tenemos una buena idea para empezar!",
+                  "Ya dijiste qué quieres. Ahora sumemos algunos detalles para que el asistente acierte a la primera."
+                ],
+                "team": [
+                  "¡Vamos a construirlo en equipo!",
+                  "Ya diste el primer paso: tener una idea. Ahora vamos a ordenarla para que el asistente la entienda. ¿Qué debe hacer?, ¿cada cuánto? y ¿a qué hora?",
+                  "Responde esas preguntas en tu prompt y lo armamos juntos."
+                ]
+              },
+              "placeholder": "Escribe tu prompt aquí…",
+              "minWords": 4,
+              "answer": {
+                "tool": "ChatGPT",
+                "label": "Así podría responderte el asistente",
+                "text": "¡Listo! Cada domingo a las 6:00 p. m. recibirás un menú de 5 cenas y la lista de compras. Puedes pausarla cuando quieras."
+              },
+              "id": "ascension-m4-d27-s8"
+            },
+            {
+              "type": "text",
+              "title": "¡Piloto automático activado!",
+              "content": "Hoy la IA empezó a trabajar sola, en el momento que tú elegiste.",
+              "chip": "¡Misión cumplida!",
+              "closing": {
+                "lead": "Hoy la IA empezó a trabajar sola, en el momento que tú elegiste.",
+                "skills": [
+                  "Entender qué es una tarea programada.",
+                  "Elegir qué automatizar.",
+                  "Programar qué y cuándo."
+                ],
+                "badge": "Piloto automático",
+                "badgeText": "Reconocimiento por automatizar tareas en La cumbre de Ascensión IA.",
+                "message": "**Mañana:** el último día. Llegas a la cumbre.",
+                "button": "Continuar mi ruta"
+              },
+              "id": "ascension-m4-d27-s9"
+            }
+          ],
+          "hintAfter": 1,
+          "tutor": false
+        }
+      }
+    },
+    {
+      "id": "ascension-m4-d28",
+      "number": 7,
+      "status": "published",
+      "i18n": {
+        "es": {
+          "title": "Día 28 · La cumbre",
+          "summary": "Presentar tu proyecto en un minuto y elegir tu especialidad.",
+          "outcome": "Al terminar, habrás presentado tu proyecto y elegido especialidad.",
+          "intro": "28 días. Empezaste sin saber qué era la IA y hoy diriges tu propio proyecto con ella. Último reto: **presentarlo en un minuto** y elegir tu siguiente aventura.",
+          "keyPoints": [],
+          "promptExample": "",
+          "practice": null,
+          "quiz": null,
+          "takeaway": "La cumbre es solo el comienzo.",
+          "steps": [
+            {
+              "type": "text",
+              "title": "La cumbre",
+              "content": "28 días. Empezaste sin saber qué era la IA y hoy diriges tu propio proyecto con ella. Último reto: **presentarlo en un minuto** y elegir tu siguiente aventura.",
+              "flow": [
+                {
+                  "tag": "01 · TU HISTORIA",
+                  "title": "En un minuto",
+                  "text": "Qué, para quién y por qué."
+                },
+                {
+                  "tag": "02 · PRACTICA",
+                  "title": "Con la IA",
+                  "text": "Que te haga preguntas difíciles."
+                },
+                {
+                  "tag": "03 · SIGUE",
+                  "title": "Tu especialidad",
+                  "text": "MidJourney, ChatGPT, Claude…"
+                }
+              ],
+              "level": "La cumbre",
+              "objective": "Presentar tu proyecto en un minuto y elegir tu especialidad.",
+              "nia": "Mira hacia abajo: todo ese camino lo hiciste tú. ¡Vamos a celebrarlo!",
+              "badge": "Cumbre alcanzada",
+              "plan": [
+                "Reconoce una buena presentación.",
+                "Mira cómo practicar con la IA.",
+                "Repasa tu camino.",
+                "Une cada especialidad con lo que enseña.",
+                "Arma tu presentación.",
+                "Supera el último desafío."
+              ],
+              "id": "ascension-m4-d28-s1"
+            },
+            {
+              "type": "quiz",
+              "title": "Un minuto",
+              "question": "¿Qué debe tener la presentación de un minuto de tu proyecto?",
+              "options": [
+                "Toda tu vida desde la infancia.",
+                "Qué haces, para quién, por qué es especial y qué pides.",
+                "Solo el precio.",
+                "Muchos datos técnicos."
+              ],
+              "correctIndex": 1,
+              "explanation": "¡Exacto! Corta, clara y con una invitación al final.",
+              "niaHint": "Piensa en lo que alguien necesita saber en un minuto. ¡Inténtalo otra vez!",
+              "id": "ascension-m4-d28-s2"
+            },
+            {
+              "type": "text",
+              "title": "Practica con la IA",
+              "content": "Pide que escriba tu presentación y que luego te haga **preguntas difíciles**, como un posible cliente.",
+              "chat": {
+                "tool": "Claude",
+                "messages": [
+                  {
+                    "role": "user",
+                    "text": "Escribe la presentación de un minuto de mi proyecto: enseño a cuidar plantas a personas que viven en apartamentos, con trucos fáciles y baratos. Luego hazme 2 preguntas difíciles de un posible cliente."
+                  },
+                  {
+                    "role": "ai",
+                    "text": "«¿Te encantan las plantas pero se te mueren? Soy de Verde en Casa: enseño a cuidar plantas en apartamentos pequeños con trucos fáciles y baratos. Sin jardín y sin gastar de más. ¡Únete a mi primer taller gratuito!»\n\nPreguntas: 1. ¿Por qué aprender contigo y no en internet? 2. ¿Qué pasa si no tengo luz natural?"
+                  }
+                ]
+              },
+              "id": "ascension-m4-d28-s3"
+            },
+            {
+              "type": "text",
+              "title": "Tu camino hasta aquí",
+              "content": "Esto es lo que lograste en 28 días:\n\n**1.** **Campamento base:** entendiste la IA, qué puede crear y cómo hablarle con claridad.\n**2.** **El sendero:** aprendiste a pedir con rol, formato, plantillas y pasos, y a cuidar tus datos.\n**3.** **El ascenso:** creaste textos, imágenes, documentos, hojas de cálculo y presentaciones.\n**4.** **La cumbre:** definiste, planificaste, diste marca, contenido y automatización a tu proyecto.",
+              "id": "ascension-m4-d28-s4"
+            },
+            {
+              "type": "text",
+              "title": "¿Lo hiciste?",
+              "content": "Repasa tu camino. ¿Esto ya sabes hacerlo?",
+              "chip": "Práctica",
+              "swipe": {
+                "question": "¿Ya lo sabes hacer?",
+                "left": "¡Sí!",
+                "right": "Todavía no",
+                "done": "¡Mira todo lo que ya sabes hacer!",
+                "cards": [
+                  {
+                    "text": "Escribir un prompt con qué, para quién y cómo",
+                    "side": "left",
+                    "ok": "Lo aprendiste el día 03.",
+                    "why": "¡Claro que sí! Día 03."
+                  },
+                  {
+                    "text": "Crear una imagen eligiendo luz, ángulo y estilo",
+                    "side": "left",
+                    "ok": "Lo aprendiste el día 16.",
+                    "why": "¡Claro que sí! Día 16."
+                  },
+                  {
+                    "text": "Guardar instrucciones para que la IA te conozca",
+                    "side": "left",
+                    "ok": "Lo aprendiste el día 11.",
+                    "why": "¡Claro que sí! Día 11."
+                  },
+                  {
+                    "text": "Programar una tarea para que la IA la haga sola",
+                    "side": "left",
+                    "ok": "Lo aprendiste el día 27.",
+                    "why": "¡Claro que sí! Día 27."
+                  }
+                ]
+              },
+              "id": "ascension-m4-d28-s5"
+            },
+            {
+              "type": "text",
+              "title": "Tu siguiente aventura",
+              "content": "Une cada especialidad de Ingenia con lo que te enseña.",
+              "chip": "Práctica",
+              "connect": {
+                "question": "¿Qué te enseña cada especialidad?",
+                "leftLabel": "Especialidad",
+                "rightLabel": "Te enseña",
+                "done": "Elige la que más te llame: la cumbre es solo el comienzo.",
+                "left": [
+                  {
+                    "text": "MidJourney",
+                    "ok": "Imágenes con dirección de arte.",
+                    "why": "Lo visual."
+                  },
+                  {
+                    "text": "ChatGPT",
+                    "ok": "Del prompt suelto al sistema repetible.",
+                    "why": "Los prompts."
+                  },
+                  {
+                    "text": "Claude",
+                    "ok": "Pensar y decidir mejor.",
+                    "why": "El razonamiento."
+                  },
+                  {
+                    "text": "Gamma",
+                    "ok": "Presentaciones que convencen.",
+                    "why": "Las presentaciones."
+                  }
+                ],
+                "right": [
+                  {
+                    "text": "Pensar y decidir mejor"
+                  },
+                  {
+                    "text": "Imágenes con dirección de arte"
+                  },
+                  {
+                    "text": "Presentaciones que convencen"
+                  },
+                  {
+                    "text": "Prompts como sistema"
+                  }
+                ],
+                "pairs": [
+                  1,
+                  3,
+                  0,
+                  2
+                ]
+              },
+              "id": "ascension-m4-d28-s6"
+            },
+            {
+              "type": "fill_blanks",
+              "title": "La cumbre",
+              "instruction": "Completa la frase.",
+              "sentence": "Una presentación de un minuto dice ___ haces, para quién, por qué es ___ y qué ___. Practícala pidiéndole a la IA ___ difíciles.",
+              "answers": [
+                "qué",
+                "especial",
+                "pides",
+                "preguntas"
+              ],
+              "options": [
+                "qué",
+                "especial",
+                "pides",
+                "preguntas",
+                "cuánto",
+                "contraseñas"
+              ],
+              "explanation": "¡Lista para presentarlo al mundo!",
+              "niaHint": "Recuerda: qué, para quién, por qué especial y qué pides. ¡Inténtalo otra vez!",
+              "id": "ascension-m4-d28-s7"
+            },
+            {
+              "type": "builder",
+              "title": "Arma tu presentación",
+              "instruction": "Elige las piezas.",
+              "sentence": "___ ___ ___ ___",
+              "groups": [
+                {
+                  "label": "Gancho",
+                  "options": [
+                    "¿Te encantan las plantas pero se te mueren?",
+                    "¿Quieres un postre sin culpa?",
+                    "¿Siempre quisiste aprender a tejer?"
+                  ]
+                },
+                {
+                  "label": "Qué haces",
+                  "options": [
+                    "Enseño a cuidar plantas en apartamentos",
+                    "Preparo postres sin azúcar",
+                    "Doy clases de tejido para principiantes"
+                  ]
+                },
+                {
+                  "label": "Lo especial",
+                  "options": [
+                    "con trucos fáciles y baratos.",
+                    "con ingredientes naturales.",
+                    "en grupos pequeños y en línea."
+                  ]
+                },
+                {
+                  "label": "Invitación",
+                  "options": [
+                    "¡Únete a mi primer taller gratuito!",
+                    "¡Haz tu pedido esta semana!",
+                    "¡Reserva tu lugar!"
+                  ]
+                }
+              ],
+              "answers": [
+                "¿Te encantan las plantas pero se te mueren?",
+                "Enseño a cuidar plantas en apartamentos",
+                "con trucos fáciles y baratos.",
+                "¡Únete a mi primer taller gratuito!"
+              ],
+              "explanation": "¡Tu presentación está lista!",
+              "niaHint": "Elige una opción en cada grupo.",
+              "free": true,
+              "id": "ascension-m4-d28-s8"
+            },
+            {
+              "type": "challenge",
+              "title": "El último desafío",
+              "chip": "Desafío",
+              "niaIntro": "Escribe el prompt para crear la presentación de un minuto de tu proyecto: qué haces y para quién, y pide algo extra (preguntas difíciles, un gancho, un cierre).",
+              "checks": [
+                {
+                  "label": "Tu proyecto",
+                  "lower": "qué haces",
+                  "pattern": "\\b(emprendimiento|negocio|tienda|marca|proyecto|blog|canal|curso|servicio|venta\\w*|vender|ensenar|clases|taller|fundacion|causa)\\b|\\b(vendo|ensen\\w*|ofrezco|preparo|doy|ayudo|hago|creo)\\b"
+                },
+                {
+                  "label": "Para quién",
+                  "lower": "para quién es",
+                  "pattern": "\\b(para|a|al) (mis?|tus?|el|la|los|las|un|una|nuestr\\w*)\\s+\\w+|\\b(clientes?|jef[ea]s?|companer\\w*|amig[oa]s?|familia\\w*|vecin\\w*|profesor\\w*|herman[oa]s?|hij[oa]s?|mama|papa|abuel[oa]s?|pareja|equipo)\\b|\\b(personas|mujeres|jovenes|madres|padres|estudiantes|clientes|vecinos|mayores|ninos|emprendedor\\w*)\\b"
+                },
+                {
+                  "label": "Un extra",
+                  "lower": "un extra (preguntas, gancho, cierre…)",
+                  "pattern": "\\b(preguntas?|gancho|cierre|invitaci\\w*|minuto|presentaci\\w*|practica\\w*)\\b"
+                }
+              ],
+              "suggestion": [
+                "Te propongo: «Escribe la presentación de un minuto de mi proyecto: preparo postres sin azúcar para personas que cuidan su salud. Termina con una invitación y luego hazme 2 preguntas difíciles.»",
+                "¡Ahora inténtalo tú con algo de tu vida! Usa mi sugerencia como inspiración."
+              ],
+              "replies": {
+                "parts": [
+                  "Tu proyecto"
+                ],
+                "partsLower": [
+                  "qué haces"
+                ],
+                "complete": [
+                  "¡Lo hiciste increíble!",
+                  "Tu prompt es claro, completo y bien armado. Así el asistente entiende exactamente lo que necesitas.",
+                  "Mira abajo un ejemplo de lo que podrías recibir."
+                ],
+                "almost": [
+                  "¡Vamos por muy buen camino!",
+                  "Tu prompt ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
+                  "¡Dale tu toque y vuelve a intentarlo!"
+                ],
+                "start": [
+                  "¡Tenemos una buena idea para empezar!",
+                  "Ya dijiste qué quieres. Ahora sumemos algunos detalles para que el asistente acierte a la primera."
+                ],
+                "team": [
+                  "¡Vamos a construirlo en equipo!",
+                  "Ya diste el primer paso: tener una idea. Ahora vamos a ordenarla para que el asistente la entienda. ¿Qué haces?, ¿para quién? y ¿qué extra quieres (preguntas, gancho, cierre)?",
+                  "Responde esas preguntas en tu prompt y lo armamos juntos."
+                ]
+              },
+              "placeholder": "Escribe tu prompt aquí…",
+              "minWords": 4,
+              "answer": {
+                "tool": "Claude",
+                "label": "Así podría responderte el asistente",
+                "text": "«¿Un postre sin culpa? Preparo postres sin azúcar, con ingredientes naturales, para quienes cuidan su salud sin renunciar al sabor. ¡Haz tu pedido esta semana!»\nPreguntas: 1. ¿Cómo sé que de verdad no tiene azúcar? 2. ¿Haces envíos?"
+              },
+              "id": "ascension-m4-d28-s9"
+            },
+            {
+              "type": "text",
+              "title": "¡Llegaste a la cumbre!",
+              "content": "28 días, 4 etapas y un proyecto propio. Ya no eres principiante en IA: sabes pedir, crear, organizar y dirigir con ella.",
+              "chip": "¡Misión cumplida!",
+              "closing": {
+                "lead": "28 días, 4 etapas y un proyecto propio. Ya no eres principiante en IA: sabes pedir, crear, organizar y dirigir con ella.",
+                "skills": [
+                  "Presentar tu proyecto en un minuto.",
+                  "Practicar con preguntas difíciles.",
+                  "Elegir tu especialidad."
+                ],
+                "badge": "Cumbre alcanzada",
+                "badgeText": "Reconocimiento por completar los 28 días de Ascensión IA.",
+                "message": "**La cumbre es solo el comienzo.** Elige tu especialidad y sigue escalando: MidJourney, ChatGPT, Claude, Gamma y más te esperan.",
+                "button": "Ver especialidades"
+              },
+              "id": "ascension-m4-d28-s10"
+            }
+          ],
+          "hintAfter": 1,
+          "tutor": false
+        }
+      }
+    }
+  ]
+}

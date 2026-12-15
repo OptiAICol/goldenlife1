@@ -1,0 +1,253 @@
+/* Golden Life Academy — shell do painel: sidebar com grupos, barra superior, breadcrumb,
+   dropdown da conta, paleta ⌘K, menu no topo, colapso só-ícone e zoom.
+   Usa apenas os tokens globais de admin.css (claro em :root, escuro em :root[data-theme="dark"]). */
+
+:root{
+  --sh-side-w:258px;--sh-side-mini:62px;--sh-top-h:52px;
+  /* Cores medidas no original (fidelidade > AA em texto pequeno — decisão do orquestrador). */
+  --sh-fg:#52525C;--sh-fg-soft:#71717B;--sh-fg-muted:#A1A1AA;--sh-fg-strong:#18181B;--sh-fg-name:#27272A;
+  --sh-gold:#9E7E51;--sh-gold-wash:#F6F2ED;
+  --sh-active-bg:var(--sh-gold-wash);
+  --sh-hover-bg:#F4F4F5;
+  --sh-ico:var(--sh-fg);
+}
+:root[data-theme="dark"]{
+  --sh-fg:color-mix(in srgb,var(--text) 72%,var(--surface));--sh-fg-soft:var(--muted);--sh-fg-muted:var(--muted);
+  --sh-fg-strong:var(--text);--sh-fg-name:var(--text);
+  --sh-gold:var(--gold);--sh-gold-wash:color-mix(in srgb,var(--gold) 13%,var(--surface));
+  --sh-hover-bg:var(--subtle);--sh-ico:var(--sh-fg)}
+
+body{background:var(--surface)}
+
+/* ---------- Estrutura ---------- */
+.sh-app{display:grid;grid-template-columns:var(--sh-side-w) minmax(0,1fr);min-height:100dvh;transition:grid-template-columns .18s ease}
+.sh-body{min-width:0;display:flex;flex-direction:column;background:var(--surface)}
+.sh-view.admin-main{flex:1;max-width:1320px;width:100%;margin-inline:auto;padding:34px 64px 72px}
+
+/* Reset dos botões do shell (vence as regras genéricas de button em admin.css). */
+.sh-app .sh-item,.sh-app .sh-foot-item,.sh-app .sh-iconbtn,.sh-app .sh-search,.sh-app .sh-avatar-btn,
+.sh-app .sh-menu-item,.sh-app .sh-seg button,.sh-app .sh-zoom button,.sh-app .sh-titem{
+  border:0;background:transparent;box-shadow:none;border-radius:7px;padding:0;font-weight:400;color:inherit;white-space:nowrap}
+.sh-ico{flex:none;display:inline-grid;place-items:center;width:18px;height:18px;color:var(--sh-ico)}
+.sh-ico svg{width:18px;height:18px;display:block}
+.sh-kbd{font:400 10.5px/1 Inter,system-ui,sans-serif;color:var(--sh-fg-muted);border:1px solid var(--line);border-radius:5px;padding:3px 6px;background:var(--surface);white-space:nowrap;letter-spacing:.2px}
+
+/* ---------- Sidebar ---------- */
+.sh-side{position:sticky;top:0;height:100dvh;display:flex;flex-direction:column;min-width:0;background:var(--surface);border-right:1px solid var(--line);z-index:30}
+.sh-brand{display:flex;align-items:center;height:var(--sh-top-h);flex:none;padding:0 14px;border-bottom:1px solid var(--line);text-decoration:none}
+.sh-logo{height:26px;width:auto;display:block}
+.sh-mark{display:none;width:28px;height:28px;filter:var(--gi-filter)}
+.sh-nav{flex:1;overflow:auto;padding:14px 8px 10px;display:flex;flex-direction:column;gap:2px;min-height:0}
+.sh-group{position:relative}
+.sh-app .sh-item{display:flex;align-items:center;gap:10px;width:100%;height:36px;padding:0 10px;color:var(--sh-fg);font-size:13.5px;font-weight:400;letter-spacing:.1px;text-decoration:none;text-align:left;cursor:pointer}
+.sh-app .sh-item:hover:not(:disabled){background:var(--sh-hover-bg);border:0}
+.sh-item .sh-label{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis}
+.sh-caret{width:14px;height:14px;transition:transform .15s}
+.sh-caret svg{width:14px;height:14px}
+.sh-group.open .sh-caret{transform:rotate(180deg)}
+.sh-badge{flex:none;font-size:10.5px;font-weight:400;font-variant-numeric:tabular-nums;line-height:1;padding:3px 7px;border-radius:6px;background:var(--sh-gold-wash);color:var(--sh-gold);border:0}
+/* Ativo no topo = só texto e ícone dourados, sem fundo (como no original). */
+.sh-group.has-active>.sh-item,.sh-app .sh-item.active{color:var(--sh-gold)}
+.sh-group.has-active>.sh-item .sh-ico:not(.sh-caret),.sh-item.active .sh-ico{color:var(--sh-gold)}
+.sh-app .sh-item:hover:not(:disabled){color:var(--sh-fg-strong)}
+.sh-group.has-active>.sh-item:hover,.sh-app .sh-item.active:hover{color:var(--sh-gold)}
+
+.sh-sub{display:flex;flex-direction:column;gap:1px;padding:2px 0 6px 22px}
+.sh-group:not(.open) .sh-sub{display:none}
+.sh-fly-title{display:none}
+.sh-subitem{display:flex;align-items:center;gap:9px;height:31px;padding:0 6px 0 10px;border-radius:7px;color:var(--sh-fg);font-size:12.5px;font-weight:400;text-decoration:none}
+.sh-subitem .sh-ico,.sh-subitem .sh-ico svg{width:15px;height:15px}
+.sh-subitem .sh-label{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sh-subitem .sh-kbd{visibility:hidden;font-size:10px;padding:2px 5px}
+.sh-subitem .sh-badge{font-size:10px;padding:2px 6px}
+/* Com badge, o atalho só aparece no hover/ativo (sem reservar espaço vazio ao lado do contador). */
+.sh-subitem.has-badge .sh-kbd{display:none}
+.sh-subitem.has-badge:is(:hover,.active) .sh-kbd{display:inline}
+.sh-tlink .sh-badge{margin-left:auto;font-size:10px;padding:2px 6px}
+.sh-subitem:hover{background:var(--sh-hover-bg);color:var(--sh-fg-strong)}
+.sh-subitem:hover .sh-kbd,.sh-subitem.active .sh-kbd{visibility:visible}
+/* Subitem ativo: fundo bege bem sutil + texto/ícone dourados (print de Produtos). */
+.sh-subitem.active,.sh-subitem.active:hover{background:var(--sh-active-bg);color:var(--sh-gold)}
+.sh-subitem.active .sh-ico{color:var(--sh-gold)}
+.sh-subitem.active .sh-badge{background:var(--surface)}
+
+.sh-foot{flex:none}
+.sh-app .sh-foot-item{display:flex;align-items:center;gap:10px;width:100%;height:36px;padding:0 16px;color:var(--sh-fg);font-size:12px;text-decoration:none;cursor:pointer;border-radius:0}
+#sh-collapse-foot{color:var(--sh-fg-soft)}
+.sh-app .sh-foot-item:hover:not(:disabled){background:var(--sh-hover-bg);border:0}
+#sh-collapse-foot{height:44px;border-top:1px solid transparent}
+#sh-collapse-foot .sh-ico,#sh-collapse-foot .sh-ico svg{width:15px;height:15px}
+.sh-foot-links{border-top:1px solid var(--line);padding:8px 0 10px}
+.sh-foot-links .sh-foot-item{font-size:13px}
+
+/* ---------- Barra superior ---------- */
+.sh-top{position:sticky;top:0;z-index:25;height:var(--sh-top-h);display:flex;align-items:center;gap:16px;padding:0 22px 0 22px;background:var(--surface);border-bottom:1px solid var(--line)}
+.sh-top-left{display:flex;align-items:center;gap:14px;min-width:0;flex:1}
+.sh-app .sh-iconbtn{display:inline-grid;place-items:center;width:28px;height:28px;cursor:pointer;flex:none}
+.sh-app .sh-iconbtn:hover:not(:disabled){background:var(--sh-hover-bg);border:0}
+.sh-iconbtn .sh-ico,.sh-iconbtn .sh-ico svg{width:16px;height:16px}
+.sh-top-brand{display:none}
+.sh-crumbs{min-width:0}
+.sh-crumbs ol{display:flex;align-items:center;gap:0;margin:0;padding:0;list-style:none;font-size:13px;white-space:nowrap;overflow:hidden}
+.sh-crumbs li{display:flex;align-items:center;min-width:0}
+.sh-crumbs li+li::before{content:"";width:5px;height:5px;margin:0 11px 0 9px;border:solid var(--line-strong);border-width:1.5px 1.5px 0 0;border-color:var(--line-strong);transform:rotate(45deg)}
+.sh-crumbs a,.sh-crumbs li>span:not([aria-current]){color:var(--sh-fg-muted);font-weight:400;text-decoration:none}
+.sh-crumbs a:hover{color:var(--sh-fg-strong)}
+.sh-crumbs [aria-current]{color:var(--sh-fg-strong);font-weight:500;overflow:hidden;text-overflow:ellipsis}
+.sh-top-right{display:flex;align-items:center;gap:14px;flex:none}
+.sh-app .sh-search{display:flex;align-items:center;gap:8px;height:32px;padding:0 4px;cursor:pointer;color:var(--text)}
+.sh-app .sh-search:hover:not(:disabled){border:0;background:transparent}
+.sh-search>.sh-ico,.sh-search>.sh-ico svg{width:19px;height:19px;color:var(--text)}
+.sh-search:hover .sh-kbd{border-color:var(--accent)}
+.sh-user{position:relative}
+.sh-app .sh-avatar-btn{display:flex;align-items:center;gap:6px;cursor:pointer;padding:2px;border-radius:20px}
+.sh-app .sh-avatar-btn:hover:not(:disabled){background:transparent;border:0}
+.sh-avatar{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--raised);border:1px solid var(--line-strong);color:var(--text);font-size:12px;font-weight:500;flex:none}
+.sh-avatar-btn:hover .sh-avatar,.sh-avatar-btn[aria-expanded="true"] .sh-avatar{border-color:var(--accent)}
+.sh-chev,.sh-chev svg{width:14px;height:14px}
+/* Foco do shell: anel só para navegação por teclado (nunca após clique/Esc). */
+.sh-app :is(.sh-avatar-btn,.sh-titem,.sh-item,.sh-iconbtn,.sh-search):focus:not(:focus-visible){outline:none}
+.sh-app .sh-avatar-btn:focus-visible{outline:0}
+.sh-app .sh-avatar-btn:not([data-quiet]):focus-visible .sh-avatar{box-shadow:0 0 0 2px var(--surface),0 0 0 4px var(--focus)}
+
+/* ---------- Dropdown da conta ---------- */
+.sh-menu{position:absolute;right:-10px;top:calc(100% + 10px);width:252px;background:var(--surface);border:1px solid var(--line);border-radius:10px;box-shadow:0 12px 32px rgba(16,24,40,.14),0 2px 6px rgba(16,24,40,.06);z-index:60;overflow:hidden;font-size:12.5px}
+:root[data-theme="dark"] .sh-menu{box-shadow:0 14px 36px #000a}
+.sh-menu[hidden]{display:none}
+.sh-menu-head{display:flex;align-items:center;gap:10px;padding:12px 12px}
+.sh-menu-who{display:flex;flex-direction:column;min-width:0}
+.sh-menu-who strong{font-size:12.5px;font-weight:500;color:var(--sh-fg-name);overflow:hidden;text-overflow:ellipsis}
+.sh-menu-who small{font-size:11px;color:var(--sh-fg-soft);overflow:hidden;text-overflow:ellipsis}
+.sh-menu-sec{border-top:1px solid var(--line);padding:5px}
+.sh-app .sh-menu-item,.sh-menu-row{display:flex;align-items:center;gap:9px;width:100%;min-height:31px;padding:3px 7px;border-radius:7px;color:var(--sh-fg);font-size:12.5px;font-weight:400;text-decoration:none;text-align:left;cursor:pointer}
+.sh-app .sh-menu-item:hover:not(:disabled){color:var(--sh-fg-strong)}
+.sh-menu-row{cursor:default}
+.sh-app .sh-menu-item:hover:not(:disabled){background:var(--sh-hover-bg);border:0}
+.sh-menu .sh-ico,.sh-menu .sh-ico svg{width:15px;height:15px}
+.sh-menu-label{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sh-menu-label small{color:var(--muted);font-size:10.5px}
+.sh-seg{display:inline-flex;gap:2px;padding:2px;border-radius:8px;background:var(--subtle)}
+.sh-app .sh-seg button{display:inline-grid;place-items:center;width:24px;height:22px;border-radius:6px;cursor:pointer;color:var(--muted)}
+.sh-app .sh-seg button:hover:not(:disabled){border:0;background:var(--raised)}
+.sh-app .sh-seg button[aria-checked="true"]{background:var(--surface);box-shadow:0 1px 2px rgba(16,24,40,.14);border:1px solid var(--line-strong)}
+.sh-seg button[aria-checked="true"] .sh-ico{color:var(--text)}
+.sh-seg .sh-ico,.sh-seg .sh-ico svg{width:13px;height:13px}
+.sh-zoom{display:inline-flex;align-items:center;gap:2px;padding:2px;border-radius:8px;background:var(--subtle)}
+.sh-app .sh-zoom button{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:6px;cursor:pointer;color:var(--muted);font-size:14px;line-height:1}
+.sh-app .sh-zoom button:hover:not(:disabled){border:0;background:var(--raised);color:var(--text)}
+.sh-zoom output{min-width:34px;text-align:center;font-size:11px;font-variant-numeric:tabular-nums;color:var(--text)}
+
+/* ---------- Paleta de comandos ---------- */
+.sh-palette{position:fixed;inset:0;z-index:100;background:rgba(16,24,40,.38);display:flex;justify-content:center;align-items:flex-start;padding:12vh 16px 16px}
+.sh-palette[hidden]{display:none}
+.sh-palette-box{width:min(560px,100%);background:var(--surface);color:var(--text);border:1px solid var(--line-strong);border-radius:12px;box-shadow:0 24px 64px rgba(16,24,40,.28);overflow:hidden;display:flex;flex-direction:column;max-height:70vh}
+.sh-palette-input{display:flex;align-items:center;gap:10px;padding:0 14px;border-bottom:1px solid var(--line)}
+.sh-palette-input input{flex:1;min-width:0;height:48px;border:0;outline:0;background:transparent;font-size:14px;color:var(--text)}
+.sh-palette-input input:focus-visible{outline:0}
+.sh-palette-list{list-style:none;margin:0;padding:6px;overflow:auto;flex:1}
+.sh-pal-group{padding:10px 10px 5px;font-size:10.5px;font-weight:500;letter-spacing:.6px;text-transform:uppercase;color:var(--muted)}
+.sh-pal-group:not(:first-child){margin-top:4px;border-top:1px solid var(--line);padding-top:12px}
+.sh-palette-item{display:flex;align-items:center;gap:10px;padding:7px 10px;border-radius:8px;cursor:pointer;font-size:13px}
+.sh-palette-item[aria-selected="true"]{background:var(--sh-active-bg)}
+.sh-palette-item[aria-selected="true"] .sh-ico{color:var(--sh-gold)}
+.sh-pal-text{flex:1;min-width:0;display:flex;flex-direction:column;gap:1px}
+.sh-pal-label,.sh-pal-sub{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sh-pal-label{font-weight:500}
+.sh-pal-sub{font-size:11.5px;color:var(--muted)}
+.sh-pal-tag{flex:none;font-size:9.5px;font-weight:500;letter-spacing:.5px;padding:3px 6px;border-radius:5px;border:1px solid var(--line-strong);color:var(--muted);background:var(--subtle)}
+.sh-pal-hint{flex:none;font-size:11.5px;color:var(--muted)}
+.sh-pal-enter{visibility:hidden}
+.sh-palette-item[aria-selected="true"] .sh-pal-enter{visibility:visible}
+.sh-palette-empty{padding:22px;text-align:center;color:var(--muted);font-size:12.5px}
+.sh-palette-foot{display:flex;gap:16px;padding:8px 14px;border-top:1px solid var(--line);font-size:11px;color:var(--muted)}
+.sh-palette-foot .sh-kbd{margin-right:3px;padding:2px 5px}
+
+/* ---------- Sidebar contraída (só ícones) ---------- */
+:root[data-collapsed="true"]:not([data-menu="top"]) .sh-app{grid-template-columns:var(--sh-side-mini) minmax(0,1fr)}
+:root[data-collapsed="true"]:not([data-menu="top"]) .sh-side{overflow:visible}
+:root[data-collapsed="true"]:not([data-menu="top"]) .sh-brand{justify-content:center;padding:0}
+:root[data-collapsed="true"]:not([data-menu="top"]) .sh-logo{display:none}
+:root[data-collapsed="true"]:not([data-menu="top"]) .sh-mark{display:block}
+:root[data-collapsed="true"]:not([data-menu="top"]) .sh-nav{overflow:visible;padding-inline:9px}
+:root[data-collapsed="true"]:not([data-menu="top"]) .sh-app .sh-item{justify-content:center;padding:0;position:relative}
+:root[data-collapsed="true"]:not([data-menu="top"]) .sh-item .sh-label,
+:root[data-collapsed="true"]:not([data-menu="top"]) .sh-item .sh-caret,
+:root[data-collapsed="true"]:not([data-menu="top"]) .sh-foot-label{display:none}
+:root[data-collapsed="true"]:not([data-menu="top"]) .sh-item .sh-badge{position:absolute;top:4px;left:calc(50% + 8px);width:7px;height:7px;padding:0;border-radius:50%;font-size:0;line-height:0;overflow:hidden;color:transparent;background:var(--sh-gold);box-shadow:0 0 0 2px var(--sh-item-bg,var(--surface))}
+:root[data-collapsed="true"]:not([data-menu="top"]) .sh-group.has-active>.sh-item{background:var(--sh-active-bg)}
+:root[data-collapsed="true"]:not([data-menu="top"]) .sh-app .sh-foot-item{justify-content:center;padding:0}
+/* Flyout dos subitens ao passar o mouse/foco no modo contraído. */
+:root[data-collapsed="true"]:not([data-menu="top"]) .sh-sub{display:none;position:absolute;left:calc(100% + 8px);top:0;min-width:210px;padding:6px;background:var(--surface);border:1px solid var(--line);border-radius:10px;box-shadow:0 12px 32px rgba(16,24,40,.14);z-index:70}
+:root[data-collapsed="true"]:not([data-menu="top"]) .sh-sub::before{content:"";position:absolute;left:-10px;top:0;width:10px;height:100%}
+:root[data-collapsed="true"]:not([data-menu="top"]) .sh-group:is(:hover,:focus-within) .sh-sub{display:flex}
+:root[data-collapsed="true"]:not([data-menu="top"]) .sh-fly-title{display:block;padding:4px 10px 6px;font-size:11px;font-weight:500;color:var(--muted);letter-spacing:.3px;text-transform:uppercase}
+
+/* ---------- Menu no topo (data-menu="top") ---------- */
+:root[data-menu="top"] .sh-app{grid-template-columns:minmax(0,1fr)}
+:root[data-menu="top"] .sh-side{display:none}
+:root[data-menu="top"] .sh-top{display:grid;height:auto;grid-template-columns:auto minmax(0,1fr) auto;grid-template-areas:"brand nav right" "crumbs crumbs crumbs";column-gap:22px;row-gap:0;padding:0 22px}
+:root[data-menu="top"] .sh-top-left{display:contents}
+:root[data-menu="top"] #sh-collapse{display:none}
+:root[data-menu="top"] .sh-top-brand{grid-area:brand;display:flex;align-items:center;height:var(--sh-top-h)}
+:root[data-menu="top"] .sh-top-brand img{height:24px;width:auto;display:block}
+:root[data-menu="top"] .sh-crumbs{grid-area:crumbs;border-top:1px solid var(--line);margin:0 -22px;padding:9px 22px;background:var(--surface)}
+:root[data-menu="top"] .sh-top-right{grid-area:right}
+.sh-topnav{display:none}
+:root[data-menu="top"] .sh-topnav{grid-area:nav;display:flex;align-items:center;gap:2px;min-width:0}
+.sh-tgroup{position:relative}
+.sh-app .sh-titem{display:flex;align-items:center;gap:6px;height:34px;padding:0 10px;border-radius:7px;font-size:13px;font-weight:400;color:var(--sh-fg);text-decoration:none;cursor:pointer}
+.sh-app .sh-titem:hover:not(:disabled){background:var(--sh-hover-bg);border:0}
+.sh-titem .sh-caret,.sh-titem .sh-caret svg{width:13px;height:13px}
+.sh-tgroup.open .sh-caret{transform:rotate(180deg)}
+.sh-app .sh-titem:hover:not(:disabled){color:var(--sh-fg-strong)}
+.sh-tgroup.has-active>.sh-titem,.sh-app .sh-tgroup.has-active>.sh-titem:hover{color:var(--sh-gold)}
+.sh-tgroup.has-active>.sh-titem .sh-ico{color:var(--sh-gold)}
+.sh-tgroup .sh-badge{font-size:9.5px;padding:2px 6px}
+.sh-tpanel{display:none;position:absolute;left:0;top:calc(100% + 6px);min-width:220px;padding:6px;background:var(--surface);border:1px solid var(--line);border-radius:10px;box-shadow:0 12px 32px rgba(16,24,40,.14);z-index:60;flex-direction:column;gap:1px}
+.sh-tgroup.open .sh-tpanel{display:flex}
+.sh-tlink{display:flex;align-items:center;gap:9px;height:32px;padding:0 10px;border-radius:7px;color:var(--sh-fg);font-size:12.5px;font-weight:400;text-decoration:none;white-space:nowrap}
+.sh-tlink .sh-ico,.sh-tlink .sh-ico svg{width:15px;height:15px}
+.sh-tlink:hover{background:var(--sh-hover-bg);color:var(--sh-fg-strong)}
+.sh-tlink.active,.sh-tlink.active:hover{background:var(--sh-active-bg);color:var(--sh-gold)}
+.sh-tlink.active .sh-ico{color:var(--sh-gold)}
+
+/* ---------- Responsivo ---------- */
+@media(max-width:1180px){
+  :root[data-menu="top"] .sh-topnav{overflow-x:auto;scrollbar-width:none;--fl:0px;--fr:0px;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 var(--fl),#000 calc(100% - var(--fr)),transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 var(--fl),#000 calc(100% - var(--fr)),transparent 100%)}
+  :root[data-menu="top"] .sh-topnav::-webkit-scrollbar{display:none}
+  :root[data-menu="top"] .sh-topnav.fade-l{--fl:36px}
+  :root[data-menu="top"] .sh-topnav.fade-r{--fr:36px}
+  :root[data-menu="top"] .sh-tpanel{position:fixed;top:auto;margin-top:6px}
+}
+@media(max-width:900px){
+  .sh-view.admin-main{padding:22px 18px 60px}
+  .sh-top{padding:0 14px;gap:10px}
+  .sh-search .sh-kbd{display:none}
+  /* Em telas estreitas a sidebar fica sempre só-ícone. */
+  :root:not([data-menu="top"]) .sh-app{grid-template-columns:var(--sh-side-mini) minmax(0,1fr)}
+  :root:not([data-menu="top"]) .sh-side{overflow:visible}
+  :root:not([data-menu="top"]) .sh-brand{justify-content:center;padding:0}
+  :root:not([data-menu="top"]) .sh-logo{display:none}
+  :root:not([data-menu="top"]) .sh-mark{display:block}
+  :root:not([data-menu="top"]) .sh-nav{overflow:visible;padding-inline:9px}
+  :root:not([data-menu="top"]) .sh-app .sh-item{justify-content:center;padding:0;position:relative}
+  :root:not([data-menu="top"]) .sh-item .sh-label,
+  :root:not([data-menu="top"]) .sh-item .sh-caret,
+  :root:not([data-menu="top"]) .sh-foot-label,
+  :root:not([data-menu="top"]) #sh-collapse,
+  :root:not([data-menu="top"]) #sh-collapse-foot{display:none}
+  :root:not([data-menu="top"]) .sh-item .sh-badge{position:absolute;top:4px;left:calc(50% + 8px);width:7px;height:7px;padding:0;border-radius:50%;font-size:0;line-height:0;overflow:hidden;color:transparent;background:var(--sh-gold);box-shadow:0 0 0 2px var(--sh-item-bg,var(--surface))}
+  :root:not([data-menu="top"]) .sh-group.has-active>.sh-item{background:var(--sh-active-bg)}
+  :root:not([data-menu="top"]) .sh-app .sh-foot-item{justify-content:center;padding:0}
+  :root:not([data-menu="top"]) .sh-sub{display:none;position:absolute;left:calc(100% + 8px);top:0;min-width:210px;padding:6px;background:var(--surface);border:1px solid var(--line);border-radius:10px;box-shadow:0 12px 32px rgba(16,24,40,.14);z-index:70}
+  :root:not([data-menu="top"]) .sh-group:is(:hover,:focus-within) .sh-sub{display:flex}
+  :root:not([data-menu="top"]) .sh-fly-title{display:block;padding:4px 10px 6px;font-size:11px;font-weight:500;color:var(--muted);letter-spacing:.3px;text-transform:uppercase}
+  :root[data-menu="top"] .sh-top-brand img{height:20px}
+}
+@media(max-width:560px){
+  .sh-view.admin-main{padding:18px 12px 56px}
+  .sh-crumbs li:not(:last-child){display:none}
+  .sh-crumbs li+li::before{display:none}
+  .sh-menu{position:fixed;right:8px;top:calc(var(--sh-top-h) + 4px);width:min(260px,calc(100vw - 16px))}
+}
+@media(prefers-reduced-motion:reduce){.sh-app,.sh-caret{transition:none}}

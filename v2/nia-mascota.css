@@ -1,0 +1,91 @@
+/* ─── Mascota de Nia · PROVISIONAL (2026-12-14) · ver nia-mascota.js ─────── */
+:root { --nm-wash:#2A2236; --nm-line:#6A55A0; --nm-ink:#D6C6FA; --nm-text:#F1ECFA; --nm-card:#1E1829; }
+html[data-theme=light] { --nm-wash:#F3EEFB; --nm-line:#C9B6EE; --nm-ink:#5B3E9A; --nm-text:#2B2140; --nm-card:#FFFFFF; }
+
+.nia-masc { display:block; flex:none; width:64px; height:64px; object-fit:contain; user-select:none; filter:drop-shadow(0 6px 10px rgb(0 0 0 / .25)); }
+.nia-masc.is-mini { width:40px; height:40px; }
+.nia-masc.is-side { float:left; width:56px; height:56px; margin:0 12px 4px 0; }
+.nia-masc.is-big { width:150px; height:150px; margin:-80px auto 4px; }
+@keyframes nm-pop { from { opacity:0; transform:translateY(10px) scale(.92); } to { opacity:1; transform:none; } }
+@keyframes nm-hop { 0%,100% { transform:translateY(0); } 40% { transform:translateY(-12px) rotate(-4deg); } 70% { transform:translateY(0) rotate(2deg); } }
+
+/* Bloque «secreto / consejo» dentro de la lectura (las 3 versiones) */
+.nia-say { display:grid; grid-template-columns:auto 1fr; align-items:center; column-gap:12px; row-gap:8px; max-width:760px; margin-top:18px; padding:12px 18px 16px 12px; border:1px solid var(--nm-line); border-radius:18px; background:var(--nm-wash); animation:nm-pop .35s ease both; }
+.nia-say b { color:var(--nm-ink); font-size:13px; letter-spacing:.06em; text-transform:uppercase; }
+.nia-say p { grid-column:1 / -1; margin:0; padding-left:6px; color:var(--nm-text); }
+.nia-say > b:first-child { grid-column:1 / -1; }
+/* Objetivo de aprendizaje con la mascota */
+.ing-objective.nia-objetivo { display:grid; grid-template-columns:auto 1fr; align-items:center; column-gap:12px; row-gap:6px; }
+.ing-objective.nia-objetivo > .nia-masc { width:60px; height:60px; }
+.ing-objective.nia-objetivo > p { grid-column:1 / -1; }
+.nia-say.is-secreto .nia-masc { transform:rotate(-4deg); }
+
+/* Avatares existentes: el hueco de imagen pasa a ser la mascota */
+.nia-avatar { background:none !important; border:0 !important; }
+.nia-avatar .nia-masc { width:100%; height:100%; }
+.ing-closing .nia-avatar.is-big .nia-masc { width:150px; height:150px; margin:auto; }
+.ing-nia-message { display:grid; grid-template-columns:auto 1fr; column-gap:12px; row-gap:6px; align-items:center; }
+.ing-nia-message > .nia-masc { width:60px; height:60px; }
+.ing-nia-message > p { grid-column:1 / -1; }
+.ing-swipe-toast { display:flex; gap:10px; align-items:center; }
+
+/* A · Nia al pie: respuesta en lila, con la mascota */
+html[data-nia=a] .journey-feedback.nia-fb,
+html[data-nia=b] .journey-feedback.nia-fb { border:1px solid var(--nm-line) !important; background:var(--nm-wash) !important; align-items:center; gap:14px; animation:nm-pop .35s ease both; }
+html[data-nia=a] .journey-feedback.nia-fb { display:grid !important; grid-template-columns:auto 1fr; align-items:center; column-gap:12px; row-gap:6px; }
+html[data-nia=a] .journey-feedback.nia-fb > div { display:contents; }
+html[data-nia=a] .journey-feedback.nia-fb p { grid-column:1 / -1; margin:0; }
+html[data-nia=a] .journey-feedback.nia-fb .nia-masc { width:56px; height:56px; }
+html[data-nia=a] .journey-feedback.nia-fb strong { color:var(--nm-ink); font-size:17px; }
+html[data-nia=a] .journey-feedback.nia-fb.is-correct { box-shadow:inset 4px 0 0 #59C98B; }
+html[data-nia=a] .journey-feedback.nia-fb.is-incorrect { box-shadow:inset 4px 0 0 #E86A6A; }
+
+/* B · Ventana emergente */
+html[data-nia=b] .journey-feedback.nia-fb { display:none !important; }
+.nia-pop { position:fixed; inset:0; z-index:9000; display:grid; place-items:center; padding:24px; background:rgb(10 6 18 / .55); backdrop-filter:blur(3px); animation:nm-fade .2s ease both; }
+.nia-pop.is-out { opacity:0; transition:opacity .18s; }
+@keyframes nm-fade { from { opacity:0; } }
+.nia-pop-card { position:relative; width:min(360px,100%); margin-top:70px; padding:20px 22px 22px; text-align:center; border:1px solid var(--nm-line); border-radius:24px; background:var(--nm-card); color:var(--nm-text); box-shadow:0 30px 60px -20px rgb(0 0 0 / .6); animation:nm-pop .35s cubic-bezier(.2,1.4,.4,1) both; }
+.nia-pop.is-correct .nia-pop-card { border-top:4px solid #59C98B; }
+.nia-pop.is-incorrect .nia-pop-card { border-top:4px solid #E86A6A; }
+.nia-pop-card .nia-masc { animation:nm-hop .9s ease .2s; }
+.nia-pop-card > b { display:block; margin-bottom:8px; color:var(--nm-ink); font-size:20px; }
+.nia-pop-card p { margin:0 0 8px; font-size:16px; line-height:1.5; }
+.nia-pop-btn { margin-top:10px; width:100%; padding:13px 18px; border:0; border-radius:14px; font:700 16px inherit; color:#1E1607; background:linear-gradient(180deg,#F3D58E,#D9AE57); cursor:pointer; }
+.nia-pop-close { position:absolute; top:10px; right:12px; width:32px; height:32px; border:0; border-radius:50%; font-size:22px; color:var(--nm-ink); background:transparent; cursor:pointer; }
+
+/* C · Nia acompañante */
+html[data-nia=c] .journey-feedback.nia-fb { display:none !important; }
+html[data-nia=c] .nia-say { position:relative; border-bottom-right-radius:4px; }
+html[data-nia=c] .nia-say::after { content:""; position:absolute; right:-1px; bottom:-10px; border:10px solid transparent; border-top-color:var(--nm-line); border-right-color:var(--nm-line); }
+html[data-nia=c] .ing-nia-message { display:block; }
+.nia-compa { position:fixed; right:12px; bottom:96px; z-index:8000; display:flex; flex-direction:column; align-items:flex-end; gap:6px; pointer-events:none; }
+.nia-compa > .nia-masc { width:86px; height:86px; pointer-events:auto; cursor:pointer; }
+.nia-compa.is-hop > .nia-masc { animation:nm-hop .7s ease; }
+.nia-compa-bubble { position:relative; width:min(300px,calc(100vw - 40px)); padding:14px 16px; border:1px solid var(--nm-line); border-radius:18px 18px 4px 18px; background:var(--nm-card); color:var(--nm-text); box-shadow:0 20px 40px -18px rgb(0 0 0 / .6); pointer-events:auto; cursor:pointer; animation:nm-pop .3s ease both; }
+.nia-compa-bubble[hidden] { display:none; }
+.nia-compa-bubble::after { content:""; position:absolute; right:22px; bottom:-9px; width:16px; height:16px; background:var(--nm-card); border-right:1px solid var(--nm-line); border-bottom:1px solid var(--nm-line); transform:rotate(45deg); }
+.nia-compa-bubble.is-correct { border-top:4px solid #59C98B; }
+.nia-compa-bubble.is-incorrect { border-top:4px solid #E86A6A; }
+.nia-compa-bubble b { display:block; margin-bottom:6px; color:var(--nm-ink); }
+.nia-compa-bubble p { margin:0 0 6px; font-size:15px; line-height:1.45; }
+.nia-compa-bubble small { opacity:.6; font-size:12px; }
+
+/* Selector de versión (solo para comparar) */
+.nia-switch { position:fixed; left:50%; bottom:10px; transform:translateX(-50%); z-index:9500; display:flex; gap:4px; align-items:center; padding:4px 6px 4px 12px; border:1px solid var(--nm-line); border-radius:999px; background:var(--nm-card); box-shadow:0 10px 24px -10px rgb(0 0 0 / .6); font:600 12px system-ui, sans-serif; color:var(--nm-ink); }
+.nia-switch button { width:28px; height:28px; border:0; border-radius:50%; background:transparent; color:var(--nm-text); font:700 12px system-ui, sans-serif; cursor:pointer; }
+.nia-switch button.is-on { background:var(--nm-ink); color:var(--nm-card); }
+
+/* B · desafío y misión cumplida */
+.nia-pop-body { max-height:46vh; overflow:auto; text-align:left; }
+.nia-pop-body ul { margin:6px 0 10px; padding-left:18px; font-size:15px; }
+.nia-pop-body .nia-masc { display:none; }
+.nia-pop-body .nia-pop-badge { margin-top:10px; padding:10px 12px; text-align:center; border:1px solid var(--nm-line); border-radius:14px; background:var(--nm-wash); color:var(--nm-ink); font-size:14px; }
+.nia-pop-body .nia-pop-badge strong { color:var(--nm-text); font-size:17px; }
+
+/* Arma tu prompt (MidJourney): la imagen de la combinación dentro de la ventana de Nia */
+.nia-pop.has-combo .nia-pop-card { width:min(480px,100%); }
+.nia-pop-body .ing-combo { display:grid; gap:6px; margin:0 0 12px; }
+.nia-pop-body .ing-combo .ing-frame { max-height:240px; }
+.nia-pop-body .ing-combo small { color:var(--nm-ink); font-size:13px; text-align:center; }
+.nia-pop-btn.is-alt { margin-bottom:8px; background:transparent; border:1px solid var(--nm-line); color:var(--nm-ink); }

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="dark light">
+    <meta name="description" content="Golden Life Academy">
+    <title>Golden Life Academy — Curso de Inteligência Artificial Online | ChatGPT, Claude e IA na Prática</title>
+    <link rel="icon" type="image/svg+xml" href="/assets/brand/logo/gi-isotype.svg">
+    <script>
+      try {
+        const theme = JSON.parse(localStorage.getItem('golden-life-academy-v1'))?.theme;
+        if (theme === 'light' || theme === 'dark') document.documentElement.dataset.theme = theme;
+      } catch { /* The default is dark; unavailable storage does not block the app. */ }
+    </script>
+    <link rel="stylesheet" href="/styles.css">
+    <link rel="stylesheet" href="/journey.css">
+    <link rel="stylesheet" href="/premium.css">
+    <link rel="stylesheet" href="/login.css">
+    <link rel="stylesheet" href="/nia-mascota.css"><!-- PROVISIONAL: mascota de Nia (2026-12-14) -->
+  </head>
+  <body>
+    <svg aria-hidden="true" width="0" height="0" style="position:absolute;pointer-events:none">
+      <defs>
+        <filter id="academy-art-matte" color-interpolation-filters="sRGB">
+          <feColorMatrix type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  -1.1 -1.1 -1.1 0 3.2" result="matte"/>
+          <feComposite in="SourceGraphic" in2="matte" operator="in"/>
+        </filter>
+      </defs>
+    </svg>
+    <a class="skip-link" id="skip-link" href="#main"></a>
+    <div id="app"></div>
+    <div id="mobile-shell"></div>
+    <dialog id="overlay" aria-labelledby="dialog-title"></dialog>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <div id="storage-warning" class="storage-warning" role="alert" hidden></div>
+    <div id="language-warning" class="language-warning" hidden><p role="alert"></p><button class="button secondary compact" type="button" data-action="retry-language"></button></div>
+    <script src="/nia-mascota.js" defer></script><!-- PROVISIONAL: mascota de Nia, versiones a/b/c -->
+    <script type="module" src="/cuenta.js"></script><!-- cuenta.js trae el progreso de la alumna y luego carga /app.js -->
+  </body>
+</html>
