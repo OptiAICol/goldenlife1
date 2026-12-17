@@ -143,12 +143,14 @@
                 {
                   "tag": "01 · IMAGINA",
                   "title": "¿Qué te gustaría crear?",
-                  "text": "Una cafetería frente al mar."
+                  "text": "Una cafetería frente al mar.",
+                  "emoji": "✨"
                 },
                 {
                   "tag": "02 · DESCRIBE",
                   "title": "/imagine",
-                  "text": "Una cafetería acogedora frente al mar, con grandes ventanales, plantas y luz natural."
+                  "text": "Una cafetería acogedora frente al mar, con grandes ventanales, plantas y luz natural.",
+                  "emoji": "2️⃣"
                 },
                 {
                   "tag": "03 · DESCUBRE EL RESULTADO",
@@ -157,7 +159,8 @@
                     "id": "mj-m1-cafeteria-mar",
                     "label": "La cafetería frente al mar",
                     "ratio": "4/3"
-                  }
+                  },
+                  "emoji": "🖼️"
                 }
               ]
             },
@@ -211,12 +214,14 @@
                 {
                   "tag": "U1 · U2 · U3 · U4",
                   "title": "Ampliar y detallar",
-                  "text": "La U agranda la versión que elijas para trabajarla en grande."
+                  "text": "La U agranda la versión que elijas para trabajarla en grande.",
+                  "emoji": "1️⃣"
                 },
                 {
                   "tag": "V1 · V2 · V3 · V4",
                   "title": "4 nuevas variaciones",
-                  "text": "La V crea cuatro versiones nuevas a partir de la que elijas, manteniendo su estilo y composición general."
+                  "text": "La V crea cuatro versiones nuevas a partir de la que elijas, manteniendo su estilo y composición general.",
+                  "emoji": "✨"
                 }
               ]
             },
@@ -291,7 +296,10 @@
                     "ok": "V sigue explorando a partir de la que va mejor.",
                     "why": "Va por buen camino, pero no está lista: sigue explorando."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "🔍",
+                "rightEmoji": "🎲"
               }
             },
             {
@@ -302,15 +310,18 @@
               "flow": [
                 {
                   "tag": "CONTENIDO",
-                  "title": "Una cafetería acogedora"
+                  "title": "Una cafetería acogedora",
+                  "emoji": "1️⃣"
                 },
                 {
                   "tag": "ESTILO",
-                  "title": "Fotografía realista"
+                  "title": "Fotografía realista",
+                  "emoji": "📷"
                 },
                 {
                   "tag": "ILUMINACIÓN",
-                  "title": "Luz cálida del atardecer"
+                  "title": "Luz cálida del atardecer",
+                  "emoji": "💡"
                 }
               ],
               "gallery": [
@@ -682,6 +693,53 @@
                   "caption": "/imagine Una cafetería acogedora frente al mar, estilo fotográfico realista, iluminación cálida del atardecer --ar 16:9"
                 }
               }
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "El comando para empezar",
+                    "left": "/imagine",
+                    "right": "una joven leyendo en un bosque",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Todo prompt empieza con /imagine.",
+                    "why": "Busca la palabra con la que empieza todo en MidJourney."
+                  },
+                  {
+                    "text": "¿Qué quieres crear?",
+                    "left": "acuarela",
+                    "right": "una joven leyendo en un bosque",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Es la descripción de lo que quieres ver.",
+                    "why": "Busca la frase que describe la escena: lo que aparecerá en la imagen."
+                  },
+                  {
+                    "text": "El estilo",
+                    "left": "acuarela",
+                    "right": "luz natural suave",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "La acuarela es un estilo: cambia cómo se ve la imagen.",
+                    "why": "El estilo es la técnica: fotografía, ilustración, pintura…"
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "midjourney-m1-repaso"
             },
             {
               "type": "text",
@@ -756,12 +814,14 @@
                 {
                   "tag": "01 · IMAGINA",
                   "title": "¿Qué te gustaría crear?",
-                  "text": "Una cafetería frente al mar."
+                  "text": "Una cafetería frente al mar.",
+                  "emoji": "✨"
                 },
                 {
                   "tag": "02 · DESCRIBE",
                   "title": "/imagine",
-                  "text": "Una cafetería acogedora frente al mar, con grandes ventanales, plantas y luz natural."
+                  "text": "Una cafetería acogedora frente al mar, con grandes ventanales, plantas y luz natural.",
+                  "emoji": "2️⃣"
                 },
                 {
                   "tag": "03 · DESCUBRE EL RESULTADO",
@@ -770,7 +830,8 @@
                     "id": "mj-m1-cafeteria-mar",
                     "label": "La cafetería frente al mar",
                     "ratio": "4/3"
-                  }
+                  },
+                  "emoji": "🖼️"
                 }
               ]
             },
@@ -824,12 +885,14 @@
                 {
                   "tag": "U1 · U2 · U3 · U4",
                   "title": "Ampliar y detallar",
-                  "text": "La U agranda la versión que elijas para trabajarla en grande."
+                  "text": "La U agranda la versión que elijas para trabajarla en grande.",
+                  "emoji": "1️⃣"
                 },
                 {
                   "tag": "V1 · V2 · V3 · V4",
                   "title": "4 nuevas variaciones",
-                  "text": "La V crea cuatro versiones nuevas a partir de la que elijas, manteniendo su estilo y composición general."
+                  "text": "La V crea cuatro versiones nuevas a partir de la que elijas, manteniendo su estilo y composición general.",
+                  "emoji": "✨"
                 }
               ]
             },
@@ -904,7 +967,10 @@
                     "ok": "V sigue explorando a partir de la que va mejor.",
                     "why": "Va por buen camino, pero no está lista: sigue explorando."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "🔍",
+                "rightEmoji": "🎲"
               }
             },
             {
@@ -915,15 +981,18 @@
               "flow": [
                 {
                   "tag": "CONTENIDO",
-                  "title": "Una cafetería acogedora"
+                  "title": "Una cafetería acogedora",
+                  "emoji": "1️⃣"
                 },
                 {
                   "tag": "ESTILO",
-                  "title": "Fotografía realista"
+                  "title": "Fotografía realista",
+                  "emoji": "📷"
                 },
                 {
                   "tag": "ILUMINACIÓN",
-                  "title": "Luz cálida del atardecer"
+                  "title": "Luz cálida del atardecer",
+                  "emoji": "💡"
                 }
               ],
               "gallery": [
@@ -1295,6 +1364,53 @@
                   "caption": "/imagine Una cafetería acogedora frente al mar, estilo fotográfico realista, iluminación cálida del atardecer --ar 16:9"
                 }
               }
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "El comando para empezar",
+                    "left": "/imagine",
+                    "right": "una joven leyendo en un bosque",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Todo prompt empieza con /imagine.",
+                    "why": "Busca la palabra con la que empieza todo en MidJourney."
+                  },
+                  {
+                    "text": "¿Qué quieres crear?",
+                    "left": "acuarela",
+                    "right": "una joven leyendo en un bosque",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Es la descripción de lo que quieres ver.",
+                    "why": "Busca la frase que describe la escena: lo que aparecerá en la imagen."
+                  },
+                  {
+                    "text": "El estilo",
+                    "left": "acuarela",
+                    "right": "luz natural suave",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "La acuarela es un estilo: cambia cómo se ve la imagen.",
+                    "why": "El estilo es la técnica: fotografía, ilustración, pintura…"
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "midjourney-m1-repaso"
             },
             {
               "type": "text",
@@ -1369,12 +1485,14 @@
                 {
                   "tag": "01 · IMAGINA",
                   "title": "¿Qué te gustaría crear?",
-                  "text": "Una cafetería frente al mar."
+                  "text": "Una cafetería frente al mar.",
+                  "emoji": "✨"
                 },
                 {
                   "tag": "02 · DESCRIBE",
                   "title": "/imagine",
-                  "text": "Una cafetería acogedora frente al mar, con grandes ventanales, plantas y luz natural."
+                  "text": "Una cafetería acogedora frente al mar, con grandes ventanales, plantas y luz natural.",
+                  "emoji": "2️⃣"
                 },
                 {
                   "tag": "03 · DESCUBRE EL RESULTADO",
@@ -1383,7 +1501,8 @@
                     "id": "mj-m1-cafeteria-mar",
                     "label": "La cafetería frente al mar",
                     "ratio": "4/3"
-                  }
+                  },
+                  "emoji": "🖼️"
                 }
               ]
             },
@@ -1437,12 +1556,14 @@
                 {
                   "tag": "U1 · U2 · U3 · U4",
                   "title": "Ampliar y detallar",
-                  "text": "La U agranda la versión que elijas para trabajarla en grande."
+                  "text": "La U agranda la versión que elijas para trabajarla en grande.",
+                  "emoji": "1️⃣"
                 },
                 {
                   "tag": "V1 · V2 · V3 · V4",
                   "title": "4 nuevas variaciones",
-                  "text": "La V crea cuatro versiones nuevas a partir de la que elijas, manteniendo su estilo y composición general."
+                  "text": "La V crea cuatro versiones nuevas a partir de la que elijas, manteniendo su estilo y composición general.",
+                  "emoji": "✨"
                 }
               ]
             },
@@ -1517,7 +1638,10 @@
                     "ok": "V sigue explorando a partir de la que va mejor.",
                     "why": "Va por buen camino, pero no está lista: sigue explorando."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "🔍",
+                "rightEmoji": "🎲"
               }
             },
             {
@@ -1528,15 +1652,18 @@
               "flow": [
                 {
                   "tag": "CONTENIDO",
-                  "title": "Una cafetería acogedora"
+                  "title": "Una cafetería acogedora",
+                  "emoji": "1️⃣"
                 },
                 {
                   "tag": "ESTILO",
-                  "title": "Fotografía realista"
+                  "title": "Fotografía realista",
+                  "emoji": "📷"
                 },
                 {
                   "tag": "ILUMINACIÓN",
-                  "title": "Luz cálida del atardecer"
+                  "title": "Luz cálida del atardecer",
+                  "emoji": "💡"
                 }
               ],
               "gallery": [
@@ -1908,6 +2035,53 @@
                   "caption": "/imagine Una cafetería acogedora frente al mar, estilo fotográfico realista, iluminación cálida del atardecer --ar 16:9"
                 }
               }
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "El comando para empezar",
+                    "left": "/imagine",
+                    "right": "una joven leyendo en un bosque",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Todo prompt empieza con /imagine.",
+                    "why": "Busca la palabra con la que empieza todo en MidJourney."
+                  },
+                  {
+                    "text": "¿Qué quieres crear?",
+                    "left": "acuarela",
+                    "right": "una joven leyendo en un bosque",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Es la descripción de lo que quieres ver.",
+                    "why": "Busca la frase que describe la escena: lo que aparecerá en la imagen."
+                  },
+                  {
+                    "text": "El estilo",
+                    "left": "acuarela",
+                    "right": "luz natural suave",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "La acuarela es un estilo: cambia cómo se ve la imagen.",
+                    "why": "El estilo es la técnica: fotografía, ilustración, pintura…"
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "midjourney-m1-repaso"
             },
             {
               "type": "text",
@@ -2011,7 +2185,8 @@
                     "id": "mj-m2-cafe-dorada",
                     "label": "",
                     "ratio": "4/3"
-                  }
+                  },
+                  "emoji": "💡"
                 },
                 {
                   "front": "Luz del anochecer",
@@ -2020,7 +2195,8 @@
                     "id": "mj-m2-cafe-azul",
                     "label": "",
                     "ratio": "4/3"
-                  }
+                  },
+                  "emoji": "💡"
                 },
                 {
                   "front": "Luz dramática",
@@ -2029,7 +2205,8 @@
                     "id": "mj-m2-cafe-dramatica",
                     "label": "",
                     "ratio": "4/3"
-                  }
+                  },
+                  "emoji": "💡"
                 },
                 {
                   "front": "Caja de luz suave",
@@ -2038,7 +2215,8 @@
                     "id": "mj-m2-cafe-suave",
                     "label": "",
                     "ratio": "4/3"
-                  }
+                  },
+                  "emoji": "💡"
                 },
                 {
                   "front": "Claroscuro",
@@ -2047,7 +2225,8 @@
                     "id": "mj-m2-cafe-claroscuro",
                     "label": "",
                     "ratio": "4/3"
-                  }
+                  },
+                  "emoji": "💡"
                 },
                 {
                   "front": "Neón",
@@ -2056,7 +2235,8 @@
                     "id": "mj-m2-cafe-neon",
                     "label": "",
                     "ratio": "4/3"
-                  }
+                  },
+                  "emoji": "💡"
                 },
                 {
                   "front": "Luz volumétrica",
@@ -2065,7 +2245,8 @@
                     "id": "mj-m2-cafe-volumetrica",
                     "label": "",
                     "ratio": "4/3"
-                  }
+                  },
+                  "emoji": "💡"
                 }
               ],
               "cardsDone": "¡Ya tienes tu paleta de luces! Ahora vamos a entrenar tu ojo.",
@@ -2198,7 +2379,10 @@
                     "ok": "Luz pareja y suave: la escena respira tranquilidad.",
                     "why": "La luz está repartida y no hay sombras fuertes: transmite calma."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "🌅",
+                "rightEmoji": "🌑"
               }
             },
             {
@@ -2416,6 +2600,53 @@
               ],
               "placeholder": "/imagine …",
               "id": "midjourney-m2-s9"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Una foto elegante y limpia para un perfume",
+                    "left": "Caja de luz suave",
+                    "right": "Claroscuro",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "La caja de luz suave borra las sombras duras: limpieza y confianza.",
+                    "why": "Un perfume elegante pide una luz limpia, sin sombras duras. Con neón parecería una discoteca."
+                  },
+                  {
+                    "text": "El cartel de una película de suspenso",
+                    "left": "Neón",
+                    "right": "Claroscuro",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Luces y sombras muy marcadas: misterio.",
+                    "why": "El suspenso vive en las sombras."
+                  },
+                  {
+                    "text": "Una fiesta en la ciudad, de noche",
+                    "left": "Neón",
+                    "right": "Luz de atardecer",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Colores intensos y vida nocturna.",
+                    "why": "Piensa en energía y en noche."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "midjourney-m2-repaso"
             },
             {
               "type": "text",
@@ -2513,7 +2744,8 @@
                     "id": "mj-m2-cafe-dorada",
                     "label": "",
                     "ratio": "4/3"
-                  }
+                  },
+                  "emoji": "💡"
                 },
                 {
                   "front": "Luz del anochecer",
@@ -2522,7 +2754,8 @@
                     "id": "mj-m2-cafe-azul",
                     "label": "",
                     "ratio": "4/3"
-                  }
+                  },
+                  "emoji": "💡"
                 },
                 {
                   "front": "Luz dramática",
@@ -2531,7 +2764,8 @@
                     "id": "mj-m2-cafe-dramatica",
                     "label": "",
                     "ratio": "4/3"
-                  }
+                  },
+                  "emoji": "💡"
                 },
                 {
                   "front": "Caja de luz suave",
@@ -2540,7 +2774,8 @@
                     "id": "mj-m2-cafe-suave",
                     "label": "",
                     "ratio": "4/3"
-                  }
+                  },
+                  "emoji": "💡"
                 },
                 {
                   "front": "Claroscuro",
@@ -2549,7 +2784,8 @@
                     "id": "mj-m2-cafe-claroscuro",
                     "label": "",
                     "ratio": "4/3"
-                  }
+                  },
+                  "emoji": "💡"
                 },
                 {
                   "front": "Neón",
@@ -2558,7 +2794,8 @@
                     "id": "mj-m2-cafe-neon",
                     "label": "",
                     "ratio": "4/3"
-                  }
+                  },
+                  "emoji": "💡"
                 },
                 {
                   "front": "Luz volumétrica",
@@ -2567,7 +2804,8 @@
                     "id": "mj-m2-cafe-volumetrica",
                     "label": "",
                     "ratio": "4/3"
-                  }
+                  },
+                  "emoji": "💡"
                 }
               ],
               "cardsDone": "¡Ya tienes tu paleta de luces! Ahora vamos a entrenar tu ojo.",
@@ -2700,7 +2938,10 @@
                     "ok": "Luz pareja y suave: la escena respira tranquilidad.",
                     "why": "La luz está repartida y no hay sombras fuertes: transmite calma."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "🌅",
+                "rightEmoji": "🌑"
               }
             },
             {
@@ -2918,6 +3159,53 @@
               ],
               "placeholder": "/imagine …",
               "id": "midjourney-m2-s9"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Una foto elegante y limpia para un perfume",
+                    "left": "Caja de luz suave",
+                    "right": "Claroscuro",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "La caja de luz suave borra las sombras duras: limpieza y confianza.",
+                    "why": "Un perfume elegante pide una luz limpia, sin sombras duras. Con neón parecería una discoteca."
+                  },
+                  {
+                    "text": "El cartel de una película de suspenso",
+                    "left": "Neón",
+                    "right": "Claroscuro",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Luces y sombras muy marcadas: misterio.",
+                    "why": "El suspenso vive en las sombras."
+                  },
+                  {
+                    "text": "Una fiesta en la ciudad, de noche",
+                    "left": "Neón",
+                    "right": "Luz de atardecer",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Colores intensos y vida nocturna.",
+                    "why": "Piensa en energía y en noche."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "midjourney-m2-repaso"
             },
             {
               "type": "text",
@@ -3015,7 +3303,8 @@
                     "id": "mj-m2-cafe-dorada",
                     "label": "",
                     "ratio": "4/3"
-                  }
+                  },
+                  "emoji": "💡"
                 },
                 {
                   "front": "Luz del anochecer",
@@ -3024,7 +3313,8 @@
                     "id": "mj-m2-cafe-azul",
                     "label": "",
                     "ratio": "4/3"
-                  }
+                  },
+                  "emoji": "💡"
                 },
                 {
                   "front": "Luz dramática",
@@ -3033,7 +3323,8 @@
                     "id": "mj-m2-cafe-dramatica",
                     "label": "",
                     "ratio": "4/3"
-                  }
+                  },
+                  "emoji": "💡"
                 },
                 {
                   "front": "Caja de luz suave",
@@ -3042,7 +3333,8 @@
                     "id": "mj-m2-cafe-suave",
                     "label": "",
                     "ratio": "4/3"
-                  }
+                  },
+                  "emoji": "💡"
                 },
                 {
                   "front": "Claroscuro",
@@ -3051,7 +3343,8 @@
                     "id": "mj-m2-cafe-claroscuro",
                     "label": "",
                     "ratio": "4/3"
-                  }
+                  },
+                  "emoji": "💡"
                 },
                 {
                   "front": "Neón",
@@ -3060,7 +3353,8 @@
                     "id": "mj-m2-cafe-neon",
                     "label": "",
                     "ratio": "4/3"
-                  }
+                  },
+                  "emoji": "💡"
                 },
                 {
                   "front": "Luz volumétrica",
@@ -3069,7 +3363,8 @@
                     "id": "mj-m2-cafe-volumetrica",
                     "label": "",
                     "ratio": "4/3"
-                  }
+                  },
+                  "emoji": "💡"
                 }
               ],
               "cardsDone": "¡Ya tienes tu paleta de luces! Ahora vamos a entrenar tu ojo.",
@@ -3202,7 +3497,10 @@
                     "ok": "Luz pareja y suave: la escena respira tranquilidad.",
                     "why": "La luz está repartida y no hay sombras fuertes: transmite calma."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "🌅",
+                "rightEmoji": "🌑"
               }
             },
             {
@@ -3420,6 +3718,53 @@
               ],
               "placeholder": "/imagine …",
               "id": "midjourney-m2-s9"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Una foto elegante y limpia para un perfume",
+                    "left": "Caja de luz suave",
+                    "right": "Claroscuro",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "La caja de luz suave borra las sombras duras: limpieza y confianza.",
+                    "why": "Un perfume elegante pide una luz limpia, sin sombras duras. Con neón parecería una discoteca."
+                  },
+                  {
+                    "text": "El cartel de una película de suspenso",
+                    "left": "Neón",
+                    "right": "Claroscuro",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Luces y sombras muy marcadas: misterio.",
+                    "why": "El suspenso vive en las sombras."
+                  },
+                  {
+                    "text": "Una fiesta en la ciudad, de noche",
+                    "left": "Neón",
+                    "right": "Luz de atardecer",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Colores intensos y vida nocturna.",
+                    "why": "Piensa en energía y en noche."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "midjourney-m2-repaso"
             },
             {
               "type": "text",
@@ -3518,23 +3863,28 @@
               "cards": [
                 {
                   "front": "Cuadrado · 1:1",
-                  "back": "Vive en el feed y en los catálogos. **Truco:** pon lo importante en el centro."
+                  "back": "Vive en el feed y en los catálogos. **Truco:** pon lo importante en el centro.",
+                  "emoji": "🖼️"
                 },
                 {
                   "front": "Retrato · 4:5",
-                  "back": "Ocupa más pantalla en el feed de Instagram. **Truco:** ideal para personas y productos altos."
+                  "back": "Ocupa más pantalla en el feed de Instagram. **Truco:** ideal para personas y productos altos.",
+                  "emoji": "🖼️"
                 },
                 {
                   "front": "Vertical · 9:16",
-                  "back": "Historias, Reels y TikTok. **Truco:** deja espacio arriba y abajo, porque ahí aparecen los textos y botones de la red."
+                  "back": "Historias, Reels y TikTok. **Truco:** deja espacio arriba y abajo, porque ahí aparecen los textos y botones de la red.",
+                  "emoji": "🖼️"
                 },
                 {
                   "front": "Horizontal · 16:9",
-                  "back": "YouTube, presentaciones y portadas. **Truco:** perfecto para mostrar un lugar completo."
+                  "back": "YouTube, presentaciones y portadas. **Truco:** perfecto para mostrar un lugar completo.",
+                  "emoji": "🖼️"
                 },
                 {
                   "front": "Panorámico · 21:9",
-                  "back": "Banners y portadas muy anchas. **Truco:** funciona con paisajes; una persona queda muy pequeña."
+                  "back": "Banners y portadas muy anchas. **Truco:** funciona con paisajes; una persona queda muy pequeña.",
+                  "emoji": "🖼️"
                 }
               ],
               "cardsDone": "¡Muy bien! Ahora vamos a entrenar el ojo para ver lo que se pierde.",
@@ -3666,7 +4016,10 @@
                     "ok": "El horizontal es perfecto para mostrar un lugar completo.",
                     "why": "Para que quepa todo el lugar, necesitas una imagen ancha."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "📱",
+                "rightEmoji": "🖥️"
               }
             },
             {
@@ -3818,6 +4171,53 @@
                 "¡Ahora inténtalo tú! Cambia el producto por el de tu negocio favorito."
               ],
               "id": "midjourney-m3-s7"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Cuadrado · 1:1",
+                    "left": "Una foto para tu catálogo de productos",
+                    "right": "Un retrato que ocupe más pantalla en el feed",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "El cuadrado vive en el feed y en los catálogos.",
+                    "why": "Piensa en las fotos de un catálogo de productos."
+                  },
+                  {
+                    "text": "Retrato · 4:5",
+                    "left": "Historias, Reels y TikTok",
+                    "right": "Un retrato que ocupe más pantalla en el feed",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "El 4:5 ocupa más pantalla en el feed.",
+                    "why": "Es un poco más alto que el cuadrado: ideal para personas en el feed."
+                  },
+                  {
+                    "text": "Vertical · 9:16",
+                    "left": "Historias, Reels y TikTok",
+                    "right": "Un video de YouTube",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Historias, Reels y TikTok.",
+                    "why": "Es el formato de pantalla completa del celular."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "midjourney-m3-repaso"
             },
             {
               "type": "text",
@@ -3909,23 +4309,28 @@
               "cards": [
                 {
                   "front": "Cuadrado · 1:1",
-                  "back": "Vive en el feed y en los catálogos. **Truco:** pon lo importante en el centro."
+                  "back": "Vive en el feed y en los catálogos. **Truco:** pon lo importante en el centro.",
+                  "emoji": "🖼️"
                 },
                 {
                   "front": "Retrato · 4:5",
-                  "back": "Ocupa más pantalla en el feed de Instagram. **Truco:** ideal para personas y productos altos."
+                  "back": "Ocupa más pantalla en el feed de Instagram. **Truco:** ideal para personas y productos altos.",
+                  "emoji": "🖼️"
                 },
                 {
                   "front": "Vertical · 9:16",
-                  "back": "Historias, Reels y TikTok. **Truco:** deja espacio arriba y abajo, porque ahí aparecen los textos y botones de la red."
+                  "back": "Historias, Reels y TikTok. **Truco:** deja espacio arriba y abajo, porque ahí aparecen los textos y botones de la red.",
+                  "emoji": "🖼️"
                 },
                 {
                   "front": "Horizontal · 16:9",
-                  "back": "YouTube, presentaciones y portadas. **Truco:** perfecto para mostrar un lugar completo."
+                  "back": "YouTube, presentaciones y portadas. **Truco:** perfecto para mostrar un lugar completo.",
+                  "emoji": "🖼️"
                 },
                 {
                   "front": "Panorámico · 21:9",
-                  "back": "Banners y portadas muy anchas. **Truco:** funciona con paisajes; una persona queda muy pequeña."
+                  "back": "Banners y portadas muy anchas. **Truco:** funciona con paisajes; una persona queda muy pequeña.",
+                  "emoji": "🖼️"
                 }
               ],
               "cardsDone": "¡Muy bien! Ahora vamos a entrenar el ojo para ver lo que se pierde.",
@@ -4057,7 +4462,10 @@
                     "ok": "El horizontal es perfecto para mostrar un lugar completo.",
                     "why": "Para que quepa todo el lugar, necesitas una imagen ancha."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "📱",
+                "rightEmoji": "🖥️"
               }
             },
             {
@@ -4209,6 +4617,53 @@
                 "¡Ahora inténtalo tú! Cambia el producto por el de tu negocio favorito."
               ],
               "id": "midjourney-m3-s7"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Cuadrado · 1:1",
+                    "left": "Una foto para tu catálogo de productos",
+                    "right": "Un retrato que ocupe más pantalla en el feed",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "El cuadrado vive en el feed y en los catálogos.",
+                    "why": "Piensa en las fotos de un catálogo de productos."
+                  },
+                  {
+                    "text": "Retrato · 4:5",
+                    "left": "Historias, Reels y TikTok",
+                    "right": "Un retrato que ocupe más pantalla en el feed",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "El 4:5 ocupa más pantalla en el feed.",
+                    "why": "Es un poco más alto que el cuadrado: ideal para personas en el feed."
+                  },
+                  {
+                    "text": "Vertical · 9:16",
+                    "left": "Historias, Reels y TikTok",
+                    "right": "Un video de YouTube",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Historias, Reels y TikTok.",
+                    "why": "Es el formato de pantalla completa del celular."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "midjourney-m3-repaso"
             },
             {
               "type": "text",
@@ -4300,23 +4755,28 @@
               "cards": [
                 {
                   "front": "Cuadrado · 1:1",
-                  "back": "Vive en el feed y en los catálogos. **Truco:** pon lo importante en el centro."
+                  "back": "Vive en el feed y en los catálogos. **Truco:** pon lo importante en el centro.",
+                  "emoji": "🖼️"
                 },
                 {
                   "front": "Retrato · 4:5",
-                  "back": "Ocupa más pantalla en el feed de Instagram. **Truco:** ideal para personas y productos altos."
+                  "back": "Ocupa más pantalla en el feed de Instagram. **Truco:** ideal para personas y productos altos.",
+                  "emoji": "🖼️"
                 },
                 {
                   "front": "Vertical · 9:16",
-                  "back": "Historias, Reels y TikTok. **Truco:** deja espacio arriba y abajo, porque ahí aparecen los textos y botones de la red."
+                  "back": "Historias, Reels y TikTok. **Truco:** deja espacio arriba y abajo, porque ahí aparecen los textos y botones de la red.",
+                  "emoji": "🖼️"
                 },
                 {
                   "front": "Horizontal · 16:9",
-                  "back": "YouTube, presentaciones y portadas. **Truco:** perfecto para mostrar un lugar completo."
+                  "back": "YouTube, presentaciones y portadas. **Truco:** perfecto para mostrar un lugar completo.",
+                  "emoji": "🖼️"
                 },
                 {
                   "front": "Panorámico · 21:9",
-                  "back": "Banners y portadas muy anchas. **Truco:** funciona con paisajes; una persona queda muy pequeña."
+                  "back": "Banners y portadas muy anchas. **Truco:** funciona con paisajes; una persona queda muy pequeña.",
+                  "emoji": "🖼️"
                 }
               ],
               "cardsDone": "¡Muy bien! Ahora vamos a entrenar el ojo para ver lo que se pierde.",
@@ -4448,7 +4908,10 @@
                     "ok": "El horizontal es perfecto para mostrar un lugar completo.",
                     "why": "Para que quepa todo el lugar, necesitas una imagen ancha."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "📱",
+                "rightEmoji": "🖥️"
               }
             },
             {
@@ -4600,6 +5063,53 @@
                 "¡Ahora inténtalo tú! Cambia el producto por el de tu negocio favorito."
               ],
               "id": "midjourney-m3-s7"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Cuadrado · 1:1",
+                    "left": "Una foto para tu catálogo de productos",
+                    "right": "Un retrato que ocupe más pantalla en el feed",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "El cuadrado vive en el feed y en los catálogos.",
+                    "why": "Piensa en las fotos de un catálogo de productos."
+                  },
+                  {
+                    "text": "Retrato · 4:5",
+                    "left": "Historias, Reels y TikTok",
+                    "right": "Un retrato que ocupe más pantalla en el feed",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "El 4:5 ocupa más pantalla en el feed.",
+                    "why": "Es un poco más alto que el cuadrado: ideal para personas en el feed."
+                  },
+                  {
+                    "text": "Vertical · 9:16",
+                    "left": "Historias, Reels y TikTok",
+                    "right": "Un video de YouTube",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Historias, Reels y TikTok.",
+                    "why": "Es el formato de pantalla completa del celular."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "midjourney-m3-repaso"
             },
             {
               "type": "text",
@@ -4699,7 +5209,8 @@
                     "id": "mj-m4-barista-ojos",
                     "label": "",
                     "ratio": "4/3"
-                  }
+                  },
+                  "emoji": "📐"
                 },
                 {
                   "front": "Poder · Desde abajo",
@@ -4708,7 +5219,8 @@
                     "id": "mj-m4-barista-abajo",
                     "label": "",
                     "ratio": "4/3"
-                  }
+                  },
+                  "emoji": "📐"
                 },
                 {
                   "front": "Contexto · Desde arriba",
@@ -4717,7 +5229,8 @@
                     "id": "mj-m4-barista-arriba",
                     "label": "",
                     "ratio": "4/3"
-                  }
+                  },
+                  "emoji": "📐"
                 },
                 {
                   "front": "Inmersión · Sobre el hombro",
@@ -4726,7 +5239,8 @@
                     "id": "mj-m4-barista-hombro",
                     "label": "",
                     "ratio": "4/3"
-                  }
+                  },
+                  "emoji": "📐"
                 },
                 {
                   "front": "Emoción · En primer plano",
@@ -4735,7 +5249,8 @@
                     "id": "mj-m4-barista-primerplano",
                     "label": "",
                     "ratio": "4/3"
-                  }
+                  },
+                  "emoji": "📐"
                 },
                 {
                   "front": "Escala · En plano general",
@@ -4744,7 +5259,8 @@
                     "id": "mj-m4-barista-general",
                     "label": "",
                     "ratio": "4/3"
-                  }
+                  },
+                  "emoji": "📐"
                 },
                 {
                   "front": "Tensión · Con ángulo inclinado",
@@ -4753,7 +5269,8 @@
                     "id": "mj-m4-barista-inclinado",
                     "label": "",
                     "ratio": "4/3"
-                  }
+                  },
+                  "emoji": "📐"
                 }
               ],
               "cardsDone": "¡Ya tienes tus siete miradas! Ahora vamos a ver si las reconoces.",
@@ -4888,7 +5405,10 @@
                     "ok": "El plano general cuenta toda la escena.",
                     "why": "Quieres contar el ambiente de todo el mercado."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "🏛️",
+                "rightEmoji": "🗺️"
               }
             },
             {
@@ -5050,6 +5570,53 @@
                 "¡Ahora inténtalo tú! Cuenta tu propia escena."
               ],
               "id": "midjourney-m4-s9"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Desde abajo",
+                    "left": "Poder: se ve imponente",
+                    "right": "Contexto: se ve el lugar",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "El sujeto se ve fuerte e imponente.",
+                    "why": "La cámara mira hacia arriba: ¿cómo se ve el sujeto?"
+                  },
+                  {
+                    "text": "Desde arriba",
+                    "left": "Emoción: se ven los gestos",
+                    "right": "Contexto: se ve el lugar",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Muestra el lugar y hace ver más pequeño al sujeto.",
+                    "why": "La cámara mira hacia abajo: se ve el contexto."
+                  },
+                  {
+                    "text": "En primer plano",
+                    "left": "Emoción: se ven los gestos",
+                    "right": "Inmersión: estás en la escena",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "La cara llena la imagen: se ve la emoción.",
+                    "why": "Para ver una sonrisa y una emoción, la cara tiene que llenar la imagen."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "midjourney-m4-repaso"
             },
             {
               "type": "text",
@@ -5142,7 +5709,8 @@
                     "id": "mj-m4-barista-ojos",
                     "label": "",
                     "ratio": "4/3"
-                  }
+                  },
+                  "emoji": "📐"
                 },
                 {
                   "front": "Poder · Desde abajo",
@@ -5151,7 +5719,8 @@
                     "id": "mj-m4-barista-abajo",
                     "label": "",
                     "ratio": "4/3"
-                  }
+                  },
+                  "emoji": "📐"
                 },
                 {
                   "front": "Contexto · Desde arriba",
@@ -5160,7 +5729,8 @@
                     "id": "mj-m4-barista-arriba",
                     "label": "",
                     "ratio": "4/3"
-                  }
+                  },
+                  "emoji": "📐"
                 },
                 {
                   "front": "Inmersión · Sobre el hombro",
@@ -5169,7 +5739,8 @@
                     "id": "mj-m4-barista-hombro",
                     "label": "",
                     "ratio": "4/3"
-                  }
+                  },
+                  "emoji": "📐"
                 },
                 {
                   "front": "Emoción · En primer plano",
@@ -5178,7 +5749,8 @@
                     "id": "mj-m4-barista-primerplano",
                     "label": "",
                     "ratio": "4/3"
-                  }
+                  },
+                  "emoji": "📐"
                 },
                 {
                   "front": "Escala · En plano general",
@@ -5187,7 +5759,8 @@
                     "id": "mj-m4-barista-general",
                     "label": "",
                     "ratio": "4/3"
-                  }
+                  },
+                  "emoji": "📐"
                 },
                 {
                   "front": "Tensión · Con ángulo inclinado",
@@ -5196,7 +5769,8 @@
                     "id": "mj-m4-barista-inclinado",
                     "label": "",
                     "ratio": "4/3"
-                  }
+                  },
+                  "emoji": "📐"
                 }
               ],
               "cardsDone": "¡Ya tienes tus siete miradas! Ahora vamos a ver si las reconoces.",
@@ -5331,7 +5905,10 @@
                     "ok": "El plano general cuenta toda la escena.",
                     "why": "Quieres contar el ambiente de todo el mercado."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "🏛️",
+                "rightEmoji": "🗺️"
               }
             },
             {
@@ -5493,6 +6070,53 @@
                 "¡Ahora inténtalo tú! Cuenta tu propia escena."
               ],
               "id": "midjourney-m4-s9"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Desde abajo",
+                    "left": "Poder: se ve imponente",
+                    "right": "Contexto: se ve el lugar",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "El sujeto se ve fuerte e imponente.",
+                    "why": "La cámara mira hacia arriba: ¿cómo se ve el sujeto?"
+                  },
+                  {
+                    "text": "Desde arriba",
+                    "left": "Emoción: se ven los gestos",
+                    "right": "Contexto: se ve el lugar",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Muestra el lugar y hace ver más pequeño al sujeto.",
+                    "why": "La cámara mira hacia abajo: se ve el contexto."
+                  },
+                  {
+                    "text": "En primer plano",
+                    "left": "Emoción: se ven los gestos",
+                    "right": "Inmersión: estás en la escena",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "La cara llena la imagen: se ve la emoción.",
+                    "why": "Para ver una sonrisa y una emoción, la cara tiene que llenar la imagen."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "midjourney-m4-repaso"
             },
             {
               "type": "text",
@@ -5585,7 +6209,8 @@
                     "id": "mj-m4-barista-ojos",
                     "label": "",
                     "ratio": "4/3"
-                  }
+                  },
+                  "emoji": "📐"
                 },
                 {
                   "front": "Poder · Desde abajo",
@@ -5594,7 +6219,8 @@
                     "id": "mj-m4-barista-abajo",
                     "label": "",
                     "ratio": "4/3"
-                  }
+                  },
+                  "emoji": "📐"
                 },
                 {
                   "front": "Contexto · Desde arriba",
@@ -5603,7 +6229,8 @@
                     "id": "mj-m4-barista-arriba",
                     "label": "",
                     "ratio": "4/3"
-                  }
+                  },
+                  "emoji": "📐"
                 },
                 {
                   "front": "Inmersión · Sobre el hombro",
@@ -5612,7 +6239,8 @@
                     "id": "mj-m4-barista-hombro",
                     "label": "",
                     "ratio": "4/3"
-                  }
+                  },
+                  "emoji": "📐"
                 },
                 {
                   "front": "Emoción · En primer plano",
@@ -5621,7 +6249,8 @@
                     "id": "mj-m4-barista-primerplano",
                     "label": "",
                     "ratio": "4/3"
-                  }
+                  },
+                  "emoji": "📐"
                 },
                 {
                   "front": "Escala · En plano general",
@@ -5630,7 +6259,8 @@
                     "id": "mj-m4-barista-general",
                     "label": "",
                     "ratio": "4/3"
-                  }
+                  },
+                  "emoji": "📐"
                 },
                 {
                   "front": "Tensión · Con ángulo inclinado",
@@ -5639,7 +6269,8 @@
                     "id": "mj-m4-barista-inclinado",
                     "label": "",
                     "ratio": "4/3"
-                  }
+                  },
+                  "emoji": "📐"
                 }
               ],
               "cardsDone": "¡Ya tienes tus siete miradas! Ahora vamos a ver si las reconoces.",
@@ -5774,7 +6405,10 @@
                     "ok": "El plano general cuenta toda la escena.",
                     "why": "Quieres contar el ambiente de todo el mercado."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "🏛️",
+                "rightEmoji": "🗺️"
               }
             },
             {
@@ -5936,6 +6570,53 @@
                 "¡Ahora inténtalo tú! Cuenta tu propia escena."
               ],
               "id": "midjourney-m4-s9"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Desde abajo",
+                    "left": "Poder: se ve imponente",
+                    "right": "Contexto: se ve el lugar",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "El sujeto se ve fuerte e imponente.",
+                    "why": "La cámara mira hacia arriba: ¿cómo se ve el sujeto?"
+                  },
+                  {
+                    "text": "Desde arriba",
+                    "left": "Emoción: se ven los gestos",
+                    "right": "Contexto: se ve el lugar",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Muestra el lugar y hace ver más pequeño al sujeto.",
+                    "why": "La cámara mira hacia abajo: se ve el contexto."
+                  },
+                  {
+                    "text": "En primer plano",
+                    "left": "Emoción: se ven los gestos",
+                    "right": "Inmersión: estás en la escena",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "La cara llena la imagen: se ve la emoción.",
+                    "why": "Para ver una sonrisa y una emoción, la cara tiene que llenar la imagen."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "midjourney-m4-repaso"
             },
             {
               "type": "text",
@@ -6030,19 +6711,23 @@
                 },
                 {
                   "front": "3 · Luz",
-                  "back": "**Qué emoción despierta.** Luz de atardecer, claroscuro, neón…"
+                  "back": "**Qué emoción despierta.** Luz de atardecer, claroscuro, neón…",
+                  "emoji": "💡"
                 },
                 {
                   "front": "4 · Ángulo",
-                  "back": "**Desde dónde se mira.** Primer plano, desde abajo, plano general…"
+                  "back": "**Desde dónde se mira.** Primer plano, desde abajo, plano general…",
+                  "emoji": "📐"
                 },
                 {
                   "front": "5 · Colores",
-                  "back": "**La paleta.** Cálidos, fríos, pastel o intensos."
+                  "back": "**La paleta.** Cálidos, fríos, pastel o intensos.",
+                  "emoji": "🎨"
                 },
                 {
                   "front": "6 · Formato",
-                  "back": "**Dónde vivirá.** Siempre al final: --ar 9:16, --ar 4:5…"
+                  "back": "**Dónde vivirá.** Siempre al final: --ar 9:16, --ar 4:5…",
+                  "emoji": "🖼️"
                 }
               ],
               "cardsDone": "¡Receta aprendida! Ahora vamos a ponerla en orden.",
@@ -6075,7 +6760,8 @@
                     "id": "mj-m5-paleta-calidos",
                     "label": "",
                     "ratio": "4/3"
-                  }
+                  },
+                  "emoji": "🎨"
                 },
                 {
                   "front": "Fríos",
@@ -6084,7 +6770,8 @@
                     "id": "mj-m5-paleta-frios",
                     "label": "",
                     "ratio": "4/3"
-                  }
+                  },
+                  "emoji": "🎨"
                 },
                 {
                   "front": "Pastel",
@@ -6093,7 +6780,8 @@
                     "id": "mj-m5-paleta-pastel",
                     "label": "",
                     "ratio": "4/3"
-                  }
+                  },
+                  "emoji": "🎨"
                 },
                 {
                   "front": "Intensos",
@@ -6102,7 +6790,8 @@
                     "id": "mj-m5-paleta-intensos",
                     "label": "",
                     "ratio": "4/3"
-                  }
+                  },
+                  "emoji": "🎨"
                 },
                 {
                   "front": "Neutros",
@@ -6111,7 +6800,8 @@
                     "id": "mj-m5-paleta-neutros",
                     "label": "",
                     "ratio": "4/3"
-                  }
+                  },
+                  "emoji": "🎨"
                 }
               ],
               "cardsDone": "¡Paleta lista! Ya puedes elegir colores con intención.",
@@ -6198,7 +6888,10 @@
                     "ok": "Lo dulce y lo terrorífico se contradicen.",
                     "why": "El pastel transmite dulzura, no miedo."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "🤝",
+                "rightEmoji": "💥"
               }
             },
             {
@@ -6390,6 +7083,53 @@
                 "¡Ahora inténtalo tú! Usa mi sugerencia como inspiración."
               ],
               "id": "midjourney-m5-s10"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Cálidos · rojos, naranjas, ámbar",
+                    "left": "Cercanía y hogar",
+                    "right": "Calma y confianza",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Cercanía, apetito y hogar.",
+                    "why": "Piensa en una cocina o una comida en familia."
+                  },
+                  {
+                    "text": "Fríos · azules, verdes, violetas",
+                    "left": "Dulzura y delicadeza",
+                    "right": "Calma y confianza",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Calma, confianza y tecnología.",
+                    "why": "Piensa en el mar o en una clínica."
+                  },
+                  {
+                    "text": "Pastel · rosa suave, menta, lavanda",
+                    "left": "Dulzura y delicadeza",
+                    "right": "Energía y juventud",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Dulzura y delicadeza.",
+                    "why": "Piensa en una pastelería o en un cuarto de bebé."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "midjourney-m5-repaso"
             },
             {
               "type": "text",
@@ -6477,19 +7217,23 @@
                 },
                 {
                   "front": "3 · Luz",
-                  "back": "**Qué emoción despierta.** Luz de atardecer, claroscuro, neón…"
+                  "back": "**Qué emoción despierta.** Luz de atardecer, claroscuro, neón…",
+                  "emoji": "💡"
                 },
                 {
                   "front": "4 · Ángulo",
-                  "back": "**Desde dónde se mira.** Primer plano, desde abajo, plano general…"
+                  "back": "**Desde dónde se mira.** Primer plano, desde abajo, plano general…",
+                  "emoji": "📐"
                 },
                 {
                   "front": "5 · Colores",
-                  "back": "**La paleta.** Cálidos, fríos, pastel o intensos."
+                  "back": "**La paleta.** Cálidos, fríos, pastel o intensos.",
+                  "emoji": "🎨"
                 },
                 {
                   "front": "6 · Formato",
-                  "back": "**Dónde vivirá.** Siempre al final: --ar 9:16, --ar 4:5…"
+                  "back": "**Dónde vivirá.** Siempre al final: --ar 9:16, --ar 4:5…",
+                  "emoji": "🖼️"
                 }
               ],
               "cardsDone": "¡Receta aprendida! Ahora vamos a ponerla en orden.",
@@ -6522,7 +7266,8 @@
                     "id": "mj-m5-paleta-calidos",
                     "label": "",
                     "ratio": "4/3"
-                  }
+                  },
+                  "emoji": "🎨"
                 },
                 {
                   "front": "Fríos",
@@ -6531,7 +7276,8 @@
                     "id": "mj-m5-paleta-frios",
                     "label": "",
                     "ratio": "4/3"
-                  }
+                  },
+                  "emoji": "🎨"
                 },
                 {
                   "front": "Pastel",
@@ -6540,7 +7286,8 @@
                     "id": "mj-m5-paleta-pastel",
                     "label": "",
                     "ratio": "4/3"
-                  }
+                  },
+                  "emoji": "🎨"
                 },
                 {
                   "front": "Intensos",
@@ -6549,7 +7296,8 @@
                     "id": "mj-m5-paleta-intensos",
                     "label": "",
                     "ratio": "4/3"
-                  }
+                  },
+                  "emoji": "🎨"
                 },
                 {
                   "front": "Neutros",
@@ -6558,7 +7306,8 @@
                     "id": "mj-m5-paleta-neutros",
                     "label": "",
                     "ratio": "4/3"
-                  }
+                  },
+                  "emoji": "🎨"
                 }
               ],
               "cardsDone": "¡Paleta lista! Ya puedes elegir colores con intención.",
@@ -6645,7 +7394,10 @@
                     "ok": "Lo dulce y lo terrorífico se contradicen.",
                     "why": "El pastel transmite dulzura, no miedo."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "🤝",
+                "rightEmoji": "💥"
               }
             },
             {
@@ -6837,6 +7589,53 @@
                 "¡Ahora inténtalo tú! Usa mi sugerencia como inspiración."
               ],
               "id": "midjourney-m5-s10"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Cálidos · rojos, naranjas, ámbar",
+                    "left": "Cercanía y hogar",
+                    "right": "Calma y confianza",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Cercanía, apetito y hogar.",
+                    "why": "Piensa en una cocina o una comida en familia."
+                  },
+                  {
+                    "text": "Fríos · azules, verdes, violetas",
+                    "left": "Dulzura y delicadeza",
+                    "right": "Calma y confianza",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Calma, confianza y tecnología.",
+                    "why": "Piensa en el mar o en una clínica."
+                  },
+                  {
+                    "text": "Pastel · rosa suave, menta, lavanda",
+                    "left": "Dulzura y delicadeza",
+                    "right": "Energía y juventud",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Dulzura y delicadeza.",
+                    "why": "Piensa en una pastelería o en un cuarto de bebé."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "midjourney-m5-repaso"
             },
             {
               "type": "text",
@@ -6924,19 +7723,23 @@
                 },
                 {
                   "front": "3 · Luz",
-                  "back": "**Qué emoción despierta.** Luz de atardecer, claroscuro, neón…"
+                  "back": "**Qué emoción despierta.** Luz de atardecer, claroscuro, neón…",
+                  "emoji": "💡"
                 },
                 {
                   "front": "4 · Ángulo",
-                  "back": "**Desde dónde se mira.** Primer plano, desde abajo, plano general…"
+                  "back": "**Desde dónde se mira.** Primer plano, desde abajo, plano general…",
+                  "emoji": "📐"
                 },
                 {
                   "front": "5 · Colores",
-                  "back": "**La paleta.** Cálidos, fríos, pastel o intensos."
+                  "back": "**La paleta.** Cálidos, fríos, pastel o intensos.",
+                  "emoji": "🎨"
                 },
                 {
                   "front": "6 · Formato",
-                  "back": "**Dónde vivirá.** Siempre al final: --ar 9:16, --ar 4:5…"
+                  "back": "**Dónde vivirá.** Siempre al final: --ar 9:16, --ar 4:5…",
+                  "emoji": "🖼️"
                 }
               ],
               "cardsDone": "¡Receta aprendida! Ahora vamos a ponerla en orden.",
@@ -6969,7 +7772,8 @@
                     "id": "mj-m5-paleta-calidos",
                     "label": "",
                     "ratio": "4/3"
-                  }
+                  },
+                  "emoji": "🎨"
                 },
                 {
                   "front": "Fríos",
@@ -6978,7 +7782,8 @@
                     "id": "mj-m5-paleta-frios",
                     "label": "",
                     "ratio": "4/3"
-                  }
+                  },
+                  "emoji": "🎨"
                 },
                 {
                   "front": "Pastel",
@@ -6987,7 +7792,8 @@
                     "id": "mj-m5-paleta-pastel",
                     "label": "",
                     "ratio": "4/3"
-                  }
+                  },
+                  "emoji": "🎨"
                 },
                 {
                   "front": "Intensos",
@@ -6996,7 +7802,8 @@
                     "id": "mj-m5-paleta-intensos",
                     "label": "",
                     "ratio": "4/3"
-                  }
+                  },
+                  "emoji": "🎨"
                 },
                 {
                   "front": "Neutros",
@@ -7005,7 +7812,8 @@
                     "id": "mj-m5-paleta-neutros",
                     "label": "",
                     "ratio": "4/3"
-                  }
+                  },
+                  "emoji": "🎨"
                 }
               ],
               "cardsDone": "¡Paleta lista! Ya puedes elegir colores con intención.",
@@ -7092,7 +7900,10 @@
                     "ok": "Lo dulce y lo terrorífico se contradicen.",
                     "why": "El pastel transmite dulzura, no miedo."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "🤝",
+                "rightEmoji": "💥"
               }
             },
             {
@@ -7284,6 +8095,53 @@
                 "¡Ahora inténtalo tú! Usa mi sugerencia como inspiración."
               ],
               "id": "midjourney-m5-s10"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Cálidos · rojos, naranjas, ámbar",
+                    "left": "Cercanía y hogar",
+                    "right": "Calma y confianza",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Cercanía, apetito y hogar.",
+                    "why": "Piensa en una cocina o una comida en familia."
+                  },
+                  {
+                    "text": "Fríos · azules, verdes, violetas",
+                    "left": "Dulzura y delicadeza",
+                    "right": "Calma y confianza",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Calma, confianza y tecnología.",
+                    "why": "Piensa en el mar o en una clínica."
+                  },
+                  {
+                    "text": "Pastel · rosa suave, menta, lavanda",
+                    "left": "Dulzura y delicadeza",
+                    "right": "Energía y juventud",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Dulzura y delicadeza.",
+                    "why": "Piensa en una pastelería o en un cuarto de bebé."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "midjourney-m5-repaso"
             },
             {
               "type": "text",
@@ -7556,7 +8414,10 @@
                     "ok": "Un toque de regalo para la fecha.",
                     "why": "Es un detalle de temporada."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "📌",
+                "rightEmoji": "📅"
               }
             },
             {
@@ -7757,6 +8618,53 @@
                 "¡Ahora inténtalo tú con tu propia marca!"
               ],
               "id": "midjourney-m6-s10"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "La miniatura de YouTube está tan llena que nadie la abre",
+                    "left": "Un fondo limpio y un solo protagonista",
+                    "right": "Dejar espacio arriba para el texto",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Un fondo limpio deja ver lo importante.",
+                    "why": "Cuando hay demasiadas cosas, nada destaca."
+                  },
+                  {
+                    "text": "El texto de la historia tapa tu producto",
+                    "left": "Volver a tus colores, tu luz y tu ambiente",
+                    "right": "Dejar espacio arriba para el texto",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "El espacio arriba es para el texto.",
+                    "why": "Piensa dónde aparece el texto en las historias."
+                  },
+                  {
+                    "text": "El anuncio de temporada no parece de tu marca",
+                    "left": "Volver a tus colores, tu luz y tu ambiente",
+                    "right": "Usar tu imagen favorita como referencia de estilo",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Tus colores, tu luz y tu ambiente son tu firma.",
+                    "why": "¿Qué hace que tu marca se reconozca?"
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "midjourney-m6-repaso"
             },
             {
               "type": "text",
@@ -8026,7 +8934,10 @@
                     "ok": "Un toque de regalo para la fecha.",
                     "why": "Es un detalle de temporada."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "📌",
+                "rightEmoji": "📅"
               }
             },
             {
@@ -8227,6 +9138,53 @@
                 "¡Ahora inténtalo tú con tu propia marca!"
               ],
               "id": "midjourney-m6-s10"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "La miniatura de YouTube está tan llena que nadie la abre",
+                    "left": "Un fondo limpio y un solo protagonista",
+                    "right": "Dejar espacio arriba para el texto",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Un fondo limpio deja ver lo importante.",
+                    "why": "Cuando hay demasiadas cosas, nada destaca."
+                  },
+                  {
+                    "text": "El texto de la historia tapa tu producto",
+                    "left": "Volver a tus colores, tu luz y tu ambiente",
+                    "right": "Dejar espacio arriba para el texto",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "El espacio arriba es para el texto.",
+                    "why": "Piensa dónde aparece el texto en las historias."
+                  },
+                  {
+                    "text": "El anuncio de temporada no parece de tu marca",
+                    "left": "Volver a tus colores, tu luz y tu ambiente",
+                    "right": "Usar tu imagen favorita como referencia de estilo",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Tus colores, tu luz y tu ambiente son tu firma.",
+                    "why": "¿Qué hace que tu marca se reconozca?"
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "midjourney-m6-repaso"
             },
             {
               "type": "text",
@@ -8496,7 +9454,10 @@
                     "ok": "Un toque de regalo para la fecha.",
                     "why": "Es un detalle de temporada."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "📌",
+                "rightEmoji": "📅"
               }
             },
             {
@@ -8697,6 +9658,53 @@
                 "¡Ahora inténtalo tú con tu propia marca!"
               ],
               "id": "midjourney-m6-s10"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "La miniatura de YouTube está tan llena que nadie la abre",
+                    "left": "Un fondo limpio y un solo protagonista",
+                    "right": "Dejar espacio arriba para el texto",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Un fondo limpio deja ver lo importante.",
+                    "why": "Cuando hay demasiadas cosas, nada destaca."
+                  },
+                  {
+                    "text": "El texto de la historia tapa tu producto",
+                    "left": "Volver a tus colores, tu luz y tu ambiente",
+                    "right": "Dejar espacio arriba para el texto",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "El espacio arriba es para el texto.",
+                    "why": "Piensa dónde aparece el texto en las historias."
+                  },
+                  {
+                    "text": "El anuncio de temporada no parece de tu marca",
+                    "left": "Volver a tus colores, tu luz y tu ambiente",
+                    "right": "Usar tu imagen favorita como referencia de estilo",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Tus colores, tu luz y tu ambiente son tu firma.",
+                    "why": "¿Qué hace que tu marca se reconozca?"
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "midjourney-m6-repaso"
             },
             {
               "type": "text",

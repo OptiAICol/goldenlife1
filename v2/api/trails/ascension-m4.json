@@ -59,17 +59,20 @@
                 {
                   "tag": "01 · TU IDEA",
                   "title": "Algo tuyo",
-                  "text": "Un emprendimiento, tu marca personal, una causa."
+                  "text": "Un emprendimiento, tu marca personal, una causa.",
+                  "emoji": "🧩"
                 },
                 {
                   "tag": "02 · PREGUNTAS",
                   "title": "Que la IA te entreviste",
-                  "text": "Para aclarar la idea."
+                  "text": "Para aclarar la idea.",
+                  "emoji": "💡"
                 },
                 {
                   "tag": "03 · DEFINIDO",
                   "title": "En una frase",
-                  "text": "Qué haces, para quién y por qué."
+                  "text": "Qué haces, para quién y por qué.",
+                  "emoji": "💬"
                 }
               ],
               "level": "Vuelo libre",
@@ -84,21 +87,6 @@
                 "Supera el desafío con Nia."
               ],
               "id": "ascension-m4-d22-s1"
-            },
-            {
-              "type": "quiz",
-              "title": "Una idea clara",
-              "question": "¿Cuál de estas ideas está mejor definida?",
-              "options": [
-                "«Quiero vender cosas.»",
-                "«Vendo tortas caseras sin azúcar para personas con diabetes en mi barrio.»",
-                "«Algo con internet.»",
-                "«Ser emprendedor.»"
-              ],
-              "correctIndex": 1,
-              "explanation": "¡Eso es! Dice qué hace, para quién y qué la hace especial.",
-              "niaHint": "Busca la idea que dice qué, para quién y por qué es distinta. ¡Inténtalo otra vez!",
-              "id": "ascension-m4-d22-s2"
             },
             {
               "type": "text",
@@ -136,6 +124,21 @@
               "id": "ascension-m4-d22-s3"
             },
             {
+              "type": "quiz",
+              "title": "Una idea clara",
+              "question": "¿Cuál de estas ideas está mejor definida?",
+              "options": [
+                "«Quiero vender cosas.»",
+                "«Vendo tortas caseras sin azúcar para personas con diabetes en mi barrio.»",
+                "«Algo con internet.»",
+                "«Ser emprendedor.»"
+              ],
+              "correctIndex": 1,
+              "explanation": "¡Eso es! Dice qué hace, para quién y qué la hace especial.",
+              "niaHint": "Busca la idea que dice qué, para quién y por qué es distinta. ¡Inténtalo otra vez!",
+              "id": "ascension-m4-d22-s2"
+            },
+            {
               "type": "text",
               "title": "¿Está clara?",
               "content": "¿Esta idea de proyecto está clara o le falta algo?",
@@ -170,7 +173,10 @@
                     "ok": "¿A quién y cómo?",
                     "why": "Falta concretar."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "✅",
+                "rightEmoji": "❌"
               },
               "id": "ascension-m4-d22-s4"
             },
@@ -343,6 +349,53 @@
             },
             {
               "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "¿Qué ofreces?",
+                    "left": "Tu producto o servicio",
+                    "right": "Tu público",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Tu producto o servicio.",
+                    "why": "Lo que haces."
+                  },
+                  {
+                    "text": "¿Para quién?",
+                    "left": "Tu toque especial",
+                    "right": "Tu público",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Tu público.",
+                    "why": "A quién ayudas."
+                  },
+                  {
+                    "text": "¿Qué te hace distinta o distinto?",
+                    "left": "Tu toque especial",
+                    "right": "Tu producto o servicio",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Tu toque especial.",
+                    "why": "Por qué te eligen."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "ascension-m4-m1-repaso"
+            },
+            {
+              "type": "text",
               "title": "¡Plantaste tu bandera!",
               "content": "Hoy tu idea dejó de ser un sueño difuso: ya tiene frase.",
               "chip": "¡Misión cumplida!",
@@ -388,17 +441,20 @@
                 {
                   "tag": "01 · PASOS",
                   "title": "Qué hacer",
-                  "text": "De lo primero a lo último."
+                  "text": "De lo primero a lo último.",
+                  "emoji": "1️⃣"
                 },
                 {
                   "tag": "02 · FECHAS",
                   "title": "Cuándo",
-                  "text": "Un calendario realista."
+                  "text": "Un calendario realista.",
+                  "emoji": "📅"
                 },
                 {
                   "tag": "03 · DINERO",
                   "title": "Cuánto",
-                  "text": "Un presupuesto sencillo."
+                  "text": "Un presupuesto sencillo.",
+                  "emoji": "📊"
                 }
               ],
               "level": "Vuelo libre",
@@ -413,21 +469,6 @@
                 "Supera el desafío con Nia."
               ],
               "id": "ascension-m4-d23-s1"
-            },
-            {
-              "type": "quiz",
-              "title": "¿Qué le cuentas?",
-              "question": "Para que tu plan sea realista, ¿qué le dices a la IA?",
-              "options": [
-                "Nada más que la idea.",
-                "Cuánto tiempo y dinero tienes.",
-                "Tu color favorito.",
-                "Tu contraseña."
-              ],
-              "correctIndex": 1,
-              "explanation": "¡Exacto! Con tu tiempo y tu dinero, el plan se ajusta a tu vida real.",
-              "niaHint": "Piensa en lo que limita un plan. ¡Inténtalo otra vez!",
-              "id": "ascension-m4-d23-s2"
             },
             {
               "type": "text",
@@ -447,6 +488,21 @@
                 ]
               },
               "id": "ascension-m4-d23-s3"
+            },
+            {
+              "type": "quiz",
+              "title": "¿Qué le cuentas?",
+              "question": "Para que tu plan sea realista, ¿qué le dices a la IA?",
+              "options": [
+                "Nada más que la idea.",
+                "Cuánto tiempo y dinero tienes.",
+                "Tu color favorito.",
+                "Tu contraseña."
+              ],
+              "correctIndex": 1,
+              "explanation": "¡Exacto! Con tu tiempo y tu dinero, el plan se ajusta a tu vida real.",
+              "niaHint": "Piensa en lo que limita un plan. ¡Inténtalo otra vez!",
+              "id": "ascension-m4-d23-s2"
             },
             {
               "type": "text",
@@ -483,7 +539,10 @@
                     "ok": "No es realista al empezar.",
                     "why": "Las metas grandes llevan tiempo."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "✅",
+                "rightEmoji": "❌"
               },
               "id": "ascension-m4-d23-s4"
             },
@@ -654,6 +713,53 @@
             },
             {
               "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Pasos",
+                    "left": "¿Qué hago?",
+                    "right": "¿Cuándo lo hago?",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Qué hay que hacer.",
+                    "why": "Las acciones."
+                  },
+                  {
+                    "text": "Calendario",
+                    "left": "¿Cuánto cuesta?",
+                    "right": "¿Cuándo lo hago?",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Cuándo lo haces.",
+                    "why": "Las fechas."
+                  },
+                  {
+                    "text": "Presupuesto",
+                    "left": "¿Cuánto cuesta?",
+                    "right": "¿Qué hago?",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Cuánto cuesta.",
+                    "why": "El dinero."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "ascension-m4-m2-repaso"
+            },
+            {
+              "type": "text",
               "title": "¡Tienes mapa de ruta!",
               "content": "Tu proyecto ya tiene pasos, fechas y presupuesto. Sabes qué hacer mañana.",
               "chip": "¡Misión cumplida!",
@@ -699,17 +805,20 @@
                 {
                   "tag": "01 · TU AVATAR",
                   "title": "Tu foto de perfil",
-                  "text": "Una ilustración tuya o de tu marca."
+                  "text": "Una ilustración tuya o de tu marca.",
+                  "emoji": "📷"
                 },
                 {
                   "tag": "02 · TU LOGO",
                   "title": "Sencillo",
-                  "text": "Un símbolo y el nombre."
+                  "text": "Un símbolo y el nombre.",
+                  "emoji": "2️⃣"
                 },
                 {
                   "tag": "03 · TU ESTILO",
                   "title": "Siempre igual",
-                  "text": "Mismos colores y estilo en todo."
+                  "text": "Mismos colores y estilo en todo.",
+                  "emoji": "🎨"
                 }
               ],
               "level": "Vuelo libre",
@@ -724,21 +833,6 @@
                 "Supera el desafío con Nia."
               ],
               "id": "ascension-m4-d24-s1"
-            },
-            {
-              "type": "quiz",
-              "title": "Un estilo coherente",
-              "question": "¿Qué hace que tus imágenes se vean de la misma marca?",
-              "options": [
-                "Cambiar de estilo en cada publicación.",
-                "Repetir siempre los mismos colores y el mismo estilo.",
-                "Usar fotos de otras marcas.",
-                "Poner muchos emojis."
-              ],
-              "correctIndex": 1,
-              "explanation": "¡Exacto! Mismos colores y estilo: así te reconocen.",
-              "niaHint": "Piensa en las marcas que reconoces al instante. ¡Inténtalo otra vez!",
-              "id": "ascension-m4-d24-s2"
             },
             {
               "type": "text",
@@ -771,6 +865,21 @@
                 }
               ],
               "id": "ascension-m4-d24-s3"
+            },
+            {
+              "type": "quiz",
+              "title": "Un estilo coherente",
+              "question": "¿Qué hace que tus imágenes se vean de la misma marca?",
+              "options": [
+                "Cambiar de estilo en cada publicación.",
+                "Repetir siempre los mismos colores y el mismo estilo.",
+                "Usar fotos de otras marcas.",
+                "Poner muchos emojis."
+              ],
+              "correctIndex": 1,
+              "explanation": "¡Exacto! Mismos colores y estilo: así te reconocen.",
+              "niaHint": "Piensa en las marcas que reconoces al instante. ¡Inténtalo otra vez!",
+              "id": "ascension-m4-d24-s2"
             },
             {
               "type": "text",
@@ -807,7 +916,10 @@
                     "ok": "Rompe el estilo.",
                     "why": "Los colores no coinciden."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "✅",
+                "rightEmoji": "❌"
               },
               "id": "ascension-m4-d24-s4"
             },
@@ -984,6 +1096,53 @@
             },
             {
               "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Avatar",
+                    "left": "Foto de perfil",
+                    "right": "Etiquetas y tarjetas",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Tu foto de perfil en redes.",
+                    "why": "El círculo con tu cara o marca."
+                  },
+                  {
+                    "text": "Logo",
+                    "left": "Todas tus publicaciones",
+                    "right": "Etiquetas y tarjetas",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Etiquetas, tarjetas y firma.",
+                    "why": "Lo que identifica tu marca."
+                  },
+                  {
+                    "text": "Estilo de imágenes",
+                    "left": "Todas tus publicaciones",
+                    "right": "Foto de perfil",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Todas tus publicaciones.",
+                    "why": "Lo que repites siempre."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "ascension-m4-m3-repaso"
+            },
+            {
+              "type": "text",
               "title": "¡Tu proyecto tiene marca!",
               "content": "Hoy tu proyecto se volvió reconocible: avatar, logo y un estilo propio.",
               "chip": "¡Misión cumplida!",
@@ -1029,17 +1188,20 @@
                 {
                   "tag": "01 · CALENDARIO",
                   "title": "Qué y cuándo",
-                  "text": "Un tema para cada día."
+                  "text": "Un tema para cada día.",
+                  "emoji": "📅"
                 },
                 {
                   "tag": "02 · TEXTOS",
                   "title": "Con tu tono",
-                  "text": "Gracias a tus instrucciones."
+                  "text": "Gracias a tus instrucciones.",
+                  "emoji": "🗣️"
                 },
                 {
                   "tag": "03 · VÍDEO",
                   "title": "Un guion corto",
-                  "text": "Gancho, idea y cierre."
+                  "text": "Gancho, idea y cierre.",
+                  "emoji": "💡"
                 }
               ],
               "level": "Vuelo libre",
@@ -1054,21 +1216,6 @@
                 "Supera el desafío con Nia."
               ],
               "id": "ascension-m4-d25-s1"
-            },
-            {
-              "type": "quiz",
-              "title": "El gancho",
-              "question": "¿Qué frase engancha mejor al inicio de un video corto sobre plantas?",
-              "options": [
-                "«Hola, hoy voy a hablar de plantas.»",
-                "«¿Tu planta tiene hojas amarillas? Esto es lo que pasa.»",
-                "«Bienvenidos a mi canal número uno.»",
-                "«Bueno, empecemos.»"
-              ],
-              "correctIndex": 1,
-              "explanation": "¡Bien! Una pregunta que toca un problema real atrapa en el primer segundo.",
-              "niaHint": "Busca la frase que despierta curiosidad. ¡Inténtalo otra vez!",
-              "id": "ascension-m4-d25-s2"
             },
             {
               "type": "text",
@@ -1096,6 +1243,21 @@
                 ]
               },
               "id": "ascension-m4-d25-s3"
+            },
+            {
+              "type": "quiz",
+              "title": "El gancho",
+              "question": "¿Qué frase engancha mejor al inicio de un video corto sobre plantas?",
+              "options": [
+                "«Hola, hoy voy a hablar de plantas.»",
+                "«¿Tu planta tiene hojas amarillas? Esto es lo que pasa.»",
+                "«Bienvenidos a mi canal número uno.»",
+                "«Bueno, empecemos.»"
+              ],
+              "correctIndex": 1,
+              "explanation": "¡Bien! Una pregunta que toca un problema real atrapa en el primer segundo.",
+              "niaHint": "Busca la frase que despierta curiosidad. ¡Inténtalo otra vez!",
+              "id": "ascension-m4-d25-s2"
             },
             {
               "type": "text",
@@ -1132,7 +1294,10 @@
                     "ok": "No es tuyo ni honesto.",
                     "why": "Crea contenido propio."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "✅",
+                "rightEmoji": "❌"
               },
               "id": "ascension-m4-d25-s4"
             },
@@ -1294,6 +1459,53 @@
             },
             {
               "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Gancho (0-3 s)",
+                    "left": "Atrapar la atención",
+                    "right": "Dar el consejo",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Atrapar la atención.",
+                    "why": "El primer segundo."
+                  },
+                  {
+                    "text": "Idea (3-20 s)",
+                    "left": "Pedir una acción",
+                    "right": "Dar el consejo",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Dar el consejo o la información.",
+                    "why": "El centro del video."
+                  },
+                  {
+                    "text": "Cierre (20-30 s)",
+                    "left": "Pedir una acción",
+                    "right": "Atrapar la atención",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Pedir que te sigan o guarden.",
+                    "why": "El final."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "ascension-m4-m4-repaso"
+            },
+            {
+              "type": "text",
               "title": "¡Tu proyecto tiene voz!",
               "content": "Hoy preparaste una semana de contenido y el guion de un video, en una tarde.",
               "chip": "¡Misión cumplida!",
@@ -1339,17 +1551,20 @@
                 {
                   "tag": "01 · CONECTA",
                   "title": "Das permiso",
-                  "text": "Correo, calendario o documentos."
+                  "text": "Correo, calendario o documentos.",
+                  "emoji": "📧"
                 },
                 {
                   "tag": "02 · PREGUNTA",
                   "title": "En lenguaje normal",
-                  "text": "«¿Qué tengo mañana?»."
+                  "text": "«¿Qué tengo mañana?».",
+                  "emoji": "2️⃣"
                 },
                 {
                   "tag": "03 · CONTROLA",
                   "title": "Tú decides",
-                  "text": "Puedes quitar el permiso cuando quieras."
+                  "text": "Puedes quitar el permiso cuando quieras.",
+                  "emoji": "🧭"
                 }
               ],
               "level": "Vuelo libre",
@@ -1364,21 +1579,6 @@
                 "Supera el desafío con Nia."
               ],
               "id": "ascension-m4-d26-s1"
-            },
-            {
-              "type": "quiz",
-              "title": "¿Qué es un conector?",
-              "question": "¿Qué hace un conector?",
-              "options": [
-                "Le da a la IA tu contraseña.",
-                "Permite que la IA consulte una app tuya, con tu permiso.",
-                "Borra tus correos.",
-                "Publica por ti sin preguntar."
-              ],
-              "correctIndex": 1,
-              "explanation": "¡Exacto! Tú das el permiso y lo puedes quitar cuando quieras.",
-              "niaHint": "Piensa en un permiso que tú controlas. ¡Inténtalo otra vez!",
-              "id": "ascension-m4-d26-s2"
             },
             {
               "type": "text",
@@ -1398,6 +1598,21 @@
                 ]
               },
               "id": "ascension-m4-d26-s3"
+            },
+            {
+              "type": "quiz",
+              "title": "¿Qué es un conector?",
+              "question": "¿Qué hace un conector?",
+              "options": [
+                "Le da a la IA tu contraseña.",
+                "Permite que la IA consulte una app tuya, con tu permiso.",
+                "Borra tus correos.",
+                "Publica por ti sin preguntar."
+              ],
+              "correctIndex": 1,
+              "explanation": "¡Exacto! Tú das el permiso y lo puedes quitar cuando quieras.",
+              "niaHint": "Piensa en un permiso que tú controlas. ¡Inténtalo otra vez!",
+              "id": "ascension-m4-d26-s2"
             },
             {
               "type": "text",
@@ -1434,7 +1649,10 @@
                     "ok": "No suma nada.",
                     "why": "Conecta solo lo que usas."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "✅",
+                "rightEmoji": "❌"
               },
               "id": "ascension-m4-d26-s4"
             },
@@ -1596,6 +1814,53 @@
             },
             {
               "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "«¿Qué reuniones tengo el lunes?»",
+                    "left": "Calendario",
+                    "right": "Correo",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Tu calendario.",
+                    "why": "Habla de reuniones."
+                  },
+                  {
+                    "text": "«Busca el correo de la reserva del hotel.»",
+                    "left": "Documentos (Drive)",
+                    "right": "Correo",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Tu correo.",
+                    "why": "Habla de un correo."
+                  },
+                  {
+                    "text": "«Resume el documento del proyecto que tengo en Drive.»",
+                    "left": "Documentos (Drive)",
+                    "right": "Calendario",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Tus documentos.",
+                    "why": "Habla de un documento."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "ascension-m4-m5-repaso"
+            },
+            {
+              "type": "text",
               "title": "¡Todo conectado!",
               "content": "Hoy la IA dejó de estar aislada: ahora puede ayudarte con tu correo, tu calendario y tus documentos.",
               "chip": "¡Misión cumplida!",
@@ -1641,17 +1906,20 @@
                 {
                   "tag": "01 · QUÉ",
                   "title": "La tarea",
-                  "text": "«Dame 3 ideas de publicación»."
+                  "text": "«Dame 3 ideas de publicación».",
+                  "emoji": "💡"
                 },
                 {
                   "tag": "02 · CUÁNDO",
                   "title": "La frecuencia",
-                  "text": "«Cada lunes a las 8»."
+                  "text": "«Cada lunes a las 8».",
+                  "emoji": "✅"
                 },
                 {
                   "tag": "03 · RECIBES",
                   "title": "El resultado",
-                  "text": "Te avisa cuando está listo."
+                  "text": "Te avisa cuando está listo.",
+                  "emoji": "📅"
                 }
               ],
               "level": "Vuelo libre",
@@ -1666,21 +1934,6 @@
                 "Supera el desafío con Nia."
               ],
               "id": "ascension-m4-d27-s1"
-            },
-            {
-              "type": "quiz",
-              "title": "¿Qué necesita?",
-              "question": "Para programar una tarea, ¿qué le dices a la IA?",
-              "options": [
-                "Solo «hazlo».",
-                "Qué hacer y cuándo repetirlo.",
-                "Tu contraseña.",
-                "Nada, adivina."
-              ],
-              "correctIndex": 1,
-              "explanation": "¡Bien! Qué hacer y cuándo: las dos piezas de una tarea programada.",
-              "niaHint": "Piensa en una alarma con mensaje. ¡Inténtalo otra vez!",
-              "id": "ascension-m4-d27-s2"
             },
             {
               "type": "text",
@@ -1700,6 +1953,21 @@
                 ]
               },
               "id": "ascension-m4-d27-s3"
+            },
+            {
+              "type": "quiz",
+              "title": "¿Qué necesita?",
+              "question": "Para programar una tarea, ¿qué le dices a la IA?",
+              "options": [
+                "Solo «hazlo».",
+                "Qué hacer y cuándo repetirlo.",
+                "Tu contraseña.",
+                "Nada, adivina."
+              ],
+              "correctIndex": 1,
+              "explanation": "¡Bien! Qué hacer y cuándo: las dos piezas de una tarea programada.",
+              "niaHint": "Piensa en una alarma con mensaje. ¡Inténtalo otra vez!",
+              "id": "ascension-m4-d27-s2"
             },
             {
               "type": "text",
@@ -1736,7 +2004,10 @@
                     "ok": "Constancia sin esfuerzo.",
                     "why": "Se repite."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "✅",
+                "rightEmoji": "❌"
               },
               "id": "ascension-m4-d27-s4"
             },
@@ -1900,6 +2171,53 @@
             },
             {
               "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Resumen de tu agenda del día",
+                    "left": "Cada mañana",
+                    "right": "Cada lunes",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Cada mañana.",
+                    "why": "Es del día."
+                  },
+                  {
+                    "text": "Ideas para tus publicaciones",
+                    "left": "Una vez al mes",
+                    "right": "Cada lunes",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Cada lunes.",
+                    "why": "Para planear la semana."
+                  },
+                  {
+                    "text": "Revisar el avance de tu plan",
+                    "left": "Una vez al mes",
+                    "right": "Cada mañana",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Una vez al mes.",
+                    "why": "Es un repaso grande."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "ascension-m4-m6-repaso"
+            },
+            {
+              "type": "text",
               "title": "¡Piloto automático activado!",
               "content": "Hoy la IA empezó a trabajar sola, en el momento que tú elegiste.",
               "chip": "¡Misión cumplida!",
@@ -1945,17 +2263,20 @@
                 {
                   "tag": "01 · TU HISTORIA",
                   "title": "En un minuto",
-                  "text": "Qué, para quién y por qué."
+                  "text": "Qué, para quién y por qué.",
+                  "emoji": "1️⃣"
                 },
                 {
                   "tag": "02 · PRACTICA",
                   "title": "Con la IA",
-                  "text": "Que te haga preguntas difíciles."
+                  "text": "Que te haga preguntas difíciles.",
+                  "emoji": "2️⃣"
                 },
                 {
                   "tag": "03 · SIGUE",
                   "title": "Tu especialidad",
-                  "text": "MidJourney, ChatGPT, Claude…"
+                  "text": "MidJourney, ChatGPT, Claude…",
+                  "emoji": "🧩"
                 }
               ],
               "level": "Vuelo libre",
@@ -1972,21 +2293,6 @@
               "id": "ascension-m4-d28-s1",
               "badge": "Alas propias",
               "badgeImage": "nivel-4"
-            },
-            {
-              "type": "quiz",
-              "title": "Un minuto",
-              "question": "¿Qué debe tener la presentación de un minuto de tu proyecto?",
-              "options": [
-                "Toda tu vida desde la infancia.",
-                "Qué haces, para quién, por qué es especial y qué pides.",
-                "Solo el precio.",
-                "Muchos datos técnicos."
-              ],
-              "correctIndex": 1,
-              "explanation": "¡Exacto! Corta, clara y con una invitación al final.",
-              "niaHint": "Piensa en lo que alguien necesita saber en un minuto. ¡Inténtalo otra vez!",
-              "id": "ascension-m4-d28-s2"
             },
             {
               "type": "text",
@@ -2006,6 +2312,21 @@
                 ]
               },
               "id": "ascension-m4-d28-s3"
+            },
+            {
+              "type": "quiz",
+              "title": "Un minuto",
+              "question": "¿Qué debe tener la presentación de un minuto de tu proyecto?",
+              "options": [
+                "Toda tu vida desde la infancia.",
+                "Qué haces, para quién, por qué es especial y qué pides.",
+                "Solo el precio.",
+                "Muchos datos técnicos."
+              ],
+              "correctIndex": 1,
+              "explanation": "¡Exacto! Corta, clara y con una invitación al final.",
+              "niaHint": "Piensa en lo que alguien necesita saber en un minuto. ¡Inténtalo otra vez!",
+              "id": "ascension-m4-d28-s2"
             },
             {
               "type": "text",
@@ -2048,7 +2369,10 @@
                     "ok": "Lo aprendiste en la misión 6.",
                     "why": "¡Claro que sí! Misión 6."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "✅",
+                "rightEmoji": "❌"
               },
               "id": "ascension-m4-d28-s5"
             },
@@ -2241,6 +2565,53 @@
                 "text": "«¿Un postre sin culpa? Preparo postres sin azúcar, con ingredientes naturales, para quienes cuidan su salud sin renunciar al sabor. ¡Haz tu pedido esta semana!»\nPreguntas: 1. ¿Cómo sé que de verdad no tiene azúcar? 2. ¿Haces envíos?"
               },
               "id": "ascension-m4-d28-s9"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "MidJourney",
+                    "left": "Imágenes con dirección de arte",
+                    "right": "Prompts como sistema",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Imágenes con dirección de arte.",
+                    "why": "Lo visual."
+                  },
+                  {
+                    "text": "ChatGPT",
+                    "left": "Pensar y decidir mejor",
+                    "right": "Prompts como sistema",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Del prompt suelto al sistema repetible.",
+                    "why": "Los prompts."
+                  },
+                  {
+                    "text": "Claude",
+                    "left": "Pensar y decidir mejor",
+                    "right": "Presentaciones que convencen",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Pensar y decidir mejor.",
+                    "why": "El razonamiento."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "ascension-m4-m7-repaso"
             },
             {
               "type": "text",

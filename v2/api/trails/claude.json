@@ -121,22 +121,26 @@
                 {
                   "tag": "01 · TU SITUACIÓN",
                   "title": "Dónde estás hoy",
-                  "text": "Trabajo, tiempo, dinero."
+                  "text": "Trabajo, tiempo, dinero.",
+                  "emoji": "1️⃣"
                 },
                 {
                   "tag": "02 · LO QUE IMPORTA",
                   "title": "Tu brújula",
-                  "text": "Lo que quieres cuidar."
+                  "text": "Lo que quieres cuidar.",
+                  "emoji": "🧭"
                 },
                 {
                   "tag": "03 · TUS LÍMITES",
                   "title": "Lo que no cambia",
-                  "text": "«No puedo ganar menos»."
+                  "text": "«No puedo ganar menos».",
+                  "emoji": "3️⃣"
                 },
                 {
                   "tag": "04 · QUE PREGUNTE",
                   "title": "Antes de opinar",
-                  "text": "Sin suposiciones."
+                  "text": "Sin suposiciones.",
+                  "emoji": "4️⃣"
                 }
               ],
               "level": "Descubrir",
@@ -153,6 +157,33 @@
                 "Supera el desafío con Nia."
               ],
               "id": "claude-m1-s1"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en Claude",
+              "title": "Contar tu situación",
+              "content": "Le cuentas tu caso con detalle y Claude te pregunta lo que le falta.",
+              "tap": {
+                "tool": "Claude",
+                "frames": [
+                  {
+                    "cap": "Toca el cuadro y cuenta tu situación con detalle.",
+                    "hit": "field",
+                    "type": "Quiero cambiar mi plan de salud. Tengo 67 años y voy al médico cada mes."
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "Quiero cambiar mi plan de salud. Tengo 67 años y voy al médico cada mes."
+                  },
+                  {
+                    "cap": "Claude te pregunta lo que le falta saber: respóndele.",
+                    "hit": "msg",
+                    "ai": "Antes de comparar planes, dos preguntas: ¿tomas algún remedio fijo? ¿Cuánto puedes pagar al mes?"
+                  }
+                ]
+              },
+              "id": "claude-m1-tap"
             },
             {
               "type": "quiz",
@@ -254,7 +285,10 @@
                     "ok": "Es lo que quieres cuidar.",
                     "why": "Le ayuda."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "✅",
+                "rightEmoji": "❌"
               },
               "id": "claude-m1-s4"
             },
@@ -326,27 +360,6 @@
               "id": "claude-m1-s6"
             },
             {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Claude.\n\nChatGPT, Gemini y DeepSeek también te ayudan a pensar una decisión. La habilidad es la misma: **contar tu situación, lo que te importa y tus límites, y pedir que te pregunte**.\n\n**Vas a pensar una mudanza con ChatGPT. ¿Cómo empiezas?**",
-              "options": [
-                "Le pregunto «¿me mudo o no?» y sigo lo que me diga.",
-                "Con mi situación, lo que me importa, y pido que me pregunte.",
-                "No empiezo: pensar decisiones solo se puede hacer con Claude.",
-                "Le pido que elija por mí, para no tener que pensarlo más."
-              ],
-              "correctIndex": 1,
-              "explanation": "¡Exacto! Un buen planteamiento sirve en cualquier IA.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "Sin tu situación, te da una respuesta para cualquiera.",
-                null,
-                "Cualquier IA te ayuda si la planteas bien.",
-                "La decisión es tuya: la IA te ayuda a pensar."
-              ],
-              "id": "claude-m1-s7"
-            },
-            {
               "type": "builder",
               "title": "Arma tu prompt",
               "instruction": "Tu situación: piensas comprar un auto usado, tomas dos autobuses para ir al trabajo y tienes algo ahorrado.",
@@ -395,7 +408,7 @@
                 {
                   "label": "Tu situación",
                   "lower": "tu situación",
-                  "pattern": "\\b(soy|tengo|trabajo|vivo|estudio|actualmente|hoy|ahora|gano|llevo|mi (trabajo|familia|casa|situacion|sueldo|presupuesto))\\b"
+                  "pattern": "\\b(soy|tengo|trabajo|vivo|estudio|estoy|actualmente|hoy|ahora|gano|recibo|llevo|me acabo de \\w+|jubilad\\w*|pensionad\\w*|mis (hijos|nietos)|mi (trabajo|familia|casa|situacion|sueldo|presupuesto|pension|jubilacion|hija|hijo|barrio))\\b"
                 },
                 {
                   "label": "Lo que te importa",
@@ -447,6 +460,53 @@
                 "text": "Gracias por contármelo. Antes de opinar, cuatro preguntas:\n1. ¿Cuántas noches a la semana podrías estudiar sin quitarle horas al sueño?\n2. ¿Prefieres un curso corto o una carrera completa?\n3. ¿Tu empresa tiene un área de diseño a la que podrías pasar?\n4. ¿Cómo sabrías dentro de seis meses que fue una buena decisión?"
               },
               "id": "claude-m1-s9"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Tu situación",
+                    "left": "Saber de dónde partes hoy",
+                    "right": "Tener una brújula para comparar",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Saber de dónde partes hoy.",
+                    "why": "Tu caso no es el de cualquiera."
+                  },
+                  {
+                    "text": "Lo que te importa",
+                    "left": "No rellenar huecos con suposiciones",
+                    "right": "Tener una brújula para comparar",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Tener una brújula para comparar.",
+                    "why": "Así pesa cada opción."
+                  },
+                  {
+                    "text": "Que te pregunte",
+                    "left": "No rellenar huecos con suposiciones",
+                    "right": "Saber de dónde partes hoy",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "No rellenar huecos con suposiciones.",
+                    "why": "Cada respuesta tuya es una suposición menos."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "claude-m1-repaso"
             },
             {
               "type": "text",
@@ -497,22 +557,26 @@
                 {
                   "tag": "01 · TU SITUACIÓN",
                   "title": "Dónde estás hoy",
-                  "text": "Trabajo, tiempo, dinero."
+                  "text": "Trabajo, tiempo, dinero.",
+                  "emoji": "1️⃣"
                 },
                 {
                   "tag": "02 · LO QUE IMPORTA",
                   "title": "Tu brújula",
-                  "text": "Lo que quieres cuidar."
+                  "text": "Lo que quieres cuidar.",
+                  "emoji": "🧭"
                 },
                 {
                   "tag": "03 · TUS LÍMITES",
                   "title": "Lo que no cambia",
-                  "text": "«No puedo ganar menos»."
+                  "text": "«No puedo ganar menos».",
+                  "emoji": "3️⃣"
                 },
                 {
                   "tag": "04 · QUE PREGUNTE",
                   "title": "Antes de opinar",
-                  "text": "Sin suposiciones."
+                  "text": "Sin suposiciones.",
+                  "emoji": "4️⃣"
                 }
               ],
               "level": "Descubrir",
@@ -529,6 +593,33 @@
                 "Supera el desafío con Nia."
               ],
               "id": "claude-m1-s1"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en Claude",
+              "title": "Contar tu situación",
+              "content": "Le cuentas tu caso con detalle y Claude te pregunta lo que le falta.",
+              "tap": {
+                "tool": "Claude",
+                "frames": [
+                  {
+                    "cap": "Toca el cuadro y cuenta tu situación con detalle.",
+                    "hit": "field",
+                    "type": "Quiero cambiar mi plan de salud. Tengo 67 años y voy al médico cada mes."
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "Quiero cambiar mi plan de salud. Tengo 67 años y voy al médico cada mes."
+                  },
+                  {
+                    "cap": "Claude te pregunta lo que le falta saber: respóndele.",
+                    "hit": "msg",
+                    "ai": "Antes de comparar planes, dos preguntas: ¿tomas algún remedio fijo? ¿Cuánto puedes pagar al mes?"
+                  }
+                ]
+              },
+              "id": "claude-m1-tap"
             },
             {
               "type": "quiz",
@@ -630,7 +721,10 @@
                     "ok": "Es lo que quieres cuidar.",
                     "why": "Le ayuda."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "✅",
+                "rightEmoji": "❌"
               },
               "id": "claude-m1-s4"
             },
@@ -702,27 +796,6 @@
               "id": "claude-m1-s6"
             },
             {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Claude.\n\nChatGPT, Gemini y DeepSeek también te ayudan a pensar una decisión. La habilidad es la misma: **contar tu situación, lo que te importa y tus límites, y pedir que te pregunte**.\n\n**Vas a pensar una mudanza con ChatGPT. ¿Cómo empiezas?**",
-              "options": [
-                "Le pregunto «¿me mudo o no?» y sigo lo que me diga.",
-                "Con mi situación, lo que me importa, y pido que me pregunte.",
-                "No empiezo: pensar decisiones solo se puede hacer con Claude.",
-                "Le pido que elija por mí, para no tener que pensarlo más."
-              ],
-              "correctIndex": 1,
-              "explanation": "¡Exacto! Un buen planteamiento sirve en cualquier IA.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "Sin tu situación, te da una respuesta para cualquiera.",
-                null,
-                "Cualquier IA te ayuda si la planteas bien.",
-                "La decisión es tuya: la IA te ayuda a pensar."
-              ],
-              "id": "claude-m1-s7"
-            },
-            {
               "type": "builder",
               "title": "Arma tu prompt",
               "instruction": "Tu situación: piensas comprar un auto usado, tomas dos autobuses para ir al trabajo y tienes algo ahorrado.",
@@ -771,7 +844,7 @@
                 {
                   "label": "Tu situación",
                   "lower": "tu situación",
-                  "pattern": "\\b(soy|tengo|trabajo|vivo|estudio|actualmente|hoy|ahora|gano|llevo|mi (trabajo|familia|casa|situacion|sueldo|presupuesto))\\b"
+                  "pattern": "\\b(soy|tengo|trabajo|vivo|estudio|estoy|actualmente|hoy|ahora|gano|recibo|llevo|me acabo de \\w+|jubilad\\w*|pensionad\\w*|mis (hijos|nietos)|mi (trabajo|familia|casa|situacion|sueldo|presupuesto|pension|jubilacion|hija|hijo|barrio))\\b"
                 },
                 {
                   "label": "Lo que te importa",
@@ -823,6 +896,53 @@
                 "text": "Gracias por contármelo. Antes de opinar, cuatro preguntas:\n1. ¿Cuántas noches a la semana podrías estudiar sin quitarle horas al sueño?\n2. ¿Prefieres un curso corto o una carrera completa?\n3. ¿Tu empresa tiene un área de diseño a la que podrías pasar?\n4. ¿Cómo sabrías dentro de seis meses que fue una buena decisión?"
               },
               "id": "claude-m1-s9"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Tu situación",
+                    "left": "Saber de dónde partes hoy",
+                    "right": "Tener una brújula para comparar",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Saber de dónde partes hoy.",
+                    "why": "Tu caso no es el de cualquiera."
+                  },
+                  {
+                    "text": "Lo que te importa",
+                    "left": "No rellenar huecos con suposiciones",
+                    "right": "Tener una brújula para comparar",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Tener una brújula para comparar.",
+                    "why": "Así pesa cada opción."
+                  },
+                  {
+                    "text": "Que te pregunte",
+                    "left": "No rellenar huecos con suposiciones",
+                    "right": "Saber de dónde partes hoy",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "No rellenar huecos con suposiciones.",
+                    "why": "Cada respuesta tuya es una suposición menos."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "claude-m1-repaso"
             },
             {
               "type": "text",
@@ -873,22 +993,26 @@
                 {
                   "tag": "01 · TU SITUACIÓN",
                   "title": "Dónde estás hoy",
-                  "text": "Trabajo, tiempo, dinero."
+                  "text": "Familia, tiempo, dinero.",
+                  "emoji": "1️⃣"
                 },
                 {
                   "tag": "02 · LO QUE IMPORTA",
                   "title": "Tu brújula",
-                  "text": "Lo que quieres cuidar."
+                  "text": "Lo que quieres cuidar.",
+                  "emoji": "🧭"
                 },
                 {
                   "tag": "03 · TUS LÍMITES",
                   "title": "Lo que no cambia",
-                  "text": "«No puedo ganar menos»."
+                  "text": "«No puedo ganar menos».",
+                  "emoji": "3️⃣"
                 },
                 {
                   "tag": "04 · QUE PREGUNTE",
                   "title": "Antes de opinar",
-                  "text": "Sin suposiciones."
+                  "text": "Sin suposiciones.",
+                  "emoji": "4️⃣"
                 }
               ],
               "level": "Descubrir",
@@ -907,14 +1031,41 @@
               "id": "claude-m1-s1"
             },
             {
+              "type": "text",
+              "chip": "Míralo en Claude",
+              "title": "Contar tu situación",
+              "content": "Le cuentas tu caso con detalle y Claude te pregunta lo que le falta.",
+              "tap": {
+                "tool": "Claude",
+                "frames": [
+                  {
+                    "cap": "Toca el cuadro y cuenta tu situación con detalle.",
+                    "hit": "field",
+                    "type": "Quiero cambiar mi plan de salud. Tengo 67 años y voy al médico cada mes."
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "Quiero cambiar mi plan de salud. Tengo 67 años y voy al médico cada mes."
+                  },
+                  {
+                    "cap": "Claude te pregunta lo que le falta saber: respóndele.",
+                    "hit": "msg",
+                    "ai": "Antes de comparar planes, dos preguntas: ¿tomas algún remedio fijo? ¿Cuánto puedes pagar al mes?"
+                  }
+                ]
+              },
+              "id": "claude-m1-tap"
+            },
+            {
               "type": "quiz",
-              "title": "Una oferta de trabajo",
-              "question": "Te ofrecen un trabajo mejor pagado, pero más lejos de tu casa. ¿Cómo se lo planteas a Claude?",
+              "title": "Mudarte cerca de tu familia",
+              "question": "Tu hija te propone que te mudes a su ciudad, cerca de tus nietos, pero dejarías tu barrio de siempre. ¿Cómo se lo planteas a Claude?",
               "options": [
-                "«¿Debería cambiar de trabajo? Dime qué harías tú en mi lugar, con total sinceridad y sin ningún rodeo.»",
-                "«Trabajo de 8 a 5 y me ofrecen otro mejor pagado y más lejos. Me importa mi tiempo. ¿Lo acepto?»",
-                "«Dame los pros y los contras de cambiar de trabajo en general, que sirvan para cualquier caso.»",
-                "«Trabajo de 8 a 5; me ofrecen otro mejor pagado y más lejos. Me importa mi tiempo. Pregúntame antes.»"
+                "«¿Debería mudarme? Dime qué harías tú en mi lugar, con total sinceridad y sin ningún rodeo.»",
+                "«Vivo hace 30 años en mi barrio y mi hija me propone mudarme cerca de ella. Me importan mis amigos. ¿Me mudo?»",
+                "«Dame los pros y los contras de mudarse en general, que sirvan para cualquier caso.»",
+                "«Vivo hace 30 años en mi barrio; mi hija me propone mudarme cerca de ella. Me importan mis amigos. Pregúntame antes.»"
               ],
               "correctIndex": 3,
               "explanation": "¡Exacto! Tu situación, lo que te importa y que te pregunte antes de opinar. Así su ayuda se ajusta a tu vida.",
@@ -937,11 +1088,11 @@
                   "messages": [
                     {
                       "role": "user",
-                      "text": "¿Debería cambiar de trabajo?"
+                      "text": "¿Debería mudarme?"
                     },
                     {
                       "role": "ai",
-                      "text": "Cambiar de trabajo tiene ventajas, como crecer, y riesgos, como la incertidumbre. Depende de tus objetivos y de tu situación."
+                      "text": "Mudarse tiene ventajas, como estar cerca de la familia, y riesgos, como dejar lo conocido. Depende de tus objetivos y de tu situación."
                     }
                   ],
                   "label": "Planteamiento general",
@@ -952,11 +1103,11 @@
                   "messages": [
                     {
                       "role": "user",
-                      "text": "Trabajo de 8 a 5 en una oficina. Me ofrecen otro trabajo mejor pagado, pero a una hora y media de mi casa. Me importa tener tiempo para mi familia y no puedo ganar menos de lo que gano hoy. Antes de opinar, hazme las preguntas que necesites."
+                      "text": "Vivo hace 30 años en mi barrio, cerca de mis amigos y de mi médico. Mi hija me propone mudarme a su ciudad, a tres horas de aquí, para estar cerca de mis nietos. Me importa no quedarme sin vida propia y no gastar más de lo que gasto hoy. Antes de opinar, hazme las preguntas que necesites."
                     },
                     {
                       "role": "ai",
-                      "text": "Gracias por el contexto. Antes de opinar, tres preguntas:\n1. ¿Cuánto más pagan, y cuánto gastarías en transporte?\n2. ¿El trabajo nuevo permite algún día desde casa?\n3. ¿Qué te haría sentir, dentro de un año, que fue una buena decisión?"
+                      "text": "Gracias por el contexto. Antes de opinar, tres preguntas:\n1. ¿Cuánto costaría vivir allá, frente a lo que gastas hoy?\n2. ¿Podrías pasar unas semanas allá antes de decidir?\n3. ¿Qué te haría sentir, dentro de un año, que fue una buena decisión?"
                     }
                   ],
                   "label": "Planteamiento claro",
@@ -977,7 +1128,7 @@
                 "done": "Le ayuda lo concreto de tu vida; lo general o lo vago, no.",
                 "cards": [
                   {
-                    "text": "«Trabajo de 7 a 3 y tengo libres las tardes»",
+                    "text": "«Camino todas las mañanas y tengo libres las tardes»",
                     "side": "left",
                     "ok": "Es tu situación concreta.",
                     "why": "Le ayuda."
@@ -1006,7 +1157,10 @@
                     "ok": "Es lo que quieres cuidar.",
                     "why": "Le ayuda."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "✅",
+                "rightEmoji": "❌"
               },
               "id": "claude-m1-s4"
             },
@@ -1078,30 +1232,9 @@
               "id": "claude-m1-s6"
             },
             {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Claude.\n\nChatGPT, Gemini y DeepSeek también te ayudan a pensar una decisión. La habilidad es la misma: **contar tu situación, lo que te importa y tus límites, y pedir que te pregunte**.\n\n**Vas a pensar una mudanza con ChatGPT. ¿Cómo empiezas?**",
-              "options": [
-                "Le pregunto «¿me mudo o no?» y sigo lo que me diga.",
-                "Con mi situación, lo que me importa, y pido que me pregunte.",
-                "No empiezo: pensar decisiones solo se puede hacer con Claude.",
-                "Le pido que elija por mí, para no tener que pensarlo más."
-              ],
-              "correctIndex": 1,
-              "explanation": "¡Exacto! Un buen planteamiento sirve en cualquier IA.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "Sin tu situación, te da una respuesta para cualquiera.",
-                null,
-                "Cualquier IA te ayuda si la planteas bien.",
-                "La decisión es tuya: la IA te ayuda a pensar."
-              ],
-              "id": "claude-m1-s7"
-            },
-            {
               "type": "builder",
               "title": "Arma tu prompt",
-              "instruction": "Tu situación: piensas comprar un auto usado, tomas dos autobuses para ir al trabajo y tienes algo ahorrado.",
+              "instruction": "Tu situación: piensas comprar un auto usado, tomas dos autobuses para ir al médico y a ver a tu familia y tienes algo ahorrado.",
               "sentence": "___. ___. ___.",
               "groups": [
                 {
@@ -1147,7 +1280,7 @@
                 {
                   "label": "Tu situación",
                   "lower": "tu situación",
-                  "pattern": "\\b(soy|tengo|trabajo|vivo|estudio|actualmente|hoy|ahora|gano|llevo|mi (trabajo|familia|casa|situacion|sueldo|presupuesto))\\b"
+                  "pattern": "\\b(soy|tengo|trabajo|vivo|estudio|estoy|actualmente|hoy|ahora|gano|recibo|llevo|me acabo de \\w+|jubilad\\w*|pensionad\\w*|mis (hijos|nietos)|mi (trabajo|familia|casa|situacion|sueldo|presupuesto|pension|jubilacion|hija|hijo|barrio))\\b"
                 },
                 {
                   "label": "Lo que te importa",
@@ -1161,7 +1294,7 @@
                 }
               ],
               "suggestion": [
-                "Te propongo: «Trabajo en una oficina de 8 a 5 y estoy pensando en estudiar diseño por las noches. Me importa crecer, pero no quiero descuidar mi salud. Antes de opinar, hazme las preguntas que necesites.»",
+                "Te propongo: «Me acabo de jubilar y estoy pensando en tomar clases de pintura por las tardes. Me importa disfrutar, pero no quiero gastar de más. Antes de opinar, hazme las preguntas que necesites.»",
                 "¡Ahora inténtalo tú con tu propia decisión! Usa mi sugerencia como inspiración."
               ],
               "replies": {
@@ -1196,9 +1329,56 @@
               "answer": {
                 "tool": "Claude",
                 "label": "Así podría responderte Claude",
-                "text": "Gracias por contármelo. Antes de opinar, cuatro preguntas:\n1. ¿Cuántas noches a la semana podrías estudiar sin quitarle horas al sueño?\n2. ¿Prefieres un curso corto o una carrera completa?\n3. ¿Tu empresa tiene un área de diseño a la que podrías pasar?\n4. ¿Cómo sabrías dentro de seis meses que fue una buena decisión?"
+                "text": "Gracias por contármelo. Antes de opinar, cuatro preguntas:\n1. ¿Cuántas tardes a la semana te gustaría ir?\n2. ¿Prefieres un taller en grupo o clases particulares?\n3. ¿Hay un centro cultural o un club cerca de tu casa?\n4. ¿Cómo sabrías dentro de seis meses que fue una buena decisión?"
               },
               "id": "claude-m1-s9"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Tu situación",
+                    "left": "Saber de dónde partes hoy",
+                    "right": "Tener una brújula para comparar",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Saber de dónde partes hoy.",
+                    "why": "Tu caso no es el de cualquiera."
+                  },
+                  {
+                    "text": "Lo que te importa",
+                    "left": "No rellenar huecos con suposiciones",
+                    "right": "Tener una brújula para comparar",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Tener una brújula para comparar.",
+                    "why": "Así pesa cada opción."
+                  },
+                  {
+                    "text": "Que te pregunte",
+                    "left": "No rellenar huecos con suposiciones",
+                    "right": "Saber de dónde partes hoy",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "No rellenar huecos con suposiciones.",
+                    "why": "Cada respuesta tuya es una suposición menos."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "claude-m1-repaso"
             },
             {
               "type": "text",
@@ -1256,22 +1436,26 @@
                 {
                   "tag": "01 · A FAVOR Y EN CONTRA",
                   "title": "Por separado",
-                  "text": "Sin mezclarlos."
+                  "text": "Sin mezclarlos.",
+                  "emoji": "1️⃣"
                 },
                 {
                   "tag": "02 · ESCENARIOS",
                   "title": "Bien, mal, probable",
-                  "text": "Te prepara."
+                  "text": "Te prepara.",
+                  "emoji": "2️⃣"
                 },
                 {
                   "tag": "03 · LA CONTRARIA",
                   "title": "Abogado del diablo",
-                  "text": "Tus puntos ciegos."
+                  "text": "Tus puntos ciegos.",
+                  "emoji": "3️⃣"
                 },
                 {
                   "tag": "04 · LAS OTRAS PERSONAS",
                   "title": "A quién afecta",
-                  "text": "Casi nunca es solo tuya."
+                  "text": "Casi nunca es solo tuya.",
+                  "emoji": "4️⃣"
                 }
               ],
               "level": "Descubrir",
@@ -1288,6 +1472,52 @@
                 "Supera el desafío con Nia."
               ],
               "id": "claude-m2-s1"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en Claude",
+              "title": "El pensamiento extendido",
+              "content": "Activas un modo en el que Claude piensa con más calma antes de responder.",
+              "tap": {
+                "tool": "Claude",
+                "frames": [
+                  {
+                    "cap": "Toca el botón **＋**.",
+                    "hit": "plus"
+                  },
+                  {
+                    "cap": "Activa **Pensamiento extendido** (si tu cuenta lo tiene).",
+                    "hit": "item:2",
+                    "menu": {
+                      "items": [
+                        "📎 Subir archivo",
+                        "📷 Foto",
+                        "💡 Pensamiento extendido"
+                      ],
+                      "pick": 2,
+                      "on": [
+                        2
+                      ]
+                    }
+                  },
+                  {
+                    "cap": "Escribe tu pregunta.",
+                    "hit": "field",
+                    "type": "Quiero mudarme cerca de mi hija. Míralo desde todos los ángulos."
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "Quiero mudarme cerca de mi hija. Míralo desde todos los ángulos."
+                  },
+                  {
+                    "cap": "Primero verás **«Pensando…»** y después la respuesta, por partes.",
+                    "hit": "msg",
+                    "ai": "Lo pensé desde cuatro lados: **dinero, salud, compañía y costumbres**. Empecemos por el dinero…"
+                  }
+                ]
+              },
+              "id": "claude-m2-tap"
             },
             {
               "type": "quiz",
@@ -1370,7 +1600,10 @@
                     "ok": "Es tu situación.",
                     "why": "Es un argumento."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "✅",
+                "rightEmoji": "🚩"
               },
               "id": "claude-m2-s4"
             },
@@ -1440,27 +1673,6 @@
               "explanation": "¡Muy bien! Con este pedido miras tu decisión completa.",
               "niaHint": "Busca las opciones que abren la mirada, no las que la cierran. ¡Inténtalo otra vez!",
               "id": "claude-m2-s6"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Claude.\n\nChatGPT, Gemini y DeepSeek también tienen un modo que piensa más antes de responder. **En la cuenta gratis suele tener límites de uso.**\n\n**¿Cuándo vale la pena el modo que piensa más, en cualquier IA?**",
-              "options": [
-                "Siempre, también para un saludo o una traducción rápida.",
-                "Nunca: responde exactamente lo mismo que el modo rápido.",
-                "Cuando la decisión tiene muchos factores que se cruzan.",
-                "Solo si pagas: en ninguna cuenta gratis se puede usar."
-              ],
-              "correctIndex": 2,
-              "explanation": "¡Exacto! Muchos factores que se cruzan: ahí vale la pena que piense con calma.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "Para lo sencillo no hace falta: tarda más.",
-                "En decisiones con muchos factores, ayuda.",
-                null,
-                "En varias IA está en la cuenta gratis, con límites."
-              ],
-              "id": "claude-m2-s7"
             },
             {
               "type": "builder",
@@ -1563,6 +1775,53 @@
                 "text": "**A favor:** creces sin dejar tu trabajo.\n**En contra:** menos descanso entre semana.\n**Escenarios:** si sale bien, cambias de área en un año; si sale mal, te agotas y lo dejas; lo más probable, unos meses difíciles hasta encontrar tu ritmo.\n**Lo que quizá no estás viendo:** ¿cuánto cuesta el curso completo, no solo el primer mes?"
               },
               "id": "claude-m2-s9"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "A favor y en contra",
+                    "left": "¿Qué suma y qué resta, por separado?",
+                    "right": "¿Qué pasa si sale bien, mal o normal?",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "¿Qué suma y qué resta, por separado?.",
+                    "why": "Así no se mezclan."
+                  },
+                  {
+                    "text": "Escenarios",
+                    "left": "¿Cuáles son las mejores razones para no hacerlo?",
+                    "right": "¿Qué pasa si sale bien, mal o normal?",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "¿Qué pasa si sale bien, mal o normal?.",
+                    "why": "Te prepara para cada caso."
+                  },
+                  {
+                    "text": "La contraria",
+                    "left": "¿Cuáles son las mejores razones para no hacerlo?",
+                    "right": "¿Qué suma y qué resta, por separado?",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "¿Cuáles son las mejores razones para no hacerlo?.",
+                    "why": "Te muestra tus puntos ciegos."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "claude-m2-repaso"
             },
             {
               "type": "text",
@@ -1613,22 +1872,26 @@
                 {
                   "tag": "01 · A FAVOR Y EN CONTRA",
                   "title": "Por separado",
-                  "text": "Sin mezclarlos."
+                  "text": "Sin mezclarlos.",
+                  "emoji": "1️⃣"
                 },
                 {
                   "tag": "02 · ESCENARIOS",
                   "title": "Bien, mal, probable",
-                  "text": "Te prepara."
+                  "text": "Te prepara.",
+                  "emoji": "2️⃣"
                 },
                 {
                   "tag": "03 · LA CONTRARIA",
                   "title": "Abogado del diablo",
-                  "text": "Tus puntos ciegos."
+                  "text": "Tus puntos ciegos.",
+                  "emoji": "3️⃣"
                 },
                 {
                   "tag": "04 · LAS OTRAS PERSONAS",
                   "title": "A quién afecta",
-                  "text": "Casi nunca es solo tuya."
+                  "text": "Casi nunca es solo tuya.",
+                  "emoji": "4️⃣"
                 }
               ],
               "level": "Descubrir",
@@ -1645,6 +1908,52 @@
                 "Supera el desafío con Nia."
               ],
               "id": "claude-m2-s1"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en Claude",
+              "title": "El pensamiento extendido",
+              "content": "Activas un modo en el que Claude piensa con más calma antes de responder.",
+              "tap": {
+                "tool": "Claude",
+                "frames": [
+                  {
+                    "cap": "Toca el botón **＋**.",
+                    "hit": "plus"
+                  },
+                  {
+                    "cap": "Activa **Pensamiento extendido** (si tu cuenta lo tiene).",
+                    "hit": "item:2",
+                    "menu": {
+                      "items": [
+                        "📎 Subir archivo",
+                        "📷 Foto",
+                        "💡 Pensamiento extendido"
+                      ],
+                      "pick": 2,
+                      "on": [
+                        2
+                      ]
+                    }
+                  },
+                  {
+                    "cap": "Escribe tu pregunta.",
+                    "hit": "field",
+                    "type": "Quiero mudarme cerca de mi hija. Míralo desde todos los ángulos."
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "Quiero mudarme cerca de mi hija. Míralo desde todos los ángulos."
+                  },
+                  {
+                    "cap": "Primero verás **«Pensando…»** y después la respuesta, por partes.",
+                    "hit": "msg",
+                    "ai": "Lo pensé desde cuatro lados: **dinero, salud, compañía y costumbres**. Empecemos por el dinero…"
+                  }
+                ]
+              },
+              "id": "claude-m2-tap"
             },
             {
               "type": "quiz",
@@ -1727,7 +2036,10 @@
                     "ok": "Es tu situación.",
                     "why": "Es un argumento."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "✅",
+                "rightEmoji": "🚩"
               },
               "id": "claude-m2-s4"
             },
@@ -1797,27 +2109,6 @@
               "explanation": "¡Muy bien! Con este pedido miras tu decisión completa.",
               "niaHint": "Busca las opciones que abren la mirada, no las que la cierran. ¡Inténtalo otra vez!",
               "id": "claude-m2-s6"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Claude.\n\nChatGPT, Gemini y DeepSeek también tienen un modo que piensa más antes de responder. **En la cuenta gratis suele tener límites de uso.**\n\n**¿Cuándo vale la pena el modo que piensa más, en cualquier IA?**",
-              "options": [
-                "Siempre, también para un saludo o una traducción rápida.",
-                "Nunca: responde exactamente lo mismo que el modo rápido.",
-                "Cuando la decisión tiene muchos factores que se cruzan.",
-                "Solo si pagas: en ninguna cuenta gratis se puede usar."
-              ],
-              "correctIndex": 2,
-              "explanation": "¡Exacto! Muchos factores que se cruzan: ahí vale la pena que piense con calma.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "Para lo sencillo no hace falta: tarda más.",
-                "En decisiones con muchos factores, ayuda.",
-                null,
-                "En varias IA está en la cuenta gratis, con límites."
-              ],
-              "id": "claude-m2-s7"
             },
             {
               "type": "builder",
@@ -1920,6 +2211,53 @@
                 "text": "**A favor:** creces sin dejar tu trabajo.\n**En contra:** menos descanso entre semana.\n**Escenarios:** si sale bien, cambias de área en un año; si sale mal, te agotas y lo dejas; lo más probable, unos meses difíciles hasta encontrar tu ritmo.\n**Lo que quizá no estás viendo:** ¿cuánto cuesta el curso completo, no solo el primer mes?"
               },
               "id": "claude-m2-s9"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "A favor y en contra",
+                    "left": "¿Qué suma y qué resta, por separado?",
+                    "right": "¿Qué pasa si sale bien, mal o normal?",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "¿Qué suma y qué resta, por separado?.",
+                    "why": "Así no se mezclan."
+                  },
+                  {
+                    "text": "Escenarios",
+                    "left": "¿Cuáles son las mejores razones para no hacerlo?",
+                    "right": "¿Qué pasa si sale bien, mal o normal?",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "¿Qué pasa si sale bien, mal o normal?.",
+                    "why": "Te prepara para cada caso."
+                  },
+                  {
+                    "text": "La contraria",
+                    "left": "¿Cuáles son las mejores razones para no hacerlo?",
+                    "right": "¿Qué suma y qué resta, por separado?",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "¿Cuáles son las mejores razones para no hacerlo?.",
+                    "why": "Te muestra tus puntos ciegos."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "claude-m2-repaso"
             },
             {
               "type": "text",
@@ -1970,22 +2308,26 @@
                 {
                   "tag": "01 · A FAVOR Y EN CONTRA",
                   "title": "Por separado",
-                  "text": "Sin mezclarlos."
+                  "text": "Sin mezclarlos.",
+                  "emoji": "1️⃣"
                 },
                 {
                   "tag": "02 · ESCENARIOS",
                   "title": "Bien, mal, probable",
-                  "text": "Te prepara."
+                  "text": "Te prepara.",
+                  "emoji": "2️⃣"
                 },
                 {
                   "tag": "03 · LA CONTRARIA",
                   "title": "Abogado del diablo",
-                  "text": "Tus puntos ciegos."
+                  "text": "Tus puntos ciegos.",
+                  "emoji": "3️⃣"
                 },
                 {
                   "tag": "04 · LAS OTRAS PERSONAS",
                   "title": "A quién afecta",
-                  "text": "Casi nunca es solo tuya."
+                  "text": "Casi nunca es solo tuya.",
+                  "emoji": "4️⃣"
                 }
               ],
               "level": "Descubrir",
@@ -2002,6 +2344,52 @@
                 "Supera el desafío con Nia."
               ],
               "id": "claude-m2-s1"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en Claude",
+              "title": "El pensamiento extendido",
+              "content": "Activas un modo en el que Claude piensa con más calma antes de responder.",
+              "tap": {
+                "tool": "Claude",
+                "frames": [
+                  {
+                    "cap": "Toca el botón **＋**.",
+                    "hit": "plus"
+                  },
+                  {
+                    "cap": "Activa **Pensamiento extendido** (si tu cuenta lo tiene).",
+                    "hit": "item:2",
+                    "menu": {
+                      "items": [
+                        "📎 Subir archivo",
+                        "📷 Foto",
+                        "💡 Pensamiento extendido"
+                      ],
+                      "pick": 2,
+                      "on": [
+                        2
+                      ]
+                    }
+                  },
+                  {
+                    "cap": "Escribe tu pregunta.",
+                    "hit": "field",
+                    "type": "Quiero mudarme cerca de mi hija. Míralo desde todos los ángulos."
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "Quiero mudarme cerca de mi hija. Míralo desde todos los ángulos."
+                  },
+                  {
+                    "cap": "Primero verás **«Pensando…»** y después la respuesta, por partes.",
+                    "hit": "msg",
+                    "ai": "Lo pensé desde cuatro lados: **dinero, salud, compañía y costumbres**. Empecemos por el dinero…"
+                  }
+                ]
+              },
+              "id": "claude-m2-tap"
             },
             {
               "type": "quiz",
@@ -2033,11 +2421,11 @@
                 "messages": [
                   {
                     "role": "user",
-                    "text": "Piensa con calma, paso a paso: ¿qué hay a favor y en contra de mudarme a una ciudad más pequeña y trabajar a distancia? Dame tres escenarios y dime qué no estoy viendo."
+                    "text": "Piensa con calma, paso a paso: ¿qué hay a favor y en contra de mudarme a un pueblo más tranquilo ahora que me jubilé? Dame tres escenarios y dime qué no estoy viendo."
                   },
                   {
                     "role": "ai",
-                    "text": "**A favor:** vivienda más barata y más calma.\n**En contra:** menos opciones si pierdes el trabajo a distancia.\n**Escenarios:**\n• Si sale bien: ahorras y vives con menos prisa.\n• Si sale mal: te sientes lejos de todo y vuelves.\n• Lo más probable: un primer año de adaptación.\n**Lo que quizá no estás viendo:** ¿qué pasa con tus amistades y con tus citas médicas?"
+                    "text": "**A favor:** vivienda más barata y más calma.\n**En contra:** menos médicos y servicios cerca.\n**Escenarios:**\n• Si sale bien: ahorras y vives con menos prisa.\n• Si sale mal: te sientes lejos de todo y vuelves.\n• Lo más probable: un primer año de adaptación.\n**Lo que quizá no estás viendo:** ¿qué pasa con tus amistades y con tus citas médicas?"
                   }
                 ]
               },
@@ -2079,12 +2467,15 @@
                     "why": "Es ruido."
                   },
                   {
-                    "text": "«Mi trabajo me deja trabajar a distancia»",
+                    "text": "«Recibo mi pensión cada mes»",
                     "side": "left",
                     "ok": "Es tu situación.",
                     "why": "Es un argumento."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "✅",
+                "rightEmoji": "🚩"
               },
               "id": "claude-m2-s4"
             },
@@ -2156,30 +2547,9 @@
               "id": "claude-m2-s6"
             },
             {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Claude.\n\nChatGPT, Gemini y DeepSeek también tienen un modo que piensa más antes de responder. **En la cuenta gratis suele tener límites de uso.**\n\n**¿Cuándo vale la pena el modo que piensa más, en cualquier IA?**",
-              "options": [
-                "Siempre, también para un saludo o una traducción rápida.",
-                "Nunca: responde exactamente lo mismo que el modo rápido.",
-                "Cuando la decisión tiene muchos factores que se cruzan.",
-                "Solo si pagas: en ninguna cuenta gratis se puede usar."
-              ],
-              "correctIndex": 2,
-              "explanation": "¡Exacto! Muchos factores que se cruzan: ahí vale la pena que piense con calma.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "Para lo sencillo no hace falta: tarda más.",
-                "En decisiones con muchos factores, ayuda.",
-                null,
-                "En varias IA está en la cuenta gratis, con límites."
-              ],
-              "id": "claude-m2-s7"
-            },
-            {
               "type": "builder",
               "title": "Arma tu prompt",
-              "instruction": "Tu situación: te ofrecen un ascenso con más sueldo, pero con viajes cada semana.",
+              "instruction": "Tu situación: tu hijo te pide que cuides a tus nietos tres tardes a la semana, pero querías empezar clases de baile.",
               "sentence": "___: ¿___? ___.",
               "groups": [
                 {
@@ -2193,9 +2563,9 @@
                 {
                   "label": "Pregunta",
                   "options": [
-                    "Qué hay a favor y en contra del ascenso con viajes",
-                    "Cuál es el mejor trabajo del mundo",
-                    "Cómo pedir un aumento"
+                    "Qué hay a favor y en contra de cuidar a mis nietos tres tardes",
+                    "Cuál es el mejor plan del mundo",
+                    "Cómo decir que no"
                   ]
                 },
                 {
@@ -2209,7 +2579,7 @@
               ],
               "answers": [
                 "Piensa con calma, paso a paso",
-                "Qué hay a favor y en contra del ascenso con viajes",
+                "Qué hay a favor y en contra de cuidar a mis nietos tres tardes",
                 "Y haz de abogado del diablo"
               ],
               "explanation": "¡Así se mira una decisión completa!",
@@ -2239,7 +2609,7 @@
                 }
               ],
               "suggestion": [
-                "Te propongo: «Estoy pensando en estudiar diseño por las noches. Piensa con calma y dame lo que hay a favor y en contra, tres escenarios (si sale bien, si sale mal y lo más probable) y haz de abogado del diablo: ¿qué no estoy viendo?»",
+                "Te propongo: «Estoy pensando en tomar clases de pintura por las tardes. Piensa con calma y dame lo que hay a favor y en contra, tres escenarios (si sale bien, si sale mal y lo más probable) y haz de abogado del diablo: ¿qué no estoy viendo?»",
                 "¡Ahora inténtalo tú con tu propia decisión! Usa mi sugerencia como inspiración."
               ],
               "replies": {
@@ -2274,9 +2644,56 @@
               "answer": {
                 "tool": "Claude",
                 "label": "Así podría responderte Claude",
-                "text": "**A favor:** creces sin dejar tu trabajo.\n**En contra:** menos descanso entre semana.\n**Escenarios:** si sale bien, cambias de área en un año; si sale mal, te agotas y lo dejas; lo más probable, unos meses difíciles hasta encontrar tu ritmo.\n**Lo que quizá no estás viendo:** ¿cuánto cuesta el curso completo, no solo el primer mes?"
+                "text": "**A favor:** haces algo que te gusta y conoces gente nueva.\n**En contra:** menos tardes libres para otras cosas.\n**Escenarios:** si sale bien, en unos meses pintas tus propios cuadros; si sale mal, te cansas y lo dejas; lo más probable, unas semanas de práctica hasta tomarle el gusto.\n**Lo que quizá no estás viendo:** ¿cuánto cuestan los materiales, no solo la clase?"
               },
               "id": "claude-m2-s9"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "A favor y en contra",
+                    "left": "¿Qué suma y qué resta, por separado?",
+                    "right": "¿Qué pasa si sale bien, mal o normal?",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "¿Qué suma y qué resta, por separado?.",
+                    "why": "Así no se mezclan."
+                  },
+                  {
+                    "text": "Escenarios",
+                    "left": "¿Cuáles son las mejores razones para no hacerlo?",
+                    "right": "¿Qué pasa si sale bien, mal o normal?",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "¿Qué pasa si sale bien, mal o normal?.",
+                    "why": "Te prepara para cada caso."
+                  },
+                  {
+                    "text": "La contraria",
+                    "left": "¿Cuáles son las mejores razones para no hacerlo?",
+                    "right": "¿Qué suma y qué resta, por separado?",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "¿Cuáles son las mejores razones para no hacerlo?.",
+                    "why": "Te muestra tus puntos ciegos."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "claude-m2-repaso"
             },
             {
               "type": "text",
@@ -2334,22 +2751,26 @@
                 {
                   "tag": "01 · EL DATO INVENTADO",
                   "title": "Sin fuente",
-                  "text": "Suena preciso."
+                  "text": "Suena preciso.",
+                  "emoji": "🔗"
                 },
                 {
                   "tag": "02 · LA SUPOSICIÓN",
                   "title": "Algo que no dijiste",
-                  "text": "Dado por hecho."
+                  "text": "Dado por hecho.",
+                  "emoji": "2️⃣"
                 },
                 {
                   "tag": "03 · EL SALTO",
                   "title": "No se sigue",
-                  "text": "De A a Z sin razones."
+                  "text": "De A a Z sin razones.",
+                  "emoji": "3️⃣"
                 },
                 {
                   "tag": "04 · LA PREGUNTA",
                   "title": "¿Qué tan seguro estás?",
-                  "text": "Que separe lo que sabe."
+                  "text": "Que separe lo que sabe.",
+                  "emoji": "🔎"
                 }
               ],
               "level": "Practicar",
@@ -2368,6 +2789,39 @@
                 "Supera el desafío con Nia."
               ],
               "id": "claude-m3-s1"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en Claude",
+              "title": "Pedirle que se revise",
+              "content": "Después de una respuesta, le pides que separe lo que sabe de lo que supone.",
+              "tap": {
+                "tool": "Claude",
+                "frames": [
+                  {
+                    "cap": "Lee la respuesta que te dio.",
+                    "hit": "msg",
+                    "user": "¿Cuánto me cuesta el viaje a la costa?",
+                    "ai": "Unos $900.000 con pasajes y hotel."
+                  },
+                  {
+                    "cap": "Pídele que se revise.",
+                    "hit": "field",
+                    "type": "¿Qué datos sabes y cuáles supones? Revisa tu respuesta."
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "¿Qué datos sabes y cuáles supones? Revisa tu respuesta."
+                  },
+                  {
+                    "cap": "Te dice qué confirmar: compruébalo tú.",
+                    "hit": "msg",
+                    "ai": "El precio del pasaje **lo supuse**. Confírmalo en la página de la empresa antes de decidir."
+                  }
+                ]
+              },
+              "id": "claude-m3-tap"
             },
             {
               "type": "quiz",
@@ -2469,7 +2923,10 @@
                     "ok": "Nunca le hablaste de ahorros.",
                     "why": "Lo supone."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "✅",
+                "rightEmoji": "🚩"
               },
               "id": "claude-m3-s5"
             },
@@ -2558,27 +3015,6 @@
               "explanation": "¡Muy bien! Datos, supuestos y seguridad: así revisas.",
               "niaHint": "Piensa en los tres fallos y en la pregunta final. ¡Inténtalo otra vez!",
               "id": "claude-m3-s8"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Claude.\n\nTodas las IA pueden equivocarse: ChatGPT, Gemini, DeepSeek y también Claude. **La revisión es tuya en todas.**\n\n**Gemini te da un dato con mucha seguridad y sin fuente. ¿Qué haces?**",
-              "options": [
-                "Lo acepto: con tanta seguridad, seguro que el dato es cierto.",
-                "Le pido el mismo dato diez veces, hasta que me lo repita siempre igual.",
-                "Dejo de usar Gemini: una IA que se equivoca no sirve nunca.",
-                "Le pregunto de dónde sale y lo compruebo en una fuente seria."
-              ],
-              "correctIndex": 3,
-              "explanation": "¡Exacto! Preguntar y comprobar: sirve en cualquier IA.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "La seguridad no prueba nada.",
-                "Repetirlo no lo comprueba.",
-                "Sirve, si revisas lo que importa.",
-                null
-              ],
-              "id": "claude-m3-s9"
             },
             {
               "type": "builder",
@@ -2681,6 +3117,53 @@
                 "text": "Revisé mi respuesta:\n• **Posible error:** di por hecho que podías estudiar cinco noches; nunca me lo dijiste.\n• **Supuesto:** que tu empresa valoraría el título. Conviene preguntarlo.\n• **Seguro:** un curso corto te deja probar antes de comprometerte.\n• **Sin datos:** los precios de los cursos. Revísalos en la página de cada instituto."
               },
               "id": "claude-m3-s11"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Un número muy preciso sin fuente",
+                    "left": "¿De dónde sale esa cifra?",
+                    "right": "¿Por qué das eso por hecho?",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "¿De dónde sale esa cifra?.",
+                    "why": "Puede ser inventada."
+                  },
+                  {
+                    "text": "Algo que nunca le contaste",
+                    "left": "¿Qué razones te llevan hasta ahí?",
+                    "right": "¿Por qué das eso por hecho?",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "¿Por qué das eso por hecho?.",
+                    "why": "Puede ser una suposición."
+                  },
+                  {
+                    "text": "Una conclusión que llega muy lejos",
+                    "left": "¿Qué razones te llevan hasta ahí?",
+                    "right": "¿De dónde sale esa cifra?",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "¿Qué razones te llevan hasta ahí?.",
+                    "why": "Puede ser un salto."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "claude-m3-repaso"
             },
             {
               "type": "text",
@@ -2731,22 +3214,26 @@
                 {
                   "tag": "01 · EL DATO INVENTADO",
                   "title": "Sin fuente",
-                  "text": "Suena preciso."
+                  "text": "Suena preciso.",
+                  "emoji": "🔗"
                 },
                 {
                   "tag": "02 · LA SUPOSICIÓN",
                   "title": "Algo que no dijiste",
-                  "text": "Dado por hecho."
+                  "text": "Dado por hecho.",
+                  "emoji": "2️⃣"
                 },
                 {
                   "tag": "03 · EL SALTO",
                   "title": "No se sigue",
-                  "text": "De A a Z sin razones."
+                  "text": "De A a Z sin razones.",
+                  "emoji": "3️⃣"
                 },
                 {
                   "tag": "04 · LA PREGUNTA",
                   "title": "¿Qué tan seguro estás?",
-                  "text": "Que separe lo que sabe."
+                  "text": "Que separe lo que sabe.",
+                  "emoji": "🔎"
                 }
               ],
               "level": "Practicar",
@@ -2765,6 +3252,39 @@
                 "Supera el desafío con Nia."
               ],
               "id": "claude-m3-s1"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en Claude",
+              "title": "Pedirle que se revise",
+              "content": "Después de una respuesta, le pides que separe lo que sabe de lo que supone.",
+              "tap": {
+                "tool": "Claude",
+                "frames": [
+                  {
+                    "cap": "Lee la respuesta que te dio.",
+                    "hit": "msg",
+                    "user": "¿Cuánto me cuesta el viaje a la costa?",
+                    "ai": "Unos $900.000 con pasajes y hotel."
+                  },
+                  {
+                    "cap": "Pídele que se revise.",
+                    "hit": "field",
+                    "type": "¿Qué datos sabes y cuáles supones? Revisa tu respuesta."
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "¿Qué datos sabes y cuáles supones? Revisa tu respuesta."
+                  },
+                  {
+                    "cap": "Te dice qué confirmar: compruébalo tú.",
+                    "hit": "msg",
+                    "ai": "El precio del pasaje **lo supuse**. Confírmalo en la página de la empresa antes de decidir."
+                  }
+                ]
+              },
+              "id": "claude-m3-tap"
             },
             {
               "type": "quiz",
@@ -2866,7 +3386,10 @@
                     "ok": "Nunca le hablaste de ahorros.",
                     "why": "Lo supone."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "✅",
+                "rightEmoji": "🚩"
               },
               "id": "claude-m3-s5"
             },
@@ -2955,27 +3478,6 @@
               "explanation": "¡Muy bien! Datos, supuestos y seguridad: así revisas.",
               "niaHint": "Piensa en los tres fallos y en la pregunta final. ¡Inténtalo otra vez!",
               "id": "claude-m3-s8"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Claude.\n\nTodas las IA pueden equivocarse: ChatGPT, Gemini, DeepSeek y también Claude. **La revisión es tuya en todas.**\n\n**Gemini te da un dato con mucha seguridad y sin fuente. ¿Qué haces?**",
-              "options": [
-                "Lo acepto: con tanta seguridad, seguro que el dato es cierto.",
-                "Le pido el mismo dato diez veces, hasta que me lo repita siempre igual.",
-                "Dejo de usar Gemini: una IA que se equivoca no sirve nunca.",
-                "Le pregunto de dónde sale y lo compruebo en una fuente seria."
-              ],
-              "correctIndex": 3,
-              "explanation": "¡Exacto! Preguntar y comprobar: sirve en cualquier IA.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "La seguridad no prueba nada.",
-                "Repetirlo no lo comprueba.",
-                "Sirve, si revisas lo que importa.",
-                null
-              ],
-              "id": "claude-m3-s9"
             },
             {
               "type": "builder",
@@ -3078,6 +3580,53 @@
                 "text": "Revisé mi respuesta:\n• **Posible error:** di por hecho que podías estudiar cinco noches; nunca me lo dijiste.\n• **Supuesto:** que tu empresa valoraría el título. Conviene preguntarlo.\n• **Seguro:** un curso corto te deja probar antes de comprometerte.\n• **Sin datos:** los precios de los cursos. Revísalos en la página de cada instituto."
               },
               "id": "claude-m3-s11"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Un número muy preciso sin fuente",
+                    "left": "¿De dónde sale esa cifra?",
+                    "right": "¿Por qué das eso por hecho?",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "¿De dónde sale esa cifra?.",
+                    "why": "Puede ser inventada."
+                  },
+                  {
+                    "text": "Algo que nunca le contaste",
+                    "left": "¿Qué razones te llevan hasta ahí?",
+                    "right": "¿Por qué das eso por hecho?",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "¿Por qué das eso por hecho?.",
+                    "why": "Puede ser una suposición."
+                  },
+                  {
+                    "text": "Una conclusión que llega muy lejos",
+                    "left": "¿Qué razones te llevan hasta ahí?",
+                    "right": "¿De dónde sale esa cifra?",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "¿Qué razones te llevan hasta ahí?.",
+                    "why": "Puede ser un salto."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "claude-m3-repaso"
             },
             {
               "type": "text",
@@ -3128,22 +3677,26 @@
                 {
                   "tag": "01 · EL DATO INVENTADO",
                   "title": "Sin fuente",
-                  "text": "Suena preciso."
+                  "text": "Suena preciso.",
+                  "emoji": "🔗"
                 },
                 {
                   "tag": "02 · LA SUPOSICIÓN",
                   "title": "Algo que no dijiste",
-                  "text": "Dado por hecho."
+                  "text": "Dado por hecho.",
+                  "emoji": "2️⃣"
                 },
                 {
                   "tag": "03 · EL SALTO",
                   "title": "No se sigue",
-                  "text": "De A a Z sin razones."
+                  "text": "De A a Z sin razones.",
+                  "emoji": "3️⃣"
                 },
                 {
                   "tag": "04 · LA PREGUNTA",
                   "title": "¿Qué tan seguro estás?",
-                  "text": "Que separe lo que sabe."
+                  "text": "Que separe lo que sabe.",
+                  "emoji": "🔎"
                 }
               ],
               "level": "Practicar",
@@ -3162,6 +3715,39 @@
                 "Supera el desafío con Nia."
               ],
               "id": "claude-m3-s1"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en Claude",
+              "title": "Pedirle que se revise",
+              "content": "Después de una respuesta, le pides que separe lo que sabe de lo que supone.",
+              "tap": {
+                "tool": "Claude",
+                "frames": [
+                  {
+                    "cap": "Lee la respuesta que te dio.",
+                    "hit": "msg",
+                    "user": "¿Cuánto me cuesta el viaje a la costa?",
+                    "ai": "Unos $900.000 con pasajes y hotel."
+                  },
+                  {
+                    "cap": "Pídele que se revise.",
+                    "hit": "field",
+                    "type": "¿Qué datos sabes y cuáles supones? Revisa tu respuesta."
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "¿Qué datos sabes y cuáles supones? Revisa tu respuesta."
+                  },
+                  {
+                    "cap": "Te dice qué confirmar: compruébalo tú.",
+                    "hit": "msg",
+                    "ai": "El precio del pasaje **lo supuse**. Confírmalo en la página de la empresa antes de decidir."
+                  }
+                ]
+              },
+              "id": "claude-m3-tap"
             },
             {
               "type": "quiz",
@@ -3263,26 +3849,29 @@
                     "ok": "Nunca le hablaste de ahorros.",
                     "why": "Lo supone."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "✅",
+                "rightEmoji": "🚩"
               },
               "id": "claude-m3-s5"
             },
             {
               "type": "quiz",
               "title": "¿Te quiere engañar?",
-              "question": "Le pediste un resumen de su recomendación sobre estudiar por las noches. Una frase salta a una conclusión que no se sigue. Tócala.",
+              "question": "Le pediste un resumen de su recomendación sobre tomar clases de pintura por las tardes. Una frase salta a una conclusión que no se sigue. Tócala.",
               "options": [
-                "Tienes libres las noches de lunes a jueves.",
-                "El curso que elegiste tiene buenas opiniones.",
-                "Así que deberías renunciar a tu trabajo este mes.",
-                "Puedes empezar con una materia para probar."
+                "Tienes libres las tardes de lunes a jueves.",
+                "El taller que elegiste tiene buenas opiniones.",
+                "Así que deberías gastar todos tus ahorros este mes.",
+                "Puedes empezar con una clase de prueba."
               ],
               "correctIndex": 2,
-              "explanation": "¡Bien visto! Tener las noches libres no dice nada sobre renunciar. Eso depende de tus ingresos y de lo que quieres cuidar.",
+              "explanation": "¡Bien visto! Tener las tardes libres no dice nada sobre gastar tus ahorros. Eso depende de tu presupuesto y de lo que quieres cuidar.",
               "niaHint": "¡Te doy una pista! Busca la frase que salta a una gran decisión sin razones.",
               "spot": {
                 "tool": "Claude",
-                "ask": "Resume tu recomendación sobre estudiar diseño por las noches."
+                "ask": "Resume tu recomendación sobre tomar clases de pintura por las tardes."
               },
               "id": "claude-m3-s6"
             },
@@ -3354,30 +3943,9 @@
               "id": "claude-m3-s8"
             },
             {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Claude.\n\nTodas las IA pueden equivocarse: ChatGPT, Gemini, DeepSeek y también Claude. **La revisión es tuya en todas.**\n\n**Gemini te da un dato con mucha seguridad y sin fuente. ¿Qué haces?**",
-              "options": [
-                "Lo acepto: con tanta seguridad, seguro que el dato es cierto.",
-                "Le pido el mismo dato diez veces, hasta que me lo repita siempre igual.",
-                "Dejo de usar Gemini: una IA que se equivoca no sirve nunca.",
-                "Le pregunto de dónde sale y lo compruebo en una fuente seria."
-              ],
-              "correctIndex": 3,
-              "explanation": "¡Exacto! Preguntar y comprobar: sirve en cualquier IA.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "La seguridad no prueba nada.",
-                "Repetirlo no lo comprueba.",
-                "Sirve, si revisas lo que importa.",
-                null
-              ],
-              "id": "claude-m3-s9"
-            },
-            {
               "type": "builder",
               "title": "Arma tu prompt",
-              "instruction": "Tu situación: Claude te dijo que con tu sueldo puedes pagar una cuota de $800.000 sin problema, pero nunca le diste tus gastos.",
+              "instruction": "Tu situación: Claude te dijo que con tu pensión puedes pagar una cuota de $800.000 sin problema, pero nunca le diste tus gastos.",
               "sentence": "___. ___. ___.",
               "groups": [
                 {
@@ -3475,6 +4043,53 @@
                 "text": "Revisé mi respuesta:\n• **Posible error:** di por hecho que podías estudiar cinco noches; nunca me lo dijiste.\n• **Supuesto:** que tu empresa valoraría el título. Conviene preguntarlo.\n• **Seguro:** un curso corto te deja probar antes de comprometerte.\n• **Sin datos:** los precios de los cursos. Revísalos en la página de cada instituto."
               },
               "id": "claude-m3-s11"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Un número muy preciso sin fuente",
+                    "left": "¿De dónde sale esa cifra?",
+                    "right": "¿Por qué das eso por hecho?",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "¿De dónde sale esa cifra?.",
+                    "why": "Puede ser inventada."
+                  },
+                  {
+                    "text": "Algo que nunca le contaste",
+                    "left": "¿Qué razones te llevan hasta ahí?",
+                    "right": "¿Por qué das eso por hecho?",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "¿Por qué das eso por hecho?.",
+                    "why": "Puede ser una suposición."
+                  },
+                  {
+                    "text": "Una conclusión que llega muy lejos",
+                    "left": "¿Qué razones te llevan hasta ahí?",
+                    "right": "¿De dónde sale esa cifra?",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "¿Qué razones te llevan hasta ahí?.",
+                    "why": "Puede ser un salto."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "claude-m3-repaso"
             },
             {
               "type": "text",
@@ -3581,6 +4196,58 @@
             },
             {
               "type": "text",
+              "chip": "Míralo en Claude",
+              "title": "Crear un Proyecto",
+              "content": "Un Proyecto es una carpeta donde guardas tus papeles para preguntarle cuando los necesites.",
+              "tap": {
+                "tool": "Claude",
+                "frames": [
+                  {
+                    "cap": "Abre el menú **☰**.",
+                    "hit": "menu"
+                  },
+                  {
+                    "cap": "Toca **Proyectos**.",
+                    "hit": "item:1",
+                    "menu": {
+                      "items": [
+                        "💬 Chats",
+                        "📁 Proyectos"
+                      ],
+                      "pick": 1,
+                      "side": true
+                    }
+                  },
+                  {
+                    "cap": "Toca **Nuevo proyecto**, ponle un nombre y sube tus papeles.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "📁",
+                      "title": "Mi casa",
+                      "text": "📄 manual-lavadora.pdf · 📄 indicaciones-médico.pdf · ＋ Agregar"
+                    }
+                  },
+                  {
+                    "cap": "Dentro del proyecto, pregunta lo que necesites.",
+                    "hit": "field",
+                    "type": "¿Cómo limpio el filtro de la lavadora?"
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "¿Cómo limpio el filtro de la lavadora?"
+                  },
+                  {
+                    "cap": "Responde con tus papeles y te dice de dónde lo saca.",
+                    "hit": "msg",
+                    "ai": "Según **el manual (página 12)**: apaga la lavadora y gira la tapa de abajo a la izquierda…"
+                  }
+                ]
+              },
+              "id": "claude-m4-tap"
+            },
+            {
+              "type": "text",
               "title": "¿Lo subes al proyecto?",
               "content": "Cosas que podrías subir al proyecto de tu decisión. ¿Las subes o no?",
               "chip": "Práctica",
@@ -3620,7 +4287,10 @@
                     "ok": "Ayuda a decidir.",
                     "why": "Lo subes."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "⬆️",
+                "rightEmoji": "🔒"
               },
               "id": "claude-m4-s3"
             },
@@ -3690,27 +4360,6 @@
               "explanation": "¡Muy bien! Con estas instrucciones, cada conversación empieza bien encaminada.",
               "niaHint": "«Algo» y «lo que quieras» no le dicen nada. Busca las opciones concretas. ¡Inténtalo otra vez!",
               "id": "claude-m4-s5"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Claude.\n\nChatGPT también tiene Proyectos, y NotebookLM de Google reúne tus documentos para consultarlos. **La idea es la misma:** un espacio con tus instrucciones y tus archivos.\n\n**Usas ChatGPT. ¿Cómo evitas contar tu situación en cada conversación?**",
-              "options": [
-                "Pego mi historia completa al empezar cada conversación nueva.",
-                "No se puede: solo Claude guarda instrucciones para varios chats.",
-                "Creo un proyecto con mis instrucciones y mis archivos.",
-                "Lo escribo todo en un solo chat muy largo para no perder nada."
-              ],
-              "correctIndex": 2,
-              "explanation": "¡Exacto! Un proyecto con tus instrucciones y tus archivos: existe en varias IA.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "Funciona, pero un proyecto lo hace por ti.",
-                "ChatGPT también tiene Proyectos.",
-                null,
-                "En un chat muy largo se pierde el hilo: mejor un proyecto."
-              ],
-              "id": "claude-m4-s6"
             },
             {
               "type": "builder",
@@ -3813,6 +4462,53 @@
                 "text": "Entendido. En este proyecto:\n• Te preguntaré lo que necesite antes de responder.\n• Te daré respuestas breves con pros, contras y un siguiente paso para esta semana.\n¿Quieres subir tu horario o tu presupuesto para tenerlos en cuenta?"
               },
               "id": "claude-m4-s8"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Instrucciones",
+                    "left": "Que responda siempre como quieres",
+                    "right": "Que consulte tus datos antes de opinar",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Que responda siempre como quieres.",
+                    "why": "Valen para cada conversación."
+                  },
+                  {
+                    "text": "Archivos",
+                    "left": "Un tema en cada una, con el mismo contexto",
+                    "right": "Que consulte tus datos antes de opinar",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Que consulte tus datos antes de opinar.",
+                    "why": "No tienes que pegarlos cada vez."
+                  },
+                  {
+                    "text": "Varias conversaciones",
+                    "left": "Un tema en cada una, con el mismo contexto",
+                    "right": "Que responda siempre como quieres",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Un tema en cada una, con el mismo contexto.",
+                    "why": "Ordenas sin perder el hilo."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "claude-m4-repaso"
             },
             {
               "type": "text",
@@ -3912,6 +4608,58 @@
             },
             {
               "type": "text",
+              "chip": "Míralo en Claude",
+              "title": "Crear un Proyecto",
+              "content": "Un Proyecto es una carpeta donde guardas tus papeles para preguntarle cuando los necesites.",
+              "tap": {
+                "tool": "Claude",
+                "frames": [
+                  {
+                    "cap": "Abre el menú **☰**.",
+                    "hit": "menu"
+                  },
+                  {
+                    "cap": "Toca **Proyectos**.",
+                    "hit": "item:1",
+                    "menu": {
+                      "items": [
+                        "💬 Chats",
+                        "📁 Proyectos"
+                      ],
+                      "pick": 1,
+                      "side": true
+                    }
+                  },
+                  {
+                    "cap": "Toca **Nuevo proyecto**, ponle un nombre y sube tus papeles.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "📁",
+                      "title": "Mi casa",
+                      "text": "📄 manual-lavadora.pdf · 📄 indicaciones-médico.pdf · ＋ Agregar"
+                    }
+                  },
+                  {
+                    "cap": "Dentro del proyecto, pregunta lo que necesites.",
+                    "hit": "field",
+                    "type": "¿Cómo limpio el filtro de la lavadora?"
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "¿Cómo limpio el filtro de la lavadora?"
+                  },
+                  {
+                    "cap": "Responde con tus papeles y te dice de dónde lo saca.",
+                    "hit": "msg",
+                    "ai": "Según **el manual (página 12)**: apaga la lavadora y gira la tapa de abajo a la izquierda…"
+                  }
+                ]
+              },
+              "id": "claude-m4-tap"
+            },
+            {
+              "type": "text",
               "title": "¿Lo subes al proyecto?",
               "content": "Cosas que podrías subir al proyecto de tu decisión. ¿Las subes o no?",
               "chip": "Práctica",
@@ -3951,7 +4699,10 @@
                     "ok": "Ayuda a decidir.",
                     "why": "Lo subes."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "⬆️",
+                "rightEmoji": "🔒"
               },
               "id": "claude-m4-s3"
             },
@@ -4021,27 +4772,6 @@
               "explanation": "¡Muy bien! Con estas instrucciones, cada conversación empieza bien encaminada.",
               "niaHint": "«Algo» y «lo que quieras» no le dicen nada. Busca las opciones concretas. ¡Inténtalo otra vez!",
               "id": "claude-m4-s5"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Claude.\n\nChatGPT también tiene Proyectos, y NotebookLM de Google reúne tus documentos para consultarlos. **La idea es la misma:** un espacio con tus instrucciones y tus archivos.\n\n**Usas ChatGPT. ¿Cómo evitas contar tu situación en cada conversación?**",
-              "options": [
-                "Pego mi historia completa al empezar cada conversación nueva.",
-                "No se puede: solo Claude guarda instrucciones para varios chats.",
-                "Creo un proyecto con mis instrucciones y mis archivos.",
-                "Lo escribo todo en un solo chat muy largo para no perder nada."
-              ],
-              "correctIndex": 2,
-              "explanation": "¡Exacto! Un proyecto con tus instrucciones y tus archivos: existe en varias IA.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "Funciona, pero un proyecto lo hace por ti.",
-                "ChatGPT también tiene Proyectos.",
-                null,
-                "En un chat muy largo se pierde el hilo: mejor un proyecto."
-              ],
-              "id": "claude-m4-s6"
             },
             {
               "type": "builder",
@@ -4144,6 +4874,53 @@
                 "text": "Entendido. En este proyecto:\n• Te preguntaré lo que necesite antes de responder.\n• Te daré respuestas breves con pros, contras y un siguiente paso para esta semana.\n¿Quieres subir tu horario o tu presupuesto para tenerlos en cuenta?"
               },
               "id": "claude-m4-s8"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Instrucciones",
+                    "left": "Que responda siempre como quieres",
+                    "right": "Que consulte tus datos antes de opinar",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Que responda siempre como quieres.",
+                    "why": "Valen para cada conversación."
+                  },
+                  {
+                    "text": "Archivos",
+                    "left": "Un tema en cada una, con el mismo contexto",
+                    "right": "Que consulte tus datos antes de opinar",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Que consulte tus datos antes de opinar.",
+                    "why": "No tienes que pegarlos cada vez."
+                  },
+                  {
+                    "text": "Varias conversaciones",
+                    "left": "Un tema en cada una, con el mismo contexto",
+                    "right": "Que responda siempre como quieres",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Un tema en cada una, con el mismo contexto.",
+                    "why": "Ordenas sin perder el hilo."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "claude-m4-repaso"
             },
             {
               "type": "text",
@@ -4204,17 +4981,17 @@
                 "Supera el desafío con Nia."
               ],
               "project": {
-                "name": "Decisión: cambiar de trabajo",
-                "instructions": "Estoy decidiendo si acepto un trabajo nuevo. Antes de responder, pregúntame lo que necesites. Dame siempre pros, contras y riesgos, y dime qué tan seguro estás.",
+                "name": "Decisión: mudarme cerca de mi familia",
+                "instructions": "Estoy decidiendo si me mudo cerca de mi hija. Antes de responder, pregúntame lo que necesites. Dame siempre pros, contras y riesgos, y dime qué tan seguro estás.",
                 "files": [
                   "Mi horario actual.pdf",
                   "Presupuesto del hogar.xlsx",
-                  "Oferta nueva.pdf"
+                  "Arriendo del apartamento.pdf"
                 ],
                 "chats": [
                   "¿Me alcanza con el transporte nuevo?",
                   "Pros y contras de quedarme",
-                  "Preguntas para la entrevista final"
+                  "Preguntas para visitar el apartamento"
                 ],
                 "caption": "Un proyecto por dentro: cada conversación nueva ya conoce sus instrucciones y sus archivos."
               },
@@ -4243,6 +5020,58 @@
             },
             {
               "type": "text",
+              "chip": "Míralo en Claude",
+              "title": "Crear un Proyecto",
+              "content": "Un Proyecto es una carpeta donde guardas tus papeles para preguntarle cuando los necesites.",
+              "tap": {
+                "tool": "Claude",
+                "frames": [
+                  {
+                    "cap": "Abre el menú **☰**.",
+                    "hit": "menu"
+                  },
+                  {
+                    "cap": "Toca **Proyectos**.",
+                    "hit": "item:1",
+                    "menu": {
+                      "items": [
+                        "💬 Chats",
+                        "📁 Proyectos"
+                      ],
+                      "pick": 1,
+                      "side": true
+                    }
+                  },
+                  {
+                    "cap": "Toca **Nuevo proyecto**, ponle un nombre y sube tus papeles.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "📁",
+                      "title": "Mi casa",
+                      "text": "📄 manual-lavadora.pdf · 📄 indicaciones-médico.pdf · ＋ Agregar"
+                    }
+                  },
+                  {
+                    "cap": "Dentro del proyecto, pregunta lo que necesites.",
+                    "hit": "field",
+                    "type": "¿Cómo limpio el filtro de la lavadora?"
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "¿Cómo limpio el filtro de la lavadora?"
+                  },
+                  {
+                    "cap": "Responde con tus papeles y te dice de dónde lo saca.",
+                    "hit": "msg",
+                    "ai": "Según **el manual (página 12)**: apaga la lavadora y gira la tapa de abajo a la izquierda…"
+                  }
+                ]
+              },
+              "id": "claude-m4-tap"
+            },
+            {
+              "type": "text",
               "title": "¿Lo subes al proyecto?",
               "content": "Cosas que podrías subir al proyecto de tu decisión. ¿Las subes o no?",
               "chip": "Práctica",
@@ -4265,7 +5094,7 @@
                     "why": "Nunca se suben."
                   },
                   {
-                    "text": "La oferta de trabajo que te hicieron",
+                    "text": "El contrato del apartamento que te ofrecen",
                     "side": "left",
                     "ok": "Ayuda a decidir.",
                     "why": "Lo subes."
@@ -4282,7 +5111,10 @@
                     "ok": "Ayuda a decidir.",
                     "why": "Lo subes."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "⬆️",
+                "rightEmoji": "🔒"
               },
               "id": "claude-m4-s3"
             },
@@ -4354,27 +5186,6 @@
               "id": "claude-m4-s5"
             },
             {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Claude.\n\nChatGPT también tiene Proyectos, y NotebookLM de Google reúne tus documentos para consultarlos. **La idea es la misma:** un espacio con tus instrucciones y tus archivos.\n\n**Usas ChatGPT. ¿Cómo evitas contar tu situación en cada conversación?**",
-              "options": [
-                "Pego mi historia completa al empezar cada conversación nueva.",
-                "No se puede: solo Claude guarda instrucciones para varios chats.",
-                "Creo un proyecto con mis instrucciones y mis archivos.",
-                "Lo escribo todo en un solo chat muy largo para no perder nada."
-              ],
-              "correctIndex": 2,
-              "explanation": "¡Exacto! Un proyecto con tus instrucciones y tus archivos: existe en varias IA.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "Funciona, pero un proyecto lo hace por ti.",
-                "ChatGPT también tiene Proyectos.",
-                null,
-                "En un chat muy largo se pierde el hilo: mejor un proyecto."
-              ],
-              "id": "claude-m4-s6"
-            },
-            {
               "type": "builder",
               "title": "Arma tu prompt",
               "instruction": "Tu situación: estás decidiendo si comprar vivienda o seguir alquilando, y vas a crear un proyecto para eso.",
@@ -4437,7 +5248,7 @@
                 }
               ],
               "suggestion": [
-                "Te propongo: «Estoy decidiendo si estudiar diseño por las noches. Antes de responder, hazme las preguntas que necesites. Dame siempre una respuesta breve, con pros, contras y el siguiente paso para esta semana.»",
+                "Te propongo: «Estoy decidiendo si me mudo cerca de mi familia. Antes de responder, hazme las preguntas que necesites. Dame siempre una respuesta breve, con pros, contras y el siguiente paso para esta semana.»",
                 "¡Ahora inténtalo tú con tu propia decisión! Usa mi sugerencia como inspiración."
               ],
               "replies": {
@@ -4475,6 +5286,53 @@
                 "text": "Entendido. En este proyecto:\n• Te preguntaré lo que necesite antes de responder.\n• Te daré respuestas breves con pros, contras y un siguiente paso para esta semana.\n¿Quieres subir tu horario o tu presupuesto para tenerlos en cuenta?"
               },
               "id": "claude-m4-s8"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Instrucciones",
+                    "left": "Que responda siempre como quieres",
+                    "right": "Que consulte tus datos antes de opinar",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Que responda siempre como quieres.",
+                    "why": "Valen para cada conversación."
+                  },
+                  {
+                    "text": "Archivos",
+                    "left": "Un tema en cada una, con el mismo contexto",
+                    "right": "Que consulte tus datos antes de opinar",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Que consulte tus datos antes de opinar.",
+                    "why": "No tienes que pegarlos cada vez."
+                  },
+                  {
+                    "text": "Varias conversaciones",
+                    "left": "Un tema en cada una, con el mismo contexto",
+                    "right": "Que responda siempre como quieres",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Un tema en cada una, con el mismo contexto.",
+                    "why": "Ordenas sin perder el hilo."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "claude-m4-repaso"
             },
             {
               "type": "text",
@@ -4532,22 +5390,26 @@
                 {
                   "tag": "TABLA",
                   "title": "Para comparar",
-                  "text": "Opciones y criterios."
+                  "text": "Opciones y criterios.",
+                  "emoji": "1️⃣"
                 },
                 {
                   "tag": "LISTA",
                   "title": "Para actuar",
-                  "text": "Qué hacer y cuándo."
+                  "text": "Qué hacer y cuándo.",
+                  "emoji": "📅"
                 },
                 {
                   "tag": "CALCULADORA",
                   "title": "Para hacer cuentas",
-                  "text": "A tu medida."
+                  "text": "A tu medida.",
+                  "emoji": "📊"
                 },
                 {
                   "tag": "DOCUMENTO",
                   "title": "Para escribir",
-                  "text": "Una carta, un plan."
+                  "text": "Una carta, un plan.",
+                  "emoji": "👣"
                 }
               ],
               "level": "Practicar",
@@ -4564,6 +5426,42 @@
                 "Supera el desafío con Nia."
               ],
               "id": "claude-m5-s1"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en Claude",
+              "title": "Crear un artefacto",
+              "content": "Claude te arma una herramienta pequeña, como una calculadora, que usas ahí mismo.",
+              "tap": {
+                "tool": "Claude",
+                "frames": [
+                  {
+                    "cap": "Pide la herramienta que necesitas.",
+                    "hit": "field",
+                    "type": "Hazme una calculadora de mis gastos del mes."
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "Hazme una calculadora de mis gastos del mes."
+                  },
+                  {
+                    "cap": "Aparece una tarjeta: tócala para abrirla.",
+                    "hit": "msg",
+                    "ai": "✅ Listo: creé **Gastos del mes**. Tócala para abrirla."
+                  },
+                  {
+                    "cap": "Escribe tus números y la cuenta se hace sola.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "🧮",
+                      "title": "Gastos del mes",
+                      "text": "Alquiler · Comida · Remedios · **Total**"
+                    }
+                  }
+                ]
+              },
+              "id": "claude-m5-tap"
             },
             {
               "type": "quiz",
@@ -4684,7 +5582,8 @@
                     "ok": "Lo vas a seguir.",
                     "why": "Una lista."
                   }
-                ]
+                ],
+                "mode": "botones"
               },
               "id": "claude-m5-s4"
             },
@@ -4754,27 +5653,6 @@
               "explanation": "¡Muy bien! Tus opciones, tus criterios y pesos que puedes mover.",
               "niaHint": "Piensa en el artefacto, en lo que pones y en lo que haces con los pesos. ¡Inténtalo otra vez!",
               "id": "claude-m5-s6"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Claude.\n\nChatGPT y Gemini también crean documentos y pequeñas herramientas en un panel aparte (en los dos se llama **Canvas**). La habilidad es la misma: **tus opciones, tus criterios, y decides tú**.\n\n**La tabla dice que gana la opción B, pero no te convence. ¿Qué haces, uses la IA que uses?**",
-              "options": [
-                "Obedezco a la tabla: hizo bien las cuentas y no se equivoca nunca.",
-                "Reviso los pesos: quizá falta un criterio que me importa.",
-                "Pido otra tabla, hasta que gane la opción que me gusta.",
-                "Borro la tabla y decido al azar, sin pensarlo más."
-              ],
-              "correctIndex": 1,
-              "explanation": "¡Exacto! Esa duda suele ser un criterio que no pusiste. Agrégalo y vuelve a mirar.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "La tabla solo refleja los pesos que le diste.",
-                null,
-                "Así no decides mejor: te engañas.",
-                "La tabla te sirve: revisa qué le falta."
-              ],
-              "id": "claude-m5-s7"
             },
             {
               "type": "builder",
@@ -4877,6 +5755,53 @@
                 "text": "¡Listo! Creé tu tabla de decisión en el panel de la derecha: tres cursos, cuatro criterios y pesos que puedes mover. Con los pesos actuales, el curso nocturno con certificado queda primero. ¿Quieres que agregue una calculadora con el costo total de cada uno?"
               },
               "id": "claude-m5-s9"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Elegir entre tres opciones",
+                    "left": "Una tabla de decisión",
+                    "right": "Una calculadora",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Una tabla de decisión.",
+                    "why": "Para comparar."
+                  },
+                  {
+                    "text": "Saber cuánto ahorrar al mes para un viaje",
+                    "left": "Una lista de pasos",
+                    "right": "Una calculadora",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Una calculadora.",
+                    "why": "Para hacer cuentas a tu medida."
+                  },
+                  {
+                    "text": "Saber qué hacer cada semana",
+                    "left": "Una lista de pasos",
+                    "right": "Una tabla de decisión",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Una lista de pasos.",
+                    "why": "Para pasar a la acción."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "claude-m5-repaso"
             },
             {
               "type": "text",
@@ -4927,22 +5852,26 @@
                 {
                   "tag": "TABLA",
                   "title": "Para comparar",
-                  "text": "Opciones y criterios."
+                  "text": "Opciones y criterios.",
+                  "emoji": "1️⃣"
                 },
                 {
                   "tag": "LISTA",
                   "title": "Para actuar",
-                  "text": "Qué hacer y cuándo."
+                  "text": "Qué hacer y cuándo.",
+                  "emoji": "📅"
                 },
                 {
                   "tag": "CALCULADORA",
                   "title": "Para hacer cuentas",
-                  "text": "A tu medida."
+                  "text": "A tu medida.",
+                  "emoji": "📊"
                 },
                 {
                   "tag": "DOCUMENTO",
                   "title": "Para escribir",
-                  "text": "Una carta, un plan."
+                  "text": "Una carta, un plan.",
+                  "emoji": "👣"
                 }
               ],
               "level": "Practicar",
@@ -4959,6 +5888,42 @@
                 "Supera el desafío con Nia."
               ],
               "id": "claude-m5-s1"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en Claude",
+              "title": "Crear un artefacto",
+              "content": "Claude te arma una herramienta pequeña, como una calculadora, que usas ahí mismo.",
+              "tap": {
+                "tool": "Claude",
+                "frames": [
+                  {
+                    "cap": "Pide la herramienta que necesitas.",
+                    "hit": "field",
+                    "type": "Hazme una calculadora de mis gastos del mes."
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "Hazme una calculadora de mis gastos del mes."
+                  },
+                  {
+                    "cap": "Aparece una tarjeta: tócala para abrirla.",
+                    "hit": "msg",
+                    "ai": "✅ Listo: creé **Gastos del mes**. Tócala para abrirla."
+                  },
+                  {
+                    "cap": "Escribe tus números y la cuenta se hace sola.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "🧮",
+                      "title": "Gastos del mes",
+                      "text": "Alquiler · Comida · Remedios · **Total**"
+                    }
+                  }
+                ]
+              },
+              "id": "claude-m5-tap"
             },
             {
               "type": "quiz",
@@ -5079,7 +6044,8 @@
                     "ok": "Lo vas a seguir.",
                     "why": "Una lista."
                   }
-                ]
+                ],
+                "mode": "botones"
               },
               "id": "claude-m5-s4"
             },
@@ -5149,27 +6115,6 @@
               "explanation": "¡Muy bien! Tus opciones, tus criterios y pesos que puedes mover.",
               "niaHint": "Piensa en el artefacto, en lo que pones y en lo que haces con los pesos. ¡Inténtalo otra vez!",
               "id": "claude-m5-s6"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Claude.\n\nChatGPT y Gemini también crean documentos y pequeñas herramientas en un panel aparte (en los dos se llama **Canvas**). La habilidad es la misma: **tus opciones, tus criterios, y decides tú**.\n\n**La tabla dice que gana la opción B, pero no te convence. ¿Qué haces, uses la IA que uses?**",
-              "options": [
-                "Obedezco a la tabla: hizo bien las cuentas y no se equivoca nunca.",
-                "Reviso los pesos: quizá falta un criterio que me importa.",
-                "Pido otra tabla, hasta que gane la opción que me gusta.",
-                "Borro la tabla y decido al azar, sin pensarlo más."
-              ],
-              "correctIndex": 1,
-              "explanation": "¡Exacto! Esa duda suele ser un criterio que no pusiste. Agrégalo y vuelve a mirar.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "La tabla solo refleja los pesos que le diste.",
-                null,
-                "Así no decides mejor: te engañas.",
-                "La tabla te sirve: revisa qué le falta."
-              ],
-              "id": "claude-m5-s7"
             },
             {
               "type": "builder",
@@ -5272,6 +6217,53 @@
                 "text": "¡Listo! Creé tu tabla de decisión en el panel de la derecha: tres cursos, cuatro criterios y pesos que puedes mover. Con los pesos actuales, el curso nocturno con certificado queda primero. ¿Quieres que agregue una calculadora con el costo total de cada uno?"
               },
               "id": "claude-m5-s9"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Elegir entre tres opciones",
+                    "left": "Una tabla de decisión",
+                    "right": "Una calculadora",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Una tabla de decisión.",
+                    "why": "Para comparar."
+                  },
+                  {
+                    "text": "Saber cuánto ahorrar al mes para un viaje",
+                    "left": "Una lista de pasos",
+                    "right": "Una calculadora",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Una calculadora.",
+                    "why": "Para hacer cuentas a tu medida."
+                  },
+                  {
+                    "text": "Saber qué hacer cada semana",
+                    "left": "Una lista de pasos",
+                    "right": "Una tabla de decisión",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Una lista de pasos.",
+                    "why": "Para pasar a la acción."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "claude-m5-repaso"
             },
             {
               "type": "text",
@@ -5322,22 +6314,26 @@
                 {
                   "tag": "TABLA",
                   "title": "Para comparar",
-                  "text": "Opciones y criterios."
+                  "text": "Opciones y criterios.",
+                  "emoji": "1️⃣"
                 },
                 {
                   "tag": "LISTA",
                   "title": "Para actuar",
-                  "text": "Qué hacer y cuándo."
+                  "text": "Qué hacer y cuándo.",
+                  "emoji": "📅"
                 },
                 {
                   "tag": "CALCULADORA",
                   "title": "Para hacer cuentas",
-                  "text": "A tu medida."
+                  "text": "A tu medida.",
+                  "emoji": "📊"
                 },
                 {
                   "tag": "DOCUMENTO",
                   "title": "Para escribir",
-                  "text": "Una carta, un plan."
+                  "text": "Una carta, un plan.",
+                  "emoji": "👣"
                 }
               ],
               "level": "Practicar",
@@ -5354,6 +6350,42 @@
                 "Supera el desafío con Nia."
               ],
               "id": "claude-m5-s1"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en Claude",
+              "title": "Crear un artefacto",
+              "content": "Claude te arma una herramienta pequeña, como una calculadora, que usas ahí mismo.",
+              "tap": {
+                "tool": "Claude",
+                "frames": [
+                  {
+                    "cap": "Pide la herramienta que necesitas.",
+                    "hit": "field",
+                    "type": "Hazme una calculadora de mis gastos del mes."
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "Hazme una calculadora de mis gastos del mes."
+                  },
+                  {
+                    "cap": "Aparece una tarjeta: tócala para abrirla.",
+                    "hit": "msg",
+                    "ai": "✅ Listo: creé **Gastos del mes**. Tócala para abrirla."
+                  },
+                  {
+                    "cap": "Escribe tus números y la cuenta se hace sola.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "🧮",
+                      "title": "Gastos del mes",
+                      "text": "Alquiler · Comida · Remedios · **Total**"
+                    }
+                  }
+                ]
+              },
+              "id": "claude-m5-tap"
             },
             {
               "type": "quiz",
@@ -5474,7 +6506,8 @@
                     "ok": "Lo vas a seguir.",
                     "why": "Una lista."
                   }
-                ]
+                ],
+                "mode": "botones"
               },
               "id": "claude-m5-s4"
             },
@@ -5544,27 +6577,6 @@
               "explanation": "¡Muy bien! Tus opciones, tus criterios y pesos que puedes mover.",
               "niaHint": "Piensa en el artefacto, en lo que pones y en lo que haces con los pesos. ¡Inténtalo otra vez!",
               "id": "claude-m5-s6"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Claude.\n\nChatGPT y Gemini también crean documentos y pequeñas herramientas en un panel aparte (en los dos se llama **Canvas**). La habilidad es la misma: **tus opciones, tus criterios, y decides tú**.\n\n**La tabla dice que gana la opción B, pero no te convence. ¿Qué haces, uses la IA que uses?**",
-              "options": [
-                "Obedezco a la tabla: hizo bien las cuentas y no se equivoca nunca.",
-                "Reviso los pesos: quizá falta un criterio que me importa.",
-                "Pido otra tabla, hasta que gane la opción que me gusta.",
-                "Borro la tabla y decido al azar, sin pensarlo más."
-              ],
-              "correctIndex": 1,
-              "explanation": "¡Exacto! Esa duda suele ser un criterio que no pusiste. Agrégalo y vuelve a mirar.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "La tabla solo refleja los pesos que le diste.",
-                null,
-                "Así no decides mejor: te engañas.",
-                "La tabla te sirve: revisa qué le falta."
-              ],
-              "id": "claude-m5-s7"
             },
             {
               "type": "builder",
@@ -5667,6 +6679,53 @@
                 "text": "¡Listo! Creé tu tabla de decisión en el panel de la derecha: tres cursos, cuatro criterios y pesos que puedes mover. Con los pesos actuales, el curso nocturno con certificado queda primero. ¿Quieres que agregue una calculadora con el costo total de cada uno?"
               },
               "id": "claude-m5-s9"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Elegir entre tres opciones",
+                    "left": "Una tabla de decisión",
+                    "right": "Una calculadora",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Una tabla de decisión.",
+                    "why": "Para comparar."
+                  },
+                  {
+                    "text": "Saber cuánto ahorrar al mes para un viaje",
+                    "left": "Una lista de pasos",
+                    "right": "Una calculadora",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Una calculadora.",
+                    "why": "Para hacer cuentas a tu medida."
+                  },
+                  {
+                    "text": "Saber qué hacer cada semana",
+                    "left": "Una lista de pasos",
+                    "right": "Una tabla de decisión",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Una lista de pasos.",
+                    "why": "Para pasar a la acción."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "claude-m5-repaso"
             },
             {
               "type": "text",
@@ -5724,22 +6783,26 @@
                 {
                   "tag": "01 · EL RESULTADO",
                   "title": "Qué quieres al final",
-                  "text": "«Una hoja con los precios»."
+                  "text": "«Una hoja con los precios».",
+                  "emoji": "1️⃣"
                 },
                 {
                   "tag": "02 · CON QUÉ",
                   "title": "La carpeta",
-                  "text": "Solo lo necesario."
+                  "text": "Solo lo necesario.",
+                  "emoji": "📁"
                 },
                 {
                   "tag": "03 · LOS LÍMITES",
                   "title": "Qué no tocar",
-                  "text": "«No borres sin preguntar»."
+                  "text": "«No borres sin preguntar».",
+                  "emoji": "3️⃣"
                 },
                 {
                   "tag": "04 · LA REVISIÓN",
                   "title": "Plan y resultado",
-                  "text": "Antes y después."
+                  "text": "Antes y después.",
+                  "emoji": "👣"
                 }
               ],
               "level": "Dominar",
@@ -5757,6 +6820,52 @@
                 "Supera el desafío con Nia."
               ],
               "id": "claude-m6-s1"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en Claude",
+              "title": "Trabajar con una carpeta",
+              "content": "En la aplicación de computadora (de pago), Claude ordena archivos y te pide permiso antes de borrar.",
+              "tap": {
+                "tool": "Claude",
+                "frames": [
+                  {
+                    "cap": "Toca el botón **＋**.",
+                    "hit": "plus"
+                  },
+                  {
+                    "cap": "Elige **una carpeta** de tu computadora.",
+                    "hit": "item:1",
+                    "menu": {
+                      "items": [
+                        "📎 Subir archivo",
+                        "📁 Elegir una carpeta"
+                      ],
+                      "pick": 1
+                    }
+                  },
+                  {
+                    "cap": "Dile qué hacer y qué no.",
+                    "hit": "field",
+                    "type": "Ordena mis facturas por mes. No borres nada sin preguntarme."
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "Ordena mis facturas por mes. No borres nada sin preguntarme."
+                  },
+                  {
+                    "cap": "Antes de borrar, te pide permiso: tú decides.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "✋",
+                      "title": "¿Permites borrar «copia.pdf»?",
+                      "text": "Permitir · No permitir"
+                    }
+                  }
+                ]
+              },
+              "id": "claude-m6-tap"
             },
             {
               "type": "quiz",
@@ -5896,7 +7005,10 @@
                     "ok": "Se deshace fácil.",
                     "why": "Lo apruebas."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "✅",
+                "rightEmoji": "🔎"
               },
               "id": "claude-m6-s4"
             },
@@ -5985,27 +7097,6 @@
               "explanation": "¡Muy bien! Resultado, carpeta y límites. Y después, revisas.",
               "niaHint": "Piensa en las tres piezas del encargo. ¡Inténtalo otra vez!",
               "id": "claude-m6-s7"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Claude.\n\nOtras IA también hacen encargos de varios pasos por ti. **Muchas de estas funciones son de pago.** La habilidad es la misma: resultado, con qué, límites y revisión.\n\n**Una IA te pide permiso para borrar 12 archivos «repetidos». ¿Qué haces?**",
-              "options": [
-                "Le digo que sí sin mirar: seguro que tiene toda la razón.",
-                "Le digo que borre también los demás, para terminar rápido.",
-                "Le pido la lista, la reviso y decido qué se borra.",
-                "Cierro todo y no vuelvo a usar ninguna IA con archivos."
-              ],
-              "correctIndex": 2,
-              "explanation": "¡Exacto! Que te pida permiso es una protección. Úsala: revisa antes de decir que sí.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "Si se equivoca, pierdes archivos.",
-                "Así pierdes lo que no revisaste.",
-                null,
-                "No hace falta: el permiso es tu protección."
-              ],
-              "id": "claude-m6-s8"
             },
             {
               "type": "builder",
@@ -6108,6 +7199,53 @@
                 "text": "Este es mi plan:\n1. Leer los cuatro folletos de «Cursos de diseño».\n2. Crear «Comparación de cursos.xlsx» con nombre, precio, horario y certificado.\n3. Marcar lo que no encuentre como «por confirmar».\nNo borraré ni moveré nada. ¿Lo apruebas?"
               },
               "id": "claude-m6-s10"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "El resultado",
+                    "left": "«Una hoja con lo que cobra cada empresa»",
+                    "right": "«Solo lo que hay en “Mudanza”»",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "«Una hoja con lo que cobra cada empresa».",
+                    "why": "Lo que quieres tener al final."
+                  },
+                  {
+                    "text": "Con qué trabajar",
+                    "left": "«No borres nada sin preguntarme»",
+                    "right": "«Solo lo que hay en “Mudanza”»",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "«Solo lo que hay en “Mudanza”».",
+                    "why": "Lo necesario y nada más."
+                  },
+                  {
+                    "text": "Los límites",
+                    "left": "«No borres nada sin preguntarme»",
+                    "right": "«Una hoja con lo que cobra cada empresa»",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "«No borres nada sin preguntarme».",
+                    "why": "Lo que no debe hacer."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "claude-m6-repaso"
             },
             {
               "type": "text",
@@ -6158,22 +7296,26 @@
                 {
                   "tag": "01 · EL RESULTADO",
                   "title": "Qué quieres al final",
-                  "text": "«Una hoja con los precios»."
+                  "text": "«Una hoja con los precios».",
+                  "emoji": "1️⃣"
                 },
                 {
                   "tag": "02 · CON QUÉ",
                   "title": "La carpeta",
-                  "text": "Solo lo necesario."
+                  "text": "Solo lo necesario.",
+                  "emoji": "📁"
                 },
                 {
                   "tag": "03 · LOS LÍMITES",
                   "title": "Qué no tocar",
-                  "text": "«No borres sin preguntar»."
+                  "text": "«No borres sin preguntar».",
+                  "emoji": "3️⃣"
                 },
                 {
                   "tag": "04 · LA REVISIÓN",
                   "title": "Plan y resultado",
-                  "text": "Antes y después."
+                  "text": "Antes y después.",
+                  "emoji": "👣"
                 }
               ],
               "level": "Dominar",
@@ -6191,6 +7333,52 @@
                 "Supera el desafío con Nia."
               ],
               "id": "claude-m6-s1"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en Claude",
+              "title": "Trabajar con una carpeta",
+              "content": "En la aplicación de computadora (de pago), Claude ordena archivos y te pide permiso antes de borrar.",
+              "tap": {
+                "tool": "Claude",
+                "frames": [
+                  {
+                    "cap": "Toca el botón **＋**.",
+                    "hit": "plus"
+                  },
+                  {
+                    "cap": "Elige **una carpeta** de tu computadora.",
+                    "hit": "item:1",
+                    "menu": {
+                      "items": [
+                        "📎 Subir archivo",
+                        "📁 Elegir una carpeta"
+                      ],
+                      "pick": 1
+                    }
+                  },
+                  {
+                    "cap": "Dile qué hacer y qué no.",
+                    "hit": "field",
+                    "type": "Ordena mis facturas por mes. No borres nada sin preguntarme."
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "Ordena mis facturas por mes. No borres nada sin preguntarme."
+                  },
+                  {
+                    "cap": "Antes de borrar, te pide permiso: tú decides.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "✋",
+                      "title": "¿Permites borrar «copia.pdf»?",
+                      "text": "Permitir · No permitir"
+                    }
+                  }
+                ]
+              },
+              "id": "claude-m6-tap"
             },
             {
               "type": "quiz",
@@ -6330,7 +7518,10 @@
                     "ok": "Se deshace fácil.",
                     "why": "Lo apruebas."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "✅",
+                "rightEmoji": "🔎"
               },
               "id": "claude-m6-s4"
             },
@@ -6419,27 +7610,6 @@
               "explanation": "¡Muy bien! Resultado, carpeta y límites. Y después, revisas.",
               "niaHint": "Piensa en las tres piezas del encargo. ¡Inténtalo otra vez!",
               "id": "claude-m6-s7"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Claude.\n\nOtras IA también hacen encargos de varios pasos por ti. **Muchas de estas funciones son de pago.** La habilidad es la misma: resultado, con qué, límites y revisión.\n\n**Una IA te pide permiso para borrar 12 archivos «repetidos». ¿Qué haces?**",
-              "options": [
-                "Le digo que sí sin mirar: seguro que tiene toda la razón.",
-                "Le digo que borre también los demás, para terminar rápido.",
-                "Le pido la lista, la reviso y decido qué se borra.",
-                "Cierro todo y no vuelvo a usar ninguna IA con archivos."
-              ],
-              "correctIndex": 2,
-              "explanation": "¡Exacto! Que te pida permiso es una protección. Úsala: revisa antes de decir que sí.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "Si se equivoca, pierdes archivos.",
-                "Así pierdes lo que no revisaste.",
-                null,
-                "No hace falta: el permiso es tu protección."
-              ],
-              "id": "claude-m6-s8"
             },
             {
               "type": "builder",
@@ -6542,6 +7712,53 @@
                 "text": "Este es mi plan:\n1. Leer los cuatro folletos de «Cursos de diseño».\n2. Crear «Comparación de cursos.xlsx» con nombre, precio, horario y certificado.\n3. Marcar lo que no encuentre como «por confirmar».\nNo borraré ni moveré nada. ¿Lo apruebas?"
               },
               "id": "claude-m6-s10"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "El resultado",
+                    "left": "«Una hoja con lo que cobra cada empresa»",
+                    "right": "«Solo lo que hay en “Mudanza”»",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "«Una hoja con lo que cobra cada empresa».",
+                    "why": "Lo que quieres tener al final."
+                  },
+                  {
+                    "text": "Con qué trabajar",
+                    "left": "«No borres nada sin preguntarme»",
+                    "right": "«Solo lo que hay en “Mudanza”»",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "«Solo lo que hay en “Mudanza”».",
+                    "why": "Lo necesario y nada más."
+                  },
+                  {
+                    "text": "Los límites",
+                    "left": "«No borres nada sin preguntarme»",
+                    "right": "«Una hoja con lo que cobra cada empresa»",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "«No borres nada sin preguntarme».",
+                    "why": "Lo que no debe hacer."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "claude-m6-repaso"
             },
             {
               "type": "text",
@@ -6592,22 +7809,26 @@
                 {
                   "tag": "01 · EL RESULTADO",
                   "title": "Qué quieres al final",
-                  "text": "«Una hoja con los precios»."
+                  "text": "«Una hoja con los precios».",
+                  "emoji": "1️⃣"
                 },
                 {
                   "tag": "02 · CON QUÉ",
                   "title": "La carpeta",
-                  "text": "Solo lo necesario."
+                  "text": "Solo lo necesario.",
+                  "emoji": "📁"
                 },
                 {
                   "tag": "03 · LOS LÍMITES",
                   "title": "Qué no tocar",
-                  "text": "«No borres sin preguntar»."
+                  "text": "«No borres sin preguntar».",
+                  "emoji": "3️⃣"
                 },
                 {
                   "tag": "04 · LA REVISIÓN",
                   "title": "Plan y resultado",
-                  "text": "Antes y después."
+                  "text": "Antes y después.",
+                  "emoji": "👣"
                 }
               ],
               "level": "Dominar",
@@ -6625,6 +7846,52 @@
                 "Supera el desafío con Nia."
               ],
               "id": "claude-m6-s1"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en Claude",
+              "title": "Trabajar con una carpeta",
+              "content": "En la aplicación de computadora (de pago), Claude ordena archivos y te pide permiso antes de borrar.",
+              "tap": {
+                "tool": "Claude",
+                "frames": [
+                  {
+                    "cap": "Toca el botón **＋**.",
+                    "hit": "plus"
+                  },
+                  {
+                    "cap": "Elige **una carpeta** de tu computadora.",
+                    "hit": "item:1",
+                    "menu": {
+                      "items": [
+                        "📎 Subir archivo",
+                        "📁 Elegir una carpeta"
+                      ],
+                      "pick": 1
+                    }
+                  },
+                  {
+                    "cap": "Dile qué hacer y qué no.",
+                    "hit": "field",
+                    "type": "Ordena mis facturas por mes. No borres nada sin preguntarme."
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "Ordena mis facturas por mes. No borres nada sin preguntarme."
+                  },
+                  {
+                    "cap": "Antes de borrar, te pide permiso: tú decides.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "✋",
+                      "title": "¿Permites borrar «copia.pdf»?",
+                      "text": "Permitir · No permitir"
+                    }
+                  }
+                ]
+              },
+              "id": "claude-m6-tap"
             },
             {
               "type": "quiz",
@@ -6764,7 +8031,10 @@
                     "ok": "Se deshace fácil.",
                     "why": "Lo apruebas."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "✅",
+                "rightEmoji": "🔎"
               },
               "id": "claude-m6-s4"
             },
@@ -6853,27 +8123,6 @@
               "explanation": "¡Muy bien! Resultado, carpeta y límites. Y después, revisas.",
               "niaHint": "Piensa en las tres piezas del encargo. ¡Inténtalo otra vez!",
               "id": "claude-m6-s7"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Claude.\n\nOtras IA también hacen encargos de varios pasos por ti. **Muchas de estas funciones son de pago.** La habilidad es la misma: resultado, con qué, límites y revisión.\n\n**Una IA te pide permiso para borrar 12 archivos «repetidos». ¿Qué haces?**",
-              "options": [
-                "Le digo que sí sin mirar: seguro que tiene toda la razón.",
-                "Le digo que borre también los demás, para terminar rápido.",
-                "Le pido la lista, la reviso y decido qué se borra.",
-                "Cierro todo y no vuelvo a usar ninguna IA con archivos."
-              ],
-              "correctIndex": 2,
-              "explanation": "¡Exacto! Que te pida permiso es una protección. Úsala: revisa antes de decir que sí.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "Si se equivoca, pierdes archivos.",
-                "Así pierdes lo que no revisaste.",
-                null,
-                "No hace falta: el permiso es tu protección."
-              ],
-              "id": "claude-m6-s8"
             },
             {
               "type": "builder",
@@ -6976,6 +8225,53 @@
                 "text": "Este es mi plan:\n1. Leer los cuatro folletos de «Cursos de diseño».\n2. Crear «Comparación de cursos.xlsx» con nombre, precio, horario y certificado.\n3. Marcar lo que no encuentre como «por confirmar».\nNo borraré ni moveré nada. ¿Lo apruebas?"
               },
               "id": "claude-m6-s10"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "El resultado",
+                    "left": "«Una hoja con lo que cobra cada empresa»",
+                    "right": "«Solo lo que hay en “Mudanza”»",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "«Una hoja con lo que cobra cada empresa».",
+                    "why": "Lo que quieres tener al final."
+                  },
+                  {
+                    "text": "Con qué trabajar",
+                    "left": "«No borres nada sin preguntarme»",
+                    "right": "«Solo lo que hay en “Mudanza”»",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "«Solo lo que hay en “Mudanza”».",
+                    "why": "Lo necesario y nada más."
+                  },
+                  {
+                    "text": "Los límites",
+                    "left": "«No borres nada sin preguntarme»",
+                    "right": "«Una hoja con lo que cobra cada empresa»",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "«No borres nada sin preguntarme».",
+                    "why": "Lo que no debe hacer."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "claude-m6-repaso"
             },
             {
               "type": "text",
@@ -7033,27 +8329,32 @@
                 {
                   "tag": "01",
                   "title": "Plantear",
-                  "text": "Y que te pregunte."
+                  "text": "Y que te pregunte.",
+                  "emoji": "👣"
                 },
                 {
                   "tag": "02",
                   "title": "Mirar",
-                  "text": "Todos los ángulos."
+                  "text": "Todos los ángulos.",
+                  "emoji": "📐"
                 },
                 {
                   "tag": "03",
                   "title": "Revisar",
-                  "text": "Datos, supuestos, saltos."
+                  "text": "Datos, supuestos, saltos.",
+                  "emoji": "🔎"
                 },
                 {
                   "tag": "04",
                   "title": "Ordenar",
-                  "text": "Una tabla con tus criterios."
+                  "text": "Una tabla con tus criterios.",
+                  "emoji": "📊"
                 },
                 {
                   "tag": "05",
                   "title": "Decidir",
-                  "text": "Tú, con próximos pasos."
+                  "text": "Tú, con próximos pasos.",
+                  "emoji": "🧭"
                 }
               ],
               "level": "Dominar",
@@ -7072,6 +8373,33 @@
               "id": "claude-m7-s1",
               "badge": "Claude",
               "badgeImage": "ruta-claude"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en Claude",
+              "title": "Un resumen para guardar",
+              "content": "Al final le pides la decisión en una página para guardarla o imprimirla.",
+              "tap": {
+                "tool": "Claude",
+                "frames": [
+                  {
+                    "cap": "Pide el resumen de tu decisión.",
+                    "hit": "field",
+                    "type": "Resume mi decisión en una página: opciones, a favor, en contra y próximo paso."
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "Resume mi decisión en una página: opciones, a favor, en contra y próximo paso."
+                  },
+                  {
+                    "cap": "Toca el documento para abrirlo, descargarlo o imprimirlo.",
+                    "hit": "msg",
+                    "ai": "📄 Listo: **Mi decisión sobre el viaje**. Tócalo para abrirlo."
+                  }
+                ]
+              },
+              "id": "claude-m7-tap"
             },
             {
               "type": "quiz",
@@ -7135,7 +8463,10 @@
                     "ok": "Te ayuda a pasar a la acción.",
                     "why": "Te ayuda la IA."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "🤖",
+                "rightEmoji": "🙋"
               },
               "id": "claude-m7-s3"
             },
@@ -7226,27 +8557,6 @@
               "id": "claude-m7-s6"
             },
             {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Claude.\n\nEste camino no es solo de Claude: **sirve con ChatGPT, Gemini o DeepSeek**. Cambian los nombres de las funciones; la habilidad es la misma.\n\n**Vas a decidir algo importante con Gemini. ¿Qué haces?**",
-              "options": [
-                "Le pido que decida por mí y sigo exactamente lo que me diga al final.",
-                "Nada: este camino solo se puede recorrer con Claude.",
-                "Le hago una sola pregunta y me quedo con lo primero.",
-                "El mismo camino: plantear, mirar, revisar, ordenar y decidir."
-              ],
-              "correctIndex": 3,
-              "explanation": "¡Exacto! El camino es tuyo: lo llevas a cualquier IA.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "La decisión es tuya, uses la IA que uses.",
-                "Sirve con cualquier IA.",
-                "Te pierdes los ángulos y la revisión.",
-                null
-              ],
-              "id": "claude-m7-s7"
-            },
-            {
               "type": "builder",
               "title": "Arma tu prompt",
               "instruction": "Tu situación: estás decidiendo si cambiar de carrera; hoy trabajas en ventas y te interesa la enfermería.",
@@ -7295,7 +8605,7 @@
                 {
                   "label": "Tu situación",
                   "lower": "tu situación",
-                  "pattern": "\\b(soy|tengo|trabajo|vivo|estudio|actualmente|hoy|ahora|gano|llevo|mi (trabajo|familia|casa|situacion|sueldo|presupuesto))\\b"
+                  "pattern": "\\b(soy|tengo|trabajo|vivo|estudio|estoy|actualmente|hoy|ahora|gano|recibo|llevo|me acabo de \\w+|jubilad\\w*|pensionad\\w*|mis (hijos|nietos)|mi (trabajo|familia|casa|situacion|sueldo|presupuesto|pension|jubilacion|hija|hijo|barrio))\\b"
                 },
                 {
                   "label": "Lo que te importa",
@@ -7357,6 +8667,53 @@
                 "text": "Con lo que me cuentas, el curso corto encaja mejor con tus criterios: es más barato, tiene horario de noche y te deja probar sin agotarte.\n**Próximos pasos para este mes:**\n1. Esta semana: pedir el temario de dos cursos cortos.\n2. Antes del día 15: hablar en tu trabajo sobre tu horario.\n3. A fin de mes: inscribirte y fijar dos noches de estudio.\nLa decisión es tuya: ¿te suena bien este camino?"
               },
               "id": "claude-m7-s9"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Empiezas a pensarlo",
+                    "left": "Contar tu caso y dejar que te pregunte",
+                    "right": "Una tabla con tus criterios",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Contar tu caso y dejar que te pregunte.",
+                    "why": "Plantear."
+                  },
+                  {
+                    "text": "Tienes varias opciones",
+                    "left": "Preguntar de dónde sale",
+                    "right": "Una tabla con tus criterios",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Una tabla con tus criterios.",
+                    "why": "Ordenar."
+                  },
+                  {
+                    "text": "Un dato decide por ti",
+                    "left": "Preguntar de dónde sale",
+                    "right": "Contar tu caso y dejar que te pregunte",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Preguntar de dónde sale.",
+                    "why": "Revisar."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "claude-m7-repaso"
             },
             {
               "type": "text",
@@ -7413,27 +8770,32 @@
                 {
                   "tag": "01",
                   "title": "Plantear",
-                  "text": "Y que te pregunte."
+                  "text": "Y que te pregunte.",
+                  "emoji": "👣"
                 },
                 {
                   "tag": "02",
                   "title": "Mirar",
-                  "text": "Todos los ángulos."
+                  "text": "Todos los ángulos.",
+                  "emoji": "📐"
                 },
                 {
                   "tag": "03",
                   "title": "Revisar",
-                  "text": "Datos, supuestos, saltos."
+                  "text": "Datos, supuestos, saltos.",
+                  "emoji": "🔎"
                 },
                 {
                   "tag": "04",
                   "title": "Ordenar",
-                  "text": "Una tabla con tus criterios."
+                  "text": "Una tabla con tus criterios.",
+                  "emoji": "📊"
                 },
                 {
                   "tag": "05",
                   "title": "Decidir",
-                  "text": "Tú, con próximos pasos."
+                  "text": "Tú, con próximos pasos.",
+                  "emoji": "🧭"
                 }
               ],
               "level": "Dominar",
@@ -7452,6 +8814,33 @@
               "id": "claude-m7-s1",
               "badge": "Claude",
               "badgeImage": "ruta-claude"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en Claude",
+              "title": "Un resumen para guardar",
+              "content": "Al final le pides la decisión en una página para guardarla o imprimirla.",
+              "tap": {
+                "tool": "Claude",
+                "frames": [
+                  {
+                    "cap": "Pide el resumen de tu decisión.",
+                    "hit": "field",
+                    "type": "Resume mi decisión en una página: opciones, a favor, en contra y próximo paso."
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "Resume mi decisión en una página: opciones, a favor, en contra y próximo paso."
+                  },
+                  {
+                    "cap": "Toca el documento para abrirlo, descargarlo o imprimirlo.",
+                    "hit": "msg",
+                    "ai": "📄 Listo: **Mi decisión sobre el viaje**. Tócalo para abrirlo."
+                  }
+                ]
+              },
+              "id": "claude-m7-tap"
             },
             {
               "type": "quiz",
@@ -7515,7 +8904,10 @@
                     "ok": "Te ayuda a pasar a la acción.",
                     "why": "Te ayuda la IA."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "🤖",
+                "rightEmoji": "🙋"
               },
               "id": "claude-m7-s3"
             },
@@ -7606,27 +8998,6 @@
               "id": "claude-m7-s6"
             },
             {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Claude.\n\nEste camino no es solo de Claude: **sirve con ChatGPT, Gemini o DeepSeek**. Cambian los nombres de las funciones; la habilidad es la misma.\n\n**Vas a decidir algo importante con Gemini. ¿Qué haces?**",
-              "options": [
-                "Le pido que decida por mí y sigo exactamente lo que me diga al final.",
-                "Nada: este camino solo se puede recorrer con Claude.",
-                "Le hago una sola pregunta y me quedo con lo primero.",
-                "El mismo camino: plantear, mirar, revisar, ordenar y decidir."
-              ],
-              "correctIndex": 3,
-              "explanation": "¡Exacto! El camino es tuyo: lo llevas a cualquier IA.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "La decisión es tuya, uses la IA que uses.",
-                "Sirve con cualquier IA.",
-                "Te pierdes los ángulos y la revisión.",
-                null
-              ],
-              "id": "claude-m7-s7"
-            },
-            {
               "type": "builder",
               "title": "Arma tu prompt",
               "instruction": "Tu situación: estás decidiendo si cambiar de carrera; hoy trabajas en ventas y te interesa la enfermería.",
@@ -7675,7 +9046,7 @@
                 {
                   "label": "Tu situación",
                   "lower": "tu situación",
-                  "pattern": "\\b(soy|tengo|trabajo|vivo|estudio|actualmente|hoy|ahora|gano|llevo|mi (trabajo|familia|casa|situacion|sueldo|presupuesto))\\b"
+                  "pattern": "\\b(soy|tengo|trabajo|vivo|estudio|estoy|actualmente|hoy|ahora|gano|recibo|llevo|me acabo de \\w+|jubilad\\w*|pensionad\\w*|mis (hijos|nietos)|mi (trabajo|familia|casa|situacion|sueldo|presupuesto|pension|jubilacion|hija|hijo|barrio))\\b"
                 },
                 {
                   "label": "Lo que te importa",
@@ -7737,6 +9108,53 @@
                 "text": "Con lo que me cuentas, el curso corto encaja mejor con tus criterios: es más barato, tiene horario de noche y te deja probar sin agotarte.\n**Próximos pasos para este mes:**\n1. Esta semana: pedir el temario de dos cursos cortos.\n2. Antes del día 15: hablar en tu trabajo sobre tu horario.\n3. A fin de mes: inscribirte y fijar dos noches de estudio.\nLa decisión es tuya: ¿te suena bien este camino?"
               },
               "id": "claude-m7-s9"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Empiezas a pensarlo",
+                    "left": "Contar tu caso y dejar que te pregunte",
+                    "right": "Una tabla con tus criterios",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Contar tu caso y dejar que te pregunte.",
+                    "why": "Plantear."
+                  },
+                  {
+                    "text": "Tienes varias opciones",
+                    "left": "Preguntar de dónde sale",
+                    "right": "Una tabla con tus criterios",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Una tabla con tus criterios.",
+                    "why": "Ordenar."
+                  },
+                  {
+                    "text": "Un dato decide por ti",
+                    "left": "Preguntar de dónde sale",
+                    "right": "Contar tu caso y dejar que te pregunte",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Preguntar de dónde sale.",
+                    "why": "Revisar."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "claude-m7-repaso"
             },
             {
               "type": "text",
@@ -7793,27 +9211,32 @@
                 {
                   "tag": "01",
                   "title": "Plantear",
-                  "text": "Y que te pregunte."
+                  "text": "Y que te pregunte.",
+                  "emoji": "👣"
                 },
                 {
                   "tag": "02",
                   "title": "Mirar",
-                  "text": "Todos los ángulos."
+                  "text": "Todos los ángulos.",
+                  "emoji": "📐"
                 },
                 {
                   "tag": "03",
                   "title": "Revisar",
-                  "text": "Datos, supuestos, saltos."
+                  "text": "Datos, supuestos, saltos.",
+                  "emoji": "🔎"
                 },
                 {
                   "tag": "04",
                   "title": "Ordenar",
-                  "text": "Una tabla con tus criterios."
+                  "text": "Una tabla con tus criterios.",
+                  "emoji": "📊"
                 },
                 {
                   "tag": "05",
                   "title": "Decidir",
-                  "text": "Tú, con próximos pasos."
+                  "text": "Tú, con próximos pasos.",
+                  "emoji": "🧭"
                 }
               ],
               "level": "Dominar",
@@ -7832,6 +9255,33 @@
               "id": "claude-m7-s1",
               "badge": "Claude",
               "badgeImage": "ruta-claude"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en Claude",
+              "title": "Un resumen para guardar",
+              "content": "Al final le pides la decisión en una página para guardarla o imprimirla.",
+              "tap": {
+                "tool": "Claude",
+                "frames": [
+                  {
+                    "cap": "Pide el resumen de tu decisión.",
+                    "hit": "field",
+                    "type": "Resume mi decisión en una página: opciones, a favor, en contra y próximo paso."
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "Resume mi decisión en una página: opciones, a favor, en contra y próximo paso."
+                  },
+                  {
+                    "cap": "Toca el documento para abrirlo, descargarlo o imprimirlo.",
+                    "hit": "msg",
+                    "ai": "📄 Listo: **Mi decisión sobre el viaje**. Tócalo para abrirlo."
+                  }
+                ]
+              },
+              "id": "claude-m7-tap"
             },
             {
               "type": "quiz",
@@ -7895,7 +9345,10 @@
                     "ok": "Te ayuda a pasar a la acción.",
                     "why": "Te ayuda la IA."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "🤖",
+                "rightEmoji": "🙋"
               },
               "id": "claude-m7-s3"
             },
@@ -7908,11 +9361,11 @@
                 "messages": [
                   {
                     "role": "user",
-                    "text": "Ya lo decidí: me quedo en mi trabajo y estudio diseño dos noches a la semana durante tres meses. Escríbeme un resumen de mi decisión con los próximos pasos."
+                    "text": "Ya lo decidí: me quedo en mi barrio y tomo clases de pintura dos tardes a la semana durante tres meses. Escríbeme un resumen de mi decisión con los próximos pasos."
                   },
                   {
                     "role": "ai",
-                    "text": "**Tu decisión:** seguir en tu trabajo y estudiar diseño dos noches a la semana durante tres meses.\n**Por qué:** cuidas tus ingresos y pruebas sin descuidar tu salud.\n**Próximos pasos:**\n1. Esta semana: pedir el temario de dos cursos.\n2. En dos semanas: inscribirte y fijar tus dos noches.\n3. En tres meses: revisar con tu tabla si sigues, amplías o paras."
+                    "text": "**Tu decisión:** quedarte en tu barrio y tomar clases de pintura dos tardes a la semana durante tres meses.\n**Por qué:** cuidas tu presupuesto y pruebas sin cambiar toda tu vida.\n**Próximos pasos:**\n1. Esta semana: preguntar en dos talleres cerca de tu casa.\n2. En dos semanas: inscribirte y fijar tus dos tardes.\n3. En tres meses: revisar con tu tabla si sigues, amplías o paras."
                   }
                 ]
               },
@@ -7986,44 +9439,23 @@
               "id": "claude-m7-s6"
             },
             {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Claude.\n\nEste camino no es solo de Claude: **sirve con ChatGPT, Gemini o DeepSeek**. Cambian los nombres de las funciones; la habilidad es la misma.\n\n**Vas a decidir algo importante con Gemini. ¿Qué haces?**",
-              "options": [
-                "Le pido que decida por mí y sigo exactamente lo que me diga al final.",
-                "Nada: este camino solo se puede recorrer con Claude.",
-                "Le hago una sola pregunta y me quedo con lo primero.",
-                "El mismo camino: plantear, mirar, revisar, ordenar y decidir."
-              ],
-              "correctIndex": 3,
-              "explanation": "¡Exacto! El camino es tuyo: lo llevas a cualquier IA.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "La decisión es tuya, uses la IA que uses.",
-                "Sirve con cualquier IA.",
-                "Te pierdes los ángulos y la revisión.",
-                null
-              ],
-              "id": "claude-m7-s7"
-            },
-            {
               "type": "builder",
               "title": "Arma tu prompt",
-              "instruction": "Tu situación: estás decidiendo si cambiar de carrera; hoy trabajas en ventas y te interesa la enfermería.",
+              "instruction": "Tu situación: te acabas de jubilar y estás decidiendo cómo aprender a tocar guitarra.",
               "sentence": "___. ___. ___.",
               "groups": [
                 {
                   "label": "Situación",
                   "options": [
-                    "Quiero cambiar",
-                    "Trabajo en ventas y me interesa estudiar enfermería",
-                    "Dime qué carrera da más dinero"
+                    "Quiero aprender",
+                    "Me acabo de jubilar y quiero aprender a tocar guitarra",
+                    "Dime qué instrumento es el más fácil"
                   ]
                 },
                 {
                   "label": "Opciones y criterios",
                   "options": [
-                    "Opciones: seguir, estudiar de noche o cambiar ya; criterios: ingresos y tiempo",
+                    "Opciones: clases en grupo, un profesor particular o videos; criterios: precio y horario",
                     "Dame todas las opciones que existen para cualquier persona",
                     "Sin criterios: elige tú la opción que más te guste"
                   ]
@@ -8038,8 +9470,8 @@
                 }
               ],
               "answers": [
-                "Trabajo en ventas y me interesa estudiar enfermería",
-                "Opciones: seguir, estudiar de noche o cambiar ya; criterios: ingresos y tiempo",
+                "Me acabo de jubilar y quiero aprender a tocar guitarra",
+                "Opciones: clases en grupo, un profesor particular o videos; criterios: precio y horario",
                 "Ayúdame a escribir mis próximos pasos para este mes"
               ],
               "explanation": "¡Así se lleva una decisión de principio a fin!",
@@ -8055,7 +9487,7 @@
                 {
                   "label": "Tu situación",
                   "lower": "tu situación",
-                  "pattern": "\\b(soy|tengo|trabajo|vivo|estudio|actualmente|hoy|ahora|gano|llevo|mi (trabajo|familia|casa|situacion|sueldo|presupuesto))\\b"
+                  "pattern": "\\b(soy|tengo|trabajo|vivo|estudio|estoy|actualmente|hoy|ahora|gano|recibo|llevo|me acabo de \\w+|jubilad\\w*|pensionad\\w*|mis (hijos|nietos)|mi (trabajo|familia|casa|situacion|sueldo|presupuesto|pension|jubilacion|hija|hijo|barrio))\\b"
                 },
                 {
                   "label": "Lo que te importa",
@@ -8079,7 +9511,7 @@
                 }
               ],
               "suggestion": [
-                "Te propongo: «Trabajo en una oficina y quiero estudiar diseño por las noches. Me importa crecer sin descuidar mi salud. Mis opciones: un curso corto, una carrera técnica o esperar un año. Mis criterios: precio, horario y certificado. Ayúdame a decidir y a escribir mis próximos pasos para este mes.»",
+                "Te propongo: «Me acabo de jubilar y quiero tomar clases de pintura. Me importa disfrutar sin gastar de más. Mis opciones: un taller en grupo, clases particulares o aprender con videos. Mis criterios: precio, horario y que quede cerca. Ayúdame a decidir y a escribir mis próximos pasos para este mes.»",
                 "¡Ahora inténtalo tú con tu propia decisión! Usa mi sugerencia como inspiración."
               ],
               "replies": {
@@ -8114,9 +9546,56 @@
               "answer": {
                 "tool": "Claude",
                 "label": "Así podría responderte Claude",
-                "text": "Con lo que me cuentas, el curso corto encaja mejor con tus criterios: es más barato, tiene horario de noche y te deja probar sin agotarte.\n**Próximos pasos para este mes:**\n1. Esta semana: pedir el temario de dos cursos cortos.\n2. Antes del día 15: hablar en tu trabajo sobre tu horario.\n3. A fin de mes: inscribirte y fijar dos noches de estudio.\nLa decisión es tuya: ¿te suena bien este camino?"
+                "text": "Con lo que me cuentas, el taller en grupo encaja mejor con tus criterios: es más barato, tiene horario de tarde y queda cerca de tu casa.\n**Próximos pasos para este mes:**\n1. Esta semana: visitar dos talleres cerca de tu casa.\n2. Antes del día 15: pedir una clase de prueba.\n3. A fin de mes: inscribirte y fijar tus dos tardes.\nLa decisión es tuya: ¿te suena bien este camino?"
               },
               "id": "claude-m7-s9"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Empiezas a pensarlo",
+                    "left": "Contar tu caso y dejar que te pregunte",
+                    "right": "Una tabla con tus criterios",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Contar tu caso y dejar que te pregunte.",
+                    "why": "Plantear."
+                  },
+                  {
+                    "text": "Tienes varias opciones",
+                    "left": "Preguntar de dónde sale",
+                    "right": "Una tabla con tus criterios",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Una tabla con tus criterios.",
+                    "why": "Ordenar."
+                  },
+                  {
+                    "text": "Un dato decide por ti",
+                    "left": "Preguntar de dónde sale",
+                    "right": "Contar tu caso y dejar que te pregunte",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Preguntar de dónde sale.",
+                    "why": "Revisar."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "claude-m7-repaso"
             },
             {
               "type": "text",

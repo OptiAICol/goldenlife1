@@ -59,17 +59,20 @@
                 {
                   "tag": "01 · LA ESCUCHAS",
                   "title": "Está en todas partes",
-                  "text": "En las noticias, en el trabajo y en las conversaciones con amigos."
+                  "text": "En las noticias, en el trabajo y en las conversaciones con amigos.",
+                  "emoji": "🌍"
                 },
                 {
                   "tag": "02 · LA USAS",
                   "title": "Sin darte cuenta",
-                  "text": "Tu celular la usa cada día: al escribir, al buscar una ruta o al ver tus fotos."
+                  "text": "Tu celular la usa cada día: al escribir, al buscar una ruta o al ver tus fotos.",
+                  "emoji": "📊"
                 },
                 {
                   "tag": "03 · LA ENTIENDES",
                   "title": "Desde hoy",
-                  "text": "Con ejemplos de tu día a día, sin palabras técnicas."
+                  "text": "Con ejemplos de tu día a día, sin palabras técnicas.",
+                  "emoji": "💬"
                 }
               ],
               "level": "Saliendo del cascarón",
@@ -88,25 +91,97 @@
             {
               "type": "text",
               "title": "La IA, en palabras sencillas",
-              "content": "La **inteligencia artificial (IA)** es un programa de computadora que aprendió a hacer tareas que antes solo hacía una persona: entender lo que escribes, reconocer una cara en una foto, traducir un texto o recomendarte una canción.\n\n¿Cómo lo aprendió? Igual que tú aprendiste a reconocer a un perro de niño: nadie te dio una regla exacta, viste muchos perros distintos y tu cabeza encontró lo que tienen en común.\n\nLa IA hace algo parecido. Revisa muchísimos ejemplos, encuentra **patrones** (lo que se repite) y con eso responde a cosas nuevas.\n\n**Un consejo de Nia:** cuando escuches «IA», piensa en «un programa que aprendió de ejemplos». Con esa idea ya entiendes lo más importante.",
+              "content": "La **inteligencia artificial (IA)** es un programa que aprendió a hacer tareas que antes solo hacía una persona: entender lo que escribes, reconocer una cara o traducir un texto.\n\nAprendió como tú aprendiste a reconocer a un perro de niño: viendo muchos ejemplos.\n\n**Un consejo de Nia:** cuando escuches «IA», piensa en «un programa que aprendió de ejemplos».",
               "flow": [
                 {
                   "tag": "01 · APRENDE",
                   "title": "Muchos ejemplos",
-                  "text": "Revisa miles de fotos, textos o canciones."
+                  "text": "Revisa miles de fotos, textos o canciones.",
+                  "emoji": "📷"
                 },
                 {
                   "tag": "02 · RECONOCE",
                   "title": "Patrones",
-                  "text": "Descubre lo que se repite: la forma de un perro, cómo se escribe un saludo."
+                  "text": "Descubre lo que se repite: la forma de un perro, cómo se escribe un saludo.",
+                  "emoji": "💬"
                 },
                 {
                   "tag": "03 · RESPONDE",
                   "title": "Una tarea nueva",
-                  "text": "Reconoce a un perro que nunca había visto o te sugiere cómo terminar tu frase."
+                  "text": "Reconoce a un perro que nunca había visto o te sugiere cómo terminar tu frase.",
+                  "emoji": "✅"
                 }
               ],
               "id": "ascension-m1-d1-s2"
+            },
+            {
+              "type": "text",
+              "title": "La IA que ya usas cada día",
+              "content": "Ahora que sabes qué es, vas a descubrir algo curioso: la IA ya está en tu bolsillo. Muchas cosas que haces con tu celular funcionan gracias a ella.\n\nToca cada tarjeta y descubre dónde se esconde.",
+              "cardsHint": "Toca cada tarjeta para descubrir cómo te ayuda la IA.",
+              "cards": [
+                {
+                  "front": "El teclado de tu celular",
+                  "image": {
+                    "id": "asc-d1-teclado",
+                    "label": "El teclado de tu celular",
+                    "ratio": "4/3"
+                  },
+                  "back": "**Te sugiere la siguiente palabra.** Aprendió de cómo escribe la gente y adivina lo que vas a decir.",
+                  "emoji": "⌨️"
+                },
+                {
+                  "front": "Tu app de mapas",
+                  "image": {
+                    "id": "asc-d1-mapa",
+                    "label": "Tu app de mapas",
+                    "ratio": "4/3"
+                  },
+                  "back": "**Encuentra el camino más rápido.** Aprende cómo se mueve el tráfico y te avisa si hay un atasco.",
+                  "emoji": "🗺️"
+                },
+                {
+                  "front": "Tu galería de fotos",
+                  "image": {
+                    "id": "asc-d1-galeria",
+                    "label": "Tu galería de fotos",
+                    "ratio": "4/3"
+                  },
+                  "back": "**Reconoce caras.** Agrupa todas las fotos en las que aparece la misma persona.",
+                  "emoji": "📷"
+                },
+                {
+                  "front": "Tus series y canciones",
+                  "image": {
+                    "id": "asc-d1-series",
+                    "label": "Tus series y canciones",
+                    "ratio": "4/3"
+                  },
+                  "back": "**Te recomienda qué ver o escuchar.** Aprende de lo que te gusta y te sugiere algo parecido.",
+                  "emoji": "🎵"
+                },
+                {
+                  "front": "El traductor",
+                  "image": {
+                    "id": "asc-d1-traductor",
+                    "label": "El traductor",
+                    "ratio": "4/3"
+                  },
+                  "back": "**Traduce un texto o un menú con una foto.** Aprendió de millones de frases en distintos idiomas.",
+                  "emoji": "🌐"
+                },
+                {
+                  "front": "Tu correo",
+                  "image": {
+                    "id": "asc-d1-correo",
+                    "label": "Tu correo",
+                    "ratio": "4/3"
+                  },
+                  "back": "**Separa el correo basura.** Reconoce los mensajes sospechosos y los aparta de tu bandeja.",
+                  "emoji": "📧"
+                }
+              ],
+              "id": "ascension-m1-d1-s4"
             },
             {
               "type": "quiz",
@@ -122,69 +197,6 @@
               "explanation": "¡Lo conseguiste! La IA es un programa que aprendió de muchísimos ejemplos. No piensa ni siente: reconoce patrones y con ellos resuelve tareas.",
               "niaHint": "¡Casi lo tienes! Recuerda cómo aprendiste a reconocer a un perro: viendo muchos ejemplos. ¡Inténtalo nuevamente!",
               "id": "ascension-m1-d1-s3"
-            },
-            {
-              "type": "text",
-              "title": "La IA que ya usas cada día",
-              "content": "Ahora que sabes qué es, vas a descubrir algo curioso: la IA ya está en tu bolsillo. Muchas cosas que haces con tu celular funcionan gracias a ella.\n\nToca cada tarjeta y descubre dónde se esconde.",
-              "cardsHint": "Toca cada tarjeta para descubrir cómo te ayuda la IA.",
-              "cards": [
-                {
-                  "front": "El teclado de tu celular",
-                  "image": {
-                    "id": "asc-d1-teclado",
-                    "label": "El teclado de tu celular",
-                    "ratio": "4/3"
-                  },
-                  "back": "**Te sugiere la siguiente palabra.** Aprendió de cómo escribe la gente y adivina lo que vas a decir."
-                },
-                {
-                  "front": "Tu app de mapas",
-                  "image": {
-                    "id": "asc-d1-mapa",
-                    "label": "Tu app de mapas",
-                    "ratio": "4/3"
-                  },
-                  "back": "**Encuentra el camino más rápido.** Aprende cómo se mueve el tráfico y te avisa si hay un atasco."
-                },
-                {
-                  "front": "Tu galería de fotos",
-                  "image": {
-                    "id": "asc-d1-galeria",
-                    "label": "Tu galería de fotos",
-                    "ratio": "4/3"
-                  },
-                  "back": "**Reconoce caras.** Agrupa todas las fotos en las que aparece la misma persona."
-                },
-                {
-                  "front": "Tus series y canciones",
-                  "image": {
-                    "id": "asc-d1-series",
-                    "label": "Tus series y canciones",
-                    "ratio": "4/3"
-                  },
-                  "back": "**Te recomienda qué ver o escuchar.** Aprende de lo que te gusta y te sugiere algo parecido."
-                },
-                {
-                  "front": "El traductor",
-                  "image": {
-                    "id": "asc-d1-traductor",
-                    "label": "El traductor",
-                    "ratio": "4/3"
-                  },
-                  "back": "**Traduce un texto o un menú con una foto.** Aprendió de millones de frases en distintos idiomas."
-                },
-                {
-                  "front": "Tu correo",
-                  "image": {
-                    "id": "asc-d1-correo",
-                    "label": "Tu correo",
-                    "ratio": "4/3"
-                  },
-                  "back": "**Separa el correo basura.** Reconoce los mensajes sospechosos y los aparta de tu bandeja."
-                }
-              ],
-              "id": "ascension-m1-d1-s4"
             },
             {
               "type": "text",
@@ -233,7 +245,10 @@
                     "ok": "Solo cierra un circuito: no aprende.",
                     "why": "Un interruptor siempre hace lo mismo cuando lo tocas."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "🤖",
+                "rightEmoji": "🙅"
               },
               "id": "ascension-m1-d1-s5"
             },
@@ -264,12 +279,14 @@
                 {
                   "tag": "01 · IMAGINA",
                   "title": "Tu idea",
-                  "text": "Una cafetería frente al mar."
+                  "text": "Una cafetería frente al mar.",
+                  "emoji": "💡"
                 },
                 {
                   "tag": "02 · DESCRIBE",
                   "title": "Tu prompt",
-                  "text": "Una cafetería acogedora frente al mar, con grandes ventanales, plantas y luz natural."
+                  "text": "Una cafetería acogedora frente al mar, con grandes ventanales, plantas y luz natural.",
+                  "emoji": "💬"
                 },
                 {
                   "tag": "03 · RECIBE",
@@ -278,7 +295,8 @@
                     "id": "mj-m1-cafeteria-mar",
                     "label": "La cafetería frente al mar",
                     "ratio": "4/3"
-                  }
+                  },
+                  "emoji": "🖼️"
                 }
               ],
               "id": "ascension-m1-d1-s7"
@@ -341,7 +359,7 @@
             {
               "type": "text",
               "title": "Lo que la IA puede y no puede hacer",
-              "content": "La IA es una gran ayudante, pero no es mágica ni lo sabe todo. Conocer sus límites te ayuda a usarla con confianza.\n\n**Sí puede:** escribir, resumir, explicarte un tema, darte ideas, traducir y crear imágenes en segundos.\n\n**No puede:** pensar ni sentir como una persona, ni conocer tu vida si tú no se la cuentas.\n\n**Puede equivocarse:** a veces responde algo falso con mucha seguridad. Por eso, lo importante siempre lo compruebas tú.\n\n**¡Nia te cuenta un secreto!** La IA no te reemplaza: te ayuda. Tú decides qué pedir y qué hacer con lo que responde.",
+              "content": "La IA es una gran ayudante, pero no es mágica.\n\n✅ **Sí puede:** escribir, resumir, explicar, darte ideas, traducir y crear imágenes.\n\n🚫 **No puede:** pensar ni sentir como una persona, ni conocer tu vida si no se la cuentas.\n\n⚠️ **Puede equivocarse:** a veces dice algo falso con mucha seguridad. Lo importante, compruébalo tú.\n\n**¡Nia te cuenta un secreto!** La IA no te reemplaza: te ayuda.",
               "id": "ascension-m1-d1-s9"
             },
             {
@@ -406,6 +424,53 @@
             },
             {
               "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Escribir un mensaje de cumpleaños para tu abuela",
+                    "left": "Un asistente de IA que escribe",
+                    "right": "Un asistente de IA que crea imágenes",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Un asistente de IA escribe textos a partir de lo que le pides.",
+                    "why": "Piensa en la IA con la que conversas por escrito."
+                  },
+                  {
+                    "text": "Crear la imagen de una cafetería que no existe",
+                    "left": "La IA de tu app de mapas",
+                    "right": "Un asistente de IA que crea imágenes",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Un asistente como ChatGPT o Gemini también crea imágenes nuevas a partir de tu descripción.",
+                    "why": "Aquí se crea algo que no existía: una imagen."
+                  },
+                  {
+                    "text": "Llegar al trabajo esquivando el tráfico",
+                    "left": "La IA de tu app de mapas",
+                    "right": "La IA de tu galería de fotos",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "La IA del mapa aprende cómo se mueve el tráfico.",
+                    "why": "¿Qué app usas para encontrar el camino?"
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "ascension-m1-m1-repaso"
+            },
+            {
+              "type": "text",
               "title": "¡Diste tu primer paso!",
               "content": "Hace unos minutos la inteligencia artificial era una palabra lejana. Hoy ya sabes qué es y dónde la usas cada día.",
               "chip": "¡Misión cumplida!",
@@ -458,7 +523,8 @@
                     "id": "asc-d2-perro-galeria",
                     "label": "Tu galería agrupa las fotos de tu perro",
                     "ratio": "4/3"
-                  }
+                  },
+                  "emoji": "📷"
                 },
                 {
                   "tag": "HOY · LA IA QUE CREA",
@@ -468,12 +534,14 @@
                     "id": "asc-d2-perro-astronauta",
                     "label": "Tu perro vestido de astronauta",
                     "ratio": "4/3"
-                  }
+                  },
+                  "emoji": "✍️"
                 },
                 {
                   "tag": "TÚ · QUIEN LA DIRIGE",
                   "title": "Tus palabras mandan",
-                  "text": "En los dos casos la IA trabaja para ti. Pero para crear, necesita que le digas qué imaginas."
+                  "text": "En los dos casos la IA trabaja para ti. Pero para crear, necesita que le digas qué imaginas.",
+                  "emoji": "💬"
                 }
               ],
               "level": "Saliendo del cascarón",
@@ -492,25 +560,87 @@
             {
               "type": "text",
               "title": "¿Qué es la IA generativa?",
-              "content": "La **IA generativa** es la que **genera**, es decir, crea contenido nuevo: un texto, una imagen, una voz o un video que antes no existía.\n\nAprendió de muchísimos textos e imágenes, igual que la IA de tu celular. La diferencia es lo que hace con ese aprendizaje: en lugar de solo reconocer o recomendar, **produce algo nuevo** a partir de tu pedido.\n\nFunciona como una conversación. Tú le dices qué necesitas, la IA lo crea y tú decides si te sirve o si quieres ajustarlo.\n\n**Un consejo de Nia:** lo que le escribes a la IA se llama **prompt**. Cuanto más claro es tu prompt, más se parece el resultado a lo que imaginas.",
+              "content": "La **IA generativa** es la que **genera**: crea algo nuevo, como un texto, una imagen, una voz o un video que antes no existía. Funciona como una conversación.\n\n**Un consejo de Nia:** lo que le escribes a la IA se llama **prompt**. Cuanto más claro es, más se parece el resultado a lo que imaginas.",
               "flow": [
                 {
                   "tag": "01 · PIDES",
                   "title": "Tu prompt",
-                  "text": "Escribes con tus palabras lo que necesitas."
+                  "text": "Escribes con tus palabras lo que necesitas.",
+                  "emoji": "💬"
                 },
                 {
                   "tag": "02 · LA IA CREA",
                   "title": "Algo nuevo",
-                  "text": "En segundos te entrega un texto, una imagen o una tabla."
+                  "text": "En segundos te entrega un texto, una imagen o una tabla.",
+                  "emoji": "🖼️"
                 },
                 {
                   "tag": "03 · TÚ DECIDES",
                   "title": "Revisas y ajustas",
-                  "text": "Si no es lo que imaginabas, le pides un cambio."
+                  "text": "Si no es lo que imaginabas, le pides un cambio.",
+                  "emoji": "💬"
                 }
               ],
               "id": "ascension-m1-d2-s2"
+            },
+            {
+              "type": "text",
+              "title": "Todo lo que puede crear",
+              "content": "La IA generativa no solo escribe. Según lo que le pidas, puede crear distintos tipos de contenido.\n\nToca cada tarjeta y descubre qué puedes pedirle.",
+              "cardsHint": "Toca cada tarjeta para descubrir qué puede crear.",
+              "cards": [
+                {
+                  "front": "Textos",
+                  "image": {
+                    "id": "asc-d2-textos",
+                    "label": "Textos",
+                    "ratio": "4/3"
+                  },
+                  "back": "**Mensajes, correos, resúmenes, ideas y planes.** Por ejemplo, el mensaje para felicitar a tu hermana o el plan de comidas de la semana.",
+                  "emoji": "✍️"
+                },
+                {
+                  "front": "Imágenes",
+                  "image": {
+                    "id": "asc-d2-imagenes",
+                    "label": "Imágenes",
+                    "ratio": "4/3"
+                  },
+                  "back": "**Ilustraciones y fotos que no existían.** También puede cambiar una foto tuya: el fondo, los colores o el estilo.",
+                  "emoji": "🖼️"
+                },
+                {
+                  "front": "Voz",
+                  "image": {
+                    "id": "asc-d2-voz",
+                    "label": "Voz",
+                    "ratio": "4/3"
+                  },
+                  "back": "**Te escucha y te responde en voz alta.** Puedes conversar con ella mientras cocinas o caminas.",
+                  "emoji": "🎙️"
+                },
+                {
+                  "front": "Tablas y documentos",
+                  "image": {
+                    "id": "asc-d2-tablas",
+                    "label": "Tablas y documentos",
+                    "ratio": "4/3"
+                  },
+                  "back": "**Ordena información.** Convierte tus gastos en una tabla o un texto largo en una lista clara.",
+                  "emoji": "📊"
+                },
+                {
+                  "front": "Videos",
+                  "image": {
+                    "id": "asc-d2-videos",
+                    "label": "Videos",
+                    "ratio": "4/3"
+                  },
+                  "back": "**Escenas a partir de una descripción.** Es la creación más nueva y, por ahora, suele requerir un plan de pago.",
+                  "emoji": "🎬"
+                }
+              ],
+              "id": "ascension-m1-d2-s4"
             },
             {
               "type": "quiz",
@@ -526,60 +656,6 @@
               "explanation": "¡Lo conseguiste! Las dos aprendieron de ejemplos, pero la IA generativa va más allá: crea algo nuevo a partir de tu prompt.",
               "niaHint": "¡Casi lo tienes! Piensa en la palabra «generativa»: ¿qué hace con lo que aprendió? ¡Inténtalo nuevamente!",
               "id": "ascension-m1-d2-s3"
-            },
-            {
-              "type": "text",
-              "title": "Todo lo que puede crear",
-              "content": "La IA generativa no solo escribe. Según lo que le pidas, puede crear distintos tipos de contenido.\n\nToca cada tarjeta y descubre qué puedes pedirle.",
-              "cardsHint": "Toca cada tarjeta para descubrir qué puede crear.",
-              "cards": [
-                {
-                  "front": "Textos",
-                  "image": {
-                    "id": "asc-d2-textos",
-                    "label": "Textos",
-                    "ratio": "4/3"
-                  },
-                  "back": "**Mensajes, correos, resúmenes, ideas y planes.** Por ejemplo, el mensaje para felicitar a tu hermana o el plan de comidas de la semana."
-                },
-                {
-                  "front": "Imágenes",
-                  "image": {
-                    "id": "asc-d2-imagenes",
-                    "label": "Imágenes",
-                    "ratio": "4/3"
-                  },
-                  "back": "**Ilustraciones y fotos que no existían.** También puede cambiar una foto tuya: el fondo, los colores o el estilo."
-                },
-                {
-                  "front": "Voz",
-                  "image": {
-                    "id": "asc-d2-voz",
-                    "label": "Voz",
-                    "ratio": "4/3"
-                  },
-                  "back": "**Te escucha y te responde en voz alta.** Puedes conversar con ella mientras cocinas o caminas."
-                },
-                {
-                  "front": "Tablas y documentos",
-                  "image": {
-                    "id": "asc-d2-tablas",
-                    "label": "Tablas y documentos",
-                    "ratio": "4/3"
-                  },
-                  "back": "**Ordena información.** Convierte tus gastos en una tabla o un texto largo en una lista clara."
-                },
-                {
-                  "front": "Videos",
-                  "image": {
-                    "id": "asc-d2-videos",
-                    "label": "Videos",
-                    "ratio": "4/3"
-                  },
-                  "back": "**Escenas a partir de una descripción.** Es la creación más nueva y, por ahora, suele requerir un plan de pago."
-                }
-              ],
-              "id": "ascension-m1-d2-s4"
             },
             {
               "type": "text",
@@ -660,14 +736,17 @@
                     "ok": "Un dibujo para el letrero: es una imagen.",
                     "why": "El letrero lleva un dibujo: algo que se ve."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "✍️",
+                "rightEmoji": "🖼️"
               },
               "id": "ascension-m1-d2-s6"
             },
             {
               "type": "text",
               "title": "ChatGPT, Gemini y Claude: ¿en qué se diferencian?",
-              "content": "Los asistentes más conocidos son **ChatGPT, Gemini y Claude**. Los tres conversan contigo por escrito y por voz, te explican un tema, resumen documentos y te ayudan a escribir. Cambian en algunos detalles:\n\n💬 **ChatGPT:** el más conocido. Escribe, conversa y también crea imágenes y edita tus fotos.\n\n🔎 **Gemini:** el asistente de Google. Crea imágenes y se lleva bien con Gmail, Google Drive y los celulares Android.\n\n📝 **Claude:** muy bueno con textos largos y documentos. No crea imágenes, pero ordena la información en esquemas y gráficos.\n\n**Videos:** algunos ya los crean, pero por ahora suele ser una función de pago.\n\n**Un consejo de Nia:** lo que aprendas en esta ruta sirve en los tres. Usa el que tengas más a mano.",
+              "content": "Los tres conversan contigo por escrito y por voz, te explican, resumen y te ayudan a escribir. Cambian en algunos detalles:\n\n💬 **ChatGPT:** el más conocido. También crea imágenes y edita tus fotos.\n\n🔎 **Gemini:** el de Google. Crea imágenes y se lleva bien con Gmail y los celulares Android.\n\n📝 **Claude:** muy bueno con textos largos y documentos. No crea imágenes.\n\n**Un consejo de Nia:** lo que aprendas aquí sirve en los tres. Usa el que tengas más a mano.",
               "id": "ascension-m1-d2-s7"
             },
             {
@@ -728,7 +807,7 @@
             {
               "type": "text",
               "title": "El ingrediente secreto: tu prompt",
-              "content": "Texto, imagen, tabla o voz: todas las creaciones empiezan igual, con **tu prompt**: lo que le escribes a la IA para pedirle algo. También lo oirás como **«pedido»** o **«mensaje»**: es lo mismo.\n\nLa IA no adivina lo que tienes en la cabeza. Si le pides «una imagen de un pastel», te dará un pastel cualquiera. Si le pides «un pastel de chocolate con tres velas y flores amarillas, sobre una mesa de madera», te dará el que imaginas.\n\nMueve el deslizador y compara los dos resultados.\n\n**¡Nia te cuenta un secreto!** En la próxima misión aprenderás a escribir prompts que funcionan a la primera. Es la habilidad más útil de toda esta ruta.",
+              "content": "Todas las creaciones empiezan igual: con **tu prompt**, lo que le escribes a la IA.\n\nLa IA no adivina lo que imaginas. Mueve el deslizador y compara un prompt general con uno con detalles.\n\n**¡Nia te cuenta un secreto!** En la próxima misión aprenderás a escribir prompts que funcionan a la primera.",
               "compare": {
                 "before": {
                   "id": "asc-d2-pastel-simple",
@@ -807,6 +886,53 @@
             },
             {
               "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "«Escribe un mensaje para felicitar a mi hermana»",
+                    "left": "Un texto",
+                    "right": "Una imagen",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Te entrega un texto listo para enviar.",
+                    "why": "Un mensaje se escribe."
+                  },
+                  {
+                    "text": "«Crea la imagen de un pastel con velas»",
+                    "left": "Una tabla",
+                    "right": "Una imagen",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Te entrega una imagen nueva.",
+                    "why": "Un pastel con velas es algo que se ve."
+                  },
+                  {
+                    "text": "«Ordena mis gastos del mes»",
+                    "left": "Una tabla",
+                    "right": "Una respuesta en voz alta",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Te entrega una tabla con todo ordenado.",
+                    "why": "Ordenar gastos es ponerlos en filas y columnas."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "ascension-m1-m2-repaso"
+            },
+            {
+              "type": "text",
               "title": "¡Ya tienes el mapa!",
               "content": "Hoy descubriste que la IA no solo reconoce: también crea. Y que un solo asistente puede ayudarte con textos, imágenes y mucho más.",
               "chip": "¡Misión cumplida!",
@@ -854,17 +980,20 @@
                 {
                   "tag": "01 · QUÉ",
                   "title": "Lo que necesitas",
-                  "text": "«Escribe un mensaje para invitar a cenar»."
+                  "text": "«Escribe un mensaje para invitar a cenar».",
+                  "emoji": "💌"
                 },
                 {
                   "tag": "02 · PARA QUIÉN",
                   "title": "A quién va dirigido",
-                  "text": "«…a mis amigas del colegio»."
+                  "text": "«…a mis amigas del colegio».",
+                  "emoji": "2️⃣"
                 },
                 {
                   "tag": "03 · CÓMO",
                   "title": "Cómo lo quieres",
-                  "text": "«…corto, alegre y con la fecha del sábado»."
+                  "text": "«…corto, alegre y con la fecha del sábado».",
+                  "emoji": "📅"
                 }
               ],
               "level": "Saliendo del cascarón",
@@ -1014,7 +1143,10 @@
                     "ok": "Qué (explicar la inflación), para quién (alguien que empieza) y cómo (tres frases sencillas).",
                     "why": "Fíjate: dice qué, para quién y cómo."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "❌",
+                "rightEmoji": "✅"
               },
               "id": "ascension-m1-d3-s5"
             },
@@ -1031,7 +1163,8 @@
                     "label": "Más corto",
                     "ratio": "4/3"
                   },
-                  "back": "**«Resúmelo en dos líneas.»** Ideal para mensajes que se leen en el celular."
+                  "back": "**«Resúmelo en dos líneas.»** Ideal para mensajes que se leen en el celular.",
+                  "emoji": "✍️"
                 },
                 {
                   "front": "Otro tono",
@@ -1040,7 +1173,8 @@
                     "label": "Otro tono",
                     "ratio": "4/3"
                   },
-                  "back": "**«Hazlo más cercano y menos formal.»** O al revés, si es para tu trabajo."
+                  "back": "**«Hazlo más cercano y menos formal.»** O al revés, si es para tu trabajo.",
+                  "emoji": "🗣️"
                 },
                 {
                   "front": "Más opciones",
@@ -1058,7 +1192,8 @@
                     "label": "Más sencillo",
                     "ratio": "4/3"
                   },
-                  "back": "**«Explícamelo con palabras sencillas y un ejemplo.»** Perfecto cuando algo no se entiende."
+                  "back": "**«Explícamelo con palabras sencillas y un ejemplo.»** Perfecto cuando algo no se entiende.",
+                  "emoji": "✍️"
                 },
                 {
                   "front": "Añadir un dato",
@@ -1085,7 +1220,7 @@
                 "left": [
                   {
                     "text": "«Escribe un mensaje de disculpa, corto y sincero.»",
-                    "ok": "Falta para quién: ¿tu amiga, tu jefe, un cliente?",
+                    "ok": "Falta para quién: ¿tu amiga, tu nieto, tu médico?",
                     "why": "Sabes qué y cómo, pero ¿a quién va dirigido?"
                   },
                   {
@@ -1242,6 +1377,53 @@
             },
             {
               "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "«Escribe un mensaje de disculpa, corto y sincero.»",
+                    "left": "Para quién es",
+                    "right": "Qué quieres decir",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Falta para quién: ¿tu amiga, tu nieto, tu médico?",
+                    "why": "Sabes qué y cómo, pero ¿a quién va dirigido?"
+                  },
+                  {
+                    "text": "«Escribe un mensaje para mi hermano.»",
+                    "left": "Cómo lo quieres",
+                    "right": "Qué quieres decir",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Falta qué quieres decirle.",
+                    "why": "Sabes a quién, pero no qué decirle."
+                  },
+                  {
+                    "text": "«Escribe un correo para mi jefa pidiendo el lunes libre.»",
+                    "left": "Cómo lo quieres",
+                    "right": "Para quién es",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Falta cómo: formal, breve, con un motivo…",
+                    "why": "Tiene qué y para quién. ¿Cómo lo quieres?"
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "ascension-m1-m3-repaso"
+            },
+            {
+              "type": "text",
               "title": "¡Hiciste tu primera pregunta!",
               "content": "Hoy pasaste de mirar a hacer: escribiste tu primer prompt y aprendiste a mejorar la respuesta conversando.",
               "chip": "¡Misión cumplida!",
@@ -1288,17 +1470,20 @@
                 {
                   "tag": "01 · CUÉNTALE",
                   "title": "Tu semana",
-                  "text": "Trabajo, citas, comidas y pendientes."
+                  "text": "Trabajo, citas, comidas y pendientes.",
+                  "emoji": "🔗"
                 },
                 {
                   "tag": "02 · PÍDELE",
                   "title": "Un plan",
-                  "text": "Agenda, menú o lista de compras."
+                  "text": "Agenda, menú o lista de compras.",
+                  "emoji": "🔎"
                 },
                 {
                   "tag": "03 · AJÚSTALO",
                   "title": "A tu medida",
-                  "text": "«Muévelo al jueves», «sin carne»."
+                  "text": "«Muévelo al jueves», «sin carne».",
+                  "emoji": "3️⃣"
                 }
               ],
               "level": "Saliendo del cascarón",
@@ -1313,21 +1498,6 @@
                 "Supera el desafío con Nia."
               ],
               "id": "ascension-m1-d4-s1"
-            },
-            {
-              "type": "quiz",
-              "title": "¿Qué le cuentas?",
-              "question": "Quieres un menú para la semana. ¿Qué prompt dará el mejor resultado?",
-              "options": [
-                "«Menú.»",
-                "«Dame un menú de lunes a viernes para 2 personas, cenas rápidas y sin gluten.»",
-                "«¿Qué como?»",
-                "«Comida sana.»"
-              ],
-              "correctIndex": 1,
-              "explanation": "¡Exacto! Dice cuántos días, para cuántas personas y cómo lo quieres.",
-              "niaHint": "Busca el prompt que da más pistas: días, personas y gustos. ¡Inténtalo otra vez!",
-              "id": "ascension-m1-d4-s2"
             },
             {
               "type": "text",
@@ -1355,6 +1525,21 @@
                 ]
               },
               "id": "ascension-m1-d4-s3"
+            },
+            {
+              "type": "quiz",
+              "title": "¿Qué le cuentas?",
+              "question": "Quieres un menú para la semana. ¿Qué prompt dará el mejor resultado?",
+              "options": [
+                "«Menú.»",
+                "«Dame un menú de lunes a viernes para 2 personas, cenas rápidas y sin gluten.»",
+                "«¿Qué como?»",
+                "«Comida sana.»"
+              ],
+              "correctIndex": 1,
+              "explanation": "¡Exacto! Dice cuántos días, para cuántas personas y cómo lo quieres.",
+              "niaHint": "Busca el prompt que da más pistas: días, personas y gustos. ¡Inténtalo otra vez!",
+              "id": "ascension-m1-d4-s2"
             },
             {
               "type": "text",
@@ -1397,7 +1582,10 @@
                     "ok": "Así calcula cantidades.",
                     "why": "Ayuda a calcular la lista de compras."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "✅",
+                "rightEmoji": "❌"
               },
               "id": "ascension-m1-d4-s4"
             },
@@ -1568,6 +1756,53 @@
             },
             {
               "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "«Organiza mis pendientes por urgencia.»",
+                    "left": "Pendientes de urgente a menos urgente",
+                    "right": "Ingredientes por secciones",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Una lista ordenada de lo más urgente a lo menos.",
+                    "why": "Piensa en el orden."
+                  },
+                  {
+                    "text": "«Lista de compras para este menú.»",
+                    "left": "Tareas por persona",
+                    "right": "Ingredientes por secciones",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Los ingredientes que necesitas.",
+                    "why": "Piensa en el supermercado."
+                  },
+                  {
+                    "text": "«Reparte las tareas de la casa entre 3 personas.»",
+                    "left": "Tareas por persona",
+                    "right": "Pendientes de urgente a menos urgente",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Un reparto justo por persona.",
+                    "why": "Piensa en quién hace qué."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "ascension-m1-m4-repaso"
+            },
+            {
+              "type": "text",
               "title": "¡Tu semana tiene plan!",
               "content": "Hoy la IA te devolvió tiempo: un plan, un menú y una lista en minutos.",
               "chip": "¡Misión cumplida!",
@@ -1613,17 +1848,20 @@
                 {
                   "tag": "01 · AJUSTA",
                   "title": "Pide el cambio",
-                  "text": "«Más corto», «más cercano»."
+                  "text": "«Más corto», «más cercano».",
+                  "emoji": "💬"
                 },
                 {
                   "tag": "02 · ELIGE",
                   "title": "Pide opciones",
-                  "text": "«Dame tres y elijo»."
+                  "text": "«Dame tres y elijo».",
+                  "emoji": "💬"
                 },
                 {
                   "tag": "03 · DEJA QUE TE PREGUNTE",
                   "title": "Antes de empezar",
-                  "text": "«¿Qué necesitas saber?»"
+                  "text": "«¿Qué necesitas saber?»",
+                  "emoji": "👣"
                 }
               ],
               "level": "Saliendo del cascarón",
@@ -1638,21 +1876,6 @@
                 "Supera el desafío con Nia."
               ],
               "id": "ascension-m1-d5-s1"
-            },
-            {
-              "type": "quiz",
-              "title": "La respuesta es muy larga",
-              "question": "Pediste un mensaje de cumpleaños y te llegó un texto enorme. ¿Qué haces?",
-              "options": [
-                "Empiezo otra conversación desde cero.",
-                "Escribo: «Hazlo más corto, en dos líneas, y más cercano».",
-                "Lo copio tal cual: ya está hecho.",
-                "Cierro la aplicación."
-              ],
-              "correctIndex": 1,
-              "explanation": "¡Exacto! Pides el cambio concreto y la conversación sigue. La IA recuerda lo anterior.",
-              "niaHint": "No hace falta empezar de cero: basta con decir qué cambiar. ¡Inténtalo otra vez!",
-              "id": "ascension-m1-d5-s2"
             },
             {
               "type": "text",
@@ -1684,6 +1907,21 @@
                 ]
               },
               "id": "ascension-m1-d5-s3"
+            },
+            {
+              "type": "quiz",
+              "title": "La respuesta es muy larga",
+              "question": "Pediste un mensaje de cumpleaños y te llegó un texto enorme. ¿Qué haces?",
+              "options": [
+                "Empiezo otra conversación desde cero.",
+                "Escribo: «Hazlo más corto, en dos líneas, y más cercano».",
+                "Lo copio tal cual: ya está hecho.",
+                "Cierro la aplicación."
+              ],
+              "correctIndex": 1,
+              "explanation": "¡Exacto! Pides el cambio concreto y la conversación sigue. La IA recuerda lo anterior.",
+              "niaHint": "No hace falta empezar de cero: basta con decir qué cambiar. ¡Inténtalo otra vez!",
+              "id": "ascension-m1-d5-s2"
             },
             {
               "type": "text",
@@ -1726,7 +1964,10 @@
                     "ok": "Pregúntale ahí mismo.",
                     "why": "Es sobre lo que acaba de decir."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "💬",
+                "rightEmoji": "🆕"
               },
               "id": "ascension-m1-d5-s4"
             },
@@ -1906,6 +2147,53 @@
             },
             {
               "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Suena muy serio",
+                    "left": "«Hazlo más cercano y alegre»",
+                    "right": "«Dame tres opciones distintas»",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "«Hazlo más cercano y alegre».",
+                    "why": "Es un problema de tono."
+                  },
+                  {
+                    "text": "No sabes cuál elegir",
+                    "left": "«Explícalo con palabras sencillas»",
+                    "right": "«Dame tres opciones distintas»",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "«Dame tres opciones distintas».",
+                    "why": "Con opciones, eliges tú."
+                  },
+                  {
+                    "text": "Usa palabras que no entiendes",
+                    "left": "«Explícalo con palabras sencillas»",
+                    "right": "«Pregúntame lo que necesites saber»",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "«Explícalo con palabras sencillas».",
+                    "why": "Pide que lo simplifique."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "ascension-m1-m5-repaso"
+            },
+            {
+              "type": "text",
               "title": "¡Ya conversas con la IA!",
               "content": "Hoy aprendiste que la primera respuesta es solo el comienzo.",
               "chip": "¡Misión cumplida!",
@@ -1951,17 +2239,20 @@
                 {
                   "tag": "01 · DUDA",
                   "title": "De lo importante",
-                  "text": "Salud, dinero, leyes, fechas."
+                  "text": "Salud, dinero, leyes, fechas.",
+                  "emoji": "📅"
                 },
                 {
                   "tag": "02 · PIDE FUENTES",
                   "title": "¿De dónde sale?",
-                  "text": "Y revísalas tú."
+                  "text": "Y revísalas tú.",
+                  "emoji": "🔎"
                 },
                 {
                   "tag": "03 · SÉ TRANSPARENTE",
                   "title": "Con las imágenes",
-                  "text": "Si la creó la IA, no la hagas pasar por real."
+                  "text": "Si la creó la IA, no la hagas pasar por real.",
+                  "emoji": "🖼️"
                 }
               ],
               "level": "Saliendo del cascarón",
@@ -1976,21 +2267,6 @@
                 "Supera el desafío con Nia."
               ],
               "id": "ascension-m2-d13-s1"
-            },
-            {
-              "type": "quiz",
-              "title": "¿Qué haces?",
-              "question": "La IA te dice que un trámite vence el 15 de enero. ¿Qué haces?",
-              "options": [
-                "Lo compartes con toda la familia.",
-                "Lo compruebas en la página oficial.",
-                "Lo olvidas.",
-                "Le preguntas a otra IA y listo."
-              ],
-              "correctIndex": 1,
-              "explanation": "¡Bien! Las fechas oficiales se comprueban en la fuente oficial.",
-              "niaHint": "Piensa en dónde está la información oficial. ¡Inténtalo otra vez!",
-              "id": "ascension-m2-d13-s2"
             },
             {
               "type": "text",
@@ -2010,6 +2286,21 @@
                 ]
               },
               "id": "ascension-m2-d13-s3"
+            },
+            {
+              "type": "quiz",
+              "title": "¿Qué haces?",
+              "question": "La IA te dice que un trámite vence el 15 de enero. ¿Qué haces?",
+              "options": [
+                "Lo compartes con toda la familia.",
+                "Lo compruebas en la página oficial.",
+                "Lo olvidas.",
+                "Le preguntas a otra IA y listo."
+              ],
+              "correctIndex": 1,
+              "explanation": "¡Bien! Las fechas oficiales se comprueban en la fuente oficial.",
+              "niaHint": "Piensa en dónde está la información oficial. ¡Inténtalo otra vez!",
+              "id": "ascension-m2-d13-s2"
             },
             {
               "type": "text",
@@ -2052,7 +2343,10 @@
                     "ok": "El producto es real; mejoraste el fondo.",
                     "why": "No cambias lo que vendes."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "✅",
+                "rightEmoji": "🚩"
               },
               "id": "ascension-m2-d13-s4"
             },
@@ -2225,6 +2519,53 @@
             },
             {
               "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Un dato de salud",
+                    "left": "Confírmalo con un profesional",
+                    "right": "Búscala en medios confiables",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Confírmalo con un profesional.",
+                    "why": "La salud es lo primero."
+                  },
+                  {
+                    "text": "Una noticia sorprendente",
+                    "left": "Pide la fuente y ábrela",
+                    "right": "Búscala en medios confiables",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Búscala en medios confiables.",
+                    "why": "Las noticias falsas vuelan."
+                  },
+                  {
+                    "text": "Una cifra para tu trabajo",
+                    "left": "Pide la fuente y ábrela",
+                    "right": "Confírmalo con un profesional",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Pide la fuente y ábrela.",
+                    "why": "Los números se comprueban."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "ascension-m1-m6-repaso"
+            },
+            {
+              "type": "text",
               "title": "¡Tienes sello de confianza!",
               "content": "Hoy aprendiste que usar bien la IA también es revisar y actuar con honestidad.",
               "chip": "¡Misión cumplida!",
@@ -2270,12 +2611,14 @@
                 {
                   "tag": "01 · IMAGINA",
                   "title": "Tu idea",
-                  "text": "Una invitación para una reunión especial."
+                  "text": "Una invitación para una reunión especial.",
+                  "emoji": "💡"
                 },
                 {
                   "tag": "02 · PIDE",
                   "title": "Texto e imagen",
-                  "text": "Con prompts claros y completos."
+                  "text": "Con prompts claros y completos.",
+                  "emoji": "🖼️"
                 },
                 {
                   "tag": "03 · REVISA",
@@ -2285,7 +2628,8 @@
                     "id": "mj-m1-cafeteria-mar",
                     "label": "Una cafetería acogedora frente al mar",
                     "ratio": "4/3"
-                  }
+                  },
+                  "emoji": "💬"
                 }
               ],
               "level": "Saliendo del cascarón",
@@ -2316,7 +2660,8 @@
                     "label": "Misión 1 · Qué es la IA",
                     "ratio": "4/3"
                   },
-                  "back": "**Un programa que aprendió de ejemplos.** Ya la usas en tu celular cada día."
+                  "back": "**Un programa que aprendió de ejemplos.** Ya la usas en tu celular cada día.",
+                  "emoji": "🎯"
                 },
                 {
                   "front": "Misión 2 · La IA en tu día a día",
@@ -2325,7 +2670,8 @@
                     "label": "Misión 2 · La IA en tu día a día",
                     "ratio": "4/3"
                   },
-                  "back": "**Textos, imágenes, voz y más.** Un solo asistente puede hacerlo casi todo."
+                  "back": "**Textos, imágenes, voz y más.** Un solo asistente puede hacerlo casi todo.",
+                  "emoji": "🎯"
                 },
                 {
                   "front": "Misión 3 · Tu primera pregunta",
@@ -2334,7 +2680,8 @@
                     "label": "Misión 3 · Tu primera pregunta",
                     "ratio": "4/3"
                   },
-                  "back": "**Qué, para quién y cómo.** Y si no te convence, la conversación sigue."
+                  "back": "**Qué, para quién y cómo.** Y si no te convence, la conversación sigue.",
+                  "emoji": "🎯"
                 },
                 {
                   "front": "Misión 4 · Dale contexto",
@@ -2343,7 +2690,8 @@
                     "label": "Misión 4 · Dale contexto",
                     "ratio": "4/3"
                   },
-                  "back": "**Contexto y detalles.** Tus horarios, tus gustos, para cuántas personas."
+                  "back": "**Contexto y detalles.** Tus horarios, tus gustos, para cuántas personas.",
+                  "emoji": "🧩"
                 },
                 {
                   "front": "Misión 5 · Prueba otra vez",
@@ -2352,7 +2700,8 @@
                     "label": "Misión 5 · Prueba otra vez",
                     "ratio": "4/3"
                   },
-                  "back": "**Pide cambios, opciones y preguntas.** La primera respuesta es solo el comienzo."
+                  "back": "**Pide cambios, opciones y preguntas.** La primera respuesta es solo el comienzo.",
+                  "emoji": "🎯"
                 },
                 {
                   "front": "Misión 6 · Revisa la respuesta",
@@ -2361,7 +2710,8 @@
                     "label": "Misión 6 · Revisa la respuesta",
                     "ratio": "4/3"
                   },
-                  "back": "**Lo importante, compruébalo.** Fechas, salud y dinero: la última palabra es tuya."
+                  "back": "**Lo importante, compruébalo.** Fechas, salud y dinero: la última palabra es tuya.",
+                  "emoji": "🔎"
                 }
               ],
               "id": "ascension-m1-d7-s2"
@@ -2468,7 +2818,10 @@
                     "ok": "Realidad: la última palabra es tuya.",
                     "why": "Recuerda la misión 6: revisa la respuesta."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "🧚",
+                "rightEmoji": "✅"
               },
               "id": "ascension-m1-d7-s5"
             },
@@ -2651,6 +3004,53 @@
                 "text": "¡Gracias, equipo! 💛\nEste año no habría sido igual sin su apoyo, sus ideas y su buen humor.\nCada logro fue de todos.\n¡Por muchos más juntos!"
               },
               "id": "ascension-m1-d7-s9"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "La IA en tu día a día",
+                    "left": "Textos, imágenes, voz y más",
+                    "right": "Qué, para quién y cómo",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Lo que puede crear un asistente.",
+                    "why": "En esa misión viste textos, imágenes y más."
+                  },
+                  {
+                    "text": "Tu primera pregunta",
+                    "left": "Dar contexto y detalles",
+                    "right": "Qué, para quién y cómo",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Las tres piezas del prompt.",
+                    "why": "En esa misión escribiste tu primer prompt."
+                  },
+                  {
+                    "text": "Dale contexto",
+                    "left": "Dar contexto y detalles",
+                    "right": "Pedir cambios, opciones y preguntas",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Dar contexto y detalles.",
+                    "why": "En esa misión organizaste tu semana."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "ascension-m1-m7-repaso"
             },
             {
               "type": "text",

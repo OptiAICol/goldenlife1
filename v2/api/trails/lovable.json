@@ -205,6 +205,37 @@
             },
             {
               "type": "text",
+              "chip": "Míralo en Lovable",
+              "title": "Crear tu página",
+              "content": "Describes tu página con tus palabras y Lovable la construye.",
+              "tap": {
+                "tool": "Lovable",
+                "frames": [
+                  {
+                    "cap": "Toca el cuadro y describe tu página.",
+                    "hit": "field",
+                    "type": "Una página para mis clases de tejido, con fotos y un formulario de contacto."
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "Una página para mis clases de tejido, con fotos y un formulario de contacto."
+                  },
+                  {
+                    "cap": "En unos segundos aparece tu página en la **vista previa**.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "🌐",
+                      "title": "Vista previa",
+                      "text": "Clases de tejido · Fotos · Contacto"
+                    }
+                  }
+                ]
+              },
+              "id": "lovable-m1-tap"
+            },
+            {
+              "type": "text",
               "title": "Dos descripciones, dos páginas",
               "content": "Mira lo que pasa con dos descripciones para una página de fotografía. Con la primera, Lovable tuvo que inventar casi todo. Con la segunda sabía qué se ofrece, a quién le habla y qué debe hacer quien la visita.",
               "sites": [
@@ -493,7 +524,10 @@
                     "ok": "Dice qué cambio y dónde.",
                     "why": "Concreto."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "✅",
+                "rightEmoji": "❌"
               },
               "id": "lovable-m1-s7"
             },
@@ -517,27 +551,6 @@
               "explanation": "¡Muy bien! Qué ofreces, para quién y la acción.",
               "niaHint": "Piensa en las tres preguntas de una buena descripción. ¡Inténtalo otra vez!",
               "id": "lovable-m1-s8"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Lovable.\n\nOtras herramientas también crean páginas a partir de palabras, y ChatGPT o Claude pueden armar una página sencilla en el chat. **La habilidad es la misma:** qué ofreces, para quién y qué debe hacer quien visita.\n\n**Vas a probar otra herramienta que crea páginas. ¿Qué cambia en tu descripción?**",
-              "options": [
-                "Todo: cada herramienta necesita sus propias palabras técnicas distintas.",
-                "Nada: qué ofrezco, para quién y qué debe hacer quien visita.",
-                "Que ya no hace falta decir para quién es la página.",
-                "Que tengo que aprender a programar antes de empezar."
-              ],
-              "correctIndex": 1,
-              "explanation": "¡Exacto! Una buena descripción sirve en cualquier herramienta.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "No hace falta: describes tu idea igual.",
-                null,
-                "Para quién es cambia el tono en cualquier herramienta.",
-                "Tampoco: describes con tus palabras."
-              ],
-              "id": "lovable-m1-s9"
             },
             {
               "type": "builder",
@@ -640,6 +653,53 @@
                 "text": "¡Listo! Creé tu página con:\n• Una portada con el nombre de tus clases y la frase «Aprende guitarra desde cero, a tu ritmo».\n• Una sección con tus dos tipos de clase: en casa y en línea.\n• Un botón «Reserva tu primera clase».\n¿Quieres que agregue una galería u opiniones?"
               },
               "id": "lovable-m1-s11"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "¿Qué ofreces?",
+                    "left": "Tortas decoradas por encargo",
+                    "right": "Familias que celebran un cumpleaños",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Tortas decoradas por encargo.",
+                    "why": "Tu producto, con palabras concretas."
+                  },
+                  {
+                    "text": "¿Para quién es?",
+                    "left": "Pedir una cotización desde la página",
+                    "right": "Familias que celebran un cumpleaños",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Familias que celebran un cumpleaños.",
+                    "why": "Cambia el tono de toda la página."
+                  },
+                  {
+                    "text": "¿Qué debe hacer quien visita?",
+                    "left": "Pedir una cotización desde la página",
+                    "right": "Tortas decoradas por encargo",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Pedir una cotización desde la página.",
+                    "why": "Una página sin acción es solo una vitrina."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "lovable-m1-repaso"
             },
             {
               "type": "text",
@@ -774,6 +834,37 @@
             },
             {
               "type": "text",
+              "chip": "Míralo en Lovable",
+              "title": "Crear tu página",
+              "content": "Describes tu página con tus palabras y Lovable la construye.",
+              "tap": {
+                "tool": "Lovable",
+                "frames": [
+                  {
+                    "cap": "Toca el cuadro y describe tu página.",
+                    "hit": "field",
+                    "type": "Una página para mis clases de tejido, con fotos y un formulario de contacto."
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "Una página para mis clases de tejido, con fotos y un formulario de contacto."
+                  },
+                  {
+                    "cap": "En unos segundos aparece tu página en la **vista previa**.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "🌐",
+                      "title": "Vista previa",
+                      "text": "Clases de tejido · Fotos · Contacto"
+                    }
+                  }
+                ]
+              },
+              "id": "lovable-m1-tap"
+            },
+            {
+              "type": "text",
               "title": "Dos descripciones, dos páginas",
               "content": "Mira lo que pasa con dos descripciones para una página de fotografía. Con la primera, Lovable tuvo que inventar casi todo. Con la segunda sabía qué se ofrece, a quién le habla y qué debe hacer quien la visita.",
               "sites": [
@@ -1062,7 +1153,10 @@
                     "ok": "Dice qué cambio y dónde.",
                     "why": "Concreto."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "✅",
+                "rightEmoji": "❌"
               },
               "id": "lovable-m1-s7"
             },
@@ -1086,27 +1180,6 @@
               "explanation": "¡Muy bien! Qué ofreces, para quién y la acción.",
               "niaHint": "Piensa en las tres preguntas de una buena descripción. ¡Inténtalo otra vez!",
               "id": "lovable-m1-s8"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Lovable.\n\nOtras herramientas también crean páginas a partir de palabras, y ChatGPT o Claude pueden armar una página sencilla en el chat. **La habilidad es la misma:** qué ofreces, para quién y qué debe hacer quien visita.\n\n**Vas a probar otra herramienta que crea páginas. ¿Qué cambia en tu descripción?**",
-              "options": [
-                "Todo: cada herramienta necesita sus propias palabras técnicas distintas.",
-                "Nada: qué ofrezco, para quién y qué debe hacer quien visita.",
-                "Que ya no hace falta decir para quién es la página.",
-                "Que tengo que aprender a programar antes de empezar."
-              ],
-              "correctIndex": 1,
-              "explanation": "¡Exacto! Una buena descripción sirve en cualquier herramienta.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "No hace falta: describes tu idea igual.",
-                null,
-                "Para quién es cambia el tono en cualquier herramienta.",
-                "Tampoco: describes con tus palabras."
-              ],
-              "id": "lovable-m1-s9"
             },
             {
               "type": "builder",
@@ -1209,6 +1282,53 @@
                 "text": "¡Listo! Creé tu página con:\n• Una portada con el nombre de tus clases y la frase «Aprende guitarra desde cero, a tu ritmo».\n• Una sección con tus dos tipos de clase: en casa y en línea.\n• Un botón «Reserva tu primera clase».\n¿Quieres que agregue una galería u opiniones?"
               },
               "id": "lovable-m1-s11"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "¿Qué ofreces?",
+                    "left": "Tortas decoradas por encargo",
+                    "right": "Familias que celebran un cumpleaños",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Tortas decoradas por encargo.",
+                    "why": "Tu producto, con palabras concretas."
+                  },
+                  {
+                    "text": "¿Para quién es?",
+                    "left": "Pedir una cotización desde la página",
+                    "right": "Familias que celebran un cumpleaños",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Familias que celebran un cumpleaños.",
+                    "why": "Cambia el tono de toda la página."
+                  },
+                  {
+                    "text": "¿Qué debe hacer quien visita?",
+                    "left": "Pedir una cotización desde la página",
+                    "right": "Tortas decoradas por encargo",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Pedir una cotización desde la página.",
+                    "why": "Una página sin acción es solo una vitrina."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "lovable-m1-repaso"
             },
             {
               "type": "text",
@@ -1343,6 +1463,37 @@
             },
             {
               "type": "text",
+              "chip": "Míralo en Lovable",
+              "title": "Crear tu página",
+              "content": "Describes tu página con tus palabras y Lovable la construye.",
+              "tap": {
+                "tool": "Lovable",
+                "frames": [
+                  {
+                    "cap": "Toca el cuadro y describe tu página.",
+                    "hit": "field",
+                    "type": "Una página para mis clases de tejido, con fotos y un formulario de contacto."
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "Una página para mis clases de tejido, con fotos y un formulario de contacto."
+                  },
+                  {
+                    "cap": "En unos segundos aparece tu página en la **vista previa**.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "🌐",
+                      "title": "Vista previa",
+                      "text": "Clases de tejido · Fotos · Contacto"
+                    }
+                  }
+                ]
+              },
+              "id": "lovable-m1-tap"
+            },
+            {
+              "type": "text",
               "title": "Dos descripciones, dos páginas",
               "content": "Mira lo que pasa con dos descripciones para una página de fotografía. Con la primera, Lovable tuvo que inventar casi todo. Con la segunda sabía qué se ofrece, a quién le habla y qué debe hacer quien la visita.",
               "sites": [
@@ -1631,7 +1782,10 @@
                     "ok": "Dice qué cambio y dónde.",
                     "why": "Concreto."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "✅",
+                "rightEmoji": "❌"
               },
               "id": "lovable-m1-s7"
             },
@@ -1655,27 +1809,6 @@
               "explanation": "¡Muy bien! Qué ofreces, para quién y la acción.",
               "niaHint": "Piensa en las tres preguntas de una buena descripción. ¡Inténtalo otra vez!",
               "id": "lovable-m1-s8"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Lovable.\n\nOtras herramientas también crean páginas a partir de palabras, y ChatGPT o Claude pueden armar una página sencilla en el chat. **La habilidad es la misma:** qué ofreces, para quién y qué debe hacer quien visita.\n\n**Vas a probar otra herramienta que crea páginas. ¿Qué cambia en tu descripción?**",
-              "options": [
-                "Todo: cada herramienta necesita sus propias palabras técnicas distintas.",
-                "Nada: qué ofrezco, para quién y qué debe hacer quien visita.",
-                "Que ya no hace falta decir para quién es la página.",
-                "Que tengo que aprender a programar antes de empezar."
-              ],
-              "correctIndex": 1,
-              "explanation": "¡Exacto! Una buena descripción sirve en cualquier herramienta.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "No hace falta: describes tu idea igual.",
-                null,
-                "Para quién es cambia el tono en cualquier herramienta.",
-                "Tampoco: describes con tus palabras."
-              ],
-              "id": "lovable-m1-s9"
             },
             {
               "type": "builder",
@@ -1778,6 +1911,53 @@
                 "text": "¡Listo! Creé tu página con:\n• Una portada con el nombre de tus clases y la frase «Aprende guitarra desde cero, a tu ritmo».\n• Una sección con tus dos tipos de clase: en casa y en línea.\n• Un botón «Reserva tu primera clase».\n¿Quieres que agregue una galería u opiniones?"
               },
               "id": "lovable-m1-s11"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "¿Qué ofreces?",
+                    "left": "Tortas decoradas por encargo",
+                    "right": "Familias que celebran un cumpleaños",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Tortas decoradas por encargo.",
+                    "why": "Tu producto, con palabras concretas."
+                  },
+                  {
+                    "text": "¿Para quién es?",
+                    "left": "Pedir una cotización desde la página",
+                    "right": "Familias que celebran un cumpleaños",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Familias que celebran un cumpleaños.",
+                    "why": "Cambia el tono de toda la página."
+                  },
+                  {
+                    "text": "¿Qué debe hacer quien visita?",
+                    "left": "Pedir una cotización desde la página",
+                    "right": "Tortas decoradas por encargo",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Pedir una cotización desde la página.",
+                    "why": "Una página sin acción es solo una vitrina."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "lovable-m1-repaso"
             },
             {
               "type": "text",
@@ -1883,6 +2063,41 @@
             },
             {
               "type": "text",
+              "chip": "Míralo en Lovable",
+              "title": "Planear antes de construir",
+              "content": "En modo **Planear**, Lovable te propone un plan y espera tu aprobación.",
+              "tap": {
+                "tool": "Lovable",
+                "frames": [
+                  {
+                    "cap": "Toca **Planear**.",
+                    "hit": "chip:0",
+                    "toggle": "💬 Planear"
+                  },
+                  {
+                    "cap": "Pide el cambio grande.",
+                    "hit": "field",
+                    "type": "Quiero agregar una sección de precios. Propón un plan primero."
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "Quiero agregar una sección de precios. Propón un plan primero."
+                  },
+                  {
+                    "cap": "Lee el plan y toca **Aprobar** cuando estés de acuerdo.",
+                    "hit": "msg",
+                    "ai": "**Plan:** 1) tres tarjetas de precios 2) un botón en cada una. **Aprobar plan**"
+                  }
+                ],
+                "chips": [
+                  "💬 Planear"
+                ]
+              },
+              "id": "lovable-m2-tap"
+            },
+            {
+              "type": "text",
               "title": "Cada sección, su pregunta",
               "content": "Cada sección responde una pregunta de quien visita. Únelas.",
               "chip": "Práctica",
@@ -1987,7 +2202,10 @@
                     "ok": "Tiene varios pasos.",
                     "why": "Plan."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "🗺️",
+                "rightEmoji": "🔨"
               },
               "id": "lovable-m2-s5"
             },
@@ -2076,27 +2294,6 @@
               "explanation": "¡Muy bien! Lo grande se planea y se revisa antes de construir.",
               "niaHint": "Piensa en qué cambios se planean y qué haces antes de aprobar. ¡Inténtalo otra vez!",
               "id": "lovable-m2-s7"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Lovable.\n\nEn otras herramientas este modo puede tener otro nombre, o no existir. **La habilidad es la misma:** pedir el plan antes de un cambio grande. En ChatGPT o Claude basta con escribir «antes de hacerlo, muéstrame tu plan».\n\n**Usas una herramienta que no tiene modo Plan. ¿Cómo planeas?**",
-              "options": [
-                "No se puede planear: sin modo Plan, todo se construye directo.",
-                "Pido que me muestre el plan y espere a que lo apruebe.",
-                "Pido el cambio grande de una vez y lo arreglo después.",
-                "Cambio de herramienta: solo Lovable sabe hacer un plan."
-              ],
-              "correctIndex": 1,
-              "explanation": "¡Exacto! «Muéstrame tu plan antes de hacerlo» funciona en cualquier IA.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "Puedes pedirlo con palabras.",
-                null,
-                "Así construyes dos veces.",
-                "Cualquier IA te propone un plan si se lo pides."
-              ],
-              "id": "lovable-m2-s8"
             },
             {
               "type": "builder",
@@ -2194,6 +2391,53 @@
                 "text": "Este es mi plan:\n1. Portada con tu frase y el botón «Reserva tu primera clase».\n2. Tipos de clase: en casa y en línea.\n3. Opiniones de dos alumnos.\n4. Formulario de reserva.\nNo cambiaré nada hasta que lo apruebes. ¿Quieres ajustar algo?"
               },
               "id": "lovable-m2-s10"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Portada",
+                    "left": "«¿Qué es esto?»",
+                    "right": "«¿Puedo confiar?»",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "«¿Qué es esto?».",
+                    "why": "Tu nombre, lo que ofreces y el botón."
+                  },
+                  {
+                    "text": "Opiniones",
+                    "left": "«¿Cómo empiezo?»",
+                    "right": "«¿Puedo confiar?»",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "«¿Puedo confiar?».",
+                    "why": "Lo que dicen quienes ya te eligieron."
+                  },
+                  {
+                    "text": "Contacto",
+                    "left": "«¿Cómo empiezo?»",
+                    "right": "«¿Qué es esto?»",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "«¿Cómo empiezo?».",
+                    "why": "El formulario o el botón para dar el paso."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "lovable-m2-repaso"
             },
             {
               "type": "text",
@@ -2292,6 +2536,41 @@
             },
             {
               "type": "text",
+              "chip": "Míralo en Lovable",
+              "title": "Planear antes de construir",
+              "content": "En modo **Planear**, Lovable te propone un plan y espera tu aprobación.",
+              "tap": {
+                "tool": "Lovable",
+                "frames": [
+                  {
+                    "cap": "Toca **Planear**.",
+                    "hit": "chip:0",
+                    "toggle": "💬 Planear"
+                  },
+                  {
+                    "cap": "Pide el cambio grande.",
+                    "hit": "field",
+                    "type": "Quiero agregar una sección de precios. Propón un plan primero."
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "Quiero agregar una sección de precios. Propón un plan primero."
+                  },
+                  {
+                    "cap": "Lee el plan y toca **Aprobar** cuando estés de acuerdo.",
+                    "hit": "msg",
+                    "ai": "**Plan:** 1) tres tarjetas de precios 2) un botón en cada una. **Aprobar plan**"
+                  }
+                ],
+                "chips": [
+                  "💬 Planear"
+                ]
+              },
+              "id": "lovable-m2-tap"
+            },
+            {
+              "type": "text",
               "title": "Cada sección, su pregunta",
               "content": "Cada sección responde una pregunta de quien visita. Únelas.",
               "chip": "Práctica",
@@ -2396,7 +2675,10 @@
                     "ok": "Tiene varios pasos.",
                     "why": "Plan."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "🗺️",
+                "rightEmoji": "🔨"
               },
               "id": "lovable-m2-s5"
             },
@@ -2485,27 +2767,6 @@
               "explanation": "¡Muy bien! Lo grande se planea y se revisa antes de construir.",
               "niaHint": "Piensa en qué cambios se planean y qué haces antes de aprobar. ¡Inténtalo otra vez!",
               "id": "lovable-m2-s7"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Lovable.\n\nEn otras herramientas este modo puede tener otro nombre, o no existir. **La habilidad es la misma:** pedir el plan antes de un cambio grande. En ChatGPT o Claude basta con escribir «antes de hacerlo, muéstrame tu plan».\n\n**Usas una herramienta que no tiene modo Plan. ¿Cómo planeas?**",
-              "options": [
-                "No se puede planear: sin modo Plan, todo se construye directo.",
-                "Pido que me muestre el plan y espere a que lo apruebe.",
-                "Pido el cambio grande de una vez y lo arreglo después.",
-                "Cambio de herramienta: solo Lovable sabe hacer un plan."
-              ],
-              "correctIndex": 1,
-              "explanation": "¡Exacto! «Muéstrame tu plan antes de hacerlo» funciona en cualquier IA.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "Puedes pedirlo con palabras.",
-                null,
-                "Así construyes dos veces.",
-                "Cualquier IA te propone un plan si se lo pides."
-              ],
-              "id": "lovable-m2-s8"
             },
             {
               "type": "builder",
@@ -2603,6 +2864,53 @@
                 "text": "Este es mi plan:\n1. Portada con tu frase y el botón «Reserva tu primera clase».\n2. Tipos de clase: en casa y en línea.\n3. Opiniones de dos alumnos.\n4. Formulario de reserva.\nNo cambiaré nada hasta que lo apruebes. ¿Quieres ajustar algo?"
               },
               "id": "lovable-m2-s10"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Portada",
+                    "left": "«¿Qué es esto?»",
+                    "right": "«¿Puedo confiar?»",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "«¿Qué es esto?».",
+                    "why": "Tu nombre, lo que ofreces y el botón."
+                  },
+                  {
+                    "text": "Opiniones",
+                    "left": "«¿Cómo empiezo?»",
+                    "right": "«¿Puedo confiar?»",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "«¿Puedo confiar?».",
+                    "why": "Lo que dicen quienes ya te eligieron."
+                  },
+                  {
+                    "text": "Contacto",
+                    "left": "«¿Cómo empiezo?»",
+                    "right": "«¿Qué es esto?»",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "«¿Cómo empiezo?».",
+                    "why": "El formulario o el botón para dar el paso."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "lovable-m2-repaso"
             },
             {
               "type": "text",
@@ -2701,6 +3009,41 @@
             },
             {
               "type": "text",
+              "chip": "Míralo en Lovable",
+              "title": "Planear antes de construir",
+              "content": "En modo **Planear**, Lovable te propone un plan y espera tu aprobación.",
+              "tap": {
+                "tool": "Lovable",
+                "frames": [
+                  {
+                    "cap": "Toca **Planear**.",
+                    "hit": "chip:0",
+                    "toggle": "💬 Planear"
+                  },
+                  {
+                    "cap": "Pide el cambio grande.",
+                    "hit": "field",
+                    "type": "Quiero agregar una sección de precios. Propón un plan primero."
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "Quiero agregar una sección de precios. Propón un plan primero."
+                  },
+                  {
+                    "cap": "Lee el plan y toca **Aprobar** cuando estés de acuerdo.",
+                    "hit": "msg",
+                    "ai": "**Plan:** 1) tres tarjetas de precios 2) un botón en cada una. **Aprobar plan**"
+                  }
+                ],
+                "chips": [
+                  "💬 Planear"
+                ]
+              },
+              "id": "lovable-m2-tap"
+            },
+            {
+              "type": "text",
               "title": "Cada sección, su pregunta",
               "content": "Cada sección responde una pregunta de quien visita. Únelas.",
               "chip": "Práctica",
@@ -2805,7 +3148,10 @@
                     "ok": "Tiene varios pasos.",
                     "why": "Plan."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "🗺️",
+                "rightEmoji": "🔨"
               },
               "id": "lovable-m2-s5"
             },
@@ -2894,27 +3240,6 @@
               "explanation": "¡Muy bien! Lo grande se planea y se revisa antes de construir.",
               "niaHint": "Piensa en qué cambios se planean y qué haces antes de aprobar. ¡Inténtalo otra vez!",
               "id": "lovable-m2-s7"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Lovable.\n\nEn otras herramientas este modo puede tener otro nombre, o no existir. **La habilidad es la misma:** pedir el plan antes de un cambio grande. En ChatGPT o Claude basta con escribir «antes de hacerlo, muéstrame tu plan».\n\n**Usas una herramienta que no tiene modo Plan. ¿Cómo planeas?**",
-              "options": [
-                "No se puede planear: sin modo Plan, todo se construye directo.",
-                "Pido que me muestre el plan y espere a que lo apruebe.",
-                "Pido el cambio grande de una vez y lo arreglo después.",
-                "Cambio de herramienta: solo Lovable sabe hacer un plan."
-              ],
-              "correctIndex": 1,
-              "explanation": "¡Exacto! «Muéstrame tu plan antes de hacerlo» funciona en cualquier IA.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "Puedes pedirlo con palabras.",
-                null,
-                "Así construyes dos veces.",
-                "Cualquier IA te propone un plan si se lo pides."
-              ],
-              "id": "lovable-m2-s8"
             },
             {
               "type": "builder",
@@ -3012,6 +3337,53 @@
                 "text": "Este es mi plan:\n1. Portada con tu frase y el botón «Reserva tu primera clase».\n2. Tipos de clase: en casa y en línea.\n3. Opiniones de dos alumnos.\n4. Formulario de reserva.\nNo cambiaré nada hasta que lo apruebes. ¿Quieres ajustar algo?"
               },
               "id": "lovable-m2-s10"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Portada",
+                    "left": "«¿Qué es esto?»",
+                    "right": "«¿Puedo confiar?»",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "«¿Qué es esto?».",
+                    "why": "Tu nombre, lo que ofreces y el botón."
+                  },
+                  {
+                    "text": "Opiniones",
+                    "left": "«¿Cómo empiezo?»",
+                    "right": "«¿Puedo confiar?»",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "«¿Puedo confiar?».",
+                    "why": "Lo que dicen quienes ya te eligieron."
+                  },
+                  {
+                    "text": "Contacto",
+                    "left": "«¿Cómo empiezo?»",
+                    "right": "«¿Qué es esto?»",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "«¿Cómo empiezo?».",
+                    "why": "El formulario o el botón para dar el paso."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "lovable-m2-repaso"
             },
             {
               "type": "text",
@@ -3069,22 +3441,26 @@
                 {
                   "tag": "EDITAR TEXTO",
                   "title": "Cambiar palabras",
-                  "text": "Como en un documento."
+                  "text": "Como en un documento.",
+                  "emoji": "📄"
                 },
                 {
                   "tag": "SELECCIONAR",
                   "title": "Algo concreto",
-                  "text": "Un botón, una foto."
+                  "text": "Un botón, una foto.",
+                  "emoji": "📷"
                 },
                 {
                   "tag": "DIBUJAR",
                   "title": "Mostrar",
-                  "text": "Marcas dónde."
+                  "text": "Marcas dónde.",
+                  "emoji": "3️⃣"
                 },
                 {
                   "tag": "HISTORIAL",
                   "title": "Volver atrás",
-                  "text": "«Revert»."
+                  "text": "«Revert».",
+                  "emoji": "4️⃣"
                 }
               ],
               "level": "Practicar",
@@ -3103,6 +3479,44 @@
                 "Supera el desafío con Nia."
               ],
               "id": "lovable-m3-s1"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en Lovable",
+              "title": "Editar tocando la página",
+              "content": "Con **Editar** cambias textos y colores tocando la vista previa.",
+              "tap": {
+                "tool": "Lovable",
+                "frames": [
+                  {
+                    "cap": "Toca **Editar**.",
+                    "hit": "chip:0",
+                    "toggle": "✏️ Editar"
+                  },
+                  {
+                    "cap": "Toca el título en la vista previa.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "👆",
+                      "title": "Clases de tejido",
+                      "text": "Toca un texto o un color para cambiarlo"
+                    }
+                  },
+                  {
+                    "cap": "Cambia el texto o el color ahí mismo.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "🎨",
+                      "title": "Teje con calma",
+                      "text": "Color del título: lila"
+                    }
+                  }
+                ],
+                "chips": [
+                  "✏️ Editar"
+                ]
+              },
+              "id": "lovable-m3-tap"
             },
             {
               "type": "quiz",
@@ -3166,7 +3580,10 @@
                     "ok": "Solo cambian palabras.",
                     "why": "Edítalo."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "✏️",
+                "rightEmoji": "👆"
               },
               "id": "lovable-m3-s3"
             },
@@ -3462,27 +3879,6 @@
               "id": "lovable-m3-s9"
             },
             {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Lovable.\n\nOtras herramientas que crean páginas también te dejan señalar un elemento o volver a una versión anterior. **La regla del buen pedido sirve con cualquier IA**, y también con una persona: dónde, qué cambio y qué no tocar.\n\n**Le pides a ChatGPT un cambio en un texto que te escribió. ¿Cómo lo pides?**",
-              "options": [
-                "«Mejóralo»: la IA ya sabe qué es lo que no me gusta.",
-                "Lo pido de nuevo desde cero, con otras palabras distintas.",
-                "«Cámbialo todo», para ver si la nueva versión me gusta más.",
-                "Diciendo dónde, qué cambio y qué no debe tocar."
-              ],
-              "correctIndex": 3,
-              "explanation": "¡Exacto! Dónde, qué cambio y qué no tocar: sirve en cualquier herramienta.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "No lo sabe: díselo.",
-                "Pierdes lo que sí te gustaba.",
-                "Así no controlas qué cambia.",
-                null
-              ],
-              "id": "lovable-m3-s10"
-            },
-            {
               "type": "builder",
               "title": "Arma tu prompt",
               "instruction": "Tu situación: el botón de tu portada se pierde y quieres que se vea más, sin cambiar los textos.",
@@ -3583,6 +3979,53 @@
                 "text": "¡Hecho! En la portada puse una foto más luminosa y agrandé el título. Los textos y el botón siguen igual. Si quieres, pruebo dos tamaños de título para que compares."
               },
               "id": "lovable-m3-s12"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Una palabra mal escrita",
+                    "left": "Editar el texto directamente",
+                    "right": "Seleccionarlo y pedir el cambio",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Editar el texto directamente.",
+                    "why": "No gastas un mensaje."
+                  },
+                  {
+                    "text": "El botón debe ir al centro",
+                    "left": "El historial y «Revert»",
+                    "right": "Seleccionarlo y pedir el cambio",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Seleccionarlo y pedir el cambio.",
+                    "why": "Cambia su lugar."
+                  },
+                  {
+                    "text": "Un cambio salió mal",
+                    "left": "El historial y «Revert»",
+                    "right": "Editar el texto directamente",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "El historial y «Revert».",
+                    "why": "Vuelves a la versión anterior."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "lovable-m3-repaso"
             },
             {
               "type": "text",
@@ -3633,22 +4076,26 @@
                 {
                   "tag": "EDITAR TEXTO",
                   "title": "Cambiar palabras",
-                  "text": "Como en un documento."
+                  "text": "Como en un documento.",
+                  "emoji": "📄"
                 },
                 {
                   "tag": "SELECCIONAR",
                   "title": "Algo concreto",
-                  "text": "Un botón, una foto."
+                  "text": "Un botón, una foto.",
+                  "emoji": "📷"
                 },
                 {
                   "tag": "DIBUJAR",
                   "title": "Mostrar",
-                  "text": "Marcas dónde."
+                  "text": "Marcas dónde.",
+                  "emoji": "3️⃣"
                 },
                 {
                   "tag": "HISTORIAL",
                   "title": "Volver atrás",
-                  "text": "«Revert»."
+                  "text": "«Revert».",
+                  "emoji": "4️⃣"
                 }
               ],
               "level": "Practicar",
@@ -3667,6 +4114,44 @@
                 "Supera el desafío con Nia."
               ],
               "id": "lovable-m3-s1"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en Lovable",
+              "title": "Editar tocando la página",
+              "content": "Con **Editar** cambias textos y colores tocando la vista previa.",
+              "tap": {
+                "tool": "Lovable",
+                "frames": [
+                  {
+                    "cap": "Toca **Editar**.",
+                    "hit": "chip:0",
+                    "toggle": "✏️ Editar"
+                  },
+                  {
+                    "cap": "Toca el título en la vista previa.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "👆",
+                      "title": "Clases de tejido",
+                      "text": "Toca un texto o un color para cambiarlo"
+                    }
+                  },
+                  {
+                    "cap": "Cambia el texto o el color ahí mismo.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "🎨",
+                      "title": "Teje con calma",
+                      "text": "Color del título: lila"
+                    }
+                  }
+                ],
+                "chips": [
+                  "✏️ Editar"
+                ]
+              },
+              "id": "lovable-m3-tap"
             },
             {
               "type": "quiz",
@@ -3730,7 +4215,10 @@
                     "ok": "Solo cambian palabras.",
                     "why": "Edítalo."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "✏️",
+                "rightEmoji": "👆"
               },
               "id": "lovable-m3-s3"
             },
@@ -4026,27 +4514,6 @@
               "id": "lovable-m3-s9"
             },
             {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Lovable.\n\nOtras herramientas que crean páginas también te dejan señalar un elemento o volver a una versión anterior. **La regla del buen pedido sirve con cualquier IA**, y también con una persona: dónde, qué cambio y qué no tocar.\n\n**Le pides a ChatGPT un cambio en un texto que te escribió. ¿Cómo lo pides?**",
-              "options": [
-                "«Mejóralo»: la IA ya sabe qué es lo que no me gusta.",
-                "Lo pido de nuevo desde cero, con otras palabras distintas.",
-                "«Cámbialo todo», para ver si la nueva versión me gusta más.",
-                "Diciendo dónde, qué cambio y qué no debe tocar."
-              ],
-              "correctIndex": 3,
-              "explanation": "¡Exacto! Dónde, qué cambio y qué no tocar: sirve en cualquier herramienta.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "No lo sabe: díselo.",
-                "Pierdes lo que sí te gustaba.",
-                "Así no controlas qué cambia.",
-                null
-              ],
-              "id": "lovable-m3-s10"
-            },
-            {
               "type": "builder",
               "title": "Arma tu prompt",
               "instruction": "Tu situación: el botón de tu portada se pierde y quieres que se vea más, sin cambiar los textos.",
@@ -4147,6 +4614,53 @@
                 "text": "¡Hecho! En la portada puse una foto más luminosa y agrandé el título. Los textos y el botón siguen igual. Si quieres, pruebo dos tamaños de título para que compares."
               },
               "id": "lovable-m3-s12"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Una palabra mal escrita",
+                    "left": "Editar el texto directamente",
+                    "right": "Seleccionarlo y pedir el cambio",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Editar el texto directamente.",
+                    "why": "No gastas un mensaje."
+                  },
+                  {
+                    "text": "El botón debe ir al centro",
+                    "left": "El historial y «Revert»",
+                    "right": "Seleccionarlo y pedir el cambio",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Seleccionarlo y pedir el cambio.",
+                    "why": "Cambia su lugar."
+                  },
+                  {
+                    "text": "Un cambio salió mal",
+                    "left": "El historial y «Revert»",
+                    "right": "Editar el texto directamente",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "El historial y «Revert».",
+                    "why": "Vuelves a la versión anterior."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "lovable-m3-repaso"
             },
             {
               "type": "text",
@@ -4197,22 +4711,26 @@
                 {
                   "tag": "EDITAR TEXTO",
                   "title": "Cambiar palabras",
-                  "text": "Como en un documento."
+                  "text": "Como en un documento.",
+                  "emoji": "📄"
                 },
                 {
                   "tag": "SELECCIONAR",
                   "title": "Algo concreto",
-                  "text": "Un botón, una foto."
+                  "text": "Un botón, una foto.",
+                  "emoji": "📷"
                 },
                 {
                   "tag": "DIBUJAR",
                   "title": "Mostrar",
-                  "text": "Marcas dónde."
+                  "text": "Marcas dónde.",
+                  "emoji": "3️⃣"
                 },
                 {
                   "tag": "HISTORIAL",
                   "title": "Volver atrás",
-                  "text": "«Revert»."
+                  "text": "«Revert».",
+                  "emoji": "4️⃣"
                 }
               ],
               "level": "Practicar",
@@ -4231,6 +4749,44 @@
                 "Supera el desafío con Nia."
               ],
               "id": "lovable-m3-s1"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en Lovable",
+              "title": "Editar tocando la página",
+              "content": "Con **Editar** cambias textos y colores tocando la vista previa.",
+              "tap": {
+                "tool": "Lovable",
+                "frames": [
+                  {
+                    "cap": "Toca **Editar**.",
+                    "hit": "chip:0",
+                    "toggle": "✏️ Editar"
+                  },
+                  {
+                    "cap": "Toca el título en la vista previa.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "👆",
+                      "title": "Clases de tejido",
+                      "text": "Toca un texto o un color para cambiarlo"
+                    }
+                  },
+                  {
+                    "cap": "Cambia el texto o el color ahí mismo.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "🎨",
+                      "title": "Teje con calma",
+                      "text": "Color del título: lila"
+                    }
+                  }
+                ],
+                "chips": [
+                  "✏️ Editar"
+                ]
+              },
+              "id": "lovable-m3-tap"
             },
             {
               "type": "quiz",
@@ -4294,7 +4850,10 @@
                     "ok": "Solo cambian palabras.",
                     "why": "Edítalo."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "✏️",
+                "rightEmoji": "👆"
               },
               "id": "lovable-m3-s3"
             },
@@ -4590,27 +5149,6 @@
               "id": "lovable-m3-s9"
             },
             {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Lovable.\n\nOtras herramientas que crean páginas también te dejan señalar un elemento o volver a una versión anterior. **La regla del buen pedido sirve con cualquier IA**, y también con una persona: dónde, qué cambio y qué no tocar.\n\n**Le pides a ChatGPT un cambio en un texto que te escribió. ¿Cómo lo pides?**",
-              "options": [
-                "«Mejóralo»: la IA ya sabe qué es lo que no me gusta.",
-                "Lo pido de nuevo desde cero, con otras palabras distintas.",
-                "«Cámbialo todo», para ver si la nueva versión me gusta más.",
-                "Diciendo dónde, qué cambio y qué no debe tocar."
-              ],
-              "correctIndex": 3,
-              "explanation": "¡Exacto! Dónde, qué cambio y qué no tocar: sirve en cualquier herramienta.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "No lo sabe: díselo.",
-                "Pierdes lo que sí te gustaba.",
-                "Así no controlas qué cambia.",
-                null
-              ],
-              "id": "lovable-m3-s10"
-            },
-            {
               "type": "builder",
               "title": "Arma tu prompt",
               "instruction": "Tu situación: el botón de tu portada se pierde y quieres que se vea más, sin cambiar los textos.",
@@ -4711,6 +5249,53 @@
                 "text": "¡Hecho! En la portada puse una foto más luminosa y agrandé el título. Los textos y el botón siguen igual. Si quieres, pruebo dos tamaños de título para que compares."
               },
               "id": "lovable-m3-s12"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Una palabra mal escrita",
+                    "left": "Editar el texto directamente",
+                    "right": "Seleccionarlo y pedir el cambio",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Editar el texto directamente.",
+                    "why": "No gastas un mensaje."
+                  },
+                  {
+                    "text": "El botón debe ir al centro",
+                    "left": "El historial y «Revert»",
+                    "right": "Seleccionarlo y pedir el cambio",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Seleccionarlo y pedir el cambio.",
+                    "why": "Cambia su lugar."
+                  },
+                  {
+                    "text": "Un cambio salió mal",
+                    "left": "El historial y «Revert»",
+                    "right": "Editar el texto directamente",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "El historial y «Revert».",
+                    "why": "Vuelves a la versión anterior."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "lovable-m3-repaso"
             },
             {
               "type": "text",
@@ -4781,6 +5366,33 @@
               "id": "lovable-m4-s1"
             },
             {
+              "type": "text",
+              "chip": "Míralo en Lovable",
+              "title": "Cambiar un texto",
+              "content": "Le pides un texto nuevo diciendo para quién es.",
+              "tap": {
+                "tool": "Lovable",
+                "frames": [
+                  {
+                    "cap": "Pide el cambio y para quién es.",
+                    "hit": "field",
+                    "type": "Cambia el título por uno que hable de quien visita la página."
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "Cambia el título por uno que hable de quien visita la página."
+                  },
+                  {
+                    "cap": "Mira la vista previa y decide si te gusta.",
+                    "hit": "msg",
+                    "ai": "Listo: ahora dice **«Aprende a tejer tu primera bufanda»**."
+                  }
+                ]
+              },
+              "id": "lovable-m4-tap"
+            },
+            {
               "type": "quiz",
               "title": "El mejor título",
               "question": "¿Cuál es el mejor título para una página de fotografía familiar?",
@@ -4885,7 +5497,10 @@
                     "ok": "Dice lo que gana.",
                     "why": "Le habla a quien visita."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "🙋",
+                "rightEmoji": "👋"
               },
               "id": "lovable-m4-s4"
             },
@@ -5048,27 +5663,6 @@
               "id": "lovable-m4-s8"
             },
             {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Lovable.\n\nTu página no tiene que salir solo de Lovable. Con **ChatGPT o Claude** puedes pedir varios títulos y elegir; con **ChatGPT o Gemini** creas imágenes (gratis, con límites). Después los pegas o adjuntas en Lovable.\n\n**Quieres mejores títulos sin gastar tus créditos de Lovable. ¿Qué haces?**",
-              "options": [
-                "Pido cinco títulos en ChatGPT, elijo uno y lo pego en Lovable.",
-                "Pido veinte cambios de título en Lovable, uno por uno, hasta acertar.",
-                "Dejo el saludo: el título no importa si la página se ve bonita.",
-                "Copio el título de la página de otro negocio parecido."
-              ],
-              "correctIndex": 0,
-              "explanation": "¡Exacto! Cada herramienta aporta lo que mejor hace.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                null,
-                "Cada pedido que construye gasta créditos.",
-                "El título es lo primero que se lee.",
-                "No suena a ti y es de otra persona."
-              ],
-              "id": "lovable-m4-s9"
-            },
-            {
               "type": "builder",
               "title": "Arma tu prompt",
               "instruction": "Tu situación: das clases de yoga para personas con mucho estrés y quieres que reserven su primera clase.",
@@ -5169,6 +5763,53 @@
                 "text": "¡Listo! Nuevos textos de tu portada:\n• Título: «Toca tus primeras canciones, aunque nunca hayas tomado una guitarra».\n• Frase de apoyo: «Clases a tu ritmo, en casa o en línea».\n• Botón: «Reserva tu primera clase»."
               },
               "id": "lovable-m4-s11"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "El título",
+                    "left": "Decir lo que gana quien visita",
+                    "right": "Un verbo y lo que obtiene la persona",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Decir lo que gana quien visita.",
+                    "why": "No tu nombre: el resultado."
+                  },
+                  {
+                    "text": "El botón",
+                    "left": "La voz de alguien que ya te eligió",
+                    "right": "Un verbo y lo que obtiene la persona",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Un verbo y lo que obtiene la persona.",
+                    "why": "«Reserva tu sesión» dice más que «Enviar»."
+                  },
+                  {
+                    "text": "Las opiniones",
+                    "left": "La voz de alguien que ya te eligió",
+                    "right": "Decir lo que gana quien visita",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "La voz de alguien que ya te eligió.",
+                    "why": "Dan confianza."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "lovable-m4-repaso"
             },
             {
               "type": "text",
@@ -5232,6 +5873,33 @@
               "id": "lovable-m4-s1"
             },
             {
+              "type": "text",
+              "chip": "Míralo en Lovable",
+              "title": "Cambiar un texto",
+              "content": "Le pides un texto nuevo diciendo para quién es.",
+              "tap": {
+                "tool": "Lovable",
+                "frames": [
+                  {
+                    "cap": "Pide el cambio y para quién es.",
+                    "hit": "field",
+                    "type": "Cambia el título por uno que hable de quien visita la página."
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "Cambia el título por uno que hable de quien visita la página."
+                  },
+                  {
+                    "cap": "Mira la vista previa y decide si te gusta.",
+                    "hit": "msg",
+                    "ai": "Listo: ahora dice **«Aprende a tejer tu primera bufanda»**."
+                  }
+                ]
+              },
+              "id": "lovable-m4-tap"
+            },
+            {
               "type": "quiz",
               "title": "El mejor título",
               "question": "¿Cuál es el mejor título para una página de fotografía familiar?",
@@ -5336,7 +6004,10 @@
                     "ok": "Dice lo que gana.",
                     "why": "Le habla a quien visita."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "🙋",
+                "rightEmoji": "👋"
               },
               "id": "lovable-m4-s4"
             },
@@ -5499,27 +6170,6 @@
               "id": "lovable-m4-s8"
             },
             {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Lovable.\n\nTu página no tiene que salir solo de Lovable. Con **ChatGPT o Claude** puedes pedir varios títulos y elegir; con **ChatGPT o Gemini** creas imágenes (gratis, con límites). Después los pegas o adjuntas en Lovable.\n\n**Quieres mejores títulos sin gastar tus créditos de Lovable. ¿Qué haces?**",
-              "options": [
-                "Pido cinco títulos en ChatGPT, elijo uno y lo pego en Lovable.",
-                "Pido veinte cambios de título en Lovable, uno por uno, hasta acertar.",
-                "Dejo el saludo: el título no importa si la página se ve bonita.",
-                "Copio el título de la página de otro negocio parecido."
-              ],
-              "correctIndex": 0,
-              "explanation": "¡Exacto! Cada herramienta aporta lo que mejor hace.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                null,
-                "Cada pedido que construye gasta créditos.",
-                "El título es lo primero que se lee.",
-                "No suena a ti y es de otra persona."
-              ],
-              "id": "lovable-m4-s9"
-            },
-            {
               "type": "builder",
               "title": "Arma tu prompt",
               "instruction": "Tu situación: das clases de yoga para personas con mucho estrés y quieres que reserven su primera clase.",
@@ -5620,6 +6270,53 @@
                 "text": "¡Listo! Nuevos textos de tu portada:\n• Título: «Toca tus primeras canciones, aunque nunca hayas tomado una guitarra».\n• Frase de apoyo: «Clases a tu ritmo, en casa o en línea».\n• Botón: «Reserva tu primera clase»."
               },
               "id": "lovable-m4-s11"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "El título",
+                    "left": "Decir lo que gana quien visita",
+                    "right": "Un verbo y lo que obtiene la persona",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Decir lo que gana quien visita.",
+                    "why": "No tu nombre: el resultado."
+                  },
+                  {
+                    "text": "El botón",
+                    "left": "La voz de alguien que ya te eligió",
+                    "right": "Un verbo y lo que obtiene la persona",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Un verbo y lo que obtiene la persona.",
+                    "why": "«Reserva tu sesión» dice más que «Enviar»."
+                  },
+                  {
+                    "text": "Las opiniones",
+                    "left": "La voz de alguien que ya te eligió",
+                    "right": "Decir lo que gana quien visita",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "La voz de alguien que ya te eligió.",
+                    "why": "Dan confianza."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "lovable-m4-repaso"
             },
             {
               "type": "text",
@@ -5683,6 +6380,33 @@
               "id": "lovable-m4-s1"
             },
             {
+              "type": "text",
+              "chip": "Míralo en Lovable",
+              "title": "Cambiar un texto",
+              "content": "Le pides un texto nuevo diciendo para quién es.",
+              "tap": {
+                "tool": "Lovable",
+                "frames": [
+                  {
+                    "cap": "Pide el cambio y para quién es.",
+                    "hit": "field",
+                    "type": "Cambia el título por uno que hable de quien visita la página."
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "Cambia el título por uno que hable de quien visita la página."
+                  },
+                  {
+                    "cap": "Mira la vista previa y decide si te gusta.",
+                    "hit": "msg",
+                    "ai": "Listo: ahora dice **«Aprende a tejer tu primera bufanda»**."
+                  }
+                ]
+              },
+              "id": "lovable-m4-tap"
+            },
+            {
               "type": "quiz",
               "title": "El mejor título",
               "question": "¿Cuál es el mejor título para una página de fotografía familiar?",
@@ -5787,7 +6511,10 @@
                     "ok": "Dice lo que gana.",
                     "why": "Le habla a quien visita."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "🙋",
+                "rightEmoji": "👋"
               },
               "id": "lovable-m4-s4"
             },
@@ -5950,27 +6677,6 @@
               "id": "lovable-m4-s8"
             },
             {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Lovable.\n\nTu página no tiene que salir solo de Lovable. Con **ChatGPT o Claude** puedes pedir varios títulos y elegir; con **ChatGPT o Gemini** creas imágenes (gratis, con límites). Después los pegas o adjuntas en Lovable.\n\n**Quieres mejores títulos sin gastar tus créditos de Lovable. ¿Qué haces?**",
-              "options": [
-                "Pido cinco títulos en ChatGPT, elijo uno y lo pego en Lovable.",
-                "Pido veinte cambios de título en Lovable, uno por uno, hasta acertar.",
-                "Dejo el saludo: el título no importa si la página se ve bonita.",
-                "Copio el título de la página de otro negocio parecido."
-              ],
-              "correctIndex": 0,
-              "explanation": "¡Exacto! Cada herramienta aporta lo que mejor hace.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                null,
-                "Cada pedido que construye gasta créditos.",
-                "El título es lo primero que se lee.",
-                "No suena a ti y es de otra persona."
-              ],
-              "id": "lovable-m4-s9"
-            },
-            {
               "type": "builder",
               "title": "Arma tu prompt",
               "instruction": "Tu situación: das clases de yoga para personas con mucho estrés y quieres que reserven su primera clase.",
@@ -6071,6 +6777,53 @@
                 "text": "¡Listo! Nuevos textos de tu portada:\n• Título: «Toca tus primeras canciones, aunque nunca hayas tomado una guitarra».\n• Frase de apoyo: «Clases a tu ritmo, en casa o en línea».\n• Botón: «Reserva tu primera clase»."
               },
               "id": "lovable-m4-s11"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "El título",
+                    "left": "Decir lo que gana quien visita",
+                    "right": "Un verbo y lo que obtiene la persona",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Decir lo que gana quien visita.",
+                    "why": "No tu nombre: el resultado."
+                  },
+                  {
+                    "text": "El botón",
+                    "left": "La voz de alguien que ya te eligió",
+                    "right": "Un verbo y lo que obtiene la persona",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Un verbo y lo que obtiene la persona.",
+                    "why": "«Reserva tu sesión» dice más que «Enviar»."
+                  },
+                  {
+                    "text": "Las opiniones",
+                    "left": "La voz de alguien que ya te eligió",
+                    "right": "Decir lo que gana quien visita",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "La voz de alguien que ya te eligió.",
+                    "why": "Dan confianza."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "lovable-m4-repaso"
             },
             {
               "type": "text",
@@ -6175,6 +6928,46 @@
               "id": "lovable-m5-s2"
             },
             {
+              "type": "text",
+              "chip": "Míralo en Lovable",
+              "title": "Probar el formulario",
+              "content": "Pides que el formulario funcione y lo pruebas tú.",
+              "tap": {
+                "tool": "Lovable",
+                "frames": [
+                  {
+                    "cap": "Pide que funcione.",
+                    "hit": "field",
+                    "type": "Haz que los mensajes del formulario me lleguen al correo."
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "Haz que los mensajes del formulario me lleguen al correo."
+                  },
+                  {
+                    "cap": "Pruébalo: escríbete un mensaje desde la vista previa.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "📨",
+                      "title": "Formulario",
+                      "text": "Nombre · Mensaje · Enviar"
+                    }
+                  },
+                  {
+                    "cap": "Revisa tu correo: si llegó, funciona.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "✅",
+                      "title": "Mensaje recibido",
+                      "text": "en tu correo"
+                    }
+                  }
+                ]
+              },
+              "id": "lovable-m5-tap"
+            },
+            {
               "type": "builder",
               "title": "Tu formulario",
               "instruction": "Elige el formulario que necesita tu página.",
@@ -6364,7 +7157,10 @@
                     "ok": "Pierdes la reserva.",
                     "why": "Arréglalo."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "✅",
+                "rightEmoji": "❌"
               },
               "id": "lovable-m5-s6"
             },
@@ -6434,27 +7230,6 @@
               "explanation": "¡Muy bien! Datos justos, confirmación y prueba de cliente.",
               "niaHint": "Piensa en el formulario, en lo que ve quien lo envía y en cómo pruebas. ¡Inténtalo otra vez!",
               "id": "lovable-m5-s8"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Lovable.\n\nCualquier página, la hagas con la herramienta que la hagas, se prueba igual. **Lovable puede recorrerla por ti**, pero tu mirada de cliente sigue haciendo falta.\n\n**¿Cuándo pruebas tu página como cliente, uses la herramienta que uses?**",
-              "options": [
-                "Una vez al año, cuando tenga tiempo de revisar todo con calma.",
-                "Solo cuando un cliente se queja de que algo no funciona.",
-                "Antes de publicar y después de cada cambio grande.",
-                "Nunca: si la herramienta la construyó, seguro que funciona."
-              ],
-              "correctIndex": 2,
-              "explanation": "¡Exacto! Antes de que un fallo le cueste un cliente.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "Un fallo puede costarte clientes antes.",
-                "Ya perdiste a alguien.",
-                null,
-                "Las herramientas también se equivocan."
-              ],
-              "id": "lovable-m5-s9"
             },
             {
               "type": "builder",
@@ -6552,6 +7327,53 @@
                 "text": "¡Listo! Agregué el formulario «Reserva tu primera clase» con nombre, horario y teléfono o correo. Al enviarlo, la persona ve «¡Gracias! Te escribo hoy para confirmar». Cada reserva queda guardada y te avisaré por correo."
               },
               "id": "lovable-m5-s11"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Cada botón y enlace",
+                    "left": "Que lleve a donde dice",
+                    "right": "Que aparezca la confirmación al enviarlo",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Que lleve a donde dice.",
+                    "why": "Tócalos todos."
+                  },
+                  {
+                    "text": "El formulario",
+                    "left": "Que se lea y se toque bien con el dedo",
+                    "right": "Que aparezca la confirmación al enviarlo",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Que aparezca la confirmación al enviarlo.",
+                    "why": "Y que llegue a Database."
+                  },
+                  {
+                    "text": "La página en el teléfono",
+                    "left": "Que se lea y se toque bien con el dedo",
+                    "right": "Que lleve a donde dice",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Que se lea y se toque bien con el dedo.",
+                    "why": "Mucha gente la verá ahí."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "lovable-m5-repaso"
             },
             {
               "type": "text",
@@ -6649,6 +7471,46 @@
               "id": "lovable-m5-s2"
             },
             {
+              "type": "text",
+              "chip": "Míralo en Lovable",
+              "title": "Probar el formulario",
+              "content": "Pides que el formulario funcione y lo pruebas tú.",
+              "tap": {
+                "tool": "Lovable",
+                "frames": [
+                  {
+                    "cap": "Pide que funcione.",
+                    "hit": "field",
+                    "type": "Haz que los mensajes del formulario me lleguen al correo."
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "Haz que los mensajes del formulario me lleguen al correo."
+                  },
+                  {
+                    "cap": "Pruébalo: escríbete un mensaje desde la vista previa.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "📨",
+                      "title": "Formulario",
+                      "text": "Nombre · Mensaje · Enviar"
+                    }
+                  },
+                  {
+                    "cap": "Revisa tu correo: si llegó, funciona.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "✅",
+                      "title": "Mensaje recibido",
+                      "text": "en tu correo"
+                    }
+                  }
+                ]
+              },
+              "id": "lovable-m5-tap"
+            },
+            {
               "type": "builder",
               "title": "Tu formulario",
               "instruction": "Elige el formulario que necesita tu página.",
@@ -6838,7 +7700,10 @@
                     "ok": "Pierdes la reserva.",
                     "why": "Arréglalo."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "✅",
+                "rightEmoji": "❌"
               },
               "id": "lovable-m5-s6"
             },
@@ -6908,27 +7773,6 @@
               "explanation": "¡Muy bien! Datos justos, confirmación y prueba de cliente.",
               "niaHint": "Piensa en el formulario, en lo que ve quien lo envía y en cómo pruebas. ¡Inténtalo otra vez!",
               "id": "lovable-m5-s8"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Lovable.\n\nCualquier página, la hagas con la herramienta que la hagas, se prueba igual. **Lovable puede recorrerla por ti**, pero tu mirada de cliente sigue haciendo falta.\n\n**¿Cuándo pruebas tu página como cliente, uses la herramienta que uses?**",
-              "options": [
-                "Una vez al año, cuando tenga tiempo de revisar todo con calma.",
-                "Solo cuando un cliente se queja de que algo no funciona.",
-                "Antes de publicar y después de cada cambio grande.",
-                "Nunca: si la herramienta la construyó, seguro que funciona."
-              ],
-              "correctIndex": 2,
-              "explanation": "¡Exacto! Antes de que un fallo le cueste un cliente.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "Un fallo puede costarte clientes antes.",
-                "Ya perdiste a alguien.",
-                null,
-                "Las herramientas también se equivocan."
-              ],
-              "id": "lovable-m5-s9"
             },
             {
               "type": "builder",
@@ -7026,6 +7870,53 @@
                 "text": "¡Listo! Agregué el formulario «Reserva tu primera clase» con nombre, horario y teléfono o correo. Al enviarlo, la persona ve «¡Gracias! Te escribo hoy para confirmar». Cada reserva queda guardada y te avisaré por correo."
               },
               "id": "lovable-m5-s11"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Cada botón y enlace",
+                    "left": "Que lleve a donde dice",
+                    "right": "Que aparezca la confirmación al enviarlo",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Que lleve a donde dice.",
+                    "why": "Tócalos todos."
+                  },
+                  {
+                    "text": "El formulario",
+                    "left": "Que se lea y se toque bien con el dedo",
+                    "right": "Que aparezca la confirmación al enviarlo",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Que aparezca la confirmación al enviarlo.",
+                    "why": "Y que llegue a Database."
+                  },
+                  {
+                    "text": "La página en el teléfono",
+                    "left": "Que se lea y se toque bien con el dedo",
+                    "right": "Que lleve a donde dice",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Que se lea y se toque bien con el dedo.",
+                    "why": "Mucha gente la verá ahí."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "lovable-m5-repaso"
             },
             {
               "type": "text",
@@ -7123,6 +8014,46 @@
               "id": "lovable-m5-s2"
             },
             {
+              "type": "text",
+              "chip": "Míralo en Lovable",
+              "title": "Probar el formulario",
+              "content": "Pides que el formulario funcione y lo pruebas tú.",
+              "tap": {
+                "tool": "Lovable",
+                "frames": [
+                  {
+                    "cap": "Pide que funcione.",
+                    "hit": "field",
+                    "type": "Haz que los mensajes del formulario me lleguen al correo."
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "Haz que los mensajes del formulario me lleguen al correo."
+                  },
+                  {
+                    "cap": "Pruébalo: escríbete un mensaje desde la vista previa.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "📨",
+                      "title": "Formulario",
+                      "text": "Nombre · Mensaje · Enviar"
+                    }
+                  },
+                  {
+                    "cap": "Revisa tu correo: si llegó, funciona.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "✅",
+                      "title": "Mensaje recibido",
+                      "text": "en tu correo"
+                    }
+                  }
+                ]
+              },
+              "id": "lovable-m5-tap"
+            },
+            {
               "type": "builder",
               "title": "Tu formulario",
               "instruction": "Elige el formulario que necesita tu página.",
@@ -7312,7 +8243,10 @@
                     "ok": "Pierdes la reserva.",
                     "why": "Arréglalo."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "✅",
+                "rightEmoji": "❌"
               },
               "id": "lovable-m5-s6"
             },
@@ -7382,27 +8316,6 @@
               "explanation": "¡Muy bien! Datos justos, confirmación y prueba de cliente.",
               "niaHint": "Piensa en el formulario, en lo que ve quien lo envía y en cómo pruebas. ¡Inténtalo otra vez!",
               "id": "lovable-m5-s8"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Lovable.\n\nCualquier página, la hagas con la herramienta que la hagas, se prueba igual. **Lovable puede recorrerla por ti**, pero tu mirada de cliente sigue haciendo falta.\n\n**¿Cuándo pruebas tu página como cliente, uses la herramienta que uses?**",
-              "options": [
-                "Una vez al año, cuando tenga tiempo de revisar todo con calma.",
-                "Solo cuando un cliente se queja de que algo no funciona.",
-                "Antes de publicar y después de cada cambio grande.",
-                "Nunca: si la herramienta la construyó, seguro que funciona."
-              ],
-              "correctIndex": 2,
-              "explanation": "¡Exacto! Antes de que un fallo le cueste un cliente.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "Un fallo puede costarte clientes antes.",
-                "Ya perdiste a alguien.",
-                null,
-                "Las herramientas también se equivocan."
-              ],
-              "id": "lovable-m5-s9"
             },
             {
               "type": "builder",
@@ -7500,6 +8413,53 @@
                 "text": "¡Listo! Agregué el formulario «Reserva tu primera clase» con nombre, horario y teléfono o correo. Al enviarlo, la persona ve «¡Gracias! Te escribo hoy para confirmar». Cada reserva queda guardada y te avisaré por correo."
               },
               "id": "lovable-m5-s11"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Cada botón y enlace",
+                    "left": "Que lleve a donde dice",
+                    "right": "Que aparezca la confirmación al enviarlo",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Que lleve a donde dice.",
+                    "why": "Tócalos todos."
+                  },
+                  {
+                    "text": "El formulario",
+                    "left": "Que se lea y se toque bien con el dedo",
+                    "right": "Que aparezca la confirmación al enviarlo",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Que aparezca la confirmación al enviarlo.",
+                    "why": "Y que llegue a Database."
+                  },
+                  {
+                    "text": "La página en el teléfono",
+                    "left": "Que se lea y se toque bien con el dedo",
+                    "right": "Que lleve a donde dice",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Que se lea y se toque bien con el dedo.",
+                    "why": "Mucha gente la verá ahí."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "lovable-m5-repaso"
             },
             {
               "type": "text",
@@ -7571,6 +8531,45 @@
               "badgeImage": "ruta-lovable"
             },
             {
+              "type": "text",
+              "chip": "Míralo en Lovable",
+              "title": "Publicar",
+              "content": "Con un botón tu página queda en internet con su propia dirección.",
+              "tap": {
+                "tool": "Lovable",
+                "frames": [
+                  {
+                    "cap": "Toca **Publicar**, arriba a la derecha.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "🚀",
+                      "title": "Publicar",
+                      "text": "arriba a la derecha"
+                    }
+                  },
+                  {
+                    "cap": "Copia la dirección de tu página.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "🔗",
+                      "title": "Tu página ya está en internet",
+                      "text": "tupagina.lovable.app · Copiar"
+                    }
+                  },
+                  {
+                    "cap": "Ábrela en tu celular y compártela.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "📱",
+                      "title": "Clases de tejido",
+                      "text": "¡Ya la puede ver cualquiera!"
+                    }
+                  }
+                ]
+              },
+              "id": "lovable-m6-tap"
+            },
+            {
               "type": "quiz",
               "title": "Después de publicar",
               "question": "Publicaste tu página y luego cambiaste el horario en el formulario. ¿Qué haces para que la gente vea el cambio?",
@@ -7706,7 +8705,10 @@
                     "ok": "Construye.",
                     "why": "Gasta."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "🪙",
+                "rightEmoji": "🆓"
               },
               "id": "lovable-m6-s4"
             },
@@ -7776,27 +8778,6 @@
               "explanation": "¡Perfecto! Probar, publicar y compartir.",
               "niaHint": "Piensa en lo que pasa antes, durante y después de publicar. ¡Inténtalo otra vez!",
               "id": "lovable-m6-s6"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Lovable.\n\nOtras herramientas que crean páginas también publican con un botón, en una dirección gratis. **El dominio propio (tunombre.com) suele ser de pago en todas.**\n\n**¿Necesitas un dominio propio para publicar tu página hoy?**",
-              "options": [
-                "Sí: sin dominio propio, ninguna herramienta te deja publicar.",
-                "Sí: con dominio propio la página funciona mucho mejor.",
-                "No: nunca se puede tener un dominio propio en estas herramientas.",
-                "No: publico gratis y, si crece, conecto uno después."
-              ],
-              "correctIndex": 3,
-              "explanation": "¡Exacto! Empiezas gratis y mejoras cuando tu proyecto crezca.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "Puedes publicar gratis en su dirección.",
-                "Funciona igual; solo cambia la dirección.",
-                "Sí se puede, con un plan de pago.",
-                null
-              ],
-              "id": "lovable-m6-s7"
             },
             {
               "type": "builder",
@@ -7899,6 +8880,53 @@
                 "text": "Revisé tu página como un cliente nuevo:\n• Móvil: se lee bien, pero el botón de la portada queda muy abajo. Propongo subirlo.\n• Botones y menú: todos llevan a su sección.\n• Formulario: se envía y muestra la confirmación.\n¿Quieres que suba el botón antes de publicar?"
               },
               "id": "lovable-m6-s9"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Tus redes",
+                    "left": "El enlace en tu perfil",
+                    "right": "Un código QR",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "El enlace en tu perfil.",
+                    "why": "Quien te sigue llega a tu página."
+                  },
+                  {
+                    "text": "Tu tarjeta o tu empaque",
+                    "left": "El enlace en tu firma",
+                    "right": "Un código QR",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Un código QR.",
+                    "why": "Se abre con la cámara."
+                  },
+                  {
+                    "text": "Tus correos",
+                    "left": "El enlace en tu firma",
+                    "right": "El enlace en tu perfil",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "El enlace en tu firma.",
+                    "why": "Cada correo muestra tu página."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "lovable-m6-repaso"
             },
             {
               "type": "text",
@@ -7969,6 +8997,45 @@
               "badgeImage": "ruta-lovable"
             },
             {
+              "type": "text",
+              "chip": "Míralo en Lovable",
+              "title": "Publicar",
+              "content": "Con un botón tu página queda en internet con su propia dirección.",
+              "tap": {
+                "tool": "Lovable",
+                "frames": [
+                  {
+                    "cap": "Toca **Publicar**, arriba a la derecha.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "🚀",
+                      "title": "Publicar",
+                      "text": "arriba a la derecha"
+                    }
+                  },
+                  {
+                    "cap": "Copia la dirección de tu página.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "🔗",
+                      "title": "Tu página ya está en internet",
+                      "text": "tupagina.lovable.app · Copiar"
+                    }
+                  },
+                  {
+                    "cap": "Ábrela en tu celular y compártela.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "📱",
+                      "title": "Clases de tejido",
+                      "text": "¡Ya la puede ver cualquiera!"
+                    }
+                  }
+                ]
+              },
+              "id": "lovable-m6-tap"
+            },
+            {
               "type": "quiz",
               "title": "Después de publicar",
               "question": "Publicaste tu página y luego cambiaste el horario en el formulario. ¿Qué haces para que la gente vea el cambio?",
@@ -8104,7 +9171,10 @@
                     "ok": "Construye.",
                     "why": "Gasta."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "🪙",
+                "rightEmoji": "🆓"
               },
               "id": "lovable-m6-s4"
             },
@@ -8174,27 +9244,6 @@
               "explanation": "¡Perfecto! Probar, publicar y compartir.",
               "niaHint": "Piensa en lo que pasa antes, durante y después de publicar. ¡Inténtalo otra vez!",
               "id": "lovable-m6-s6"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Lovable.\n\nOtras herramientas que crean páginas también publican con un botón, en una dirección gratis. **El dominio propio (tunombre.com) suele ser de pago en todas.**\n\n**¿Necesitas un dominio propio para publicar tu página hoy?**",
-              "options": [
-                "Sí: sin dominio propio, ninguna herramienta te deja publicar.",
-                "Sí: con dominio propio la página funciona mucho mejor.",
-                "No: nunca se puede tener un dominio propio en estas herramientas.",
-                "No: publico gratis y, si crece, conecto uno después."
-              ],
-              "correctIndex": 3,
-              "explanation": "¡Exacto! Empiezas gratis y mejoras cuando tu proyecto crezca.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "Puedes publicar gratis en su dirección.",
-                "Funciona igual; solo cambia la dirección.",
-                "Sí se puede, con un plan de pago.",
-                null
-              ],
-              "id": "lovable-m6-s7"
             },
             {
               "type": "builder",
@@ -8297,6 +9346,53 @@
                 "text": "Revisé tu página como un cliente nuevo:\n• Móvil: se lee bien, pero el botón de la portada queda muy abajo. Propongo subirlo.\n• Botones y menú: todos llevan a su sección.\n• Formulario: se envía y muestra la confirmación.\n¿Quieres que suba el botón antes de publicar?"
               },
               "id": "lovable-m6-s9"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Tus redes",
+                    "left": "El enlace en tu perfil",
+                    "right": "Un código QR",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "El enlace en tu perfil.",
+                    "why": "Quien te sigue llega a tu página."
+                  },
+                  {
+                    "text": "Tu tarjeta o tu empaque",
+                    "left": "El enlace en tu firma",
+                    "right": "Un código QR",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Un código QR.",
+                    "why": "Se abre con la cámara."
+                  },
+                  {
+                    "text": "Tus correos",
+                    "left": "El enlace en tu firma",
+                    "right": "El enlace en tu perfil",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "El enlace en tu firma.",
+                    "why": "Cada correo muestra tu página."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "lovable-m6-repaso"
             },
             {
               "type": "text",
@@ -8367,6 +9463,45 @@
               "badgeImage": "ruta-lovable"
             },
             {
+              "type": "text",
+              "chip": "Míralo en Lovable",
+              "title": "Publicar",
+              "content": "Con un botón tu página queda en internet con su propia dirección.",
+              "tap": {
+                "tool": "Lovable",
+                "frames": [
+                  {
+                    "cap": "Toca **Publicar**, arriba a la derecha.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "🚀",
+                      "title": "Publicar",
+                      "text": "arriba a la derecha"
+                    }
+                  },
+                  {
+                    "cap": "Copia la dirección de tu página.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "🔗",
+                      "title": "Tu página ya está en internet",
+                      "text": "tupagina.lovable.app · Copiar"
+                    }
+                  },
+                  {
+                    "cap": "Ábrela en tu celular y compártela.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "📱",
+                      "title": "Clases de tejido",
+                      "text": "¡Ya la puede ver cualquiera!"
+                    }
+                  }
+                ]
+              },
+              "id": "lovable-m6-tap"
+            },
+            {
               "type": "quiz",
               "title": "Después de publicar",
               "question": "Publicaste tu página y luego cambiaste el horario en el formulario. ¿Qué haces para que la gente vea el cambio?",
@@ -8502,7 +9637,10 @@
                     "ok": "Construye.",
                     "why": "Gasta."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "🪙",
+                "rightEmoji": "🆓"
               },
               "id": "lovable-m6-s4"
             },
@@ -8572,27 +9710,6 @@
               "explanation": "¡Perfecto! Probar, publicar y compartir.",
               "niaHint": "Piensa en lo que pasa antes, durante y después de publicar. ¡Inténtalo otra vez!",
               "id": "lovable-m6-s6"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Lovable.\n\nOtras herramientas que crean páginas también publican con un botón, en una dirección gratis. **El dominio propio (tunombre.com) suele ser de pago en todas.**\n\n**¿Necesitas un dominio propio para publicar tu página hoy?**",
-              "options": [
-                "Sí: sin dominio propio, ninguna herramienta te deja publicar.",
-                "Sí: con dominio propio la página funciona mucho mejor.",
-                "No: nunca se puede tener un dominio propio en estas herramientas.",
-                "No: publico gratis y, si crece, conecto uno después."
-              ],
-              "correctIndex": 3,
-              "explanation": "¡Exacto! Empiezas gratis y mejoras cuando tu proyecto crezca.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "Puedes publicar gratis en su dirección.",
-                "Funciona igual; solo cambia la dirección.",
-                "Sí se puede, con un plan de pago.",
-                null
-              ],
-              "id": "lovable-m6-s7"
             },
             {
               "type": "builder",
@@ -8695,6 +9812,53 @@
                 "text": "Revisé tu página como un cliente nuevo:\n• Móvil: se lee bien, pero el botón de la portada queda muy abajo. Propongo subirlo.\n• Botones y menú: todos llevan a su sección.\n• Formulario: se envía y muestra la confirmación.\n¿Quieres que suba el botón antes de publicar?"
               },
               "id": "lovable-m6-s9"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Tus redes",
+                    "left": "El enlace en tu perfil",
+                    "right": "Un código QR",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "El enlace en tu perfil.",
+                    "why": "Quien te sigue llega a tu página."
+                  },
+                  {
+                    "text": "Tu tarjeta o tu empaque",
+                    "left": "El enlace en tu firma",
+                    "right": "Un código QR",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Un código QR.",
+                    "why": "Se abre con la cámara."
+                  },
+                  {
+                    "text": "Tus correos",
+                    "left": "El enlace en tu firma",
+                    "right": "El enlace en tu perfil",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "El enlace en tu firma.",
+                    "why": "Cada correo muestra tu página."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "lovable-m6-repaso"
             },
             {
               "type": "text",

@@ -121,17 +121,20 @@
                 {
                   "tag": "01 · QUE PIENSE",
                   "title": "DeepThink",
-                  "text": "Antes de responder."
+                  "text": "Antes de responder.",
+                  "emoji": "1️⃣"
                 },
                 {
                   "tag": "02 · LEE",
                   "title": "Sus pasos",
-                  "text": "Uno por uno."
+                  "text": "Uno por uno.",
+                  "emoji": "👣"
                 },
                 {
                   "tag": "03 · DETECTA",
                   "title": "El que falla",
-                  "text": "Un error arrastra todo."
+                  "text": "Un error arrastra todo.",
+                  "emoji": "3️⃣"
                 }
               ],
               "level": "Descubrir",
@@ -149,6 +152,42 @@
                 "Supera el desafío con Nia."
               ],
               "id": "deepseek-m1-s1"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en DeepSeek",
+              "title": "Ver cómo piensa",
+              "content": "Con **DeepThink** ves el razonamiento antes de la respuesta.",
+              "tap": {
+                "tool": "DeepSeek",
+                "frames": [
+                  {
+                    "cap": "Toca **DeepThink**.",
+                    "hit": "chip:0",
+                    "toggle": "💡 DeepThink"
+                  },
+                  {
+                    "cap": "Escribe tu pregunta con los datos.",
+                    "hit": "field",
+                    "type": "Oferta A: $2.000.000 y cerca. Oferta B: $2.300.000 y 1 hora de viaje. ¿Cuál me conviene?"
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "Oferta A: $2.000.000 y cerca. Oferta B: $2.300.000 y 1 hora de viaje. ¿Cuál me conviene?"
+                  },
+                  {
+                    "cap": "Toca **«Pensó durante…»** para leer su razonamiento.",
+                    "hit": "msg",
+                    "ai": "💭 *Pensó durante 12 segundos* ▾\n\nDepende de cuánto vale para ti tu tiempo: la B paga más, pero suma 10 horas de viaje a la semana…"
+                  }
+                ],
+                "chips": [
+                  "💡 DeepThink",
+                  "🌐 Buscar"
+                ]
+              },
+              "id": "deepseek-m1-tap"
             },
             {
               "type": "quiz",
@@ -231,7 +270,10 @@
                     "ok": "Hay que repartir con proporciones.",
                     "why": "Varios pasos: DeepThink."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "⚡",
+                "rightEmoji": "💡"
               },
               "id": "deepseek-m1-s4"
             },
@@ -320,27 +362,6 @@
               "explanation": "¡Muy bien! Que piense, leer sus pasos y preguntar lo que no cuadra.",
               "niaHint": "Piensa en el botón, en lo que lees y en lo que pides. ¡Inténtalo otra vez!",
               "id": "deepseek-m1-s7"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de DeepSeek.\n\nChatGPT, Gemini y Claude también tienen un modo que piensa más antes de responder. **Lo distinto de DeepSeek:** te muestra su razonamiento completo, y la app es gratis.\n\n**En ChatGPT, ¿cómo pedirías la comparación de tus ofertas?**",
-              "options": [
-                "Distinto: ChatGPT no puede pensar paso a paso las cuentas.",
-                "Igual, pero sin pedir los pasos: ChatGPT nunca se equivoca.",
-                "Igual: con el modo que piensa más y pidiendo cada paso.",
-                "Distinto: en ChatGPT hay que pagar para hacer las cuentas."
-              ],
-              "correctIndex": 2,
-              "explanation": "¡Exacto! Datos completos y pasos a la vista: sirve en cualquier IA.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "ChatGPT también tiene un modo que piensa más.",
-                "Todas se equivocan a veces: pide los pasos.",
-                null,
-                "Hacer cuentas es gratis; el modo que piensa más, gratis con límites."
-              ],
-              "id": "deepseek-m1-s8"
             },
             {
               "type": "builder",
@@ -438,6 +459,53 @@
                 "text": "Razonamiento:\n1. Plan mensual en un año: 120.000 × 12 = 1.440.000.\n2. Plan anual: 1.200.000.\n3. Diferencia: 1.440.000 − 1.200.000 = 240.000.\nRespuesta: el anual te ahorra $240.000."
               },
               "id": "deepseek-m1-s10"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Un paso no sigue del anterior",
+                    "left": "Pídele que te lo explique mejor",
+                    "right": "Pregúntale de dónde lo sacó",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Pídele que te lo explique mejor.",
+                    "why": "Así ves si se equivocó."
+                  },
+                  {
+                    "text": "Usa un dato que no le diste",
+                    "left": "Compruébalo con una cuenta rápida",
+                    "right": "Pregúntale de dónde lo sacó",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Pregúntale de dónde lo sacó.",
+                    "why": "Puede ser un dato inventado."
+                  },
+                  {
+                    "text": "Todo cuadra y llega al resultado",
+                    "left": "Compruébalo con una cuenta rápida",
+                    "right": "Pídele que te lo explique mejor",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Compruébalo con una cuenta rápida.",
+                    "why": "Un último control nunca sobra."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "deepseek-m1-repaso"
             },
             {
               "type": "text",
@@ -488,17 +556,20 @@
                 {
                   "tag": "01 · QUE PIENSE",
                   "title": "DeepThink",
-                  "text": "Antes de responder."
+                  "text": "Antes de responder.",
+                  "emoji": "1️⃣"
                 },
                 {
                   "tag": "02 · LEE",
                   "title": "Sus pasos",
-                  "text": "Uno por uno."
+                  "text": "Uno por uno.",
+                  "emoji": "👣"
                 },
                 {
                   "tag": "03 · DETECTA",
                   "title": "El que falla",
-                  "text": "Un error arrastra todo."
+                  "text": "Un error arrastra todo.",
+                  "emoji": "3️⃣"
                 }
               ],
               "level": "Descubrir",
@@ -516,6 +587,42 @@
                 "Supera el desafío con Nia."
               ],
               "id": "deepseek-m1-s1"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en DeepSeek",
+              "title": "Ver cómo piensa",
+              "content": "Con **DeepThink** ves el razonamiento antes de la respuesta.",
+              "tap": {
+                "tool": "DeepSeek",
+                "frames": [
+                  {
+                    "cap": "Toca **DeepThink**.",
+                    "hit": "chip:0",
+                    "toggle": "💡 DeepThink"
+                  },
+                  {
+                    "cap": "Escribe tu pregunta con los datos.",
+                    "hit": "field",
+                    "type": "Oferta A: $2.000.000 y cerca. Oferta B: $2.300.000 y 1 hora de viaje. ¿Cuál me conviene?"
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "Oferta A: $2.000.000 y cerca. Oferta B: $2.300.000 y 1 hora de viaje. ¿Cuál me conviene?"
+                  },
+                  {
+                    "cap": "Toca **«Pensó durante…»** para leer su razonamiento.",
+                    "hit": "msg",
+                    "ai": "💭 *Pensó durante 12 segundos* ▾\n\nDepende de cuánto vale para ti tu tiempo: la B paga más, pero suma 10 horas de viaje a la semana…"
+                  }
+                ],
+                "chips": [
+                  "💡 DeepThink",
+                  "🌐 Buscar"
+                ]
+              },
+              "id": "deepseek-m1-tap"
             },
             {
               "type": "quiz",
@@ -598,7 +705,10 @@
                     "ok": "Hay que repartir con proporciones.",
                     "why": "Varios pasos: DeepThink."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "⚡",
+                "rightEmoji": "💡"
               },
               "id": "deepseek-m1-s4"
             },
@@ -687,27 +797,6 @@
               "explanation": "¡Muy bien! Que piense, leer sus pasos y preguntar lo que no cuadra.",
               "niaHint": "Piensa en el botón, en lo que lees y en lo que pides. ¡Inténtalo otra vez!",
               "id": "deepseek-m1-s7"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de DeepSeek.\n\nChatGPT, Gemini y Claude también tienen un modo que piensa más antes de responder. **Lo distinto de DeepSeek:** te muestra su razonamiento completo, y la app es gratis.\n\n**En ChatGPT, ¿cómo pedirías la comparación de tus ofertas?**",
-              "options": [
-                "Distinto: ChatGPT no puede pensar paso a paso las cuentas.",
-                "Igual, pero sin pedir los pasos: ChatGPT nunca se equivoca.",
-                "Igual: con el modo que piensa más y pidiendo cada paso.",
-                "Distinto: en ChatGPT hay que pagar para hacer las cuentas."
-              ],
-              "correctIndex": 2,
-              "explanation": "¡Exacto! Datos completos y pasos a la vista: sirve en cualquier IA.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "ChatGPT también tiene un modo que piensa más.",
-                "Todas se equivocan a veces: pide los pasos.",
-                null,
-                "Hacer cuentas es gratis; el modo que piensa más, gratis con límites."
-              ],
-              "id": "deepseek-m1-s8"
             },
             {
               "type": "builder",
@@ -805,6 +894,53 @@
                 "text": "Razonamiento:\n1. Plan mensual en un año: 120.000 × 12 = 1.440.000.\n2. Plan anual: 1.200.000.\n3. Diferencia: 1.440.000 − 1.200.000 = 240.000.\nRespuesta: el anual te ahorra $240.000."
               },
               "id": "deepseek-m1-s10"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Un paso no sigue del anterior",
+                    "left": "Pídele que te lo explique mejor",
+                    "right": "Pregúntale de dónde lo sacó",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Pídele que te lo explique mejor.",
+                    "why": "Así ves si se equivocó."
+                  },
+                  {
+                    "text": "Usa un dato que no le diste",
+                    "left": "Compruébalo con una cuenta rápida",
+                    "right": "Pregúntale de dónde lo sacó",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Pregúntale de dónde lo sacó.",
+                    "why": "Puede ser un dato inventado."
+                  },
+                  {
+                    "text": "Todo cuadra y llega al resultado",
+                    "left": "Compruébalo con una cuenta rápida",
+                    "right": "Pídele que te lo explique mejor",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Compruébalo con una cuenta rápida.",
+                    "why": "Un último control nunca sobra."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "deepseek-m1-repaso"
             },
             {
               "type": "text",
@@ -855,17 +991,20 @@
                 {
                   "tag": "01 · QUE PIENSE",
                   "title": "DeepThink",
-                  "text": "Antes de responder."
+                  "text": "Antes de responder.",
+                  "emoji": "1️⃣"
                 },
                 {
                   "tag": "02 · LEE",
                   "title": "Sus pasos",
-                  "text": "Uno por uno."
+                  "text": "Uno por uno.",
+                  "emoji": "👣"
                 },
                 {
                   "tag": "03 · DETECTA",
                   "title": "El que falla",
-                  "text": "Un error arrastra todo."
+                  "text": "Un error arrastra todo.",
+                  "emoji": "3️⃣"
                 }
               ],
               "level": "Descubrir",
@@ -885,14 +1024,50 @@
               "id": "deepseek-m1-s1"
             },
             {
+              "type": "text",
+              "chip": "Míralo en DeepSeek",
+              "title": "Ver cómo piensa",
+              "content": "Con **DeepThink** ves el razonamiento antes de la respuesta.",
+              "tap": {
+                "tool": "DeepSeek",
+                "frames": [
+                  {
+                    "cap": "Toca **DeepThink**.",
+                    "hit": "chip:0",
+                    "toggle": "💡 DeepThink"
+                  },
+                  {
+                    "cap": "Escribe tu pregunta con los datos.",
+                    "hit": "field",
+                    "type": "Ayuda en casa A: $2.000.000 al mes, 5 días. B: $2.300.000, 6 días. ¿Cuál me conviene?"
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "Ayuda en casa A: $2.000.000 al mes, 5 días. B: $2.300.000, 6 días. ¿Cuál me conviene?"
+                  },
+                  {
+                    "cap": "Toca **«Pensó durante…»** para leer su razonamiento.",
+                    "hit": "msg",
+                    "ai": "💭 *Pensó durante 12 segundos* ▾\n\nDepende de cuánto te sirve el día extra: la B cuesta más, pero suma unos 4 días de ayuda al mes…"
+                  }
+                ],
+                "chips": [
+                  "💡 DeepThink",
+                  "🌐 Buscar"
+                ]
+              },
+              "id": "deepseek-m1-tap"
+            },
+            {
               "type": "quiz",
-              "title": "Dos ofertas de trabajo",
-              "question": "Te ofrecen dos trabajos: uno paga $2.000.000 al mes y el otro $450.000 por semana. Quieres saber cuál paga más al mes. ¿Qué le pides a DeepSeek?",
+              "title": "Ayuda en casa",
+              "question": "Quieres contratar ayuda en casa: una persona cobra $2.000.000 al mes y otra $450.000 por semana. Quieres saber cuál cuesta más al mes. ¿Qué le pides a DeepSeek?",
               "options": [
-                "«¿Qué paga más, $2.000.000 al mes o $450.000 por semana? Dime solo cuál de los dos, sin explicar nada.»",
-                "«Con DeepThink: ¿qué paga más al mes, $2.000.000 mensuales o $450.000 por semana? Muestra cada paso.»",
-                "«Con DeepThink: ¿qué paga más, $2.000.000 o $450.000? Muestra cada paso del cálculo, por favor.»",
-                "«¿Cuánto se gana normalmente en trabajos como estos? Dame un promedio de lo que se paga.»"
+                "«¿Qué cuesta más, $2.000.000 al mes o $450.000 por semana? Dime solo cuál de los dos, sin explicar nada.»",
+                "«Con DeepThink: ¿qué cuesta más al mes, $2.000.000 mensuales o $450.000 por semana? Muestra cada paso.»",
+                "«Con DeepThink: ¿qué cuesta más, $2.000.000 o $450.000? Muestra cada paso del cálculo, por favor.»",
+                "«¿Cuánto se cobra normalmente por ayuda en casa? Dame un promedio de lo que se paga.»"
               ],
               "correctIndex": 1,
               "explanation": "¡Exacto! Los datos completos y los pasos a la vista. Un mes tiene unas 4,3 semanas: $450.000 por semana son unos $1.950.000 al mes.",
@@ -901,7 +1076,7 @@
                 "Sin los pasos no ves si contó bien las semanas que tiene un mes.",
                 null,
                 "Falta decir que uno es al mes y el otro por semana: así la cuenta no sirve.",
-                "Tu pregunta es comparar tus dos ofertas, no el mercado."
+                "Tu pregunta es comparar estas dos personas, no el mercado."
               ],
               "id": "deepseek-m1-s2"
             },
@@ -914,11 +1089,11 @@
                 "messages": [
                   {
                     "role": "user",
-                    "text": "[DeepThink] ¿Qué paga más al mes: $2.000.000 mensuales o $450.000 por semana? Muestra cada paso."
+                    "text": "[DeepThink] ¿Qué cuesta más al mes: $2.000.000 mensuales o $450.000 por semana? Muestra cada paso."
                   },
                   {
                     "role": "ai",
-                    "text": "Razonamiento:\n1. Un año tiene 52 semanas y 12 meses.\n2. 52 ÷ 12 = 4,33 semanas por mes.\n3. 450.000 × 4,33 = 1.948.500 al mes.\nRespuesta: paga más el de $2.000.000 al mes, por unos $51.500."
+                    "text": "Razonamiento:\n1. Un año tiene 52 semanas y 12 meses.\n2. 52 ÷ 12 = 4,33 semanas por mes.\n3. 450.000 × 4,33 = 1.948.500 al mes.\nRespuesta: cuesta más la de $2.000.000 al mes, por unos $51.500."
                   }
                 ]
               },
@@ -942,7 +1117,7 @@
                     "why": "No hay nada que razonar."
                   },
                   {
-                    "text": "Qué trabajo te paga más al mes",
+                    "text": "Qué ayuda en casa te cuesta más al mes",
                     "side": "right",
                     "ok": "Hay que convertir semanas en meses.",
                     "why": "Varios pasos: DeepThink."
@@ -954,9 +1129,9 @@
                     "why": "No hay nada que razonar."
                   },
                   {
-                    "text": "Cuántos días de vacaciones te quedan si tenías 15, usaste 7 y pides 3",
+                    "text": "Cuántas pastillas te quedan si tenías 30, tomaste 12 y compras 10",
                     "side": "right",
-                    "ok": "Son varias restas seguidas.",
+                    "ok": "Son varias cuentas seguidas.",
                     "why": "Varios pasos: DeepThink."
                   },
                   {
@@ -965,26 +1140,29 @@
                     "ok": "Hay que repartir con proporciones.",
                     "why": "Varios pasos: DeepThink."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "⚡",
+                "rightEmoji": "💡"
               },
               "id": "deepseek-m1-s4"
             },
             {
               "type": "quiz",
               "title": "¿Te quiere engañar?",
-              "question": "Le pediste comparar las dos ofertas. Un paso falla y arrastra a los demás. Toca el primero que falla.",
+              "question": "Le pediste comparar los dos precios. Un paso falla y arrastra a los demás. Toca el primero que falla.",
               "options": [
                 "1. Un mes tiene unas 4,3 semanas.",
                 "2. 450.000 × 4 = 1.800.000 al mes.",
-                "3. Así que el semanal paga $1.800.000 al mes.",
-                "4. Paga más el de $2.000.000 al mes."
+                "3. Así que la semanal cuesta $1.800.000 al mes.",
+                "4. Cuesta más la de $2.000.000 al mes."
               ],
               "correctIndex": 1,
               "explanation": "¡Bien visto! Dijo 4,3 semanas y luego multiplicó por 4. Son unos $1.950.000, no $1.800.000. Esta vez la conclusión acertó de suerte: por eso se revisan los pasos.",
               "niaHint": "¡Te doy una pista! Compara el paso 1 con el número que usa en el paso 2.",
               "spot": {
                 "tool": "DeepSeek",
-                "ask": "[DeepThink] ¿Qué paga más al mes: $2.000.000 mensuales o $450.000 por semana?"
+                "ask": "[DeepThink] ¿Qué cuesta más al mes: $2.000.000 mensuales o $450.000 por semana?"
               },
               "id": "deepseek-m1-s5"
             },
@@ -1054,27 +1232,6 @@
               "explanation": "¡Muy bien! Que piense, leer sus pasos y preguntar lo que no cuadra.",
               "niaHint": "Piensa en el botón, en lo que lees y en lo que pides. ¡Inténtalo otra vez!",
               "id": "deepseek-m1-s7"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de DeepSeek.\n\nChatGPT, Gemini y Claude también tienen un modo que piensa más antes de responder. **Lo distinto de DeepSeek:** te muestra su razonamiento completo, y la app es gratis.\n\n**En ChatGPT, ¿cómo pedirías la comparación de tus ofertas?**",
-              "options": [
-                "Distinto: ChatGPT no puede pensar paso a paso las cuentas.",
-                "Igual, pero sin pedir los pasos: ChatGPT nunca se equivoca.",
-                "Igual: con el modo que piensa más y pidiendo cada paso.",
-                "Distinto: en ChatGPT hay que pagar para hacer las cuentas."
-              ],
-              "correctIndex": 2,
-              "explanation": "¡Exacto! Datos completos y pasos a la vista: sirve en cualquier IA.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "ChatGPT también tiene un modo que piensa más.",
-                "Todas se equivocan a veces: pide los pasos.",
-                null,
-                "Hacer cuentas es gratis; el modo que piensa más, gratis con límites."
-              ],
-              "id": "deepseek-m1-s8"
             },
             {
               "type": "builder",
@@ -1172,6 +1329,53 @@
                 "text": "Razonamiento:\n1. Plan mensual en un año: 120.000 × 12 = 1.440.000.\n2. Plan anual: 1.200.000.\n3. Diferencia: 1.440.000 − 1.200.000 = 240.000.\nRespuesta: el anual te ahorra $240.000."
               },
               "id": "deepseek-m1-s10"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Un paso no sigue del anterior",
+                    "left": "Pídele que te lo explique mejor",
+                    "right": "Pregúntale de dónde lo sacó",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Pídele que te lo explique mejor.",
+                    "why": "Así ves si se equivocó."
+                  },
+                  {
+                    "text": "Usa un dato que no le diste",
+                    "left": "Compruébalo con una cuenta rápida",
+                    "right": "Pregúntale de dónde lo sacó",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Pregúntale de dónde lo sacó.",
+                    "why": "Puede ser un dato inventado."
+                  },
+                  {
+                    "text": "Todo cuadra y llega al resultado",
+                    "left": "Compruébalo con una cuenta rápida",
+                    "right": "Pídele que te lo explique mejor",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Compruébalo con una cuenta rápida.",
+                    "why": "Un último control nunca sobra."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "deepseek-m1-repaso"
             },
             {
               "type": "text",
@@ -1229,17 +1433,20 @@
                 {
                   "tag": "01 · EXPLÍCAME",
                   "title": "Palabras sencillas",
-                  "text": "Sin tecnicismos."
+                  "text": "Sin tecnicismos.",
+                  "emoji": "💬"
                 },
                 {
                   "tag": "02 · UNA PISTA",
                   "title": "No la respuesta",
-                  "text": "Así piensas tú."
+                  "text": "Así piensas tú.",
+                  "emoji": "2️⃣"
                 },
                 {
                   "tag": "03 · COMPRUEBA",
                   "title": "Otro ejercicio",
-                  "text": "Si te sale, lo entendiste."
+                  "text": "Si te sale, lo entendiste.",
+                  "emoji": "3️⃣"
                 }
               ],
               "level": "Descubrir",
@@ -1257,6 +1464,37 @@
                 "Supera el desafío con Nia."
               ],
               "id": "deepseek-m2-s1"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en DeepSeek",
+              "title": "Pedir una explicación paso a paso",
+              "content": "Le pides que te explique cómo se resuelve, no solo el resultado.",
+              "tap": {
+                "tool": "DeepSeek",
+                "frames": [
+                  {
+                    "cap": "Escribe qué quieres entender.",
+                    "hit": "field",
+                    "type": "Explícame paso a paso cómo duplicar esta receta para 8 personas."
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "Explícame paso a paso cómo duplicar esta receta para 8 personas."
+                  },
+                  {
+                    "cap": "Lee cada paso y pregunta el que no entiendas.",
+                    "hit": "msg",
+                    "ai": "**Paso 1:** la receta es para 4, así que multiplicas todo por 2. **Paso 2:** 250 g de harina × 2 = 500 g…"
+                  }
+                ],
+                "chips": [
+                  "💡 DeepThink",
+                  "🌐 Buscar"
+                ]
+              },
+              "id": "deepseek-m2-tap"
             },
             {
               "type": "quiz",
@@ -1339,7 +1577,10 @@
                     "ok": "Así compruebas que lo entendiste.",
                     "why": "La práctica fija lo aprendido."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "✅",
+                "rightEmoji": "❌"
               },
               "id": "deepseek-m2-s4"
             },
@@ -1428,27 +1669,6 @@
               "explanation": "¡Muy bien! Sencillo, con pistas y practicando.",
               "niaHint": "Piensa en cómo te lo explica, qué te da y cómo practicas. ¡Inténtalo otra vez!",
               "id": "deepseek-m2-s7"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de DeepSeek.\n\nChatGPT tiene el modo estudio y Gemini el aprendizaje guiado: también te enseñan con pistas. **Lo distinto de DeepSeek:** ves su razonamiento completo, y la app es gratis.\n\n**Vas a explicarle una tarea a alguien de tu casa con ayuda de ChatGPT. ¿Qué le pides?**",
-              "options": [
-                "Que haga la tarea completa para entregarla tal cual.",
-                "Que use palabras técnicas, para que se note que sabe.",
-                "Nada: explicar tareas paso a paso es algo que solo hace DeepSeek.",
-                "Que me lo explique con palabras sencillas y me dé pistas."
-              ],
-              "correctIndex": 3,
-              "explanation": "¡Exacto! Explicaciones sencillas y pistas: sirve en cualquier IA.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "Así nadie aprende.",
-                "Lo técnico confunde: pide palabras sencillas.",
-                "ChatGPT y Gemini también explican y guían con pistas.",
-                null
-              ],
-              "id": "deepseek-m2-s8"
             },
             {
               "type": "builder",
@@ -1546,6 +1766,53 @@
                 "text": "El 15 % es 15 de cada 100. Si algo cuesta $80.000: 80.000 × 15 ÷ 100 = $12.000.\nTu turno: ¿cuánto es el 15 % de $60.000? Pista: empieza por 60.000 × 15."
               },
               "id": "deepseek-m2-s10"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "No entiendes un paso",
+                    "left": "Que lo diga con otras palabras",
+                    "right": "Una pista, sin la respuesta",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Que lo diga con otras palabras.",
+                    "why": "Otra forma de decirlo ayuda."
+                  },
+                  {
+                    "text": "Quieres intentarlo por tu cuenta",
+                    "left": "Otro ejercicio parecido para probarte",
+                    "right": "Una pista, sin la respuesta",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Una pista, sin la respuesta.",
+                    "why": "Así lo resuelves tú."
+                  },
+                  {
+                    "text": "Crees que ya lo entendiste",
+                    "left": "Otro ejercicio parecido para probarte",
+                    "right": "Que lo diga con otras palabras",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Otro ejercicio parecido para probarte.",
+                    "why": "Si te sale, lo entendiste."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "deepseek-m2-repaso"
             },
             {
               "type": "text",
@@ -1596,17 +1863,20 @@
                 {
                   "tag": "01 · EXPLÍCAME",
                   "title": "Palabras sencillas",
-                  "text": "Sin tecnicismos."
+                  "text": "Sin tecnicismos.",
+                  "emoji": "💬"
                 },
                 {
                   "tag": "02 · UNA PISTA",
                   "title": "No la respuesta",
-                  "text": "Así piensas tú."
+                  "text": "Así piensas tú.",
+                  "emoji": "2️⃣"
                 },
                 {
                   "tag": "03 · COMPRUEBA",
                   "title": "Otro ejercicio",
-                  "text": "Si te sale, lo entendiste."
+                  "text": "Si te sale, lo entendiste.",
+                  "emoji": "3️⃣"
                 }
               ],
               "level": "Descubrir",
@@ -1624,6 +1894,37 @@
                 "Supera el desafío con Nia."
               ],
               "id": "deepseek-m2-s1"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en DeepSeek",
+              "title": "Pedir una explicación paso a paso",
+              "content": "Le pides que te explique cómo se resuelve, no solo el resultado.",
+              "tap": {
+                "tool": "DeepSeek",
+                "frames": [
+                  {
+                    "cap": "Escribe qué quieres entender.",
+                    "hit": "field",
+                    "type": "Explícame paso a paso cómo duplicar esta receta para 8 personas."
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "Explícame paso a paso cómo duplicar esta receta para 8 personas."
+                  },
+                  {
+                    "cap": "Lee cada paso y pregunta el que no entiendas.",
+                    "hit": "msg",
+                    "ai": "**Paso 1:** la receta es para 4, así que multiplicas todo por 2. **Paso 2:** 250 g de harina × 2 = 500 g…"
+                  }
+                ],
+                "chips": [
+                  "💡 DeepThink",
+                  "🌐 Buscar"
+                ]
+              },
+              "id": "deepseek-m2-tap"
             },
             {
               "type": "quiz",
@@ -1706,7 +2007,10 @@
                     "ok": "Así compruebas que lo entendiste.",
                     "why": "La práctica fija lo aprendido."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "✅",
+                "rightEmoji": "❌"
               },
               "id": "deepseek-m2-s4"
             },
@@ -1795,27 +2099,6 @@
               "explanation": "¡Muy bien! Sencillo, con pistas y practicando.",
               "niaHint": "Piensa en cómo te lo explica, qué te da y cómo practicas. ¡Inténtalo otra vez!",
               "id": "deepseek-m2-s7"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de DeepSeek.\n\nChatGPT tiene el modo estudio y Gemini el aprendizaje guiado: también te enseñan con pistas. **Lo distinto de DeepSeek:** ves su razonamiento completo, y la app es gratis.\n\n**Vas a explicarle una tarea a alguien de tu casa con ayuda de ChatGPT. ¿Qué le pides?**",
-              "options": [
-                "Que haga la tarea completa para entregarla tal cual.",
-                "Que use palabras técnicas, para que se note que sabe.",
-                "Nada: explicar tareas paso a paso es algo que solo hace DeepSeek.",
-                "Que me lo explique con palabras sencillas y me dé pistas."
-              ],
-              "correctIndex": 3,
-              "explanation": "¡Exacto! Explicaciones sencillas y pistas: sirve en cualquier IA.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "Así nadie aprende.",
-                "Lo técnico confunde: pide palabras sencillas.",
-                "ChatGPT y Gemini también explican y guían con pistas.",
-                null
-              ],
-              "id": "deepseek-m2-s8"
             },
             {
               "type": "builder",
@@ -1913,6 +2196,53 @@
                 "text": "El 15 % es 15 de cada 100. Si algo cuesta $80.000: 80.000 × 15 ÷ 100 = $12.000.\nTu turno: ¿cuánto es el 15 % de $60.000? Pista: empieza por 60.000 × 15."
               },
               "id": "deepseek-m2-s10"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "No entiendes un paso",
+                    "left": "Que lo diga con otras palabras",
+                    "right": "Una pista, sin la respuesta",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Que lo diga con otras palabras.",
+                    "why": "Otra forma de decirlo ayuda."
+                  },
+                  {
+                    "text": "Quieres intentarlo por tu cuenta",
+                    "left": "Otro ejercicio parecido para probarte",
+                    "right": "Una pista, sin la respuesta",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Una pista, sin la respuesta.",
+                    "why": "Así lo resuelves tú."
+                  },
+                  {
+                    "text": "Crees que ya lo entendiste",
+                    "left": "Otro ejercicio parecido para probarte",
+                    "right": "Que lo diga con otras palabras",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Otro ejercicio parecido para probarte.",
+                    "why": "Si te sale, lo entendiste."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "deepseek-m2-repaso"
             },
             {
               "type": "text",
@@ -1963,17 +2293,20 @@
                 {
                   "tag": "01 · EXPLÍCAME",
                   "title": "Palabras sencillas",
-                  "text": "Sin tecnicismos."
+                  "text": "Sin tecnicismos.",
+                  "emoji": "💬"
                 },
                 {
                   "tag": "02 · UNA PISTA",
                   "title": "No la respuesta",
-                  "text": "Así piensas tú."
+                  "text": "Así piensas tú.",
+                  "emoji": "2️⃣"
                 },
                 {
                   "tag": "03 · COMPRUEBA",
                   "title": "Otro ejercicio",
-                  "text": "Si te sale, lo entendiste."
+                  "text": "Si te sale, lo entendiste.",
+                  "emoji": "3️⃣"
                 }
               ],
               "level": "Descubrir",
@@ -1991,6 +2324,37 @@
                 "Supera el desafío con Nia."
               ],
               "id": "deepseek-m2-s1"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en DeepSeek",
+              "title": "Pedir una explicación paso a paso",
+              "content": "Le pides que te explique cómo se resuelve, no solo el resultado.",
+              "tap": {
+                "tool": "DeepSeek",
+                "frames": [
+                  {
+                    "cap": "Escribe qué quieres entender.",
+                    "hit": "field",
+                    "type": "Explícame paso a paso cómo duplicar esta receta para 8 personas."
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "Explícame paso a paso cómo duplicar esta receta para 8 personas."
+                  },
+                  {
+                    "cap": "Lee cada paso y pregunta el que no entiendas.",
+                    "hit": "msg",
+                    "ai": "**Paso 1:** la receta es para 4, así que multiplicas todo por 2. **Paso 2:** 250 g de harina × 2 = 500 g…"
+                  }
+                ],
+                "chips": [
+                  "💡 DeepThink",
+                  "🌐 Buscar"
+                ]
+              },
+              "id": "deepseek-m2-tap"
             },
             {
               "type": "quiz",
@@ -2073,7 +2437,10 @@
                     "ok": "Así compruebas que lo entendiste.",
                     "why": "La práctica fija lo aprendido."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "✅",
+                "rightEmoji": "❌"
               },
               "id": "deepseek-m2-s4"
             },
@@ -2162,27 +2529,6 @@
               "explanation": "¡Muy bien! Sencillo, con pistas y practicando.",
               "niaHint": "Piensa en cómo te lo explica, qué te da y cómo practicas. ¡Inténtalo otra vez!",
               "id": "deepseek-m2-s7"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de DeepSeek.\n\nChatGPT tiene el modo estudio y Gemini el aprendizaje guiado: también te enseñan con pistas. **Lo distinto de DeepSeek:** ves su razonamiento completo, y la app es gratis.\n\n**Vas a explicarle una tarea a alguien de tu casa con ayuda de ChatGPT. ¿Qué le pides?**",
-              "options": [
-                "Que haga la tarea completa para entregarla tal cual.",
-                "Que use palabras técnicas, para que se note que sabe.",
-                "Nada: explicar tareas paso a paso es algo que solo hace DeepSeek.",
-                "Que me lo explique con palabras sencillas y me dé pistas."
-              ],
-              "correctIndex": 3,
-              "explanation": "¡Exacto! Explicaciones sencillas y pistas: sirve en cualquier IA.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "Así nadie aprende.",
-                "Lo técnico confunde: pide palabras sencillas.",
-                "ChatGPT y Gemini también explican y guían con pistas.",
-                null
-              ],
-              "id": "deepseek-m2-s8"
             },
             {
               "type": "builder",
@@ -2280,6 +2626,53 @@
                 "text": "El 15 % es 15 de cada 100. Si algo cuesta $80.000: 80.000 × 15 ÷ 100 = $12.000.\nTu turno: ¿cuánto es el 15 % de $60.000? Pista: empieza por 60.000 × 15."
               },
               "id": "deepseek-m2-s10"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "No entiendes un paso",
+                    "left": "Que lo diga con otras palabras",
+                    "right": "Una pista, sin la respuesta",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Que lo diga con otras palabras.",
+                    "why": "Otra forma de decirlo ayuda."
+                  },
+                  {
+                    "text": "Quieres intentarlo por tu cuenta",
+                    "left": "Otro ejercicio parecido para probarte",
+                    "right": "Una pista, sin la respuesta",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Una pista, sin la respuesta.",
+                    "why": "Así lo resuelves tú."
+                  },
+                  {
+                    "text": "Crees que ya lo entendiste",
+                    "left": "Otro ejercicio parecido para probarte",
+                    "right": "Que lo diga con otras palabras",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Otro ejercicio parecido para probarte.",
+                    "why": "Si te sale, lo entendiste."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "deepseek-m2-repaso"
             },
             {
               "type": "text",
@@ -2337,17 +2730,20 @@
                 {
                   "tag": "01 · LOS DATOS",
                   "title": "Quiénes y qué",
-                  "text": "Personas, tareas, días."
+                  "text": "Personas, tareas, días.",
+                  "emoji": "✅"
                 },
                 {
                   "tag": "02 · LAS REGLAS",
                   "title": "Una por una",
-                  "text": "Lo que debe cumplirse."
+                  "text": "Lo que debe cumplirse.",
+                  "emoji": "👣"
                 },
                 {
                   "tag": "03 · REVISA",
                   "title": "Regla por regla",
-                  "text": "¿Se cumplen todas?"
+                  "text": "¿Se cumplen todas?",
+                  "emoji": "📏"
                 }
               ],
               "level": "Practicar",
@@ -2365,6 +2761,37 @@
                 "Supera el desafío con Nia."
               ],
               "id": "deepseek-m3-s1"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en DeepSeek",
+              "title": "Poner reglas claras",
+              "content": "Escribes tus reglas en una lista y le pides que las cumpla todas.",
+              "tap": {
+                "tool": "DeepSeek",
+                "frames": [
+                  {
+                    "cap": "Escribe la tarea y tus reglas, una por línea.",
+                    "hit": "field",
+                    "type": "Reparte las tareas de la casa entre 3. Reglas: nadie cocina dos días seguidos."
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "Reparte las tareas de la casa entre 3. Reglas: nadie cocina dos días seguidos."
+                  },
+                  {
+                    "cap": "Revisa que cumpla cada regla.",
+                    "hit": "msg",
+                    "ai": "Lunes: Ana cocina · Martes: Luis cocina · Miércoles: Ana… ✅ Nadie cocina dos días seguidos."
+                  }
+                ],
+                "chips": [
+                  "💡 DeepThink",
+                  "🌐 Buscar"
+                ]
+              },
+              "id": "deepseek-m3-tap"
             },
             {
               "type": "quiz",
@@ -2447,7 +2874,10 @@
                     "ok": "Se puede contar.",
                     "why": "Es clara."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "✅",
+                "rightEmoji": "🚩"
               },
               "id": "deepseek-m3-s4"
             },
@@ -2536,27 +2966,6 @@
               "explanation": "¡Muy bien! Datos, reglas claras y revisar.",
               "niaHint": "Piensa en qué le das, cómo lo escribes y qué revisas. ¡Inténtalo otra vez!",
               "id": "deepseek-m3-s7"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de DeepSeek.\n\nChatGPT, Gemini y Claude también resuelven repartos y horarios con reglas. La habilidad es la misma: **datos completos, reglas claras y revisar regla por regla**.\n\n**Armas un horario con reglas en Gemini y te dice «todo cumple». ¿Qué haces?**",
-              "options": [
-                "Lo uso tal cual: si dice que todo cumple, ya está.",
-                "Le pido otro distinto, esta vez sin decirle las reglas.",
-                "Reviso yo, regla por regla, antes de usarlo.",
-                "Cambio de IA: Gemini no sirve para hacer horarios."
-              ],
-              "correctIndex": 2,
-              "explanation": "¡Exacto! La revisión es tuya, uses la IA que uses.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "A veces dice que cumple y no es así: revísalo.",
-                "Sin reglas es peor: no sabe qué debe cumplir.",
-                null,
-                "Sirve; lo que falta es revisar."
-              ],
-              "id": "deepseek-m3-s8"
             },
             {
               "type": "builder",
@@ -2654,6 +3063,53 @@
                 "text": "Lunes: A · Martes: B · Miércoles: C · Jueves: D · Viernes: A · Sábado: B · Domingo: C\nRevisión: nadie cocina dos días seguidos ✓ · máximo 2 días por persona ✓"
               },
               "id": "deepseek-m3-s10"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Que la carga sea pareja",
+                    "left": "«Máximo 2 tareas por persona»",
+                    "right": "«Quien sale tarde no cocina por la mañana»",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "«Máximo 2 tareas por persona».",
+                    "why": "Se puede contar."
+                  },
+                  {
+                    "text": "Que se respeten los horarios",
+                    "left": "«Nadie repite la tarea de la semana pasada»",
+                    "right": "«Quien sale tarde no cocina por la mañana»",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "«Quien sale tarde no cocina por la mañana».",
+                    "why": "Se puede comprobar."
+                  },
+                  {
+                    "text": "Que las tareas vayan rotando",
+                    "left": "«Nadie repite la tarea de la semana pasada»",
+                    "right": "«Máximo 2 tareas por persona»",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "«Nadie repite la tarea de la semana pasada».",
+                    "why": "Se puede comprobar."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "deepseek-m3-repaso"
             },
             {
               "type": "text",
@@ -2704,17 +3160,20 @@
                 {
                   "tag": "01 · LOS DATOS",
                   "title": "Quiénes y qué",
-                  "text": "Personas, tareas, días."
+                  "text": "Personas, tareas, días.",
+                  "emoji": "✅"
                 },
                 {
                   "tag": "02 · LAS REGLAS",
                   "title": "Una por una",
-                  "text": "Lo que debe cumplirse."
+                  "text": "Lo que debe cumplirse.",
+                  "emoji": "👣"
                 },
                 {
                   "tag": "03 · REVISA",
                   "title": "Regla por regla",
-                  "text": "¿Se cumplen todas?"
+                  "text": "¿Se cumplen todas?",
+                  "emoji": "📏"
                 }
               ],
               "level": "Practicar",
@@ -2732,6 +3191,37 @@
                 "Supera el desafío con Nia."
               ],
               "id": "deepseek-m3-s1"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en DeepSeek",
+              "title": "Poner reglas claras",
+              "content": "Escribes tus reglas en una lista y le pides que las cumpla todas.",
+              "tap": {
+                "tool": "DeepSeek",
+                "frames": [
+                  {
+                    "cap": "Escribe la tarea y tus reglas, una por línea.",
+                    "hit": "field",
+                    "type": "Reparte las tareas de la casa entre 3. Reglas: nadie cocina dos días seguidos."
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "Reparte las tareas de la casa entre 3. Reglas: nadie cocina dos días seguidos."
+                  },
+                  {
+                    "cap": "Revisa que cumpla cada regla.",
+                    "hit": "msg",
+                    "ai": "Lunes: Ana cocina · Martes: Luis cocina · Miércoles: Ana… ✅ Nadie cocina dos días seguidos."
+                  }
+                ],
+                "chips": [
+                  "💡 DeepThink",
+                  "🌐 Buscar"
+                ]
+              },
+              "id": "deepseek-m3-tap"
             },
             {
               "type": "quiz",
@@ -2814,7 +3304,10 @@
                     "ok": "Se puede contar.",
                     "why": "Es clara."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "✅",
+                "rightEmoji": "🚩"
               },
               "id": "deepseek-m3-s4"
             },
@@ -2903,27 +3396,6 @@
               "explanation": "¡Muy bien! Datos, reglas claras y revisar.",
               "niaHint": "Piensa en qué le das, cómo lo escribes y qué revisas. ¡Inténtalo otra vez!",
               "id": "deepseek-m3-s7"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de DeepSeek.\n\nChatGPT, Gemini y Claude también resuelven repartos y horarios con reglas. La habilidad es la misma: **datos completos, reglas claras y revisar regla por regla**.\n\n**Armas un horario con reglas en Gemini y te dice «todo cumple». ¿Qué haces?**",
-              "options": [
-                "Lo uso tal cual: si dice que todo cumple, ya está.",
-                "Le pido otro distinto, esta vez sin decirle las reglas.",
-                "Reviso yo, regla por regla, antes de usarlo.",
-                "Cambio de IA: Gemini no sirve para hacer horarios."
-              ],
-              "correctIndex": 2,
-              "explanation": "¡Exacto! La revisión es tuya, uses la IA que uses.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "A veces dice que cumple y no es así: revísalo.",
-                "Sin reglas es peor: no sabe qué debe cumplir.",
-                null,
-                "Sirve; lo que falta es revisar."
-              ],
-              "id": "deepseek-m3-s8"
             },
             {
               "type": "builder",
@@ -3021,6 +3493,53 @@
                 "text": "Lunes: A · Martes: B · Miércoles: C · Jueves: D · Viernes: A · Sábado: B · Domingo: C\nRevisión: nadie cocina dos días seguidos ✓ · máximo 2 días por persona ✓"
               },
               "id": "deepseek-m3-s10"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Que la carga sea pareja",
+                    "left": "«Máximo 2 tareas por persona»",
+                    "right": "«Quien sale tarde no cocina por la mañana»",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "«Máximo 2 tareas por persona».",
+                    "why": "Se puede contar."
+                  },
+                  {
+                    "text": "Que se respeten los horarios",
+                    "left": "«Nadie repite la tarea de la semana pasada»",
+                    "right": "«Quien sale tarde no cocina por la mañana»",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "«Quien sale tarde no cocina por la mañana».",
+                    "why": "Se puede comprobar."
+                  },
+                  {
+                    "text": "Que las tareas vayan rotando",
+                    "left": "«Nadie repite la tarea de la semana pasada»",
+                    "right": "«Máximo 2 tareas por persona»",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "«Nadie repite la tarea de la semana pasada».",
+                    "why": "Se puede comprobar."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "deepseek-m3-repaso"
             },
             {
               "type": "text",
@@ -3071,17 +3590,20 @@
                 {
                   "tag": "01 · LOS DATOS",
                   "title": "Quiénes y qué",
-                  "text": "Personas, tareas, días."
+                  "text": "Personas, tareas, días.",
+                  "emoji": "✅"
                 },
                 {
                   "tag": "02 · LAS REGLAS",
                   "title": "Una por una",
-                  "text": "Lo que debe cumplirse."
+                  "text": "Lo que debe cumplirse.",
+                  "emoji": "👣"
                 },
                 {
                   "tag": "03 · REVISA",
                   "title": "Regla por regla",
-                  "text": "¿Se cumplen todas?"
+                  "text": "¿Se cumplen todas?",
+                  "emoji": "📏"
                 }
               ],
               "level": "Practicar",
@@ -3099,6 +3621,37 @@
                 "Supera el desafío con Nia."
               ],
               "id": "deepseek-m3-s1"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en DeepSeek",
+              "title": "Poner reglas claras",
+              "content": "Escribes tus reglas en una lista y le pides que las cumpla todas.",
+              "tap": {
+                "tool": "DeepSeek",
+                "frames": [
+                  {
+                    "cap": "Escribe la tarea y tus reglas, una por línea.",
+                    "hit": "field",
+                    "type": "Reparte las tareas de la casa entre 3. Reglas: nadie cocina dos días seguidos."
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "Reparte las tareas de la casa entre 3. Reglas: nadie cocina dos días seguidos."
+                  },
+                  {
+                    "cap": "Revisa que cumpla cada regla.",
+                    "hit": "msg",
+                    "ai": "Lunes: Ana cocina · Martes: Luis cocina · Miércoles: Ana… ✅ Nadie cocina dos días seguidos."
+                  }
+                ],
+                "chips": [
+                  "💡 DeepThink",
+                  "🌐 Buscar"
+                ]
+              },
+              "id": "deepseek-m3-tap"
             },
             {
               "type": "quiz",
@@ -3181,7 +3734,10 @@
                     "ok": "Se puede contar.",
                     "why": "Es clara."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "✅",
+                "rightEmoji": "🚩"
               },
               "id": "deepseek-m3-s4"
             },
@@ -3270,27 +3826,6 @@
               "explanation": "¡Muy bien! Datos, reglas claras y revisar.",
               "niaHint": "Piensa en qué le das, cómo lo escribes y qué revisas. ¡Inténtalo otra vez!",
               "id": "deepseek-m3-s7"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de DeepSeek.\n\nChatGPT, Gemini y Claude también resuelven repartos y horarios con reglas. La habilidad es la misma: **datos completos, reglas claras y revisar regla por regla**.\n\n**Armas un horario con reglas en Gemini y te dice «todo cumple». ¿Qué haces?**",
-              "options": [
-                "Lo uso tal cual: si dice que todo cumple, ya está.",
-                "Le pido otro distinto, esta vez sin decirle las reglas.",
-                "Reviso yo, regla por regla, antes de usarlo.",
-                "Cambio de IA: Gemini no sirve para hacer horarios."
-              ],
-              "correctIndex": 2,
-              "explanation": "¡Exacto! La revisión es tuya, uses la IA que uses.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "A veces dice que cumple y no es así: revísalo.",
-                "Sin reglas es peor: no sabe qué debe cumplir.",
-                null,
-                "Sirve; lo que falta es revisar."
-              ],
-              "id": "deepseek-m3-s8"
             },
             {
               "type": "builder",
@@ -3388,6 +3923,53 @@
                 "text": "Lunes: A · Martes: B · Miércoles: C · Jueves: D · Viernes: A · Sábado: B · Domingo: C\nRevisión: nadie cocina dos días seguidos ✓ · máximo 2 días por persona ✓"
               },
               "id": "deepseek-m3-s10"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Que la carga sea pareja",
+                    "left": "«Máximo 2 tareas por persona»",
+                    "right": "«Quien sale tarde no cocina por la mañana»",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "«Máximo 2 tareas por persona».",
+                    "why": "Se puede contar."
+                  },
+                  {
+                    "text": "Que se respeten los horarios",
+                    "left": "«Nadie repite la tarea de la semana pasada»",
+                    "right": "«Quien sale tarde no cocina por la mañana»",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "«Quien sale tarde no cocina por la mañana».",
+                    "why": "Se puede comprobar."
+                  },
+                  {
+                    "text": "Que las tareas vayan rotando",
+                    "left": "«Nadie repite la tarea de la semana pasada»",
+                    "right": "«Máximo 2 tareas por persona»",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "«Nadie repite la tarea de la semana pasada».",
+                    "why": "Se puede comprobar."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "deepseek-m3-repaso"
             },
             {
               "type": "text",
@@ -3445,17 +4027,20 @@
                 {
                   "tag": "01 · EL LÍMITE",
                   "title": "Hasta cierto punto",
-                  "text": "Lo que no cabe, no lo lee."
+                  "text": "Lo que no cabe, no lo lee.",
+                  "emoji": "1️⃣"
                 },
                 {
                   "tag": "02 · POR PARTES",
                   "title": "Divide",
-                  "text": "Capítulo a capítulo."
+                  "text": "Capítulo a capítulo.",
+                  "emoji": "👣"
                 },
                 {
                   "tag": "03 · PREGUNTA",
                   "title": "¿Qué leíste?",
-                  "text": "Que te diga las páginas."
+                  "text": "Que te diga las páginas.",
+                  "emoji": "🔎"
                 }
               ],
               "level": "Practicar",
@@ -3473,6 +4058,54 @@
                 "Supera el desafío con Nia."
               ],
               "id": "deepseek-m4-s1"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en DeepSeek",
+              "title": "Subir un documento largo",
+              "content": "Subes el documento y le pides que te diga en qué página está cada cosa.",
+              "tap": {
+                "tool": "DeepSeek",
+                "frames": [
+                  {
+                    "cap": "Toca el botón **＋** (el clip).",
+                    "hit": "plus"
+                  },
+                  {
+                    "cap": "Elige **Archivos** y tu documento.",
+                    "hit": "item:2",
+                    "menu": {
+                      "items": [
+                        "📷 Cámara",
+                        "🖼️ Fotos",
+                        "📎 Archivos"
+                      ],
+                      "pick": 2
+                    }
+                  },
+                  {
+                    "cap": "Pregunta y pide la página.",
+                    "hit": "field",
+                    "attach": "📄 reglamento.pdf",
+                    "type": "¿Qué dice sobre las mascotas? Dime la página."
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "¿Qué dice sobre las mascotas? Dime la página."
+                  },
+                  {
+                    "cap": "Busca esa página en tu documento y compruébalo.",
+                    "hit": "msg",
+                    "ai": "En la **página 37**: se permiten mascotas pequeñas, siempre con correa en las zonas comunes."
+                  }
+                ],
+                "chips": [
+                  "💡 DeepThink",
+                  "🌐 Buscar"
+                ]
+              },
+              "id": "deepseek-m4-tap"
             },
             {
               "type": "quiz",
@@ -3555,7 +4188,10 @@
                     "ok": "Son muchos documentos.",
                     "why": "Mejor de a pocos."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "📖",
+                "rightEmoji": "🧩"
               },
               "id": "deepseek-m4-s4"
             },
@@ -3644,27 +4280,6 @@
               "explanation": "¡Muy bien! Por partes, con páginas y comprobando qué leyó.",
               "niaHint": "Piensa en el tamaño, en cómo lo subes y en lo que preguntas al final. ¡Inténtalo otra vez!",
               "id": "deepseek-m4-s7"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de DeepSeek.\n\n**En las versiones gratis:** ChatGPT limita cuántos archivos subes al día y, en Gemini, un PDF muy largo puede no caber entero. Claude acepta PDF largos. **Lo distinto de DeepSeek:** subir documentos es gratis. Y a las empresas que conectan una IA a sus programas se les cobra por cada pedacito de texto que lee («token»): DeepSeek cobra muchas veces menos que ChatGPT o Claude.\n\n**Tienes que revisar hoy cinco PDF largos, sin pagar. ¿Qué tienes en cuenta?**",
-              "options": [
-                "Que todas las IA gratis leen igual de largo y sin ningún límite de páginas.",
-                "Que en ChatGPT gratis no podría subirlos todos hoy: hay un límite.",
-                "Que lo mejor es pegar los cinco seguidos en un solo mensaje.",
-                "Que si no cabe entero, la IA siempre me avisa sin que le pregunte."
-              ],
-              "correctIndex": 1,
-              "explanation": "¡Exacto! Conocer los límites de cada una te ahorra sorpresas. Y en cualquiera: pregunta qué leyó.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "Cada una tiene sus límites en la versión gratis.",
-                null,
-                "Puede no caber: mejor de a uno y por partes.",
-                "No siempre avisa: pregúntale qué páginas leyó."
-              ],
-              "id": "deepseek-m4-s8"
             },
             {
               "type": "builder",
@@ -3762,6 +4377,53 @@
                 "text": "Leí las 40 páginas.\n• Puedes cancelar avisando con 30 días (pág. 18).\n• Si cancelas durante el primer año, pagas una multa (pág. 19)."
               },
               "id": "deepseek-m4-s10"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Un PDF muy largo en una IA gratis",
+                    "left": "Súbelo por partes, capítulo a capítulo",
+                    "right": "Pide la página de cada dato",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Súbelo por partes, capítulo a capítulo.",
+                    "why": "Así no se queda nada sin leer."
+                  },
+                  {
+                    "text": "Una respuesta que no dice de dónde sale",
+                    "left": "Pregúntale qué páginas leyó",
+                    "right": "Pide la página de cada dato",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Pide la página de cada dato.",
+                    "why": "Así puedes comprobarlo."
+                  },
+                  {
+                    "text": "Dudas de si se saltó algo",
+                    "left": "Pregúntale qué páginas leyó",
+                    "right": "Súbelo por partes, capítulo a capítulo",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Pregúntale qué páginas leyó.",
+                    "why": "Si leyó la mitad, te lo dirá."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "deepseek-m4-repaso"
             },
             {
               "type": "text",
@@ -3812,17 +4474,20 @@
                 {
                   "tag": "01 · EL LÍMITE",
                   "title": "Hasta cierto punto",
-                  "text": "Lo que no cabe, no lo lee."
+                  "text": "Lo que no cabe, no lo lee.",
+                  "emoji": "1️⃣"
                 },
                 {
                   "tag": "02 · POR PARTES",
                   "title": "Divide",
-                  "text": "Capítulo a capítulo."
+                  "text": "Capítulo a capítulo.",
+                  "emoji": "👣"
                 },
                 {
                   "tag": "03 · PREGUNTA",
                   "title": "¿Qué leíste?",
-                  "text": "Que te diga las páginas."
+                  "text": "Que te diga las páginas.",
+                  "emoji": "🔎"
                 }
               ],
               "level": "Practicar",
@@ -3840,6 +4505,54 @@
                 "Supera el desafío con Nia."
               ],
               "id": "deepseek-m4-s1"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en DeepSeek",
+              "title": "Subir un documento largo",
+              "content": "Subes el documento y le pides que te diga en qué página está cada cosa.",
+              "tap": {
+                "tool": "DeepSeek",
+                "frames": [
+                  {
+                    "cap": "Toca el botón **＋** (el clip).",
+                    "hit": "plus"
+                  },
+                  {
+                    "cap": "Elige **Archivos** y tu documento.",
+                    "hit": "item:2",
+                    "menu": {
+                      "items": [
+                        "📷 Cámara",
+                        "🖼️ Fotos",
+                        "📎 Archivos"
+                      ],
+                      "pick": 2
+                    }
+                  },
+                  {
+                    "cap": "Pregunta y pide la página.",
+                    "hit": "field",
+                    "attach": "📄 reglamento.pdf",
+                    "type": "¿Qué dice sobre las mascotas? Dime la página."
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "¿Qué dice sobre las mascotas? Dime la página."
+                  },
+                  {
+                    "cap": "Busca esa página en tu documento y compruébalo.",
+                    "hit": "msg",
+                    "ai": "En la **página 37**: se permiten mascotas pequeñas, siempre con correa en las zonas comunes."
+                  }
+                ],
+                "chips": [
+                  "💡 DeepThink",
+                  "🌐 Buscar"
+                ]
+              },
+              "id": "deepseek-m4-tap"
             },
             {
               "type": "quiz",
@@ -3922,7 +4635,10 @@
                     "ok": "Son muchos documentos.",
                     "why": "Mejor de a pocos."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "📖",
+                "rightEmoji": "🧩"
               },
               "id": "deepseek-m4-s4"
             },
@@ -4011,27 +4727,6 @@
               "explanation": "¡Muy bien! Por partes, con páginas y comprobando qué leyó.",
               "niaHint": "Piensa en el tamaño, en cómo lo subes y en lo que preguntas al final. ¡Inténtalo otra vez!",
               "id": "deepseek-m4-s7"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de DeepSeek.\n\n**En las versiones gratis:** ChatGPT limita cuántos archivos subes al día y, en Gemini, un PDF muy largo puede no caber entero. Claude acepta PDF largos. **Lo distinto de DeepSeek:** subir documentos es gratis. Y a las empresas que conectan una IA a sus programas se les cobra por cada pedacito de texto que lee («token»): DeepSeek cobra muchas veces menos que ChatGPT o Claude.\n\n**Tienes que revisar hoy cinco PDF largos, sin pagar. ¿Qué tienes en cuenta?**",
-              "options": [
-                "Que todas las IA gratis leen igual de largo y sin ningún límite de páginas.",
-                "Que en ChatGPT gratis no podría subirlos todos hoy: hay un límite.",
-                "Que lo mejor es pegar los cinco seguidos en un solo mensaje.",
-                "Que si no cabe entero, la IA siempre me avisa sin que le pregunte."
-              ],
-              "correctIndex": 1,
-              "explanation": "¡Exacto! Conocer los límites de cada una te ahorra sorpresas. Y en cualquiera: pregunta qué leyó.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "Cada una tiene sus límites en la versión gratis.",
-                null,
-                "Puede no caber: mejor de a uno y por partes.",
-                "No siempre avisa: pregúntale qué páginas leyó."
-              ],
-              "id": "deepseek-m4-s8"
             },
             {
               "type": "builder",
@@ -4129,6 +4824,53 @@
                 "text": "Leí las 40 páginas.\n• Puedes cancelar avisando con 30 días (pág. 18).\n• Si cancelas durante el primer año, pagas una multa (pág. 19)."
               },
               "id": "deepseek-m4-s10"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Un PDF muy largo en una IA gratis",
+                    "left": "Súbelo por partes, capítulo a capítulo",
+                    "right": "Pide la página de cada dato",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Súbelo por partes, capítulo a capítulo.",
+                    "why": "Así no se queda nada sin leer."
+                  },
+                  {
+                    "text": "Una respuesta que no dice de dónde sale",
+                    "left": "Pregúntale qué páginas leyó",
+                    "right": "Pide la página de cada dato",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Pide la página de cada dato.",
+                    "why": "Así puedes comprobarlo."
+                  },
+                  {
+                    "text": "Dudas de si se saltó algo",
+                    "left": "Pregúntale qué páginas leyó",
+                    "right": "Súbelo por partes, capítulo a capítulo",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Pregúntale qué páginas leyó.",
+                    "why": "Si leyó la mitad, te lo dirá."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "deepseek-m4-repaso"
             },
             {
               "type": "text",
@@ -4179,17 +4921,20 @@
                 {
                   "tag": "01 · EL LÍMITE",
                   "title": "Hasta cierto punto",
-                  "text": "Lo que no cabe, no lo lee."
+                  "text": "Lo que no cabe, no lo lee.",
+                  "emoji": "1️⃣"
                 },
                 {
                   "tag": "02 · POR PARTES",
                   "title": "Divide",
-                  "text": "Capítulo a capítulo."
+                  "text": "Capítulo a capítulo.",
+                  "emoji": "👣"
                 },
                 {
                   "tag": "03 · PREGUNTA",
                   "title": "¿Qué leíste?",
-                  "text": "Que te diga las páginas."
+                  "text": "Que te diga las páginas.",
+                  "emoji": "🔎"
                 }
               ],
               "level": "Practicar",
@@ -4207,6 +4952,54 @@
                 "Supera el desafío con Nia."
               ],
               "id": "deepseek-m4-s1"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en DeepSeek",
+              "title": "Subir un documento largo",
+              "content": "Subes el documento y le pides que te diga en qué página está cada cosa.",
+              "tap": {
+                "tool": "DeepSeek",
+                "frames": [
+                  {
+                    "cap": "Toca el botón **＋** (el clip).",
+                    "hit": "plus"
+                  },
+                  {
+                    "cap": "Elige **Archivos** y tu documento.",
+                    "hit": "item:2",
+                    "menu": {
+                      "items": [
+                        "📷 Cámara",
+                        "🖼️ Fotos",
+                        "📎 Archivos"
+                      ],
+                      "pick": 2
+                    }
+                  },
+                  {
+                    "cap": "Pregunta y pide la página.",
+                    "hit": "field",
+                    "attach": "📄 reglamento.pdf",
+                    "type": "¿Qué dice sobre las mascotas? Dime la página."
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "¿Qué dice sobre las mascotas? Dime la página."
+                  },
+                  {
+                    "cap": "Busca esa página en tu documento y compruébalo.",
+                    "hit": "msg",
+                    "ai": "En la **página 37**: se permiten mascotas pequeñas, siempre con correa en las zonas comunes."
+                  }
+                ],
+                "chips": [
+                  "💡 DeepThink",
+                  "🌐 Buscar"
+                ]
+              },
+              "id": "deepseek-m4-tap"
             },
             {
               "type": "quiz",
@@ -4289,7 +5082,10 @@
                     "ok": "Son muchos documentos.",
                     "why": "Mejor de a pocos."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "📖",
+                "rightEmoji": "🧩"
               },
               "id": "deepseek-m4-s4"
             },
@@ -4378,27 +5174,6 @@
               "explanation": "¡Muy bien! Por partes, con páginas y comprobando qué leyó.",
               "niaHint": "Piensa en el tamaño, en cómo lo subes y en lo que preguntas al final. ¡Inténtalo otra vez!",
               "id": "deepseek-m4-s7"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de DeepSeek.\n\n**En las versiones gratis:** ChatGPT limita cuántos archivos subes al día y, en Gemini, un PDF muy largo puede no caber entero. Claude acepta PDF largos. **Lo distinto de DeepSeek:** subir documentos es gratis. Y a las empresas que conectan una IA a sus programas se les cobra por cada pedacito de texto que lee («token»): DeepSeek cobra muchas veces menos que ChatGPT o Claude.\n\n**Tienes que revisar hoy cinco PDF largos, sin pagar. ¿Qué tienes en cuenta?**",
-              "options": [
-                "Que todas las IA gratis leen igual de largo y sin ningún límite de páginas.",
-                "Que en ChatGPT gratis no podría subirlos todos hoy: hay un límite.",
-                "Que lo mejor es pegar los cinco seguidos en un solo mensaje.",
-                "Que si no cabe entero, la IA siempre me avisa sin que le pregunte."
-              ],
-              "correctIndex": 1,
-              "explanation": "¡Exacto! Conocer los límites de cada una te ahorra sorpresas. Y en cualquiera: pregunta qué leyó.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "Cada una tiene sus límites en la versión gratis.",
-                null,
-                "Puede no caber: mejor de a uno y por partes.",
-                "No siempre avisa: pregúntale qué páginas leyó."
-              ],
-              "id": "deepseek-m4-s8"
             },
             {
               "type": "builder",
@@ -4496,6 +5271,53 @@
                 "text": "Leí las 40 páginas.\n• Puedes cancelar avisando con 30 días (pág. 18).\n• Si cancelas durante el primer año, pagas una multa (pág. 19)."
               },
               "id": "deepseek-m4-s10"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Un PDF muy largo en una IA gratis",
+                    "left": "Súbelo por partes, capítulo a capítulo",
+                    "right": "Pide la página de cada dato",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Súbelo por partes, capítulo a capítulo.",
+                    "why": "Así no se queda nada sin leer."
+                  },
+                  {
+                    "text": "Una respuesta que no dice de dónde sale",
+                    "left": "Pregúntale qué páginas leyó",
+                    "right": "Pide la página de cada dato",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Pide la página de cada dato.",
+                    "why": "Así puedes comprobarlo."
+                  },
+                  {
+                    "text": "Dudas de si se saltó algo",
+                    "left": "Pregúntale qué páginas leyó",
+                    "right": "Súbelo por partes, capítulo a capítulo",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Pregúntale qué páginas leyó.",
+                    "why": "Si leyó la mitad, te lo dirá."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "deepseek-m4-repaso"
             },
             {
               "type": "text",
@@ -4553,17 +5375,20 @@
                 {
                   "tag": "01 · LA MISMA PREGUNTA",
                   "title": "En otra IA",
-                  "text": "Igual de completa."
+                  "text": "Igual de completa.",
+                  "emoji": "1️⃣"
                 },
                 {
                   "tag": "02 · COMPARA",
                   "title": "¿Coinciden?",
-                  "text": "Si sí, más confianza."
+                  "text": "Si sí, más confianza.",
+                  "emoji": "🔎"
                 },
                 {
                   "tag": "03 · SI NO",
                   "title": "Que justifiquen",
-                  "text": "Y lo compruebas tú."
+                  "text": "Y lo compruebas tú.",
+                  "emoji": "🔎"
                 }
               ],
               "level": "Dominar",
@@ -4581,6 +5406,43 @@
                 "Supera el desafío con Nia."
               ],
               "id": "deepseek-m5-s1"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en DeepSeek",
+              "title": "Pedir que justifique",
+              "content": "Si algo no te convence, le preguntas por qué y le pides cada número.",
+              "tap": {
+                "tool": "DeepSeek",
+                "frames": [
+                  {
+                    "cap": "Lee la respuesta que te dio.",
+                    "hit": "msg",
+                    "user": "¿Me conviene pagar el televisor en 12 cuotas?",
+                    "ai": "Sí, las cuotas son bajas."
+                  },
+                  {
+                    "cap": "Pídele que justifique.",
+                    "hit": "field",
+                    "type": "¿Por qué? Muéstrame cuánto pago en total con las cuotas."
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "¿Por qué? Muéstrame cuánto pago en total con las cuotas."
+                  },
+                  {
+                    "cap": "Con los números a la vista, decides tú.",
+                    "hit": "msg",
+                    "ai": "En 12 cuotas pagas **$1.560.000**; de contado, $1.200.000. La diferencia es de $360.000."
+                  }
+                ],
+                "chips": [
+                  "💡 DeepThink",
+                  "🌐 Buscar"
+                ]
+              },
+              "id": "deepseek-m5-tap"
             },
             {
               "type": "quiz",
@@ -4663,7 +5525,10 @@
                     "ok": "Si se equivoca, pagas de más o de menos.",
                     "why": "Tiene consecuencias."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "✅",
+                "rightEmoji": "❌"
               },
               "id": "deepseek-m5-s4"
             },
@@ -4752,27 +5617,6 @@
               "explanation": "¡Muy bien! La misma pregunta, comparar y justificar.",
               "niaHint": "Piensa en qué le haces, qué haces con las respuestas y qué pides si no coinciden. ¡Inténtalo otra vez!",
               "id": "deepseek-m5-s7"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de DeepSeek.\n\nCualquier par de IA sirve para una segunda opinión: ChatGPT, Gemini, Claude o DeepSeek. **Lo distinto de DeepSeek:** es gratis y te muestra su razonamiento, así ves en qué paso se separan.\n\n**Para pedir una segunda opinión, ¿qué es lo más importante?**",
-              "options": [
-                "Usar siempre la IA más famosa como juez final de las demás.",
-                "Preguntarle a la segunda IA si la primera tiene razón, sin más.",
-                "Quedarse con la respuesta que más te guste de las dos.",
-                "Hacerle la misma pregunta completa y comparar sus razones."
-              ],
-              "correctIndex": 3,
-              "explanation": "¡Exacto! La misma pregunta, completa, y comparar las razones.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "La fama no hace correcta una respuesta.",
-                "Sin tu pregunta completa, solo opina sobre otra opinión.",
-                "Gustar no es lo mismo que ser correcta.",
-                null
-              ],
-              "id": "deepseek-m5-s8"
             },
             {
               "type": "builder",
@@ -4870,6 +5714,53 @@
                 "text": "Coincido en parte: se puede descontar, pero solo si tienes la factura a tu nombre y no pasas el tope del año. Fuente: la guía oficial de impuestos de tu país. Compruébalo allí antes de declarar."
               },
               "id": "deepseek-m5-s10"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Dicen lo mismo y con fuentes",
+                    "left": "Puedes confiar más",
+                    "right": "Pide que cada una justifique",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Puedes confiar más.",
+                    "why": "Dos fuentes coinciden."
+                  },
+                  {
+                    "text": "Dicen cosas distintas",
+                    "left": "Búscalo en la página oficial",
+                    "right": "Pide que cada una justifique",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Pide que cada una justifique.",
+                    "why": "Así ves cuál tiene razón."
+                  },
+                  {
+                    "text": "No dan ninguna fuente",
+                    "left": "Búscalo en la página oficial",
+                    "right": "Puedes confiar más",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Búscalo en la página oficial.",
+                    "why": "Lo compruebas tú."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "deepseek-m5-repaso"
             },
             {
               "type": "text",
@@ -4920,17 +5811,20 @@
                 {
                   "tag": "01 · LA MISMA PREGUNTA",
                   "title": "En otra IA",
-                  "text": "Igual de completa."
+                  "text": "Igual de completa.",
+                  "emoji": "1️⃣"
                 },
                 {
                   "tag": "02 · COMPARA",
                   "title": "¿Coinciden?",
-                  "text": "Si sí, más confianza."
+                  "text": "Si sí, más confianza.",
+                  "emoji": "🔎"
                 },
                 {
                   "tag": "03 · SI NO",
                   "title": "Que justifiquen",
-                  "text": "Y lo compruebas tú."
+                  "text": "Y lo compruebas tú.",
+                  "emoji": "🔎"
                 }
               ],
               "level": "Dominar",
@@ -4948,6 +5842,43 @@
                 "Supera el desafío con Nia."
               ],
               "id": "deepseek-m5-s1"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en DeepSeek",
+              "title": "Pedir que justifique",
+              "content": "Si algo no te convence, le preguntas por qué y le pides cada número.",
+              "tap": {
+                "tool": "DeepSeek",
+                "frames": [
+                  {
+                    "cap": "Lee la respuesta que te dio.",
+                    "hit": "msg",
+                    "user": "¿Me conviene pagar el televisor en 12 cuotas?",
+                    "ai": "Sí, las cuotas son bajas."
+                  },
+                  {
+                    "cap": "Pídele que justifique.",
+                    "hit": "field",
+                    "type": "¿Por qué? Muéstrame cuánto pago en total con las cuotas."
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "¿Por qué? Muéstrame cuánto pago en total con las cuotas."
+                  },
+                  {
+                    "cap": "Con los números a la vista, decides tú.",
+                    "hit": "msg",
+                    "ai": "En 12 cuotas pagas **$1.560.000**; de contado, $1.200.000. La diferencia es de $360.000."
+                  }
+                ],
+                "chips": [
+                  "💡 DeepThink",
+                  "🌐 Buscar"
+                ]
+              },
+              "id": "deepseek-m5-tap"
             },
             {
               "type": "quiz",
@@ -5030,7 +5961,10 @@
                     "ok": "Si se equivoca, pagas de más o de menos.",
                     "why": "Tiene consecuencias."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "✅",
+                "rightEmoji": "❌"
               },
               "id": "deepseek-m5-s4"
             },
@@ -5119,27 +6053,6 @@
               "explanation": "¡Muy bien! La misma pregunta, comparar y justificar.",
               "niaHint": "Piensa en qué le haces, qué haces con las respuestas y qué pides si no coinciden. ¡Inténtalo otra vez!",
               "id": "deepseek-m5-s7"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de DeepSeek.\n\nCualquier par de IA sirve para una segunda opinión: ChatGPT, Gemini, Claude o DeepSeek. **Lo distinto de DeepSeek:** es gratis y te muestra su razonamiento, así ves en qué paso se separan.\n\n**Para pedir una segunda opinión, ¿qué es lo más importante?**",
-              "options": [
-                "Usar siempre la IA más famosa como juez final de las demás.",
-                "Preguntarle a la segunda IA si la primera tiene razón, sin más.",
-                "Quedarse con la respuesta que más te guste de las dos.",
-                "Hacerle la misma pregunta completa y comparar sus razones."
-              ],
-              "correctIndex": 3,
-              "explanation": "¡Exacto! La misma pregunta, completa, y comparar las razones.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "La fama no hace correcta una respuesta.",
-                "Sin tu pregunta completa, solo opina sobre otra opinión.",
-                "Gustar no es lo mismo que ser correcta.",
-                null
-              ],
-              "id": "deepseek-m5-s8"
             },
             {
               "type": "builder",
@@ -5237,6 +6150,53 @@
                 "text": "Coincido en parte: se puede descontar, pero solo si tienes la factura a tu nombre y no pasas el tope del año. Fuente: la guía oficial de impuestos de tu país. Compruébalo allí antes de declarar."
               },
               "id": "deepseek-m5-s10"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Dicen lo mismo y con fuentes",
+                    "left": "Puedes confiar más",
+                    "right": "Pide que cada una justifique",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Puedes confiar más.",
+                    "why": "Dos fuentes coinciden."
+                  },
+                  {
+                    "text": "Dicen cosas distintas",
+                    "left": "Búscalo en la página oficial",
+                    "right": "Pide que cada una justifique",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Pide que cada una justifique.",
+                    "why": "Así ves cuál tiene razón."
+                  },
+                  {
+                    "text": "No dan ninguna fuente",
+                    "left": "Búscalo en la página oficial",
+                    "right": "Puedes confiar más",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Búscalo en la página oficial.",
+                    "why": "Lo compruebas tú."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "deepseek-m5-repaso"
             },
             {
               "type": "text",
@@ -5287,17 +6247,20 @@
                 {
                   "tag": "01 · LA MISMA PREGUNTA",
                   "title": "En otra IA",
-                  "text": "Igual de completa."
+                  "text": "Igual de completa.",
+                  "emoji": "1️⃣"
                 },
                 {
                   "tag": "02 · COMPARA",
                   "title": "¿Coinciden?",
-                  "text": "Si sí, más confianza."
+                  "text": "Si sí, más confianza.",
+                  "emoji": "🔎"
                 },
                 {
                   "tag": "03 · SI NO",
                   "title": "Que justifiquen",
-                  "text": "Y lo compruebas tú."
+                  "text": "Y lo compruebas tú.",
+                  "emoji": "🔎"
                 }
               ],
               "level": "Dominar",
@@ -5315,6 +6278,43 @@
                 "Supera el desafío con Nia."
               ],
               "id": "deepseek-m5-s1"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en DeepSeek",
+              "title": "Pedir que justifique",
+              "content": "Si algo no te convence, le preguntas por qué y le pides cada número.",
+              "tap": {
+                "tool": "DeepSeek",
+                "frames": [
+                  {
+                    "cap": "Lee la respuesta que te dio.",
+                    "hit": "msg",
+                    "user": "¿Me conviene pagar el televisor en 12 cuotas?",
+                    "ai": "Sí, las cuotas son bajas."
+                  },
+                  {
+                    "cap": "Pídele que justifique.",
+                    "hit": "field",
+                    "type": "¿Por qué? Muéstrame cuánto pago en total con las cuotas."
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "¿Por qué? Muéstrame cuánto pago en total con las cuotas."
+                  },
+                  {
+                    "cap": "Con los números a la vista, decides tú.",
+                    "hit": "msg",
+                    "ai": "En 12 cuotas pagas **$1.560.000**; de contado, $1.200.000. La diferencia es de $360.000."
+                  }
+                ],
+                "chips": [
+                  "💡 DeepThink",
+                  "🌐 Buscar"
+                ]
+              },
+              "id": "deepseek-m5-tap"
             },
             {
               "type": "quiz",
@@ -5397,7 +6397,10 @@
                     "ok": "Si se equivoca, pagas de más o de menos.",
                     "why": "Tiene consecuencias."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "✅",
+                "rightEmoji": "❌"
               },
               "id": "deepseek-m5-s4"
             },
@@ -5486,27 +6489,6 @@
               "explanation": "¡Muy bien! La misma pregunta, comparar y justificar.",
               "niaHint": "Piensa en qué le haces, qué haces con las respuestas y qué pides si no coinciden. ¡Inténtalo otra vez!",
               "id": "deepseek-m5-s7"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de DeepSeek.\n\nCualquier par de IA sirve para una segunda opinión: ChatGPT, Gemini, Claude o DeepSeek. **Lo distinto de DeepSeek:** es gratis y te muestra su razonamiento, así ves en qué paso se separan.\n\n**Para pedir una segunda opinión, ¿qué es lo más importante?**",
-              "options": [
-                "Usar siempre la IA más famosa como juez final de las demás.",
-                "Preguntarle a la segunda IA si la primera tiene razón, sin más.",
-                "Quedarse con la respuesta que más te guste de las dos.",
-                "Hacerle la misma pregunta completa y comparar sus razones."
-              ],
-              "correctIndex": 3,
-              "explanation": "¡Exacto! La misma pregunta, completa, y comparar las razones.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "La fama no hace correcta una respuesta.",
-                "Sin tu pregunta completa, solo opina sobre otra opinión.",
-                "Gustar no es lo mismo que ser correcta.",
-                null
-              ],
-              "id": "deepseek-m5-s8"
             },
             {
               "type": "builder",
@@ -5604,6 +6586,53 @@
                 "text": "Coincido en parte: se puede descontar, pero solo si tienes la factura a tu nombre y no pasas el tope del año. Fuente: la guía oficial de impuestos de tu país. Compruébalo allí antes de declarar."
               },
               "id": "deepseek-m5-s10"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Dicen lo mismo y con fuentes",
+                    "left": "Puedes confiar más",
+                    "right": "Pide que cada una justifique",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Puedes confiar más.",
+                    "why": "Dos fuentes coinciden."
+                  },
+                  {
+                    "text": "Dicen cosas distintas",
+                    "left": "Búscalo en la página oficial",
+                    "right": "Pide que cada una justifique",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Pide que cada una justifique.",
+                    "why": "Así ves cuál tiene razón."
+                  },
+                  {
+                    "text": "No dan ninguna fuente",
+                    "left": "Búscalo en la página oficial",
+                    "right": "Puedes confiar más",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Búscalo en la página oficial.",
+                    "why": "Lo compruebas tú."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "deepseek-m5-repaso"
             },
             {
               "type": "text",
@@ -5661,17 +6690,20 @@
                 {
                   "tag": "01 · LO QUE ESCRIBES",
                   "title": "Se guarda",
-                  "text": "En cualquier IA."
+                  "text": "En cualquier IA.",
+                  "emoji": "🔒"
                 },
                 {
                   "tag": "02 · DÓNDE VA",
                   "title": "La política",
-                  "text": "Léela una vez."
+                  "text": "Léela una vez.",
+                  "emoji": "🔒"
                 },
                 {
                   "tag": "03 · QUITA LO PERSONAL",
                   "title": "Sin nombres ni números",
-                  "text": "La ayuda es la misma."
+                  "text": "La ayuda es la misma.",
+                  "emoji": "🔒"
                 }
               ],
               "level": "Dominar",
@@ -5691,6 +6723,37 @@
               "id": "deepseek-m6-s1",
               "badge": "DeepSeek",
               "badgeImage": "ruta-deepseek"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en DeepSeek",
+              "title": "Cuidar tus datos",
+              "content": "Antes de pegar un papel, quitas nombres, números de documento y cuentas.",
+              "tap": {
+                "tool": "DeepSeek",
+                "frames": [
+                  {
+                    "cap": "Pega solo la parte que necesitas, sin tus datos.",
+                    "hit": "field",
+                    "type": "Revisa esta cláusula de alquiler (sin nombres ni números): «El inquilino pagará…»"
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "Revisa esta cláusula de alquiler (sin nombres ni números): «El inquilino pagará…»"
+                  },
+                  {
+                    "cap": "Te ayuda igual, sin saber quién eres.",
+                    "hit": "msg",
+                    "ai": "Esta cláusula dice que los arreglos grandes los paga el dueño. Pregunta antes de firmar por…"
+                  }
+                ],
+                "chips": [
+                  "💡 DeepThink",
+                  "🌐 Buscar"
+                ]
+              },
+              "id": "deepseek-m6-tap"
             },
             {
               "type": "quiz",
@@ -5773,7 +6836,10 @@
                     "ok": "Nunca se escribe en un chat.",
                     "why": "Es un dato muy sensible."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "✅",
+                "rightEmoji": "❌"
               },
               "id": "deepseek-m6-s4"
             },
@@ -5862,27 +6928,6 @@
               "explanation": "¡Muy bien! Sin datos personales, sin contraseñas y conociendo la política.",
               "niaHint": "Piensa en lo que quitas, en lo que nunca escribes y en lo que lees. ¡Inténtalo otra vez!",
               "id": "deepseek-m6-s7"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de DeepSeek.\n\nTodas las IA gratis guardan de alguna forma lo que escribes, y en muchas puedes pedir que no lo usen para entrenarse. **Lo distinto de DeepSeek:** su política dice que guarda los datos en China.\n\n**¿Qué haces con cualquier IA gratis, sea cual sea?**",
-              "options": [
-                "Le cuento todo: si es gratis, no guarda nada de lo que escribo.",
-                "Solo me cuido con DeepSeek; con las demás da igual lo que escriba.",
-                "Dejo de usar todas las IA, por si acaso, desde hoy mismo.",
-                "Le cuento lo que necesito, sin datos personales ni contraseñas."
-              ],
-              "correctIndex": 3,
-              "explanation": "¡Exacto! La regla es la misma en todas: lo que necesitas, sin lo personal.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "Todas guardan algo: revisa su política.",
-                "La regla vale para todas.",
-                "No hace falta: quita lo personal y úsalas.",
-                null
-              ],
-              "id": "deepseek-m6-s8"
             },
             {
               "type": "builder",
@@ -5980,6 +7025,53 @@
                 "text": "Asunto: Solicitud de cita con especialista\nBuenos días. Mi nombre es [NOMBRE], documento [DOCUMENTO]. Solicito una cita con el especialista que me indicó mi médico. Quedo pendiente de su respuesta. Gracias."
               },
               "id": "deepseek-m6-s10"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Tu nombre en un documento",
+                    "left": "Cámbialo por una etiqueta, como [YO]",
+                    "right": "No los escribas nunca",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Cámbialo por una etiqueta, como [YO].",
+                    "why": "La IA no necesita saber quién eres."
+                  },
+                  {
+                    "text": "Números de tarjeta o de cuenta",
+                    "left": "Descríbela sin decir de quién es",
+                    "right": "No los escribas nunca",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "No los escribas nunca.",
+                    "why": "Ningún chat los necesita."
+                  },
+                  {
+                    "text": "Información de salud de otra persona",
+                    "left": "Descríbela sin decir de quién es",
+                    "right": "Cámbialo por una etiqueta, como [YO]",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Descríbela sin decir de quién es.",
+                    "why": "Así ayudas sin exponerla."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "deepseek-m6-repaso"
             },
             {
               "type": "text",
@@ -6036,17 +7128,20 @@
                 {
                   "tag": "01 · LO QUE ESCRIBES",
                   "title": "Se guarda",
-                  "text": "En cualquier IA."
+                  "text": "En cualquier IA.",
+                  "emoji": "🔒"
                 },
                 {
                   "tag": "02 · DÓNDE VA",
                   "title": "La política",
-                  "text": "Léela una vez."
+                  "text": "Léela una vez.",
+                  "emoji": "🔒"
                 },
                 {
                   "tag": "03 · QUITA LO PERSONAL",
                   "title": "Sin nombres ni números",
-                  "text": "La ayuda es la misma."
+                  "text": "La ayuda es la misma.",
+                  "emoji": "🔒"
                 }
               ],
               "level": "Dominar",
@@ -6066,6 +7161,37 @@
               "id": "deepseek-m6-s1",
               "badge": "DeepSeek",
               "badgeImage": "ruta-deepseek"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en DeepSeek",
+              "title": "Cuidar tus datos",
+              "content": "Antes de pegar un papel, quitas nombres, números de documento y cuentas.",
+              "tap": {
+                "tool": "DeepSeek",
+                "frames": [
+                  {
+                    "cap": "Pega solo la parte que necesitas, sin tus datos.",
+                    "hit": "field",
+                    "type": "Revisa esta cláusula de alquiler (sin nombres ni números): «El inquilino pagará…»"
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "Revisa esta cláusula de alquiler (sin nombres ni números): «El inquilino pagará…»"
+                  },
+                  {
+                    "cap": "Te ayuda igual, sin saber quién eres.",
+                    "hit": "msg",
+                    "ai": "Esta cláusula dice que los arreglos grandes los paga el dueño. Pregunta antes de firmar por…"
+                  }
+                ],
+                "chips": [
+                  "💡 DeepThink",
+                  "🌐 Buscar"
+                ]
+              },
+              "id": "deepseek-m6-tap"
             },
             {
               "type": "quiz",
@@ -6148,7 +7274,10 @@
                     "ok": "Nunca se escribe en un chat.",
                     "why": "Es un dato muy sensible."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "✅",
+                "rightEmoji": "❌"
               },
               "id": "deepseek-m6-s4"
             },
@@ -6237,27 +7366,6 @@
               "explanation": "¡Muy bien! Sin datos personales, sin contraseñas y conociendo la política.",
               "niaHint": "Piensa en lo que quitas, en lo que nunca escribes y en lo que lees. ¡Inténtalo otra vez!",
               "id": "deepseek-m6-s7"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de DeepSeek.\n\nTodas las IA gratis guardan de alguna forma lo que escribes, y en muchas puedes pedir que no lo usen para entrenarse. **Lo distinto de DeepSeek:** su política dice que guarda los datos en China.\n\n**¿Qué haces con cualquier IA gratis, sea cual sea?**",
-              "options": [
-                "Le cuento todo: si es gratis, no guarda nada de lo que escribo.",
-                "Solo me cuido con DeepSeek; con las demás da igual lo que escriba.",
-                "Dejo de usar todas las IA, por si acaso, desde hoy mismo.",
-                "Le cuento lo que necesito, sin datos personales ni contraseñas."
-              ],
-              "correctIndex": 3,
-              "explanation": "¡Exacto! La regla es la misma en todas: lo que necesitas, sin lo personal.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "Todas guardan algo: revisa su política.",
-                "La regla vale para todas.",
-                "No hace falta: quita lo personal y úsalas.",
-                null
-              ],
-              "id": "deepseek-m6-s8"
             },
             {
               "type": "builder",
@@ -6355,6 +7463,53 @@
                 "text": "Asunto: Solicitud de cita con especialista\nBuenos días. Mi nombre es [NOMBRE], documento [DOCUMENTO]. Solicito una cita con el especialista que me indicó mi médico. Quedo pendiente de su respuesta. Gracias."
               },
               "id": "deepseek-m6-s10"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Tu nombre en un documento",
+                    "left": "Cámbialo por una etiqueta, como [YO]",
+                    "right": "No los escribas nunca",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Cámbialo por una etiqueta, como [YO].",
+                    "why": "La IA no necesita saber quién eres."
+                  },
+                  {
+                    "text": "Números de tarjeta o de cuenta",
+                    "left": "Descríbela sin decir de quién es",
+                    "right": "No los escribas nunca",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "No los escribas nunca.",
+                    "why": "Ningún chat los necesita."
+                  },
+                  {
+                    "text": "Información de salud de otra persona",
+                    "left": "Descríbela sin decir de quién es",
+                    "right": "Cámbialo por una etiqueta, como [YO]",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Descríbela sin decir de quién es.",
+                    "why": "Así ayudas sin exponerla."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "deepseek-m6-repaso"
             },
             {
               "type": "text",
@@ -6411,17 +7566,20 @@
                 {
                   "tag": "01 · LO QUE ESCRIBES",
                   "title": "Se guarda",
-                  "text": "En cualquier IA."
+                  "text": "En cualquier IA.",
+                  "emoji": "🔒"
                 },
                 {
                   "tag": "02 · DÓNDE VA",
                   "title": "La política",
-                  "text": "Léela una vez."
+                  "text": "Léela una vez.",
+                  "emoji": "🔒"
                 },
                 {
                   "tag": "03 · QUITA LO PERSONAL",
                   "title": "Sin nombres ni números",
-                  "text": "La ayuda es la misma."
+                  "text": "La ayuda es la misma.",
+                  "emoji": "🔒"
                 }
               ],
               "level": "Dominar",
@@ -6441,6 +7599,37 @@
               "id": "deepseek-m6-s1",
               "badge": "DeepSeek",
               "badgeImage": "ruta-deepseek"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en DeepSeek",
+              "title": "Cuidar tus datos",
+              "content": "Antes de pegar un papel, quitas nombres, números de documento y cuentas.",
+              "tap": {
+                "tool": "DeepSeek",
+                "frames": [
+                  {
+                    "cap": "Pega solo la parte que necesitas, sin tus datos.",
+                    "hit": "field",
+                    "type": "Revisa esta cláusula de alquiler (sin nombres ni números): «El inquilino pagará…»"
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "Revisa esta cláusula de alquiler (sin nombres ni números): «El inquilino pagará…»"
+                  },
+                  {
+                    "cap": "Te ayuda igual, sin saber quién eres.",
+                    "hit": "msg",
+                    "ai": "Esta cláusula dice que los arreglos grandes los paga el dueño. Pregunta antes de firmar por…"
+                  }
+                ],
+                "chips": [
+                  "💡 DeepThink",
+                  "🌐 Buscar"
+                ]
+              },
+              "id": "deepseek-m6-tap"
             },
             {
               "type": "quiz",
@@ -6523,7 +7712,10 @@
                     "ok": "Nunca se escribe en un chat.",
                     "why": "Es un dato muy sensible."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "✅",
+                "rightEmoji": "❌"
               },
               "id": "deepseek-m6-s4"
             },
@@ -6614,36 +7806,15 @@
               "id": "deepseek-m6-s7"
             },
             {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de DeepSeek.\n\nTodas las IA gratis guardan de alguna forma lo que escribes, y en muchas puedes pedir que no lo usen para entrenarse. **Lo distinto de DeepSeek:** su política dice que guarda los datos en China.\n\n**¿Qué haces con cualquier IA gratis, sea cual sea?**",
-              "options": [
-                "Le cuento todo: si es gratis, no guarda nada de lo que escribo.",
-                "Solo me cuido con DeepSeek; con las demás da igual lo que escriba.",
-                "Dejo de usar todas las IA, por si acaso, desde hoy mismo.",
-                "Le cuento lo que necesito, sin datos personales ni contraseñas."
-              ],
-              "correctIndex": 3,
-              "explanation": "¡Exacto! La regla es la misma en todas: lo que necesitas, sin lo personal.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "Todas guardan algo: revisa su política.",
-                "La regla vale para todas.",
-                "No hace falta: quita lo personal y úsalas.",
-                null
-              ],
-              "id": "deepseek-m6-s8"
-            },
-            {
               "type": "builder",
               "title": "Arma tu prompt",
-              "instruction": "Tu situación: quieres ayuda para escribir una carta pidiendo permiso en tu trabajo por una cita médica.",
+              "instruction": "Tu situación: quieres ayuda para escribir una carta para pedir que te cambien una cita médica.",
               "sentence": "___. ___. ___.",
               "groups": [
                 {
                   "label": "Pedido",
                   "options": [
-                    "Escríbeme una carta para pedir permiso por una cita médica",
+                    "Escríbeme una carta para pedir que me cambien una cita médica",
                     "Escribe una carta con mi diagnóstico completo",
                     "Escribe algo"
                   ]
@@ -6666,7 +7837,7 @@
                 }
               ],
               "answers": [
-                "Escríbeme una carta para pedir permiso por una cita médica",
+                "Escríbeme una carta para pedir que me cambien una cita médica",
                 "Deja [NOMBRE] y [FECHA] para completarlos yo",
                 "Tono amable y formal, en 5 líneas"
               ],
@@ -6730,6 +7901,53 @@
                 "text": "Asunto: Solicitud de cita con especialista\nBuenos días. Mi nombre es [NOMBRE], documento [DOCUMENTO]. Solicito una cita con el especialista que me indicó mi médico. Quedo pendiente de su respuesta. Gracias."
               },
               "id": "deepseek-m6-s10"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Tu nombre en un documento",
+                    "left": "Cámbialo por una etiqueta, como [YO]",
+                    "right": "No los escribas nunca",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Cámbialo por una etiqueta, como [YO].",
+                    "why": "La IA no necesita saber quién eres."
+                  },
+                  {
+                    "text": "Números de tarjeta o de cuenta",
+                    "left": "Descríbela sin decir de quién es",
+                    "right": "No los escribas nunca",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "No los escribas nunca.",
+                    "why": "Ningún chat los necesita."
+                  },
+                  {
+                    "text": "Información de salud de otra persona",
+                    "left": "Descríbela sin decir de quién es",
+                    "right": "Cámbialo por una etiqueta, como [YO]",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Descríbela sin decir de quién es.",
+                    "why": "Así ayudas sin exponerla."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "deepseek-m6-repaso"
             },
             {
               "type": "text",

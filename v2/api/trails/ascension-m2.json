@@ -59,17 +59,20 @@
                 {
                   "tag": "01 · EL ROL",
                   "title": "Quién responde",
-                  "text": "«Actúa como nutricionista»."
+                  "text": "«Actúa como nutricionista».",
+                  "emoji": "1️⃣"
                 },
                 {
                   "tag": "02 · EL FORMATO",
                   "title": "Cómo llega",
-                  "text": "Tabla, pasos, lista o calendario."
+                  "text": "Tabla, pasos, lista o calendario.",
+                  "emoji": "📊"
                 },
                 {
                   "tag": "03 · EL LARGO",
                   "title": "Cuánto",
-                  "text": "«En 5 puntos», «máximo 3 líneas»."
+                  "text": "«En 5 puntos», «máximo 3 líneas».",
+                  "emoji": "📊"
                 }
               ],
               "level": "El nido",
@@ -84,21 +87,6 @@
                 "Supera el desafío con Nia."
               ],
               "id": "ascension-m2-d8-s1"
-            },
-            {
-              "type": "quiz",
-              "title": "El formato correcto",
-              "question": "Quieres aprender a hacer pan. ¿Qué formato pides?",
-              "options": [
-                "Un poema.",
-                "Pasos numerados.",
-                "Una tabla de precios.",
-                "Un párrafo largo."
-              ],
-              "correctIndex": 1,
-              "explanation": "¡Exacto! Una receta se sigue mejor en pasos numerados.",
-              "niaHint": "Piensa en cómo sigues una receta. ¡Inténtalo otra vez!",
-              "id": "ascension-m2-d8-s2"
             },
             {
               "type": "text",
@@ -138,6 +126,21 @@
               "id": "ascension-m2-d8-s3"
             },
             {
+              "type": "quiz",
+              "title": "El formato correcto",
+              "question": "Quieres aprender a hacer pan. ¿Qué formato pides?",
+              "options": [
+                "Un poema.",
+                "Pasos numerados.",
+                "Una tabla de precios.",
+                "Un párrafo largo."
+              ],
+              "correctIndex": 1,
+              "explanation": "¡Exacto! Una receta se sigue mejor en pasos numerados.",
+              "niaHint": "Piensa en cómo sigues una receta. ¡Inténtalo otra vez!",
+              "id": "ascension-m2-d8-s2"
+            },
+            {
               "type": "text",
               "title": "¿Tabla o lista?",
               "content": "¿Esta respuesta se ve mejor en una tabla o en una lista?",
@@ -172,7 +175,10 @@
                     "ok": "Pasos en orden: lista numerada.",
                     "why": "Se sigue en orden."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "📊",
+                "rightEmoji": "📝"
               },
               "id": "ascension-m2-d8-s4"
             },
@@ -343,6 +349,53 @@
             },
             {
               "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Prepararte para una entrevista",
+                    "left": "«Actúa como entrevistador»",
+                    "right": "Calendario por semanas",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Un rol de entrevistador que te pregunte.",
+                    "why": "Alguien que te ponga a prueba."
+                  },
+                  {
+                    "text": "Plan para correr 5 km en un mes",
+                    "left": "Tabla de pros y contras",
+                    "right": "Calendario por semanas",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Un calendario semanal de entrenador.",
+                    "why": "Piensa en semanas."
+                  },
+                  {
+                    "text": "Decidir entre dos trabajos",
+                    "left": "Tabla de pros y contras",
+                    "right": "«Actúa como entrevistador»",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Una tabla de pros y contras.",
+                    "why": "Comparas opciones."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "ascension-m2-m1-repaso"
+            },
+            {
+              "type": "text",
               "title": "¡Todo en orden!",
               "content": "Hoy aprendiste a pedir no solo qué quieres, sino cómo quieres recibirlo.",
               "chip": "¡Misión cumplida!",
@@ -388,17 +441,20 @@
                 {
                   "tag": "01 · ESCRIBE",
                   "title": "Un buen prompt",
-                  "text": "El que ya te funcionó."
+                  "text": "El que ya te funcionó.",
+                  "emoji": "💬"
                 },
                 {
                   "tag": "02 · HUECOS",
                   "title": "Lo que cambia",
-                  "text": "«para [persona], sobre [tema]»."
+                  "text": "«para [persona], sobre [tema]».",
+                  "emoji": "2️⃣"
                 },
                 {
                   "tag": "03 · REÚSA",
                   "title": "Rellena y listo",
-                  "text": "Copias, cambias el hueco y envías."
+                  "text": "Copias, cambias el hueco y envías.",
+                  "emoji": "3️⃣"
                 }
               ],
               "level": "El nido",
@@ -413,21 +469,6 @@
                 "Supera el desafío con Nia."
               ],
               "id": "ascension-m2-d9-s1"
-            },
-            {
-              "type": "quiz",
-              "title": "¿Cuál es una plantilla?",
-              "question": "¿Cuál de estos prompts está listo para reutilizarse?",
-              "options": [
-                "«Escribe algo.»",
-                "«Escribe un mensaje de cumpleaños para [nombre], que cumple [edad] años. Cariñoso y en 3 líneas.»",
-                "«Feliz cumpleaños, Ana.»",
-                "«Mensaje.»"
-              ],
-              "correctIndex": 1,
-              "explanation": "¡Exacto! Los corchetes marcan lo que cambias cada vez.",
-              "niaHint": "Busca el prompt con huecos entre corchetes. ¡Inténtalo otra vez!",
-              "id": "ascension-m2-d9-s2"
             },
             {
               "type": "text",
@@ -467,6 +508,21 @@
               "id": "ascension-m2-d9-s3"
             },
             {
+              "type": "quiz",
+              "title": "¿Cuál es una plantilla?",
+              "question": "¿Cuál de estos prompts está listo para reutilizarse?",
+              "options": [
+                "«Escribe algo.»",
+                "«Escribe un mensaje de cumpleaños para [nombre], que cumple [edad] años. Cariñoso y en 3 líneas.»",
+                "«Feliz cumpleaños, Ana.»",
+                "«Mensaje.»"
+              ],
+              "correctIndex": 1,
+              "explanation": "¡Exacto! Los corchetes marcan lo que cambias cada vez.",
+              "niaHint": "Busca el prompt con huecos entre corchetes. ¡Inténtalo otra vez!",
+              "id": "ascension-m2-d9-s2"
+            },
+            {
               "type": "text",
               "title": "¿Fijo o hueco?",
               "content": "En la plantilla «Escribe un correo para [persona] pidiendo [algo], formal y breve», ¿esta parte es fija o es un hueco?",
@@ -501,7 +557,10 @@
                     "ok": "Siempre es un correo.",
                     "why": "Esta parte es fija."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "⬜",
+                "rightEmoji": "📌"
               },
               "id": "ascension-m2-d9-s4"
             },
@@ -665,6 +724,53 @@
             },
             {
               "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "«Resume [texto] en 5 puntos.»",
+                    "left": "Resumir textos",
+                    "right": "Crear imágenes",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Leer menos y entender más.",
+                    "why": "Piensa en textos largos."
+                  },
+                  {
+                    "text": "«Crea una imagen de [qué], [luz], [estilo].»",
+                    "left": "Responder clientes",
+                    "right": "Crear imágenes",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Imágenes con tus trucos de fotógrafo.",
+                    "why": "Piensa en imágenes."
+                  },
+                  {
+                    "text": "«Responde a este cliente: [mensaje]. Amable y breve.»",
+                    "left": "Responder clientes",
+                    "right": "Resumir textos",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Atender clientes rápido.",
+                    "why": "Piensa en tu negocio."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "ascension-m2-m2-repaso"
+            },
+            {
+              "type": "text",
               "title": "¡Tienes tu caja de herramientas!",
               "content": "Hoy dejaste de empezar de cero: tus mejores prompts ya son plantillas.",
               "chip": "¡Misión cumplida!",
@@ -710,17 +816,20 @@
                 {
                   "tag": "01 · EL PLAN",
                   "title": "Divide",
-                  "text": "«Divídelo en pasos»."
+                  "text": "«Divídelo en pasos».",
+                  "emoji": "👣"
                 },
                 {
                   "tag": "02 · PASO A PASO",
                   "title": "Uno por uno",
-                  "text": "«Empecemos por el paso 1»."
+                  "text": "«Empecemos por el paso 1».",
+                  "emoji": "👣"
                 },
                 {
                   "tag": "03 · REVISA",
                   "title": "Al final",
-                  "text": "«¿Qué se me olvida?»"
+                  "text": "«¿Qué se me olvida?»",
+                  "emoji": "3️⃣"
                 }
               ],
               "level": "El nido",
@@ -735,21 +844,6 @@
                 "Supera el desafío con Nia."
               ],
               "id": "ascension-m2-d10-s1"
-            },
-            {
-              "type": "quiz",
-              "title": "¿Cómo empiezas?",
-              "question": "Te mudas en un mes y no sabes por dónde empezar. ¿Qué le pides a la IA?",
-              "options": [
-                "«Hazme la mudanza.»",
-                "«Me mudo en 4 semanas, con 2 niños. Divide la mudanza en pasos por semana.»",
-                "«Mudanza.»",
-                "«¿Qué es una mudanza?»"
-              ],
-              "correctIndex": 1,
-              "explanation": "¡Exacto! Le das el contexto y le pides el plan por partes.",
-              "niaHint": "Busca el prompt que pide dividir la tarea y da contexto. ¡Inténtalo otra vez!",
-              "id": "ascension-m2-d10-s2"
             },
             {
               "type": "text",
@@ -777,6 +871,21 @@
                 ]
               },
               "id": "ascension-m2-d10-s3"
+            },
+            {
+              "type": "quiz",
+              "title": "¿Cómo empiezas?",
+              "question": "Te mudas en un mes y no sabes por dónde empezar. ¿Qué le pides a la IA?",
+              "options": [
+                "«Hazme la mudanza.»",
+                "«Me mudo en 4 semanas, con 2 niños. Divide la mudanza en pasos por semana.»",
+                "«Mudanza.»",
+                "«¿Qué es una mudanza?»"
+              ],
+              "correctIndex": 1,
+              "explanation": "¡Exacto! Le das el contexto y le pides el plan por partes.",
+              "niaHint": "Busca el prompt que pide dividir la tarea y da contexto. ¡Inténtalo otra vez!",
+              "id": "ascension-m2-d10-s2"
             },
             {
               "type": "text",
@@ -819,7 +928,10 @@
                     "ok": "Al final, para revisar.",
                     "why": "Esa pregunta cierra el trabajo."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "⏰",
+                "rightEmoji": "📅"
               },
               "id": "ascension-m2-d10-s4"
             },
@@ -990,6 +1102,53 @@
             },
             {
               "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Empezar un emprendimiento",
+                    "left": "Definir qué vendes y a quién",
+                    "right": "Anotar ingresos y gastos del mes",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Definir qué vendes y a quién.",
+                    "why": "Antes de vender, sabe qué y a quién."
+                  },
+                  {
+                    "text": "Ordenar las finanzas de casa",
+                    "left": "Tres recetas fáciles para la semana",
+                    "right": "Anotar ingresos y gastos del mes",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Anotar ingresos y gastos del mes.",
+                    "why": "Primero, saber cuánto entra y sale."
+                  },
+                  {
+                    "text": "Aprender a cocinar",
+                    "left": "Tres recetas fáciles para la semana",
+                    "right": "Definir qué vendes y a quién",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Tres recetas fáciles para la semana.",
+                    "why": "Empieza por lo sencillo."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "ascension-m2-m3-repaso"
+            },
+            {
+              "type": "text",
               "title": "¡Ninguna tarea te queda grande!",
               "content": "Hoy aprendiste a convertir lo que abruma en pasos que se pueden hacer.",
               "chip": "¡Misión cumplida!",
@@ -1035,17 +1194,20 @@
                 {
                   "tag": "01 · QUIÉN ERES",
                   "title": "Tu contexto",
-                  "text": "A qué te dedicas y para quién."
+                  "text": "A qué te dedicas y para quién.",
+                  "emoji": "🧩"
                 },
                 {
                   "tag": "02 · TUS REGLAS",
                   "title": "Cómo lo quieres",
-                  "text": "Tono, formato, lo que nunca debe hacer."
+                  "text": "Tono, formato, lo que nunca debe hacer.",
+                  "emoji": "🖼️"
                 },
                 {
                   "tag": "03 · GUARDADO",
                   "title": "Para siempre",
-                  "text": "En un proyecto o en un Gem."
+                  "text": "En un proyecto o en un Gem.",
+                  "emoji": "📅"
                 }
               ],
               "level": "El nido",
@@ -1060,21 +1222,6 @@
                 "Supera el desafío con Nia."
               ],
               "id": "ascension-m2-d11-s1"
-            },
-            {
-              "type": "quiz",
-              "title": "¿Qué es?",
-              "question": "¿Qué son las instrucciones guardadas?",
-              "options": [
-                "Una contraseña.",
-                "Lo que le cuentas una vez para que lo tenga en cuenta siempre.",
-                "Un virus.",
-                "Un chat que se borra."
-              ],
-              "correctIndex": 1,
-              "explanation": "¡Eso es! Se lo cuentas una vez y lo aplica en cada conversación.",
-              "niaHint": "Piensa en no tener que repetirlo. ¡Inténtalo otra vez!",
-              "id": "ascension-m2-d11-s2"
             },
             {
               "type": "text",
@@ -1112,6 +1259,21 @@
                 }
               ],
               "id": "ascension-m2-d11-s3"
+            },
+            {
+              "type": "quiz",
+              "title": "¿Qué es?",
+              "question": "¿Qué son las instrucciones guardadas?",
+              "options": [
+                "Una contraseña.",
+                "Lo que le cuentas una vez para que lo tenga en cuenta siempre.",
+                "Un virus.",
+                "Un chat que se borra."
+              ],
+              "correctIndex": 1,
+              "explanation": "¡Eso es! Se lo cuentas una vez y lo aplica en cada conversación.",
+              "niaHint": "Piensa en no tener que repetirlo. ¡Inténtalo otra vez!",
+              "id": "ascension-m2-d11-s2"
             },
             {
               "type": "text",
@@ -1154,7 +1316,10 @@
                     "ok": "Jamás se comparte.",
                     "why": "Es un dato privado."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "✅",
+                "rightEmoji": "❌"
               },
               "id": "ascension-m2-d11-s4"
             },
@@ -1336,6 +1501,53 @@
             },
             {
               "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Gemini",
+                    "left": "Gems",
+                    "right": "Proyectos",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Gems: asistentes con tus instrucciones.",
+                    "why": "Tiene nombre de piedra preciosa."
+                  },
+                  {
+                    "text": "Claude",
+                    "left": "Proyectos o personalización",
+                    "right": "Proyectos",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Proyectos con instrucciones.",
+                    "why": "Agrupa conversaciones y documentos."
+                  },
+                  {
+                    "text": "ChatGPT",
+                    "left": "Proyectos o personalización",
+                    "right": "Gems",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Proyectos o personalización.",
+                    "why": "Tiene dos lugares posibles."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "ascension-m2-m4-repaso"
+            },
+            {
+              "type": "text",
               "title": "¡La IA ya te conoce!",
               "content": "Hoy le enseñaste a la IA quién eres y cómo trabajas. Ya no tendrás que repetirlo.",
               "chip": "¡Misión cumplida!",
@@ -1381,17 +1593,20 @@
                 {
                   "tag": "01 · SÍ",
                   "title": "El contexto",
-                  "text": "Gustos, horarios, el problema."
+                  "text": "Gustos, horarios, el problema.",
+                  "emoji": "🧩"
                 },
                 {
                   "tag": "02 · NUNCA",
                   "title": "Lo privado",
-                  "text": "Claves, documentos, tarjetas."
+                  "text": "Claves, documentos, tarjetas.",
+                  "emoji": "📄"
                 },
                 {
                   "tag": "03 · CAMBIA",
                   "title": "Sin nombres",
-                  "text": "«Una clienta», «mi vecino»."
+                  "text": "«Una clienta», «mi vecino».",
+                  "emoji": "🔒"
                 }
               ],
               "level": "El nido",
@@ -1406,21 +1621,6 @@
                 "Supera el desafío con Nia."
               ],
               "id": "ascension-m2-d12-s1"
-            },
-            {
-              "type": "quiz",
-              "title": "¿Cuál nunca compartes?",
-              "question": "¿Cuál de estos datos **nunca** debes escribir en un chat de IA?",
-              "options": [
-                "Que te gusta cocinar.",
-                "El número y la clave de tu tarjeta.",
-                "Que trabajas de 8 a 5.",
-                "Que tienes dos hijos."
-              ],
-              "correctIndex": 1,
-              "explanation": "¡Exacto! Claves, números de tarjeta y documentos nunca se comparten.",
-              "niaHint": "Piensa en lo que alguien podría usar para robarte. ¡Inténtalo otra vez!",
-              "id": "ascension-m2-d12-s2"
             },
             {
               "type": "text",
@@ -1444,6 +1644,21 @@
                 ]
               },
               "id": "ascension-m2-d12-s3"
+            },
+            {
+              "type": "quiz",
+              "title": "¿Cuál nunca compartes?",
+              "question": "¿Cuál de estos datos **nunca** debes escribir en un chat de IA?",
+              "options": [
+                "Que te gusta cocinar.",
+                "El número y la clave de tu tarjeta.",
+                "Que trabajas de 8 a 5.",
+                "Que tienes dos hijos."
+              ],
+              "correctIndex": 1,
+              "explanation": "¡Exacto! Claves, números de tarjeta y documentos nunca se comparten.",
+              "niaHint": "Piensa en lo que alguien podría usar para robarte. ¡Inténtalo otra vez!",
+              "id": "ascension-m2-d12-s2"
             },
             {
               "type": "text",
@@ -1492,7 +1707,10 @@
                     "ok": "Así te ayuda mejor.",
                     "why": "Es tu contexto: compártelo."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "✅",
+                "rightEmoji": "❌"
               },
               "id": "ascension-m2-d12-s4"
             },
@@ -1554,7 +1772,7 @@
             {
               "type": "text",
               "title": "Tus conversaciones, en tu control",
-              "content": "Los tres asistentes te dan formas de cuidar lo que escribes:\n\n**1.** **Chat temporal:** ChatGPT («Chat temporal»), Gemini (chat temporal) y Claude (chat de incógnito). No queda en tu historial ni en la memoria del asistente.\n**2.** **Borrar conversaciones:** puedes borrar las que ya no necesitas.\n**3.** **Revisar la configuración:** en los ajustes de privacidad decides qué se guarda.\n\n**¡Nia te cuenta un secreto!** Aunque uses un chat temporal, la regla de oro sigue igual: claves, tarjetas y documentos, nunca.",
+              "content": "Los tres asistentes te dan formas de cuidar lo que escribes:\n\n**1. Chat temporal** (en Claude se llama «incógnito»): no queda en tu historial ni en su memoria.\n**2. Borrar conversaciones** que ya no necesitas.\n**3. Revisar la configuración** de privacidad: ahí decides qué se guarda.\n\n**¡Nia te cuenta un secreto!** Aun en un chat temporal: claves, tarjetas y documentos, nunca.",
               "id": "ascension-m2-d12-s6"
             },
             {
@@ -1680,6 +1898,53 @@
             },
             {
               "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Quieres ayuda con un correo de un cliente",
+                    "left": "Cambias el nombre por «un cliente»",
+                    "right": "Tapas números de documento y cuentas",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Cambias el nombre por «un cliente».",
+                    "why": "Sin nombres, sin problema."
+                  },
+                  {
+                    "text": "Quieres revisar un contrato",
+                    "left": "Usas un chat temporal",
+                    "right": "Tapas números de documento y cuentas",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Tapas números de documento y cuentas.",
+                    "why": "Lo importante es el texto, no los números."
+                  },
+                  {
+                    "text": "Quieres una conversación que no se guarde",
+                    "left": "Usas un chat temporal",
+                    "right": "Nunca la escribes",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Usas un chat temporal.",
+                    "why": "Los tres asistentes lo tienen."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "ascension-m2-m5-repaso"
+            },
+            {
+              "type": "text",
               "title": "¡Tus datos están a salvo!",
               "content": "Hoy aprendiste a aprovechar la IA sin regalar lo que es tuyo.",
               "chip": "¡Misión cumplida!",
@@ -1725,17 +1990,20 @@
                 {
                   "tag": "01 · UNA FOTO",
                   "title": "Le enseñas algo",
-                  "text": "Tu nevera, una planta o una etiqueta que no entiendes."
+                  "text": "Tu nevera, una planta o una etiqueta que no entiendes.",
+                  "emoji": "🧊"
                 },
                 {
                   "tag": "02 · UN DOCUMENTO",
                   "title": "Le das a leer",
-                  "text": "Un contrato, una factura o un texto largo."
+                  "text": "Un contrato, una factura o un texto largo.",
+                  "emoji": "📄"
                 },
                 {
                   "tag": "03 · TU VOZ",
                   "title": "Le hablas",
-                  "text": "Conversas con ella mientras cocinas o caminas."
+                  "text": "Conversas con ella mientras cocinas o caminas.",
+                  "emoji": "🎙️"
                 }
               ],
               "level": "El nido",
@@ -1764,7 +2032,8 @@
                     "label": "La foto de tu nevera",
                     "ratio": "4/3"
                   },
-                  "back": "**«¿Qué cena rápida puedo hacer con esto?»** Te propone recetas con lo que tienes."
+                  "back": "**«¿Qué cena rápida puedo hacer con esto?»** Te propone recetas con lo que tienes.",
+                  "emoji": "🧊"
                 },
                 {
                   "front": "La foto de una planta",
@@ -1773,7 +2042,8 @@
                     "label": "La foto de una planta",
                     "ratio": "4/3"
                   },
-                  "back": "**«¿Qué planta es y cómo la cuido?»** Te dice su nombre y cada cuánto regarla."
+                  "back": "**«¿Qué planta es y cómo la cuido?»** Te dice su nombre y cada cuánto regarla.",
+                  "emoji": "🌿"
                 },
                 {
                   "front": "Un contrato o una factura",
@@ -1782,7 +2052,8 @@
                     "label": "Un contrato o una factura",
                     "ratio": "4/3"
                   },
-                  "back": "**«Explícame los puntos importantes con palabras sencillas.»** Te resume fechas, pagos y condiciones."
+                  "back": "**«Explícame los puntos importantes con palabras sencillas.»** Te resume fechas, pagos y condiciones.",
+                  "emoji": "📄"
                 },
                 {
                   "front": "Una captura de pantalla",
@@ -1791,7 +2062,8 @@
                     "label": "Una captura de pantalla",
                     "ratio": "4/3"
                   },
-                  "back": "**«Mi celular muestra este mensaje. ¿Qué significa?»** Te explica qué pasa y qué hacer."
+                  "back": "**«Mi celular muestra este mensaje. ¿Qué significa?»** Te explica qué pasa y qué hacer.",
+                  "emoji": "📱"
                 },
                 {
                   "front": "Tu voz",
@@ -1800,7 +2072,8 @@
                     "label": "Tu voz",
                     "ratio": "4/3"
                   },
-                  "back": "**«Ayúdame a practicar una entrevista de trabajo.»** Conversan en voz alta, como con una persona."
+                  "back": "**«Ayúdame a preparar las preguntas para mi cita con el médico.»** Conversan en voz alta, como con una persona.",
+                  "emoji": "🎙️"
                 }
               ],
               "id": "ascension-m1-d6-s2"
@@ -1886,14 +2159,17 @@
                     "ok": "El informe completo es un documento.",
                     "why": "Veinte páginas: le envías el documento."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "📷",
+                "rightEmoji": "📄"
               },
               "id": "ascension-m1-d6-s5"
             },
             {
               "type": "text",
               "title": "Hablarle en voz alta",
-              "content": "Los tres asistentes tienen **modo de voz**: tocas el micrófono o el botón de voz y conversas en voz alta, sin escribir.\n\nEs útil cuando tienes las manos ocupadas o cuando te resulta más fácil explicarte hablando.\n\n- **Mientras cocinas:** «Léeme el siguiente paso de la receta».\n- **Para practicar:** «Hazme preguntas como en una entrevista de trabajo».\n- **Para aprender un idioma:** «Conversemos en inglés, despacio, y corrígeme».\n\n**¡Nia te cuenta un secreto!** Las tres piezas también funcionan en voz alta: di qué quieres, para quién es y cómo lo quieres.",
+              "content": "Los tres asistentes tienen **modo de voz**: tocas el micrófono y conversas en voz alta, sin escribir. Sirve cuando tienes las manos ocupadas.\n\n- **Mientras cocinas:** «Léeme el siguiente paso de la receta».\n- **Antes del médico:** «Ayúdame a preparar las preguntas para mi cita».\n- **Para un idioma:** «Conversemos en inglés, despacio, y corrígeme».\n\n**¡Nia te cuenta un secreto!** También en voz alta: di qué quieres, para quién es y cómo lo quieres.",
               "id": "ascension-m1-d6-s6"
             },
             {
@@ -2066,6 +2342,53 @@
             },
             {
               "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Tu celular muestra un mensaje de error",
+                    "left": "Una captura de pantalla",
+                    "right": "Tu voz",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Una captura de pantalla lo muestra tal cual.",
+                    "why": "Lo que ves en la pantalla se captura."
+                  },
+                  {
+                    "text": "Estás cocinando con las manos llenas de harina",
+                    "left": "Un documento",
+                    "right": "Tu voz",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Le hablas en voz alta.",
+                    "why": "Con las manos ocupadas, ¿escribirías?"
+                  },
+                  {
+                    "text": "Quieres entender tu factura de la luz",
+                    "left": "Un documento",
+                    "right": "Una foto",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Le envías la factura.",
+                    "why": "La factura es un documento."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "ascension-m2-m6-repaso"
+            },
+            {
+              "type": "text",
               "title": "¡Ya le enseñas lo que ves!",
               "content": "Hoy descubriste que la IA no solo lee lo que escribes: también entiende tus fotos, tus documentos y tu voz.",
               "chip": "¡Misión cumplida!",
@@ -2112,17 +2435,20 @@
                 {
                   "tag": "01 · ROL Y CONTEXTO",
                   "title": "Quién y para qué",
-                  "text": "«Actúa como…», «tengo…»."
+                  "text": "«Actúa como…», «tengo…».",
+                  "emoji": "1️⃣"
                 },
                 {
                   "tag": "02 · TAREA Y FORMATO",
                   "title": "Qué y cómo",
-                  "text": "Paso a paso, en tabla, corto."
+                  "text": "Paso a paso, en tabla, corto.",
+                  "emoji": "📊"
                 },
                 {
                   "tag": "03 · CUIDADO",
                   "title": "Tú decides",
-                  "text": "Sin datos privados y comprobado."
+                  "text": "Sin datos privados y comprobado.",
+                  "emoji": "🧭"
                 }
               ],
               "level": "El nido",
@@ -2202,7 +2528,10 @@
                     "ok": "En el trabajo o los estudios, sé transparente.",
                     "why": "La honestidad es tuya."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "🤖",
+                "rightEmoji": "🙋"
               },
               "id": "ascension-m2-d14-s4"
             },
@@ -2390,6 +2719,53 @@
                 "text": "¡Vamos a empezar! Antes, dos preguntas: ¿tienes alguna lesión? ¿Prefieres hacer ejercicio en casa o al aire libre?\nMientras tanto, así sería tu primera semana:\nLunes: caminar 20 minutos y 10 sentadillas…"
               },
               "id": "ascension-m2-d14-s8"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Rol",
+                    "left": "«Actúa como profesora de inglés»",
+                    "right": "«Estudio una hora al día»",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "«Actúa como profesora de inglés».",
+                    "why": "Quién responde."
+                  },
+                  {
+                    "text": "Contexto",
+                    "left": "«En una tabla por días»",
+                    "right": "«Estudio una hora al día»",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "«Estudio una hora al día».",
+                    "why": "Tu situación."
+                  },
+                  {
+                    "text": "Formato",
+                    "left": "«En una tabla por días»",
+                    "right": "«Divídelo en semanas»",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "«En una tabla por días».",
+                    "why": "Cómo lo quieres ver."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "ascension-m2-m7-repaso"
             },
             {
               "type": "text",

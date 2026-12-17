@@ -121,17 +121,20 @@
                 {
                   "tag": "01 · PARA QUÉ",
                   "title": "Tu objetivo",
-                  "text": "El resumen depende de eso."
+                  "text": "El resumen depende de eso.",
+                  "emoji": "1️⃣"
                 },
                 {
                   "tag": "02 · CÓMO",
                   "title": "El formato",
-                  "text": "Puntos, tabla o tres líneas."
+                  "text": "Puntos, tabla o tres líneas.",
+                  "emoji": "📊"
                 },
                 {
                   "tag": "03 · COMPRUEBA",
                   "title": "Dónde lo dice",
-                  "text": "El minuto o la página."
+                  "text": "El minuto o la página.",
+                  "emoji": "3️⃣"
                 }
               ],
               "level": "Descubrir",
@@ -149,6 +152,55 @@
                 "Supera el desafío con Nia."
               ],
               "id": "gemini-m1-s1"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en Gemini",
+              "title": "Resumir un video de YouTube",
+              "content": "Copias el enlace del video y se lo pegas a Gemini.",
+              "tap": {
+                "tool": "Gemini",
+                "frames": [
+                  {
+                    "cap": "En YouTube, toca **Compartir** y luego **Copiar enlace**.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "▶️",
+                      "title": "YouTube",
+                      "text": "Compartir → 🔗 Copiar enlace"
+                    }
+                  },
+                  {
+                    "cap": "En Gemini, mantén el dedo en el cuadro y toca **Pegar**.",
+                    "hit": "field",
+                    "type": "youtube.com/watch?v=… Resúmelo en 5 puntos."
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "youtube.com/watch?v=… Resúmelo en 5 puntos."
+                  },
+                  {
+                    "cap": "Lee el resumen.",
+                    "hit": "msg",
+                    "ai": "**1.** El video explica cómo cuidar las plantas en invierno… "
+                  },
+                  {
+                    "cap": "Para un documento: toca **＋** y elige **Archivos**.",
+                    "hit": "item:2",
+                    "menu": {
+                      "items": [
+                        "📷 Cámara",
+                        "🖼️ Fotos",
+                        "📎 Archivos"
+                      ],
+                      "pick": 2
+                    }
+                  }
+                ],
+                "live": true
+              },
+              "id": "gemini-m1-tap"
             },
             {
               "type": "quiz",
@@ -250,7 +302,10 @@
                     "ok": "El resumen te dice si vale la pena verla.",
                     "why": "Para decidir si la ves, basta el resumen."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "✅",
+                "rightEmoji": "📖"
               },
               "id": "gemini-m1-s4"
             },
@@ -339,27 +394,6 @@
               "explanation": "¡Eso es! Para qué, en qué formato y dónde lo dice.",
               "niaHint": "Piensa en tu objetivo, en cómo lo quieres y en dónde comprobarlo. ¡Inténtalo otra vez!",
               "id": "gemini-m1-s7"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Gemini.\n\nChatGPT y Claude también resumen los documentos que subes. **Lo distinto de Gemini:** como es de Google, entiende un video de YouTube con solo pegar el enlace.\n\n**Quieres el resumen de un video de YouTube de una hora. ¿Qué haces?**",
-              "options": [
-                "Pego el enlace en cualquier IA: todas ven los videos de igual forma.",
-                "Copio a mano lo que dicen en el video y se lo pego a Gemini.",
-                "Pego el enlace del video en Gemini y le digo para qué lo quiero.",
-                "Le pido a Gemini el resumen del video, sin darle el enlace."
-              ],
-              "correctIndex": 2,
-              "explanation": "¡Exacto! El enlace y para qué lo quieres. Lo de pedir solo lo que te sirve vale en cualquier IA.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "No todas pueden ver un video de YouTube; Gemini sí, porque es de Google.",
-                "No hace falta: con el enlace, Gemini ve el video.",
-                null,
-                "Sin el enlace no sabe de qué video le hablas."
-              ],
-              "id": "gemini-m1-s8"
             },
             {
               "type": "builder",
@@ -457,6 +491,53 @@
                 "text": "Para tu fondo de emergencia:\n1. Calcula tus gastos de un mes (minuto 6).\n2. Aparta una cantidad fija cada mes (minuto 11).\n3. Guárdalo en una cuenta aparte (minuto 15)."
               },
               "id": "gemini-m1-s10"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Un video largo y una sola duda",
+                    "left": "Solo esa respuesta, con el minuto",
+                    "right": "Lo que pagas y lo que arriesgas, con la página",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Solo esa respuesta, con el minuto.",
+                    "why": "Así no ves los 40 minutos."
+                  },
+                  {
+                    "text": "Un documento que vas a firmar",
+                    "left": "Las decisiones y lo que te toca hacer",
+                    "right": "Lo que pagas y lo que arriesgas, con la página",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Lo que pagas y lo que arriesgas, con la página.",
+                    "why": "Lo que te compromete, con dónde está."
+                  },
+                  {
+                    "text": "Una reunión grabada a la que no fuiste",
+                    "left": "Las decisiones y lo que te toca hacer",
+                    "right": "Solo esa respuesta, con el minuto",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Las decisiones y lo que te toca hacer.",
+                    "why": "De una reunión importa lo que se decidió."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "gemini-m1-repaso"
             },
             {
               "type": "text",
@@ -507,17 +588,20 @@
                 {
                   "tag": "01 · PARA QUÉ",
                   "title": "Tu objetivo",
-                  "text": "El resumen depende de eso."
+                  "text": "El resumen depende de eso.",
+                  "emoji": "1️⃣"
                 },
                 {
                   "tag": "02 · CÓMO",
                   "title": "El formato",
-                  "text": "Puntos, tabla o tres líneas."
+                  "text": "Puntos, tabla o tres líneas.",
+                  "emoji": "📊"
                 },
                 {
                   "tag": "03 · COMPRUEBA",
                   "title": "Dónde lo dice",
-                  "text": "El minuto o la página."
+                  "text": "El minuto o la página.",
+                  "emoji": "3️⃣"
                 }
               ],
               "level": "Descubrir",
@@ -535,6 +619,55 @@
                 "Supera el desafío con Nia."
               ],
               "id": "gemini-m1-s1"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en Gemini",
+              "title": "Resumir un video de YouTube",
+              "content": "Copias el enlace del video y se lo pegas a Gemini.",
+              "tap": {
+                "tool": "Gemini",
+                "frames": [
+                  {
+                    "cap": "En YouTube, toca **Compartir** y luego **Copiar enlace**.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "▶️",
+                      "title": "YouTube",
+                      "text": "Compartir → 🔗 Copiar enlace"
+                    }
+                  },
+                  {
+                    "cap": "En Gemini, mantén el dedo en el cuadro y toca **Pegar**.",
+                    "hit": "field",
+                    "type": "youtube.com/watch?v=… Resúmelo en 5 puntos."
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "youtube.com/watch?v=… Resúmelo en 5 puntos."
+                  },
+                  {
+                    "cap": "Lee el resumen.",
+                    "hit": "msg",
+                    "ai": "**1.** El video explica cómo cuidar las plantas en invierno… "
+                  },
+                  {
+                    "cap": "Para un documento: toca **＋** y elige **Archivos**.",
+                    "hit": "item:2",
+                    "menu": {
+                      "items": [
+                        "📷 Cámara",
+                        "🖼️ Fotos",
+                        "📎 Archivos"
+                      ],
+                      "pick": 2
+                    }
+                  }
+                ],
+                "live": true
+              },
+              "id": "gemini-m1-tap"
             },
             {
               "type": "quiz",
@@ -636,7 +769,10 @@
                     "ok": "El resumen te dice si vale la pena verla.",
                     "why": "Para decidir si la ves, basta el resumen."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "✅",
+                "rightEmoji": "📖"
               },
               "id": "gemini-m1-s4"
             },
@@ -725,27 +861,6 @@
               "explanation": "¡Eso es! Para qué, en qué formato y dónde lo dice.",
               "niaHint": "Piensa en tu objetivo, en cómo lo quieres y en dónde comprobarlo. ¡Inténtalo otra vez!",
               "id": "gemini-m1-s7"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Gemini.\n\nChatGPT y Claude también resumen los documentos que subes. **Lo distinto de Gemini:** como es de Google, entiende un video de YouTube con solo pegar el enlace.\n\n**Quieres el resumen de un video de YouTube de una hora. ¿Qué haces?**",
-              "options": [
-                "Pego el enlace en cualquier IA: todas ven los videos de igual forma.",
-                "Copio a mano lo que dicen en el video y se lo pego a Gemini.",
-                "Pego el enlace del video en Gemini y le digo para qué lo quiero.",
-                "Le pido a Gemini el resumen del video, sin darle el enlace."
-              ],
-              "correctIndex": 2,
-              "explanation": "¡Exacto! El enlace y para qué lo quieres. Lo de pedir solo lo que te sirve vale en cualquier IA.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "No todas pueden ver un video de YouTube; Gemini sí, porque es de Google.",
-                "No hace falta: con el enlace, Gemini ve el video.",
-                null,
-                "Sin el enlace no sabe de qué video le hablas."
-              ],
-              "id": "gemini-m1-s8"
             },
             {
               "type": "builder",
@@ -843,6 +958,53 @@
                 "text": "Para tu fondo de emergencia:\n1. Calcula tus gastos de un mes (minuto 6).\n2. Aparta una cantidad fija cada mes (minuto 11).\n3. Guárdalo en una cuenta aparte (minuto 15)."
               },
               "id": "gemini-m1-s10"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Un video largo y una sola duda",
+                    "left": "Solo esa respuesta, con el minuto",
+                    "right": "Lo que pagas y lo que arriesgas, con la página",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Solo esa respuesta, con el minuto.",
+                    "why": "Así no ves los 40 minutos."
+                  },
+                  {
+                    "text": "Un documento que vas a firmar",
+                    "left": "Las decisiones y lo que te toca hacer",
+                    "right": "Lo que pagas y lo que arriesgas, con la página",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Lo que pagas y lo que arriesgas, con la página.",
+                    "why": "Lo que te compromete, con dónde está."
+                  },
+                  {
+                    "text": "Una reunión grabada a la que no fuiste",
+                    "left": "Las decisiones y lo que te toca hacer",
+                    "right": "Solo esa respuesta, con el minuto",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Las decisiones y lo que te toca hacer.",
+                    "why": "De una reunión importa lo que se decidió."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "gemini-m1-repaso"
             },
             {
               "type": "text",
@@ -893,17 +1055,20 @@
                 {
                   "tag": "01 · PARA QUÉ",
                   "title": "Tu objetivo",
-                  "text": "El resumen depende de eso."
+                  "text": "El resumen depende de eso.",
+                  "emoji": "1️⃣"
                 },
                 {
                   "tag": "02 · CÓMO",
                   "title": "El formato",
-                  "text": "Puntos, tabla o tres líneas."
+                  "text": "Puntos, tabla o tres líneas.",
+                  "emoji": "📊"
                 },
                 {
                   "tag": "03 · COMPRUEBA",
                   "title": "Dónde lo dice",
-                  "text": "El minuto o la página."
+                  "text": "El minuto o la página.",
+                  "emoji": "3️⃣"
                 }
               ],
               "level": "Descubrir",
@@ -921,6 +1086,55 @@
                 "Supera el desafío con Nia."
               ],
               "id": "gemini-m1-s1"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en Gemini",
+              "title": "Resumir un video de YouTube",
+              "content": "Copias el enlace del video y se lo pegas a Gemini.",
+              "tap": {
+                "tool": "Gemini",
+                "frames": [
+                  {
+                    "cap": "En YouTube, toca **Compartir** y luego **Copiar enlace**.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "▶️",
+                      "title": "YouTube",
+                      "text": "Compartir → 🔗 Copiar enlace"
+                    }
+                  },
+                  {
+                    "cap": "En Gemini, mantén el dedo en el cuadro y toca **Pegar**.",
+                    "hit": "field",
+                    "type": "youtube.com/watch?v=… Resúmelo en 5 puntos."
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "youtube.com/watch?v=… Resúmelo en 5 puntos."
+                  },
+                  {
+                    "cap": "Lee el resumen.",
+                    "hit": "msg",
+                    "ai": "**1.** El video explica cómo cuidar las plantas en invierno… "
+                  },
+                  {
+                    "cap": "Para un documento: toca **＋** y elige **Archivos**.",
+                    "hit": "item:2",
+                    "menu": {
+                      "items": [
+                        "📷 Cámara",
+                        "🖼️ Fotos",
+                        "📎 Archivos"
+                      ],
+                      "pick": 2
+                    }
+                  }
+                ],
+                "live": true
+              },
+              "id": "gemini-m1-tap"
             },
             {
               "type": "quiz",
@@ -1022,7 +1236,10 @@
                     "ok": "El resumen te dice si vale la pena verla.",
                     "why": "Para decidir si la ves, basta el resumen."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "✅",
+                "rightEmoji": "📖"
               },
               "id": "gemini-m1-s4"
             },
@@ -1111,27 +1328,6 @@
               "explanation": "¡Eso es! Para qué, en qué formato y dónde lo dice.",
               "niaHint": "Piensa en tu objetivo, en cómo lo quieres y en dónde comprobarlo. ¡Inténtalo otra vez!",
               "id": "gemini-m1-s7"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Gemini.\n\nChatGPT y Claude también resumen los documentos que subes. **Lo distinto de Gemini:** como es de Google, entiende un video de YouTube con solo pegar el enlace.\n\n**Quieres el resumen de un video de YouTube de una hora. ¿Qué haces?**",
-              "options": [
-                "Pego el enlace en cualquier IA: todas ven los videos de igual forma.",
-                "Copio a mano lo que dicen en el video y se lo pego a Gemini.",
-                "Pego el enlace del video en Gemini y le digo para qué lo quiero.",
-                "Le pido a Gemini el resumen del video, sin darle el enlace."
-              ],
-              "correctIndex": 2,
-              "explanation": "¡Exacto! El enlace y para qué lo quieres. Lo de pedir solo lo que te sirve vale en cualquier IA.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "No todas pueden ver un video de YouTube; Gemini sí, porque es de Google.",
-                "No hace falta: con el enlace, Gemini ve el video.",
-                null,
-                "Sin el enlace no sabe de qué video le hablas."
-              ],
-              "id": "gemini-m1-s8"
             },
             {
               "type": "builder",
@@ -1229,6 +1425,53 @@
                 "text": "Para tu fondo de emergencia:\n1. Calcula tus gastos de un mes (minuto 6).\n2. Aparta una cantidad fija cada mes (minuto 11).\n3. Guárdalo en una cuenta aparte (minuto 15)."
               },
               "id": "gemini-m1-s10"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Un video largo y una sola duda",
+                    "left": "Solo esa respuesta, con el minuto",
+                    "right": "Lo que pagas y lo que arriesgas, con la página",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Solo esa respuesta, con el minuto.",
+                    "why": "Así no ves los 40 minutos."
+                  },
+                  {
+                    "text": "Un documento que vas a firmar",
+                    "left": "Las decisiones y lo que te toca hacer",
+                    "right": "Lo que pagas y lo que arriesgas, con la página",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Lo que pagas y lo que arriesgas, con la página.",
+                    "why": "Lo que te compromete, con dónde está."
+                  },
+                  {
+                    "text": "Una reunión grabada a la que no fuiste",
+                    "left": "Las decisiones y lo que te toca hacer",
+                    "right": "Solo esa respuesta, con el minuto",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Las decisiones y lo que te toca hacer.",
+                    "why": "De una reunión importa lo que se decidió."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "gemini-m1-repaso"
             },
             {
               "type": "text",
@@ -1284,17 +1527,20 @@
                 {
                   "tag": "01 · QUÉ",
                   "title": "El dato",
-                  "text": "No un tema: un dato."
+                  "text": "No un tema: un dato.",
+                  "emoji": "1️⃣"
                 },
                 {
                   "tag": "02 · DÓNDE",
                   "title": "Correo, archivos o agenda",
-                  "text": "Dile dónde mirar."
+                  "text": "Dile dónde mirar.",
+                  "emoji": "📧"
                 },
                 {
                   "tag": "03 · REVISA",
                   "title": "Fecha y hora",
-                  "text": "Antes de confiar."
+                  "text": "Antes de confiar.",
+                  "emoji": "📅"
                 }
               ],
               "level": "Descubrir",
@@ -1312,6 +1558,56 @@
                 "Supera el desafío con Nia."
               ],
               "id": "gemini-m2-s1"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en Gemini",
+              "title": "Conectar tu correo",
+              "content": "Con tu permiso, Gemini busca en tu Gmail, tu Drive y tu calendario.",
+              "tap": {
+                "tool": "Gemini",
+                "frames": [
+                  {
+                    "cap": "Abre el menú **☰** y toca **Configuración**.",
+                    "hit": "item:0",
+                    "menu": {
+                      "items": [
+                        "⚙️ Configuración",
+                        "🕘 Actividad",
+                        "❓ Ayuda"
+                      ],
+                      "pick": 0,
+                      "side": true
+                    }
+                  },
+                  {
+                    "cap": "En **Apps conectadas**, activa Gmail, Drive y Calendar. Igual se desactivan.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "🔗",
+                      "title": "Apps conectadas",
+                      "text": "Gmail ✅ · Drive ✅ · Calendar ✅"
+                    }
+                  },
+                  {
+                    "cap": "Ahora pregunta por el dato que buscas.",
+                    "hit": "field",
+                    "type": "¿Cuándo vence el seguro de mi casa? Búscalo en mi correo."
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "¿Cuándo vence el seguro de mi casa? Búscalo en mi correo."
+                  },
+                  {
+                    "cap": "Te dice de qué correo lo sacó: ábrelo para confirmarlo.",
+                    "hit": "msg",
+                    "ai": "Según el correo de tu aseguradora del 3 de marzo, vence el **15 de abril**."
+                  }
+                ],
+                "live": true
+              },
+              "id": "gemini-m2-tap"
             },
             {
               "type": "quiz",
@@ -1413,7 +1709,10 @@
                     "ok": "Está en tu agenda o en tu correo.",
                     "why": "Es tuya: búscala en lo tuyo."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "📂",
+                "rightEmoji": "🌐"
               },
               "id": "gemini-m2-s4"
             },
@@ -1504,27 +1803,6 @@
               "explanation": "¡Muy bien! Un dato, dónde está, de cuándo… y revisar lo que anota.",
               "niaHint": "Piensa en qué buscas, dónde, de cuándo y qué haces al final. ¡Inténtalo otra vez!",
               "id": "gemini-m2-s7"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Gemini.\n\nChatGPT también puede conectarse a tu correo y tus archivos en algunos planes. **Lo distinto de Gemini:** si ya usas Gmail, Drive y Calendar, todo está en la misma casa y lo activas con tu permiso.\n\n**Usas Gmail y Calendar todos los días. ¿Qué te conviene saber?**",
-              "options": [
-                "Que Gemini ya lee tu correo aunque no le des permiso.",
-                "Que Gemini puede buscar en ellos si tú le das permiso.",
-                "Que solo ChatGPT puede buscar dentro de tu correo de Gmail.",
-                "Que para usarlo debes copiar tus correos en el chat."
-              ],
-              "correctIndex": 1,
-              "explanation": "¡Exacto! Con tu permiso busca en lo tuyo, y la habilidad es la misma en cualquier IA: qué, dónde y de cuándo.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "No: tú lo activas y lo puedes quitar cuando quieras.",
-                null,
-                "Gemini también, y con Gmail lo tiene más a mano.",
-                "No hace falta: con tu permiso, Gemini busca directamente."
-              ],
-              "id": "gemini-m2-s8"
             },
             {
               "type": "builder",
@@ -1622,6 +1900,53 @@
                 "text": "Encontré la factura de octubre en tu Gmail: pagaste $86.000. La próxima vence el 15 de noviembre. ¿Quieres que te ponga un aviso en tu Calendar?"
               },
               "id": "gemini-m2-s10"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Una factura que no encuentras",
+                    "left": "De quién te llegó y de qué mes",
+                    "right": "Cómo se llamaba o qué tenía dentro",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "De quién te llegó y de qué mes.",
+                    "why": "El remitente y la fecha acortan la búsqueda."
+                  },
+                  {
+                    "text": "Un archivo que guardaste hace tiempo",
+                    "left": "Que mire tu Calendar de estos días",
+                    "right": "Cómo se llamaba o qué tenía dentro",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Cómo se llamaba o qué tenía dentro.",
+                    "why": "El nombre o el contenido lo delatan."
+                  },
+                  {
+                    "text": "Saber cuándo puedes ir al médico",
+                    "left": "Que mire tu Calendar de estos días",
+                    "right": "De quién te llegó y de qué mes",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Que mire tu Calendar de estos días.",
+                    "why": "Tu agenda dice cuándo tienes un hueco."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "gemini-m2-repaso"
             },
             {
               "type": "text",
@@ -1671,17 +1996,20 @@
                 {
                   "tag": "01 · QUÉ",
                   "title": "El dato",
-                  "text": "No un tema: un dato."
+                  "text": "No un tema: un dato.",
+                  "emoji": "1️⃣"
                 },
                 {
                   "tag": "02 · DÓNDE",
                   "title": "Correo, archivos o agenda",
-                  "text": "Dile dónde mirar."
+                  "text": "Dile dónde mirar.",
+                  "emoji": "📧"
                 },
                 {
                   "tag": "03 · REVISA",
                   "title": "Fecha y hora",
-                  "text": "Antes de confiar."
+                  "text": "Antes de confiar.",
+                  "emoji": "📅"
                 }
               ],
               "level": "Descubrir",
@@ -1699,6 +2027,56 @@
                 "Supera el desafío con Nia."
               ],
               "id": "gemini-m2-s1"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en Gemini",
+              "title": "Conectar tu correo",
+              "content": "Con tu permiso, Gemini busca en tu Gmail, tu Drive y tu calendario.",
+              "tap": {
+                "tool": "Gemini",
+                "frames": [
+                  {
+                    "cap": "Abre el menú **☰** y toca **Configuración**.",
+                    "hit": "item:0",
+                    "menu": {
+                      "items": [
+                        "⚙️ Configuración",
+                        "🕘 Actividad",
+                        "❓ Ayuda"
+                      ],
+                      "pick": 0,
+                      "side": true
+                    }
+                  },
+                  {
+                    "cap": "En **Apps conectadas**, activa Gmail, Drive y Calendar. Igual se desactivan.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "🔗",
+                      "title": "Apps conectadas",
+                      "text": "Gmail ✅ · Drive ✅ · Calendar ✅"
+                    }
+                  },
+                  {
+                    "cap": "Ahora pregunta por el dato que buscas.",
+                    "hit": "field",
+                    "type": "¿Cuándo vence el seguro de mi casa? Búscalo en mi correo."
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "¿Cuándo vence el seguro de mi casa? Búscalo en mi correo."
+                  },
+                  {
+                    "cap": "Te dice de qué correo lo sacó: ábrelo para confirmarlo.",
+                    "hit": "msg",
+                    "ai": "Según el correo de tu aseguradora del 3 de marzo, vence el **15 de abril**."
+                  }
+                ],
+                "live": true
+              },
+              "id": "gemini-m2-tap"
             },
             {
               "type": "quiz",
@@ -1800,7 +2178,10 @@
                     "ok": "Está en tu agenda o en tu correo.",
                     "why": "Es tuya: búscala en lo tuyo."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "📂",
+                "rightEmoji": "🌐"
               },
               "id": "gemini-m2-s4"
             },
@@ -1891,27 +2272,6 @@
               "explanation": "¡Muy bien! Un dato, dónde está, de cuándo… y revisar lo que anota.",
               "niaHint": "Piensa en qué buscas, dónde, de cuándo y qué haces al final. ¡Inténtalo otra vez!",
               "id": "gemini-m2-s7"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Gemini.\n\nChatGPT también puede conectarse a tu correo y tus archivos en algunos planes. **Lo distinto de Gemini:** si ya usas Gmail, Drive y Calendar, todo está en la misma casa y lo activas con tu permiso.\n\n**Usas Gmail y Calendar todos los días. ¿Qué te conviene saber?**",
-              "options": [
-                "Que Gemini ya lee tu correo aunque no le des permiso.",
-                "Que Gemini puede buscar en ellos si tú le das permiso.",
-                "Que solo ChatGPT puede buscar dentro de tu correo de Gmail.",
-                "Que para usarlo debes copiar tus correos en el chat."
-              ],
-              "correctIndex": 1,
-              "explanation": "¡Exacto! Con tu permiso busca en lo tuyo, y la habilidad es la misma en cualquier IA: qué, dónde y de cuándo.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "No: tú lo activas y lo puedes quitar cuando quieras.",
-                null,
-                "Gemini también, y con Gmail lo tiene más a mano.",
-                "No hace falta: con tu permiso, Gemini busca directamente."
-              ],
-              "id": "gemini-m2-s8"
             },
             {
               "type": "builder",
@@ -2009,6 +2369,53 @@
                 "text": "Encontré la factura de octubre en tu Gmail: pagaste $86.000. La próxima vence el 15 de noviembre. ¿Quieres que te ponga un aviso en tu Calendar?"
               },
               "id": "gemini-m2-s10"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Una factura que no encuentras",
+                    "left": "De quién te llegó y de qué mes",
+                    "right": "Cómo se llamaba o qué tenía dentro",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "De quién te llegó y de qué mes.",
+                    "why": "El remitente y la fecha acortan la búsqueda."
+                  },
+                  {
+                    "text": "Un archivo que guardaste hace tiempo",
+                    "left": "Que mire tu Calendar de estos días",
+                    "right": "Cómo se llamaba o qué tenía dentro",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Cómo se llamaba o qué tenía dentro.",
+                    "why": "El nombre o el contenido lo delatan."
+                  },
+                  {
+                    "text": "Saber cuándo puedes ir al médico",
+                    "left": "Que mire tu Calendar de estos días",
+                    "right": "De quién te llegó y de qué mes",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Que mire tu Calendar de estos días.",
+                    "why": "Tu agenda dice cuándo tienes un hueco."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "gemini-m2-repaso"
             },
             {
               "type": "text",
@@ -2058,17 +2465,20 @@
                 {
                   "tag": "01 · QUÉ",
                   "title": "El dato",
-                  "text": "No un tema: un dato."
+                  "text": "No un tema: un dato.",
+                  "emoji": "1️⃣"
                 },
                 {
                   "tag": "02 · DÓNDE",
                   "title": "Correo, archivos o agenda",
-                  "text": "Dile dónde mirar."
+                  "text": "Dile dónde mirar.",
+                  "emoji": "📧"
                 },
                 {
                   "tag": "03 · REVISA",
                   "title": "Fecha y hora",
-                  "text": "Antes de confiar."
+                  "text": "Antes de confiar.",
+                  "emoji": "📅"
                 }
               ],
               "level": "Descubrir",
@@ -2086,6 +2496,56 @@
                 "Supera el desafío con Nia."
               ],
               "id": "gemini-m2-s1"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en Gemini",
+              "title": "Conectar tu correo",
+              "content": "Con tu permiso, Gemini busca en tu Gmail, tu Drive y tu calendario.",
+              "tap": {
+                "tool": "Gemini",
+                "frames": [
+                  {
+                    "cap": "Abre el menú **☰** y toca **Configuración**.",
+                    "hit": "item:0",
+                    "menu": {
+                      "items": [
+                        "⚙️ Configuración",
+                        "🕘 Actividad",
+                        "❓ Ayuda"
+                      ],
+                      "pick": 0,
+                      "side": true
+                    }
+                  },
+                  {
+                    "cap": "En **Apps conectadas**, activa Gmail, Drive y Calendar. Igual se desactivan.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "🔗",
+                      "title": "Apps conectadas",
+                      "text": "Gmail ✅ · Drive ✅ · Calendar ✅"
+                    }
+                  },
+                  {
+                    "cap": "Ahora pregunta por el dato que buscas.",
+                    "hit": "field",
+                    "type": "¿Cuándo vence el seguro de mi casa? Búscalo en mi correo."
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "¿Cuándo vence el seguro de mi casa? Búscalo en mi correo."
+                  },
+                  {
+                    "cap": "Te dice de qué correo lo sacó: ábrelo para confirmarlo.",
+                    "hit": "msg",
+                    "ai": "Según el correo de tu aseguradora del 3 de marzo, vence el **15 de abril**."
+                  }
+                ],
+                "live": true
+              },
+              "id": "gemini-m2-tap"
             },
             {
               "type": "quiz",
@@ -2187,7 +2647,10 @@
                     "ok": "Está en tu agenda o en tu correo.",
                     "why": "Es tuya: búscala en lo tuyo."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "📂",
+                "rightEmoji": "🌐"
               },
               "id": "gemini-m2-s4"
             },
@@ -2278,27 +2741,6 @@
               "explanation": "¡Muy bien! Un dato, dónde está, de cuándo… y revisar lo que anota.",
               "niaHint": "Piensa en qué buscas, dónde, de cuándo y qué haces al final. ¡Inténtalo otra vez!",
               "id": "gemini-m2-s7"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Gemini.\n\nChatGPT también puede conectarse a tu correo y tus archivos en algunos planes. **Lo distinto de Gemini:** si ya usas Gmail, Drive y Calendar, todo está en la misma casa y lo activas con tu permiso.\n\n**Usas Gmail y Calendar todos los días. ¿Qué te conviene saber?**",
-              "options": [
-                "Que Gemini ya lee tu correo aunque no le des permiso.",
-                "Que Gemini puede buscar en ellos si tú le das permiso.",
-                "Que solo ChatGPT puede buscar dentro de tu correo de Gmail.",
-                "Que para usarlo debes copiar tus correos en el chat."
-              ],
-              "correctIndex": 1,
-              "explanation": "¡Exacto! Con tu permiso busca en lo tuyo, y la habilidad es la misma en cualquier IA: qué, dónde y de cuándo.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "No: tú lo activas y lo puedes quitar cuando quieras.",
-                null,
-                "Gemini también, y con Gmail lo tiene más a mano.",
-                "No hace falta: con tu permiso, Gemini busca directamente."
-              ],
-              "id": "gemini-m2-s8"
             },
             {
               "type": "builder",
@@ -2396,6 +2838,53 @@
                 "text": "Encontré la factura de octubre en tu Gmail: pagaste $86.000. La próxima vence el 15 de noviembre. ¿Quieres que te ponga un aviso en tu Calendar?"
               },
               "id": "gemini-m2-s10"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Una factura que no encuentras",
+                    "left": "De quién te llegó y de qué mes",
+                    "right": "Cómo se llamaba o qué tenía dentro",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "De quién te llegó y de qué mes.",
+                    "why": "El remitente y la fecha acortan la búsqueda."
+                  },
+                  {
+                    "text": "Un archivo que guardaste hace tiempo",
+                    "left": "Que mire tu Calendar de estos días",
+                    "right": "Cómo se llamaba o qué tenía dentro",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Cómo se llamaba o qué tenía dentro.",
+                    "why": "El nombre o el contenido lo delatan."
+                  },
+                  {
+                    "text": "Saber cuándo puedes ir al médico",
+                    "left": "Que mire tu Calendar de estos días",
+                    "right": "De quién te llegó y de qué mes",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Que mire tu Calendar de estos días.",
+                    "why": "Tu agenda dice cuándo tienes un hueco."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "gemini-m2-repaso"
             },
             {
               "type": "text",
@@ -2452,17 +2941,20 @@
                 {
                   "tag": "01 · ENFOCA",
                   "title": "De cerca",
-                  "text": "Lo que importa, bien visible."
+                  "text": "Lo que importa, bien visible.",
+                  "emoji": "📐"
                 },
                 {
                   "tag": "02 · PREGUNTA",
                   "title": "Tu duda",
-                  "text": "Qué quieres saber."
+                  "text": "Qué quieres saber.",
+                  "emoji": "2️⃣"
                 },
                 {
                   "tag": "03 · CONFIRMA",
                   "title": "Lo serio",
-                  "text": "Salud y dinero, se consultan."
+                  "text": "Salud y dinero, se consultan.",
+                  "emoji": "3️⃣"
                 }
               ],
               "level": "Practicar",
@@ -2479,6 +2971,59 @@
                 "Supera el desafío con Nia."
               ],
               "id": "gemini-m3-s1"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en Gemini",
+              "title": "Gemini Live con la cámara",
+              "content": "Le muestras algo con la cámara y le preguntas en voz alta.",
+              "tap": {
+                "tool": "Gemini",
+                "frames": [
+                  {
+                    "cap": "Toca el botón de **Live** 〰️.",
+                    "hit": "live"
+                  },
+                  {
+                    "cap": "Toca la **cámara** 📷.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "🎙️",
+                      "title": "Gemini Live",
+                      "text": "📷 Cámara · 🖥️ Compartir pantalla"
+                    }
+                  },
+                  {
+                    "cap": "Apunta a la planta y pregúntale en voz alta.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "🌿",
+                      "title": "Cámara encendida",
+                      "text": "«¿Por qué se ponen amarillas sus hojas?»"
+                    }
+                  },
+                  {
+                    "cap": "Te responde en voz alta. Puedes seguir preguntando.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "🔊",
+                      "title": "Gemini te responde",
+                      "text": "Puede ser exceso de agua. ¿Cada cuánto la riegas?"
+                    }
+                  },
+                  {
+                    "cap": "Con **Compartir pantalla** te ayuda con lo que ves en tu celular.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "🖥️",
+                      "title": "Compartir pantalla",
+                      "text": "Gemini ve tu pantalla y te guía"
+                    }
+                  }
+                ],
+                "live": true
+              },
+              "id": "gemini-m3-tap"
             },
             {
               "type": "quiz",
@@ -2566,7 +3111,10 @@
                     "ok": "Es un dato sencillo.",
                     "why": "Es una duda cotidiana."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "✅",
+                "rightEmoji": "🔎"
               },
               "id": "gemini-m3-s4"
             },
@@ -2636,27 +3184,6 @@
               "explanation": "¡Muy bien! De cerca, tu duda y confirmar lo serio.",
               "niaHint": "Piensa en cómo enfocas, qué dices y qué haces con lo serio. ¡Inténtalo otra vez!",
               "id": "gemini-m3-s6"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Gemini.\n\nChatGPT también puede ver con la cámara en el modo de voz de su app. La habilidad es la misma: **enfocar bien y preguntar claro**.\n\n**Tu celular no tiene Gemini, pero sí ChatGPT. ¿Qué haces con tu planta?**",
-              "options": [
-                "Nada: mostrarle algo con la cámara solo funciona en Gemini.",
-                "Lo mismo: abro la cámara en ChatGPT, enfoco de cerca y pregunto.",
-                "Le describo la planta con palabras, porque ChatGPT no ve imágenes.",
-                "Instalo Gemini en otro celular para poder preguntarle."
-              ],
-              "correctIndex": 1,
-              "explanation": "¡Exacto! Enfocar de cerca y preguntar claro sirve en cualquier IA con cámara.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "ChatGPT también ve con la cámara: la habilidad es la misma.",
-                null,
-                "ChatGPT sí ve fotos y también la cámara.",
-                "No hace falta: lo que aprendiste sirve en otras apps."
-              ],
-              "id": "gemini-m3-s7"
             },
             {
               "type": "builder",
@@ -2754,6 +3281,53 @@
                 "text": "Veo el panel: usa el programa «Delicadas», con agua fría y centrifugado bajo. Si la etiqueta de la prenda dice «lavar a mano», mejor no la metas."
               },
               "id": "gemini-m3-s9"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Que lea una etiqueta pequeña",
+                    "left": "Acerca la cámara y busca buena luz",
+                    "right": "Muéstrale cada pieza mientras avanzas",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Acerca la cámara y busca buena luz.",
+                    "why": "La letra pequeña necesita cerca y luz."
+                  },
+                  {
+                    "text": "Que te guíe para armar algo",
+                    "left": "Ponlos uno junto al otro",
+                    "right": "Muéstrale cada pieza mientras avanzas",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Muéstrale cada pieza mientras avanzas.",
+                    "why": "Así te guía paso a paso."
+                  },
+                  {
+                    "text": "Que compare dos productos",
+                    "left": "Ponlos uno junto al otro",
+                    "right": "Acerca la cámara y busca buena luz",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Ponlos uno junto al otro.",
+                    "why": "Así los ve a la vez."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "gemini-m3-repaso"
             },
             {
               "type": "text",
@@ -2803,17 +3377,20 @@
                 {
                   "tag": "01 · ENFOCA",
                   "title": "De cerca",
-                  "text": "Lo que importa, bien visible."
+                  "text": "Lo que importa, bien visible.",
+                  "emoji": "📐"
                 },
                 {
                   "tag": "02 · PREGUNTA",
                   "title": "Tu duda",
-                  "text": "Qué quieres saber."
+                  "text": "Qué quieres saber.",
+                  "emoji": "2️⃣"
                 },
                 {
                   "tag": "03 · CONFIRMA",
                   "title": "Lo serio",
-                  "text": "Salud y dinero, se consultan."
+                  "text": "Salud y dinero, se consultan.",
+                  "emoji": "3️⃣"
                 }
               ],
               "level": "Practicar",
@@ -2830,6 +3407,59 @@
                 "Supera el desafío con Nia."
               ],
               "id": "gemini-m3-s1"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en Gemini",
+              "title": "Gemini Live con la cámara",
+              "content": "Le muestras algo con la cámara y le preguntas en voz alta.",
+              "tap": {
+                "tool": "Gemini",
+                "frames": [
+                  {
+                    "cap": "Toca el botón de **Live** 〰️.",
+                    "hit": "live"
+                  },
+                  {
+                    "cap": "Toca la **cámara** 📷.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "🎙️",
+                      "title": "Gemini Live",
+                      "text": "📷 Cámara · 🖥️ Compartir pantalla"
+                    }
+                  },
+                  {
+                    "cap": "Apunta a la planta y pregúntale en voz alta.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "🌿",
+                      "title": "Cámara encendida",
+                      "text": "«¿Por qué se ponen amarillas sus hojas?»"
+                    }
+                  },
+                  {
+                    "cap": "Te responde en voz alta. Puedes seguir preguntando.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "🔊",
+                      "title": "Gemini te responde",
+                      "text": "Puede ser exceso de agua. ¿Cada cuánto la riegas?"
+                    }
+                  },
+                  {
+                    "cap": "Con **Compartir pantalla** te ayuda con lo que ves en tu celular.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "🖥️",
+                      "title": "Compartir pantalla",
+                      "text": "Gemini ve tu pantalla y te guía"
+                    }
+                  }
+                ],
+                "live": true
+              },
+              "id": "gemini-m3-tap"
             },
             {
               "type": "quiz",
@@ -2917,7 +3547,10 @@
                     "ok": "Es un dato sencillo.",
                     "why": "Es una duda cotidiana."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "✅",
+                "rightEmoji": "🔎"
               },
               "id": "gemini-m3-s4"
             },
@@ -2987,27 +3620,6 @@
               "explanation": "¡Muy bien! De cerca, tu duda y confirmar lo serio.",
               "niaHint": "Piensa en cómo enfocas, qué dices y qué haces con lo serio. ¡Inténtalo otra vez!",
               "id": "gemini-m3-s6"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Gemini.\n\nChatGPT también puede ver con la cámara en el modo de voz de su app. La habilidad es la misma: **enfocar bien y preguntar claro**.\n\n**Tu celular no tiene Gemini, pero sí ChatGPT. ¿Qué haces con tu planta?**",
-              "options": [
-                "Nada: mostrarle algo con la cámara solo funciona en Gemini.",
-                "Lo mismo: abro la cámara en ChatGPT, enfoco de cerca y pregunto.",
-                "Le describo la planta con palabras, porque ChatGPT no ve imágenes.",
-                "Instalo Gemini en otro celular para poder preguntarle."
-              ],
-              "correctIndex": 1,
-              "explanation": "¡Exacto! Enfocar de cerca y preguntar claro sirve en cualquier IA con cámara.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "ChatGPT también ve con la cámara: la habilidad es la misma.",
-                null,
-                "ChatGPT sí ve fotos y también la cámara.",
-                "No hace falta: lo que aprendiste sirve en otras apps."
-              ],
-              "id": "gemini-m3-s7"
             },
             {
               "type": "builder",
@@ -3105,6 +3717,53 @@
                 "text": "Veo el panel: usa el programa «Delicadas», con agua fría y centrifugado bajo. Si la etiqueta de la prenda dice «lavar a mano», mejor no la metas."
               },
               "id": "gemini-m3-s9"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Que lea una etiqueta pequeña",
+                    "left": "Acerca la cámara y busca buena luz",
+                    "right": "Muéstrale cada pieza mientras avanzas",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Acerca la cámara y busca buena luz.",
+                    "why": "La letra pequeña necesita cerca y luz."
+                  },
+                  {
+                    "text": "Que te guíe para armar algo",
+                    "left": "Ponlos uno junto al otro",
+                    "right": "Muéstrale cada pieza mientras avanzas",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Muéstrale cada pieza mientras avanzas.",
+                    "why": "Así te guía paso a paso."
+                  },
+                  {
+                    "text": "Que compare dos productos",
+                    "left": "Ponlos uno junto al otro",
+                    "right": "Acerca la cámara y busca buena luz",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Ponlos uno junto al otro.",
+                    "why": "Así los ve a la vez."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "gemini-m3-repaso"
             },
             {
               "type": "text",
@@ -3154,17 +3813,20 @@
                 {
                   "tag": "01 · ENFOCA",
                   "title": "De cerca",
-                  "text": "Lo que importa, bien visible."
+                  "text": "Lo que importa, bien visible.",
+                  "emoji": "📐"
                 },
                 {
                   "tag": "02 · PREGUNTA",
                   "title": "Tu duda",
-                  "text": "Qué quieres saber."
+                  "text": "Qué quieres saber.",
+                  "emoji": "2️⃣"
                 },
                 {
                   "tag": "03 · CONFIRMA",
                   "title": "Lo serio",
-                  "text": "Salud y dinero, se consultan."
+                  "text": "Salud y dinero, se consultan.",
+                  "emoji": "3️⃣"
                 }
               ],
               "level": "Practicar",
@@ -3181,6 +3843,59 @@
                 "Supera el desafío con Nia."
               ],
               "id": "gemini-m3-s1"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en Gemini",
+              "title": "Gemini Live con la cámara",
+              "content": "Le muestras algo con la cámara y le preguntas en voz alta.",
+              "tap": {
+                "tool": "Gemini",
+                "frames": [
+                  {
+                    "cap": "Toca el botón de **Live** 〰️.",
+                    "hit": "live"
+                  },
+                  {
+                    "cap": "Toca la **cámara** 📷.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "🎙️",
+                      "title": "Gemini Live",
+                      "text": "📷 Cámara · 🖥️ Compartir pantalla"
+                    }
+                  },
+                  {
+                    "cap": "Apunta a la planta y pregúntale en voz alta.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "🌿",
+                      "title": "Cámara encendida",
+                      "text": "«¿Por qué se ponen amarillas sus hojas?»"
+                    }
+                  },
+                  {
+                    "cap": "Te responde en voz alta. Puedes seguir preguntando.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "🔊",
+                      "title": "Gemini te responde",
+                      "text": "Puede ser exceso de agua. ¿Cada cuánto la riegas?"
+                    }
+                  },
+                  {
+                    "cap": "Con **Compartir pantalla** te ayuda con lo que ves en tu celular.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "🖥️",
+                      "title": "Compartir pantalla",
+                      "text": "Gemini ve tu pantalla y te guía"
+                    }
+                  }
+                ],
+                "live": true
+              },
+              "id": "gemini-m3-tap"
             },
             {
               "type": "quiz",
@@ -3268,7 +3983,10 @@
                     "ok": "Es un dato sencillo.",
                     "why": "Es una duda cotidiana."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "✅",
+                "rightEmoji": "🔎"
               },
               "id": "gemini-m3-s4"
             },
@@ -3338,27 +4056,6 @@
               "explanation": "¡Muy bien! De cerca, tu duda y confirmar lo serio.",
               "niaHint": "Piensa en cómo enfocas, qué dices y qué haces con lo serio. ¡Inténtalo otra vez!",
               "id": "gemini-m3-s6"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Gemini.\n\nChatGPT también puede ver con la cámara en el modo de voz de su app. La habilidad es la misma: **enfocar bien y preguntar claro**.\n\n**Tu celular no tiene Gemini, pero sí ChatGPT. ¿Qué haces con tu planta?**",
-              "options": [
-                "Nada: mostrarle algo con la cámara solo funciona en Gemini.",
-                "Lo mismo: abro la cámara en ChatGPT, enfoco de cerca y pregunto.",
-                "Le describo la planta con palabras, porque ChatGPT no ve imágenes.",
-                "Instalo Gemini en otro celular para poder preguntarle."
-              ],
-              "correctIndex": 1,
-              "explanation": "¡Exacto! Enfocar de cerca y preguntar claro sirve en cualquier IA con cámara.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "ChatGPT también ve con la cámara: la habilidad es la misma.",
-                null,
-                "ChatGPT sí ve fotos y también la cámara.",
-                "No hace falta: lo que aprendiste sirve en otras apps."
-              ],
-              "id": "gemini-m3-s7"
             },
             {
               "type": "builder",
@@ -3456,6 +4153,53 @@
                 "text": "Veo el panel: usa el programa «Delicadas», con agua fría y centrifugado bajo. Si la etiqueta de la prenda dice «lavar a mano», mejor no la metas."
               },
               "id": "gemini-m3-s9"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Que lea una etiqueta pequeña",
+                    "left": "Acerca la cámara y busca buena luz",
+                    "right": "Muéstrale cada pieza mientras avanzas",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Acerca la cámara y busca buena luz.",
+                    "why": "La letra pequeña necesita cerca y luz."
+                  },
+                  {
+                    "text": "Que te guíe para armar algo",
+                    "left": "Ponlos uno junto al otro",
+                    "right": "Muéstrale cada pieza mientras avanzas",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Muéstrale cada pieza mientras avanzas.",
+                    "why": "Así te guía paso a paso."
+                  },
+                  {
+                    "text": "Que compare dos productos",
+                    "left": "Ponlos uno junto al otro",
+                    "right": "Acerca la cámara y busca buena luz",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Ponlos uno junto al otro.",
+                    "why": "Así los ve a la vez."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "gemini-m3-repaso"
             },
             {
               "type": "text",
@@ -3512,17 +4256,20 @@
                 {
                   "tag": "01 · TUS CRITERIOS",
                   "title": "Lo que te importa",
-                  "text": "Precio, horario, distancia."
+                  "text": "Precio, horario, distancia.",
+                  "emoji": "🧩"
                 },
                 {
                   "tag": "02 · LA TABLA",
                   "title": "Lado a lado",
-                  "text": "Fácil de comparar."
+                  "text": "Fácil de comparar.",
+                  "emoji": "2️⃣"
                 },
                 {
                   "tag": "03 · LA FECHA",
                   "title": "Datos vigentes",
-                  "text": "Un precio viejo engaña."
+                  "text": "Un precio viejo engaña.",
+                  "emoji": "📅"
                 }
               ],
               "level": "Practicar",
@@ -3540,6 +4287,56 @@
                 "Supera el desafío con Nia."
               ],
               "id": "gemini-m4-s1"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en Gemini",
+              "title": "Deep Research",
+              "content": "La **investigación a fondo** revisa muchas páginas y te entrega un informe con fuentes.",
+              "tap": {
+                "tool": "Gemini",
+                "frames": [
+                  {
+                    "cap": "Toca el botón **＋**.",
+                    "hit": "plus"
+                  },
+                  {
+                    "cap": "Elige **Deep Research** (investigación a fondo).",
+                    "hit": "item:3",
+                    "menu": {
+                      "items": [
+                        "📷 Cámara",
+                        "🖼️ Fotos",
+                        "📎 Archivos",
+                        "🔬 Deep Research"
+                      ],
+                      "pick": 3
+                    }
+                  },
+                  {
+                    "cap": "Escribe qué quieres comparar.",
+                    "hit": "field",
+                    "type": "Compara estas dos escuelas: precio, horario y opiniones."
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "Compara estas dos escuelas: precio, horario y opiniones."
+                  },
+                  {
+                    "cap": "Revisa el plan y toca **Empezar investigación**.",
+                    "hit": "msg",
+                    "ai": "📋 Plan: 1) páginas oficiales 2) horarios 3) opiniones. **Empezar investigación**"
+                  },
+                  {
+                    "cap": "En unos minutos tienes el informe: toca cada fuente para comprobarla.",
+                    "hit": "msg",
+                    "ai": "📄 **Informe listo**, con 18 fuentes."
+                  }
+                ],
+                "live": true
+              },
+              "id": "gemini-m4-tap"
             },
             {
               "type": "quiz",
@@ -3641,7 +4438,10 @@
                     "ok": "Las cosas pudieron cambiar.",
                     "why": "Es vieja: compruébala."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "✅",
+                "rightEmoji": "🔎"
               },
               "id": "gemini-m4-s4"
             },
@@ -3730,27 +4530,6 @@
               "explanation": "¡Muy bien! Criterios, tabla y fecha.",
               "niaHint": "Piensa en lo que te importa, en cómo verlo lado a lado y en de cuándo es cada dato. ¡Inténtalo otra vez!",
               "id": "gemini-m4-s7"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Gemini.\n\nChatGPT y Claude también buscan en internet y hacen investigaciones a fondo con fuentes. La habilidad es la misma: **tus criterios, una tabla y fuentes con fecha**.\n\n**En ChatGPT, ¿cómo pedirías la comparación de las dos escuelas?**",
-              "options": [
-                "Distinto: ChatGPT no busca en internet, solo lo que sabe.",
-                "Igual, pero sin fuentes: ChatGPT nunca te las da.",
-                "Distinto: en ChatGPT hay que pagar para poder comparar.",
-                "Igual: mis criterios, una tabla y fuentes con su fecha."
-              ],
-              "correctIndex": 3,
-              "explanation": "¡Exacto! Lo que aprendiste sirve en cualquier IA que busque en internet.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "ChatGPT también busca en internet.",
-                "ChatGPT también te da los enlaces si se los pides.",
-                "Buscar en internet en ChatGPT es gratis con límites.",
-                null
-              ],
-              "id": "gemini-m4-s8"
             },
             {
               "type": "builder",
@@ -3857,6 +4636,53 @@
                 "text": "Curso A: $120.000 al mes · noches · certificado al terminar.\nCurso B: $95.000 al mes · fines de semana · sin certificado.\nFuente: la página de cada curso, consultada hoy."
               },
               "id": "gemini-m4-s10"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Entre dos planes de celular",
+                    "left": "Una tabla con precio, gigas y llamadas",
+                    "right": "El valor de la página oficial, con la fecha",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Una tabla con precio, gigas y llamadas.",
+                    "why": "Lado a lado, con lo que te importa."
+                  },
+                  {
+                    "text": "Si un trámite subió este año",
+                    "left": "Opciones que no pasen de esa cifra",
+                    "right": "El valor de la página oficial, con la fecha",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "El valor de la página oficial, con la fecha.",
+                    "why": "Lo oficial y vigente."
+                  },
+                  {
+                    "text": "Un viaje con $2.000.000 en total",
+                    "left": "Opciones que no pasen de esa cifra",
+                    "right": "Una tabla con precio, gigas y llamadas",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Opciones que no pasen de esa cifra.",
+                    "why": "Tu límite es tu criterio."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "gemini-m4-repaso"
             },
             {
               "type": "text",
@@ -3906,17 +4732,20 @@
                 {
                   "tag": "01 · TUS CRITERIOS",
                   "title": "Lo que te importa",
-                  "text": "Precio, horario, distancia."
+                  "text": "Precio, horario, distancia.",
+                  "emoji": "🧩"
                 },
                 {
                   "tag": "02 · LA TABLA",
                   "title": "Lado a lado",
-                  "text": "Fácil de comparar."
+                  "text": "Fácil de comparar.",
+                  "emoji": "2️⃣"
                 },
                 {
                   "tag": "03 · LA FECHA",
                   "title": "Datos vigentes",
-                  "text": "Un precio viejo engaña."
+                  "text": "Un precio viejo engaña.",
+                  "emoji": "📅"
                 }
               ],
               "level": "Practicar",
@@ -3934,6 +4763,56 @@
                 "Supera el desafío con Nia."
               ],
               "id": "gemini-m4-s1"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en Gemini",
+              "title": "Deep Research",
+              "content": "La **investigación a fondo** revisa muchas páginas y te entrega un informe con fuentes.",
+              "tap": {
+                "tool": "Gemini",
+                "frames": [
+                  {
+                    "cap": "Toca el botón **＋**.",
+                    "hit": "plus"
+                  },
+                  {
+                    "cap": "Elige **Deep Research** (investigación a fondo).",
+                    "hit": "item:3",
+                    "menu": {
+                      "items": [
+                        "📷 Cámara",
+                        "🖼️ Fotos",
+                        "📎 Archivos",
+                        "🔬 Deep Research"
+                      ],
+                      "pick": 3
+                    }
+                  },
+                  {
+                    "cap": "Escribe qué quieres comparar.",
+                    "hit": "field",
+                    "type": "Compara estas dos escuelas: precio, horario y opiniones."
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "Compara estas dos escuelas: precio, horario y opiniones."
+                  },
+                  {
+                    "cap": "Revisa el plan y toca **Empezar investigación**.",
+                    "hit": "msg",
+                    "ai": "📋 Plan: 1) páginas oficiales 2) horarios 3) opiniones. **Empezar investigación**"
+                  },
+                  {
+                    "cap": "En unos minutos tienes el informe: toca cada fuente para comprobarla.",
+                    "hit": "msg",
+                    "ai": "📄 **Informe listo**, con 18 fuentes."
+                  }
+                ],
+                "live": true
+              },
+              "id": "gemini-m4-tap"
             },
             {
               "type": "quiz",
@@ -4035,7 +4914,10 @@
                     "ok": "Las cosas pudieron cambiar.",
                     "why": "Es vieja: compruébala."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "✅",
+                "rightEmoji": "🔎"
               },
               "id": "gemini-m4-s4"
             },
@@ -4124,27 +5006,6 @@
               "explanation": "¡Muy bien! Criterios, tabla y fecha.",
               "niaHint": "Piensa en lo que te importa, en cómo verlo lado a lado y en de cuándo es cada dato. ¡Inténtalo otra vez!",
               "id": "gemini-m4-s7"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Gemini.\n\nChatGPT y Claude también buscan en internet y hacen investigaciones a fondo con fuentes. La habilidad es la misma: **tus criterios, una tabla y fuentes con fecha**.\n\n**En ChatGPT, ¿cómo pedirías la comparación de las dos escuelas?**",
-              "options": [
-                "Distinto: ChatGPT no busca en internet, solo lo que sabe.",
-                "Igual, pero sin fuentes: ChatGPT nunca te las da.",
-                "Distinto: en ChatGPT hay que pagar para poder comparar.",
-                "Igual: mis criterios, una tabla y fuentes con su fecha."
-              ],
-              "correctIndex": 3,
-              "explanation": "¡Exacto! Lo que aprendiste sirve en cualquier IA que busque en internet.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "ChatGPT también busca en internet.",
-                "ChatGPT también te da los enlaces si se los pides.",
-                "Buscar en internet en ChatGPT es gratis con límites.",
-                null
-              ],
-              "id": "gemini-m4-s8"
             },
             {
               "type": "builder",
@@ -4251,6 +5112,53 @@
                 "text": "Curso A: $120.000 al mes · noches · certificado al terminar.\nCurso B: $95.000 al mes · fines de semana · sin certificado.\nFuente: la página de cada curso, consultada hoy."
               },
               "id": "gemini-m4-s10"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Entre dos planes de celular",
+                    "left": "Una tabla con precio, gigas y llamadas",
+                    "right": "El valor de la página oficial, con la fecha",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Una tabla con precio, gigas y llamadas.",
+                    "why": "Lado a lado, con lo que te importa."
+                  },
+                  {
+                    "text": "Si un trámite subió este año",
+                    "left": "Opciones que no pasen de esa cifra",
+                    "right": "El valor de la página oficial, con la fecha",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "El valor de la página oficial, con la fecha.",
+                    "why": "Lo oficial y vigente."
+                  },
+                  {
+                    "text": "Un viaje con $2.000.000 en total",
+                    "left": "Opciones que no pasen de esa cifra",
+                    "right": "Una tabla con precio, gigas y llamadas",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Opciones que no pasen de esa cifra.",
+                    "why": "Tu límite es tu criterio."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "gemini-m4-repaso"
             },
             {
               "type": "text",
@@ -4300,17 +5208,20 @@
                 {
                   "tag": "01 · TUS CRITERIOS",
                   "title": "Lo que te importa",
-                  "text": "Precio, horario, distancia."
+                  "text": "Precio, horario, distancia.",
+                  "emoji": "🧩"
                 },
                 {
                   "tag": "02 · LA TABLA",
                   "title": "Lado a lado",
-                  "text": "Fácil de comparar."
+                  "text": "Fácil de comparar.",
+                  "emoji": "2️⃣"
                 },
                 {
                   "tag": "03 · LA FECHA",
                   "title": "Datos vigentes",
-                  "text": "Un precio viejo engaña."
+                  "text": "Un precio viejo engaña.",
+                  "emoji": "📅"
                 }
               ],
               "level": "Practicar",
@@ -4328,6 +5239,56 @@
                 "Supera el desafío con Nia."
               ],
               "id": "gemini-m4-s1"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en Gemini",
+              "title": "Deep Research",
+              "content": "La **investigación a fondo** revisa muchas páginas y te entrega un informe con fuentes.",
+              "tap": {
+                "tool": "Gemini",
+                "frames": [
+                  {
+                    "cap": "Toca el botón **＋**.",
+                    "hit": "plus"
+                  },
+                  {
+                    "cap": "Elige **Deep Research** (investigación a fondo).",
+                    "hit": "item:3",
+                    "menu": {
+                      "items": [
+                        "📷 Cámara",
+                        "🖼️ Fotos",
+                        "📎 Archivos",
+                        "🔬 Deep Research"
+                      ],
+                      "pick": 3
+                    }
+                  },
+                  {
+                    "cap": "Escribe qué quieres comparar.",
+                    "hit": "field",
+                    "type": "Compara estas dos escuelas: precio, horario y opiniones."
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "Compara estas dos escuelas: precio, horario y opiniones."
+                  },
+                  {
+                    "cap": "Revisa el plan y toca **Empezar investigación**.",
+                    "hit": "msg",
+                    "ai": "📋 Plan: 1) páginas oficiales 2) horarios 3) opiniones. **Empezar investigación**"
+                  },
+                  {
+                    "cap": "En unos minutos tienes el informe: toca cada fuente para comprobarla.",
+                    "hit": "msg",
+                    "ai": "📄 **Informe listo**, con 18 fuentes."
+                  }
+                ],
+                "live": true
+              },
+              "id": "gemini-m4-tap"
             },
             {
               "type": "quiz",
@@ -4429,7 +5390,10 @@
                     "ok": "Las cosas pudieron cambiar.",
                     "why": "Es vieja: compruébala."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "✅",
+                "rightEmoji": "🔎"
               },
               "id": "gemini-m4-s4"
             },
@@ -4518,27 +5482,6 @@
               "explanation": "¡Muy bien! Criterios, tabla y fecha.",
               "niaHint": "Piensa en lo que te importa, en cómo verlo lado a lado y en de cuándo es cada dato. ¡Inténtalo otra vez!",
               "id": "gemini-m4-s7"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Gemini.\n\nChatGPT y Claude también buscan en internet y hacen investigaciones a fondo con fuentes. La habilidad es la misma: **tus criterios, una tabla y fuentes con fecha**.\n\n**En ChatGPT, ¿cómo pedirías la comparación de las dos escuelas?**",
-              "options": [
-                "Distinto: ChatGPT no busca en internet, solo lo que sabe.",
-                "Igual, pero sin fuentes: ChatGPT nunca te las da.",
-                "Distinto: en ChatGPT hay que pagar para poder comparar.",
-                "Igual: mis criterios, una tabla y fuentes con su fecha."
-              ],
-              "correctIndex": 3,
-              "explanation": "¡Exacto! Lo que aprendiste sirve en cualquier IA que busque en internet.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "ChatGPT también busca en internet.",
-                "ChatGPT también te da los enlaces si se los pides.",
-                "Buscar en internet en ChatGPT es gratis con límites.",
-                null
-              ],
-              "id": "gemini-m4-s8"
             },
             {
               "type": "builder",
@@ -4645,6 +5588,53 @@
                 "text": "Curso A: $120.000 al mes · noches · certificado al terminar.\nCurso B: $95.000 al mes · fines de semana · sin certificado.\nFuente: la página de cada curso, consultada hoy."
               },
               "id": "gemini-m4-s10"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Entre dos planes de celular",
+                    "left": "Una tabla con precio, gigas y llamadas",
+                    "right": "El valor de la página oficial, con la fecha",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Una tabla con precio, gigas y llamadas.",
+                    "why": "Lado a lado, con lo que te importa."
+                  },
+                  {
+                    "text": "Si un trámite subió este año",
+                    "left": "Opciones que no pasen de esa cifra",
+                    "right": "El valor de la página oficial, con la fecha",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "El valor de la página oficial, con la fecha.",
+                    "why": "Lo oficial y vigente."
+                  },
+                  {
+                    "text": "Un viaje con $2.000.000 en total",
+                    "left": "Opciones que no pasen de esa cifra",
+                    "right": "Una tabla con precio, gigas y llamadas",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Opciones que no pasen de esa cifra.",
+                    "why": "Tu límite es tu criterio."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "gemini-m4-repaso"
             },
             {
               "type": "text",
@@ -4701,17 +5691,20 @@
                 {
                   "tag": "01 · TUS COLUMNAS",
                   "title": "Qué hay en cada una",
-                  "text": "A: fecha, B: gasto…"
+                  "text": "A: fecha, B: gasto…",
+                  "emoji": "📅"
                 },
                 {
                   "tag": "02 · TU CÁLCULO",
                   "title": "Qué quieres saber",
-                  "text": "Total, promedio, por mes."
+                  "text": "Total, promedio, por mes.",
+                  "emoji": "2️⃣"
                 },
                 {
                   "tag": "03 · COMPRUEBA",
                   "title": "Una cuenta a mano",
-                  "text": "Si cuadra, sirve."
+                  "text": "Si cuadra, sirve.",
+                  "emoji": "📊"
                 }
               ],
               "level": "Practicar",
@@ -4729,6 +5722,51 @@
                 "Supera el desafío con Nia."
               ],
               "id": "gemini-m5-s1"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en Gemini",
+              "title": "Subir tu hoja de gastos",
+              "content": "Le das tu hoja y le preguntas con tus palabras.",
+              "tap": {
+                "tool": "Gemini",
+                "frames": [
+                  {
+                    "cap": "Toca el botón **＋**.",
+                    "hit": "plus"
+                  },
+                  {
+                    "cap": "Elige **Archivos** y tu hoja.",
+                    "hit": "item:2",
+                    "menu": {
+                      "items": [
+                        "📷 Cámara",
+                        "🖼️ Fotos",
+                        "📎 Archivos"
+                      ],
+                      "pick": 2
+                    }
+                  },
+                  {
+                    "cap": "Pregunta con tus palabras.",
+                    "hit": "field",
+                    "attach": "📊 gastos-comida.xlsx",
+                    "type": "¿Cuánto gasté en comida este mes?"
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "¿Cuánto gasté en comida este mes?"
+                  },
+                  {
+                    "cap": "Te da el total y la fórmula, por si la quieres usar.",
+                    "hit": "msg",
+                    "ai": "Gastaste **$640.000**. En tu hoja, la fórmula es =SUMAR.SI(B:B;\"Comida\";C:C)."
+                  }
+                ],
+                "live": true
+              },
+              "id": "gemini-m5-tap"
             },
             {
               "type": "quiz",
@@ -4811,7 +5849,10 @@
                     "ok": "Cambia cada semana.",
                     "why": "Que se actualice solo: fórmula."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "🧮",
+                "rightEmoji": "💬"
               },
               "id": "gemini-m5-s4"
             },
@@ -4900,27 +5941,6 @@
               "explanation": "¡Muy bien! Columnas, cálculo y comprobar.",
               "niaHint": "Piensa en cómo describes tu hoja, qué pides y cómo lo compruebas. ¡Inténtalo otra vez!",
               "id": "gemini-m5-s7"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Gemini.\n\nChatGPT y Claude también leen tu hoja y te dan fórmulas. **Lo distinto de Gemini:** con un plan de pago, lo usas dentro de Google Sheets sin salir de tu hoja.\n\n**No tienes plan de pago. ¿Puedes pedirle fórmulas a Gemini?**",
-              "options": [
-                "Sí: subo mi hoja al chat de Gemini y se las pido.",
-                "No: las fórmulas solo funcionan dentro de Google Sheets.",
-                "Sí, pero solo si mi hoja es de Google y no de Excel.",
-                "No: para las fórmulas tendría que aprender a programar."
-              ],
-              "correctIndex": 0,
-              "explanation": "¡Exacto! Subes tu hoja, describes tus columnas y pides la fórmula. Igual en cualquier IA.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                null,
-                "En el chat de Gemini también: subes la hoja y describes tus columnas.",
-                "También sirve con archivos de Excel.",
-                "Para eso está la IA: se las pides con palabras."
-              ],
-              "id": "gemini-m5-s8"
             },
             {
               "type": "builder",
@@ -5018,6 +6038,53 @@
                 "text": "Usa =SUMAR.SI(B:B; \"transporte\"; C:C).\nSuma la columna C solo donde la B dice «transporte».\nPara comprobarla, filtra la B por «transporte» y mira el total."
               },
               "id": "gemini-m5-s10"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Saber cuántas veces compraste café",
+                    "left": "Una fórmula con una condición",
+                    "right": "Un gráfico de barras por categoría",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Una fórmula con una condición.",
+                    "why": "Contar solo las filas que cumplen algo."
+                  },
+                  {
+                    "text": "Ver tus gastos de un vistazo",
+                    "left": "Que te explique qué hace cada parte",
+                    "right": "Un gráfico de barras por categoría",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Un gráfico de barras por categoría.",
+                    "why": "Lo ves sin leer números."
+                  },
+                  {
+                    "text": "Entender una fórmula que te pasaron",
+                    "left": "Que te explique qué hace cada parte",
+                    "right": "Una fórmula con una condición",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Que te explique qué hace cada parte.",
+                    "why": "Así sabes si sirve."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "gemini-m5-repaso"
             },
             {
               "type": "text",
@@ -5067,17 +6134,20 @@
                 {
                   "tag": "01 · TUS COLUMNAS",
                   "title": "Qué hay en cada una",
-                  "text": "A: fecha, B: gasto…"
+                  "text": "A: fecha, B: gasto…",
+                  "emoji": "📅"
                 },
                 {
                   "tag": "02 · TU CÁLCULO",
                   "title": "Qué quieres saber",
-                  "text": "Total, promedio, por mes."
+                  "text": "Total, promedio, por mes.",
+                  "emoji": "2️⃣"
                 },
                 {
                   "tag": "03 · COMPRUEBA",
                   "title": "Una cuenta a mano",
-                  "text": "Si cuadra, sirve."
+                  "text": "Si cuadra, sirve.",
+                  "emoji": "📊"
                 }
               ],
               "level": "Practicar",
@@ -5095,6 +6165,51 @@
                 "Supera el desafío con Nia."
               ],
               "id": "gemini-m5-s1"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en Gemini",
+              "title": "Subir tu hoja de gastos",
+              "content": "Le das tu hoja y le preguntas con tus palabras.",
+              "tap": {
+                "tool": "Gemini",
+                "frames": [
+                  {
+                    "cap": "Toca el botón **＋**.",
+                    "hit": "plus"
+                  },
+                  {
+                    "cap": "Elige **Archivos** y tu hoja.",
+                    "hit": "item:2",
+                    "menu": {
+                      "items": [
+                        "📷 Cámara",
+                        "🖼️ Fotos",
+                        "📎 Archivos"
+                      ],
+                      "pick": 2
+                    }
+                  },
+                  {
+                    "cap": "Pregunta con tus palabras.",
+                    "hit": "field",
+                    "attach": "📊 gastos-comida.xlsx",
+                    "type": "¿Cuánto gasté en comida este mes?"
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "¿Cuánto gasté en comida este mes?"
+                  },
+                  {
+                    "cap": "Te da el total y la fórmula, por si la quieres usar.",
+                    "hit": "msg",
+                    "ai": "Gastaste **$640.000**. En tu hoja, la fórmula es =SUMAR.SI(B:B;\"Comida\";C:C)."
+                  }
+                ],
+                "live": true
+              },
+              "id": "gemini-m5-tap"
             },
             {
               "type": "quiz",
@@ -5177,7 +6292,10 @@
                     "ok": "Cambia cada semana.",
                     "why": "Que se actualice solo: fórmula."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "🧮",
+                "rightEmoji": "💬"
               },
               "id": "gemini-m5-s4"
             },
@@ -5266,27 +6384,6 @@
               "explanation": "¡Muy bien! Columnas, cálculo y comprobar.",
               "niaHint": "Piensa en cómo describes tu hoja, qué pides y cómo lo compruebas. ¡Inténtalo otra vez!",
               "id": "gemini-m5-s7"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Gemini.\n\nChatGPT y Claude también leen tu hoja y te dan fórmulas. **Lo distinto de Gemini:** con un plan de pago, lo usas dentro de Google Sheets sin salir de tu hoja.\n\n**No tienes plan de pago. ¿Puedes pedirle fórmulas a Gemini?**",
-              "options": [
-                "Sí: subo mi hoja al chat de Gemini y se las pido.",
-                "No: las fórmulas solo funcionan dentro de Google Sheets.",
-                "Sí, pero solo si mi hoja es de Google y no de Excel.",
-                "No: para las fórmulas tendría que aprender a programar."
-              ],
-              "correctIndex": 0,
-              "explanation": "¡Exacto! Subes tu hoja, describes tus columnas y pides la fórmula. Igual en cualquier IA.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                null,
-                "En el chat de Gemini también: subes la hoja y describes tus columnas.",
-                "También sirve con archivos de Excel.",
-                "Para eso está la IA: se las pides con palabras."
-              ],
-              "id": "gemini-m5-s8"
             },
             {
               "type": "builder",
@@ -5384,6 +6481,53 @@
                 "text": "Usa =SUMAR.SI(B:B; \"transporte\"; C:C).\nSuma la columna C solo donde la B dice «transporte».\nPara comprobarla, filtra la B por «transporte» y mira el total."
               },
               "id": "gemini-m5-s10"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Saber cuántas veces compraste café",
+                    "left": "Una fórmula con una condición",
+                    "right": "Un gráfico de barras por categoría",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Una fórmula con una condición.",
+                    "why": "Contar solo las filas que cumplen algo."
+                  },
+                  {
+                    "text": "Ver tus gastos de un vistazo",
+                    "left": "Que te explique qué hace cada parte",
+                    "right": "Un gráfico de barras por categoría",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Un gráfico de barras por categoría.",
+                    "why": "Lo ves sin leer números."
+                  },
+                  {
+                    "text": "Entender una fórmula que te pasaron",
+                    "left": "Que te explique qué hace cada parte",
+                    "right": "Una fórmula con una condición",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Que te explique qué hace cada parte.",
+                    "why": "Así sabes si sirve."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "gemini-m5-repaso"
             },
             {
               "type": "text",
@@ -5433,17 +6577,20 @@
                 {
                   "tag": "01 · TUS COLUMNAS",
                   "title": "Qué hay en cada una",
-                  "text": "A: fecha, B: gasto…"
+                  "text": "A: fecha, B: gasto…",
+                  "emoji": "📅"
                 },
                 {
                   "tag": "02 · TU CÁLCULO",
                   "title": "Qué quieres saber",
-                  "text": "Total, promedio, por mes."
+                  "text": "Total, promedio, por mes.",
+                  "emoji": "2️⃣"
                 },
                 {
                   "tag": "03 · COMPRUEBA",
                   "title": "Una cuenta a mano",
-                  "text": "Si cuadra, sirve."
+                  "text": "Si cuadra, sirve.",
+                  "emoji": "📊"
                 }
               ],
               "level": "Practicar",
@@ -5461,6 +6608,51 @@
                 "Supera el desafío con Nia."
               ],
               "id": "gemini-m5-s1"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en Gemini",
+              "title": "Subir tu hoja de gastos",
+              "content": "Le das tu hoja y le preguntas con tus palabras.",
+              "tap": {
+                "tool": "Gemini",
+                "frames": [
+                  {
+                    "cap": "Toca el botón **＋**.",
+                    "hit": "plus"
+                  },
+                  {
+                    "cap": "Elige **Archivos** y tu hoja.",
+                    "hit": "item:2",
+                    "menu": {
+                      "items": [
+                        "📷 Cámara",
+                        "🖼️ Fotos",
+                        "📎 Archivos"
+                      ],
+                      "pick": 2
+                    }
+                  },
+                  {
+                    "cap": "Pregunta con tus palabras.",
+                    "hit": "field",
+                    "attach": "📊 gastos-comida.xlsx",
+                    "type": "¿Cuánto gasté en comida este mes?"
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "¿Cuánto gasté en comida este mes?"
+                  },
+                  {
+                    "cap": "Te da el total y la fórmula, por si la quieres usar.",
+                    "hit": "msg",
+                    "ai": "Gastaste **$640.000**. En tu hoja, la fórmula es =SUMAR.SI(B:B;\"Comida\";C:C)."
+                  }
+                ],
+                "live": true
+              },
+              "id": "gemini-m5-tap"
             },
             {
               "type": "quiz",
@@ -5543,7 +6735,10 @@
                     "ok": "Cambia cada semana.",
                     "why": "Que se actualice solo: fórmula."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "🧮",
+                "rightEmoji": "💬"
               },
               "id": "gemini-m5-s4"
             },
@@ -5632,27 +6827,6 @@
               "explanation": "¡Muy bien! Columnas, cálculo y comprobar.",
               "niaHint": "Piensa en cómo describes tu hoja, qué pides y cómo lo compruebas. ¡Inténtalo otra vez!",
               "id": "gemini-m5-s7"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Gemini.\n\nChatGPT y Claude también leen tu hoja y te dan fórmulas. **Lo distinto de Gemini:** con un plan de pago, lo usas dentro de Google Sheets sin salir de tu hoja.\n\n**No tienes plan de pago. ¿Puedes pedirle fórmulas a Gemini?**",
-              "options": [
-                "Sí: subo mi hoja al chat de Gemini y se las pido.",
-                "No: las fórmulas solo funcionan dentro de Google Sheets.",
-                "Sí, pero solo si mi hoja es de Google y no de Excel.",
-                "No: para las fórmulas tendría que aprender a programar."
-              ],
-              "correctIndex": 0,
-              "explanation": "¡Exacto! Subes tu hoja, describes tus columnas y pides la fórmula. Igual en cualquier IA.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                null,
-                "En el chat de Gemini también: subes la hoja y describes tus columnas.",
-                "También sirve con archivos de Excel.",
-                "Para eso está la IA: se las pides con palabras."
-              ],
-              "id": "gemini-m5-s8"
             },
             {
               "type": "builder",
@@ -5750,6 +6924,53 @@
                 "text": "Usa =SUMAR.SI(B:B; \"transporte\"; C:C).\nSuma la columna C solo donde la B dice «transporte».\nPara comprobarla, filtra la B por «transporte» y mira el total."
               },
               "id": "gemini-m5-s10"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Saber cuántas veces compraste café",
+                    "left": "Una fórmula con una condición",
+                    "right": "Un gráfico de barras por categoría",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Una fórmula con una condición.",
+                    "why": "Contar solo las filas que cumplen algo."
+                  },
+                  {
+                    "text": "Ver tus gastos de un vistazo",
+                    "left": "Que te explique qué hace cada parte",
+                    "right": "Un gráfico de barras por categoría",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Un gráfico de barras por categoría.",
+                    "why": "Lo ves sin leer números."
+                  },
+                  {
+                    "text": "Entender una fórmula que te pasaron",
+                    "left": "Que te explique qué hace cada parte",
+                    "right": "Una fórmula con una condición",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Que te explique qué hace cada parte.",
+                    "why": "Así sabes si sirve."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "gemini-m5-repaso"
             },
             {
               "type": "text",
@@ -5806,17 +7027,20 @@
                 {
                   "tag": "01 · QUÉ CAMBIA",
                   "title": "Solo eso",
-                  "text": "El fondo, la luz, un objeto."
+                  "text": "El fondo, la luz, un objeto.",
+                  "emoji": "💡"
                 },
                 {
                   "tag": "02 · QUÉ SE QUEDA",
                   "title": "Dilo siempre",
-                  "text": "Cara, ropa, tamaño, etiqueta."
+                  "text": "Cara, ropa, tamaño, etiqueta.",
+                  "emoji": "2️⃣"
                 },
                 {
                   "tag": "03 · MOVIMIENTO",
                   "title": "De foto a video",
-                  "text": "Con Veo, de pago."
+                  "text": "Con Veo, de pago.",
+                  "emoji": "📷"
                 }
               ],
               "level": "Dominar",
@@ -5834,6 +7058,51 @@
                 "Supera el desafío con Nia."
               ],
               "id": "gemini-m6-s1"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en Gemini",
+              "title": "Editar tu foto",
+              "content": "Subes tu foto y pides un cambio sin que cambie tu cara.",
+              "tap": {
+                "tool": "Gemini",
+                "frames": [
+                  {
+                    "cap": "Toca el botón **＋**.",
+                    "hit": "plus"
+                  },
+                  {
+                    "cap": "Elige **Fotos** y tu foto.",
+                    "hit": "item:1",
+                    "menu": {
+                      "items": [
+                        "📷 Cámara",
+                        "🖼️ Fotos",
+                        "📎 Archivos"
+                      ],
+                      "pick": 1
+                    }
+                  },
+                  {
+                    "cap": "Pide el cambio y lo que no se toca.",
+                    "hit": "field",
+                    "attach": "🤳 mi-foto.jpg",
+                    "type": "Cambia solo el fondo por una pared clara. No cambies mi cara."
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "Cambia solo el fondo por una pared clara. No cambies mi cara."
+                  },
+                  {
+                    "cap": "Compara las dos fotos: tu cara debe verse igual.",
+                    "hit": "msg",
+                    "ai": "🖼️ Aquí está. Solo cambié el fondo."
+                  }
+                ],
+                "live": true
+              },
+              "id": "gemini-m6-tap"
             },
             {
               "type": "quiz",
@@ -5926,7 +7195,10 @@
                     "ok": "Quien compra debe ver lo que recibe.",
                     "why": "El tamaño se queda igual."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "📌",
+                "rightEmoji": "🔄"
               },
               "gallery": [
                 {
@@ -6030,27 +7302,6 @@
               "id": "gemini-m6-s7"
             },
             {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Gemini.\n\nChatGPT también edita tus fotos. **Lo distinto de Gemini:** está pensado para mantener igual a la persona en varias ediciones seguidas y, con Veo (de pago), convierte tu foto en video.\n\n**Quieres cambiar el fondo de tu foto, pero esta vez en ChatGPT. ¿Qué escribes?**",
-              "options": [
-                "Lo mismo: qué cambia y que no toque mi cara ni mi ropa.",
-                "Solo «cambia el fondo»: ChatGPT ya sabe qué debe mantener.",
-                "Nada: en ChatGPT no se pueden editar las fotos que son tuyas.",
-                "Que cree una persona parecida a mí en el lugar nuevo."
-              ],
-              "correctIndex": 0,
-              "explanation": "¡Exacto! Qué cambia y qué se queda igual: funciona en cualquier IA que edite fotos.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                null,
-                "Ninguna IA adivina: di también qué se queda igual.",
-                "ChatGPT también edita tus fotos.",
-                "Así ya no serías tú: pide editar tu foto."
-              ],
-              "id": "gemini-m6-s8"
-            },
-            {
               "type": "builder",
               "title": "Arma tu prompt",
               "instruction": "Tu situación: tienes una foto de tu familia en el parque, pero detrás pasó una persona desconocida. Quieres quitarla.",
@@ -6146,6 +7397,53 @@
                 "text": "¡Listo! Te puse en un café con luz de mañana. Tu cara, tu pelo y tu ropa están igual. ¿Quieres probar otro lugar?"
               },
               "id": "gemini-m6-s10"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Ponerte en otro lugar",
+                    "left": "«No cambies mi cara ni mi ropa»",
+                    "right": "«Borra solo a esa persona; lo demás, igual»",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "«No cambies mi cara ni mi ropa».",
+                    "why": "Así sigues siendo tú."
+                  },
+                  {
+                    "text": "Quitar a alguien que pasa por detrás",
+                    "left": "«Mantén su tamaño y su etiqueta»",
+                    "right": "«Borra solo a esa persona; lo demás, igual»",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "«Borra solo a esa persona; lo demás, igual».",
+                    "why": "Solo eso, nada más."
+                  },
+                  {
+                    "text": "Que tu producto se vea real",
+                    "left": "«Mantén su tamaño y su etiqueta»",
+                    "right": "«No cambies mi cara ni mi ropa»",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "«Mantén su tamaño y su etiqueta».",
+                    "why": "Quien compra ve lo que recibe."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "gemini-m6-repaso"
             },
             {
               "type": "text",
@@ -6195,17 +7493,20 @@
                 {
                   "tag": "01 · QUÉ CAMBIA",
                   "title": "Solo eso",
-                  "text": "El fondo, la luz, un objeto."
+                  "text": "El fondo, la luz, un objeto.",
+                  "emoji": "💡"
                 },
                 {
                   "tag": "02 · QUÉ SE QUEDA",
                   "title": "Dilo siempre",
-                  "text": "Cara, ropa, tamaño, etiqueta."
+                  "text": "Cara, ropa, tamaño, etiqueta.",
+                  "emoji": "2️⃣"
                 },
                 {
                   "tag": "03 · MOVIMIENTO",
                   "title": "De foto a video",
-                  "text": "Con Veo, de pago."
+                  "text": "Con Veo, de pago.",
+                  "emoji": "📷"
                 }
               ],
               "level": "Dominar",
@@ -6223,6 +7524,51 @@
                 "Supera el desafío con Nia."
               ],
               "id": "gemini-m6-s1"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en Gemini",
+              "title": "Editar tu foto",
+              "content": "Subes tu foto y pides un cambio sin que cambie tu cara.",
+              "tap": {
+                "tool": "Gemini",
+                "frames": [
+                  {
+                    "cap": "Toca el botón **＋**.",
+                    "hit": "plus"
+                  },
+                  {
+                    "cap": "Elige **Fotos** y tu foto.",
+                    "hit": "item:1",
+                    "menu": {
+                      "items": [
+                        "📷 Cámara",
+                        "🖼️ Fotos",
+                        "📎 Archivos"
+                      ],
+                      "pick": 1
+                    }
+                  },
+                  {
+                    "cap": "Pide el cambio y lo que no se toca.",
+                    "hit": "field",
+                    "attach": "🤳 mi-foto.jpg",
+                    "type": "Cambia solo el fondo por una pared clara. No cambies mi cara."
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "Cambia solo el fondo por una pared clara. No cambies mi cara."
+                  },
+                  {
+                    "cap": "Compara las dos fotos: tu cara debe verse igual.",
+                    "hit": "msg",
+                    "ai": "🖼️ Aquí está. Solo cambié el fondo."
+                  }
+                ],
+                "live": true
+              },
+              "id": "gemini-m6-tap"
             },
             {
               "type": "quiz",
@@ -6315,7 +7661,10 @@
                     "ok": "Quien compra debe ver lo que recibe.",
                     "why": "El tamaño se queda igual."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "📌",
+                "rightEmoji": "🔄"
               },
               "gallery": [
                 {
@@ -6419,27 +7768,6 @@
               "id": "gemini-m6-s7"
             },
             {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Gemini.\n\nChatGPT también edita tus fotos. **Lo distinto de Gemini:** está pensado para mantener igual a la persona en varias ediciones seguidas y, con Veo (de pago), convierte tu foto en video.\n\n**Quieres cambiar el fondo de tu foto, pero esta vez en ChatGPT. ¿Qué escribes?**",
-              "options": [
-                "Lo mismo: qué cambia y que no toque mi cara ni mi ropa.",
-                "Solo «cambia el fondo»: ChatGPT ya sabe qué debe mantener.",
-                "Nada: en ChatGPT no se pueden editar las fotos que son tuyas.",
-                "Que cree una persona parecida a mí en el lugar nuevo."
-              ],
-              "correctIndex": 0,
-              "explanation": "¡Exacto! Qué cambia y qué se queda igual: funciona en cualquier IA que edite fotos.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                null,
-                "Ninguna IA adivina: di también qué se queda igual.",
-                "ChatGPT también edita tus fotos.",
-                "Así ya no serías tú: pide editar tu foto."
-              ],
-              "id": "gemini-m6-s8"
-            },
-            {
               "type": "builder",
               "title": "Arma tu prompt",
               "instruction": "Tu situación: tienes una foto de tu familia en el parque, pero detrás pasó una persona desconocida. Quieres quitarla.",
@@ -6535,6 +7863,53 @@
                 "text": "¡Listo! Te puse en un café con luz de mañana. Tu cara, tu pelo y tu ropa están igual. ¿Quieres probar otro lugar?"
               },
               "id": "gemini-m6-s10"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Ponerte en otro lugar",
+                    "left": "«No cambies mi cara ni mi ropa»",
+                    "right": "«Borra solo a esa persona; lo demás, igual»",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "«No cambies mi cara ni mi ropa».",
+                    "why": "Así sigues siendo tú."
+                  },
+                  {
+                    "text": "Quitar a alguien que pasa por detrás",
+                    "left": "«Mantén su tamaño y su etiqueta»",
+                    "right": "«Borra solo a esa persona; lo demás, igual»",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "«Borra solo a esa persona; lo demás, igual».",
+                    "why": "Solo eso, nada más."
+                  },
+                  {
+                    "text": "Que tu producto se vea real",
+                    "left": "«Mantén su tamaño y su etiqueta»",
+                    "right": "«No cambies mi cara ni mi ropa»",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "«Mantén su tamaño y su etiqueta».",
+                    "why": "Quien compra ve lo que recibe."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "gemini-m6-repaso"
             },
             {
               "type": "text",
@@ -6584,17 +7959,20 @@
                 {
                   "tag": "01 · QUÉ CAMBIA",
                   "title": "Solo eso",
-                  "text": "El fondo, la luz, un objeto."
+                  "text": "El fondo, la luz, un objeto.",
+                  "emoji": "💡"
                 },
                 {
                   "tag": "02 · QUÉ SE QUEDA",
                   "title": "Dilo siempre",
-                  "text": "Cara, ropa, tamaño, etiqueta."
+                  "text": "Cara, ropa, tamaño, etiqueta.",
+                  "emoji": "2️⃣"
                 },
                 {
                   "tag": "03 · MOVIMIENTO",
                   "title": "De foto a video",
-                  "text": "Con Veo, de pago."
+                  "text": "Con Veo, de pago.",
+                  "emoji": "📷"
                 }
               ],
               "level": "Dominar",
@@ -6612,6 +7990,51 @@
                 "Supera el desafío con Nia."
               ],
               "id": "gemini-m6-s1"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en Gemini",
+              "title": "Editar tu foto",
+              "content": "Subes tu foto y pides un cambio sin que cambie tu cara.",
+              "tap": {
+                "tool": "Gemini",
+                "frames": [
+                  {
+                    "cap": "Toca el botón **＋**.",
+                    "hit": "plus"
+                  },
+                  {
+                    "cap": "Elige **Fotos** y tu foto.",
+                    "hit": "item:1",
+                    "menu": {
+                      "items": [
+                        "📷 Cámara",
+                        "🖼️ Fotos",
+                        "📎 Archivos"
+                      ],
+                      "pick": 1
+                    }
+                  },
+                  {
+                    "cap": "Pide el cambio y lo que no se toca.",
+                    "hit": "field",
+                    "attach": "🤳 mi-foto.jpg",
+                    "type": "Cambia solo el fondo por una pared clara. No cambies mi cara."
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "Cambia solo el fondo por una pared clara. No cambies mi cara."
+                  },
+                  {
+                    "cap": "Compara las dos fotos: tu cara debe verse igual.",
+                    "hit": "msg",
+                    "ai": "🖼️ Aquí está. Solo cambié el fondo."
+                  }
+                ],
+                "live": true
+              },
+              "id": "gemini-m6-tap"
             },
             {
               "type": "quiz",
@@ -6704,7 +8127,10 @@
                     "ok": "Quien compra debe ver lo que recibe.",
                     "why": "El tamaño se queda igual."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "📌",
+                "rightEmoji": "🔄"
               },
               "gallery": [
                 {
@@ -6808,27 +8234,6 @@
               "id": "gemini-m6-s7"
             },
             {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Gemini.\n\nChatGPT también edita tus fotos. **Lo distinto de Gemini:** está pensado para mantener igual a la persona en varias ediciones seguidas y, con Veo (de pago), convierte tu foto en video.\n\n**Quieres cambiar el fondo de tu foto, pero esta vez en ChatGPT. ¿Qué escribes?**",
-              "options": [
-                "Lo mismo: qué cambia y que no toque mi cara ni mi ropa.",
-                "Solo «cambia el fondo»: ChatGPT ya sabe qué debe mantener.",
-                "Nada: en ChatGPT no se pueden editar las fotos que son tuyas.",
-                "Que cree una persona parecida a mí en el lugar nuevo."
-              ],
-              "correctIndex": 0,
-              "explanation": "¡Exacto! Qué cambia y qué se queda igual: funciona en cualquier IA que edite fotos.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                null,
-                "Ninguna IA adivina: di también qué se queda igual.",
-                "ChatGPT también edita tus fotos.",
-                "Así ya no serías tú: pide editar tu foto."
-              ],
-              "id": "gemini-m6-s8"
-            },
-            {
               "type": "builder",
               "title": "Arma tu prompt",
               "instruction": "Tu situación: tienes una foto de tu familia en el parque, pero detrás pasó una persona desconocida. Quieres quitarla.",
@@ -6924,6 +8329,53 @@
                 "text": "¡Listo! Te puse en un café con luz de mañana. Tu cara, tu pelo y tu ropa están igual. ¿Quieres probar otro lugar?"
               },
               "id": "gemini-m6-s10"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Ponerte en otro lugar",
+                    "left": "«No cambies mi cara ni mi ropa»",
+                    "right": "«Borra solo a esa persona; lo demás, igual»",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "«No cambies mi cara ni mi ropa».",
+                    "why": "Así sigues siendo tú."
+                  },
+                  {
+                    "text": "Quitar a alguien que pasa por detrás",
+                    "left": "«Mantén su tamaño y su etiqueta»",
+                    "right": "«Borra solo a esa persona; lo demás, igual»",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "«Borra solo a esa persona; lo demás, igual».",
+                    "why": "Solo eso, nada más."
+                  },
+                  {
+                    "text": "Que tu producto se vea real",
+                    "left": "«Mantén su tamaño y su etiqueta»",
+                    "right": "«No cambies mi cara ni mi ropa»",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "«Mantén su tamaño y su etiqueta».",
+                    "why": "Quien compra ve lo que recibe."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "gemini-m6-repaso"
             },
             {
               "type": "text",
@@ -6980,17 +8432,20 @@
                 {
                   "tag": "01 · TUS FUENTES",
                   "title": "Solo lo tuyo",
-                  "text": "Tus apuntes, tu manual."
+                  "text": "Tus apuntes, tu manual.",
+                  "emoji": "1️⃣"
                 },
                 {
                   "tag": "02 · PREGUNTA",
                   "title": "Con citas",
-                  "text": "Cada respuesta dice de dónde."
+                  "text": "Cada respuesta dice de dónde.",
+                  "emoji": "🔗"
                 },
                 {
                   "tag": "03 · PRACTICA",
                   "title": "Que te pregunte",
-                  "text": "Así se te queda."
+                  "text": "Así se te queda.",
+                  "emoji": "3️⃣"
                 }
               ],
               "level": "Dominar",
@@ -7010,6 +8465,52 @@
               "id": "gemini-m7-s1",
               "badge": "Gemini",
               "badgeImage": "ruta-gemini"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en NotebookLM",
+              "title": "NotebookLM",
+              "content": "Tu cuaderno con tus propios papeles: responde solo con lo que le subes.",
+              "tap": {
+                "tool": "NotebookLM",
+                "frames": [
+                  {
+                    "cap": "Entra a **notebooklm.google.com** con tu cuenta de Google.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "📓",
+                      "title": "NotebookLM",
+                      "text": "＋ Crear cuaderno"
+                    }
+                  },
+                  {
+                    "cap": "Toca **＋ Crear cuaderno** y sube tus papeles.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "📄",
+                      "title": "Fuentes",
+                      "text": "manual-lavadora.pdf · indicaciones-médico.pdf"
+                    }
+                  },
+                  {
+                    "cap": "Pregunta lo que necesites.",
+                    "hit": "field",
+                    "type": "¿Qué programa uso para la ropa delicada?"
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "¿Qué programa uso para la ropa delicada?"
+                  },
+                  {
+                    "cap": "Toca el número **[1]** para ver de qué página lo sacó.",
+                    "hit": "msg",
+                    "ai": "Usa el programa **Delicado a 30 °C** [1]."
+                  }
+                ],
+                "live": true
+              },
+              "id": "gemini-m7-tap"
             },
             {
               "type": "quiz",
@@ -7100,7 +8601,10 @@
                     "ok": "Eso no se sube a una IA.",
                     "why": "No sirve para estudiar y te expone."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "⬆️",
+                "rightEmoji": "🔒"
               },
               "id": "gemini-m7-s4"
             },
@@ -7189,27 +8693,6 @@
               "explanation": "¡Muy bien! Tus fuentes, la cita y la práctica.",
               "niaHint": "Piensa en qué subes, qué revisas y cómo practicas. ¡Inténtalo otra vez!",
               "id": "gemini-m7-s7"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Gemini.\n\nEn ChatGPT y Claude, un Proyecto con tus documentos hace algo parecido. **Lo distinto de NotebookLM:** responde solo con tus fuentes, cita cada frase y te prepara audio, tarjetas y preguntas.\n\n**Quieres estudiar solo con lo que dice tu manual, con citas. ¿Qué te conviene?**",
-              "options": [
-                "NotebookLM: responde con tus fuentes y cita cada frase.",
-                "Cualquier IA, sin subir nada: todas saben lo de tu manual.",
-                "Buscar en internet: ahí estará tu manual completo.",
-                "Un chat temporal, para que no guarde tus apuntes."
-              ],
-              "correctIndex": 0,
-              "explanation": "¡Exacto! Para estudiar con tus fuentes y citas, NotebookLM. La habilidad, igual en cualquier IA: tus fuentes y que te pregunte.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                null,
-                "Sin tu manual, responde con lo que sabe en general.",
-                "Tu manual es tuyo: súbelo.",
-                "Sin tus apuntes no puede estudiar contigo."
-              ],
-              "id": "gemini-m7-s8"
             },
             {
               "type": "builder",
@@ -7307,6 +8790,53 @@
                 "text": "1. ¿Qué es lo primero que haces ante una persona inconsciente? (pág. 3)\n2. ¿Cuántas compresiones por minuto se hacen en la RCP? (pág. 7)\n…Responde la primera y te digo si vas bien."
               },
               "id": "gemini-m7-s10"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Tienes media hora en el bus",
+                    "left": "Un resumen en audio para escuchar",
+                    "right": "Que te lo explique con un ejemplo",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Un resumen en audio para escuchar.",
+                    "why": "Estudias sin leer."
+                  },
+                  {
+                    "text": "No entiendes un tema",
+                    "left": "Preguntas de práctica sobre todo",
+                    "right": "Que te lo explique con un ejemplo",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Que te lo explique con un ejemplo.",
+                    "why": "Otra forma de verlo."
+                  },
+                  {
+                    "text": "Mañana es la prueba",
+                    "left": "Preguntas de práctica sobre todo",
+                    "right": "Un resumen en audio para escuchar",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Preguntas de práctica sobre todo.",
+                    "why": "Practica como en la prueba."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "gemini-m7-repaso"
             },
             {
               "type": "text",
@@ -7362,17 +8892,20 @@
                 {
                   "tag": "01 · TUS FUENTES",
                   "title": "Solo lo tuyo",
-                  "text": "Tus apuntes, tu manual."
+                  "text": "Tus apuntes, tu manual.",
+                  "emoji": "1️⃣"
                 },
                 {
                   "tag": "02 · PREGUNTA",
                   "title": "Con citas",
-                  "text": "Cada respuesta dice de dónde."
+                  "text": "Cada respuesta dice de dónde.",
+                  "emoji": "🔗"
                 },
                 {
                   "tag": "03 · PRACTICA",
                   "title": "Que te pregunte",
-                  "text": "Así se te queda."
+                  "text": "Así se te queda.",
+                  "emoji": "3️⃣"
                 }
               ],
               "level": "Dominar",
@@ -7392,6 +8925,52 @@
               "id": "gemini-m7-s1",
               "badge": "Gemini",
               "badgeImage": "ruta-gemini"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en NotebookLM",
+              "title": "NotebookLM",
+              "content": "Tu cuaderno con tus propios papeles: responde solo con lo que le subes.",
+              "tap": {
+                "tool": "NotebookLM",
+                "frames": [
+                  {
+                    "cap": "Entra a **notebooklm.google.com** con tu cuenta de Google.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "📓",
+                      "title": "NotebookLM",
+                      "text": "＋ Crear cuaderno"
+                    }
+                  },
+                  {
+                    "cap": "Toca **＋ Crear cuaderno** y sube tus papeles.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "📄",
+                      "title": "Fuentes",
+                      "text": "manual-lavadora.pdf · indicaciones-médico.pdf"
+                    }
+                  },
+                  {
+                    "cap": "Pregunta lo que necesites.",
+                    "hit": "field",
+                    "type": "¿Qué programa uso para la ropa delicada?"
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "¿Qué programa uso para la ropa delicada?"
+                  },
+                  {
+                    "cap": "Toca el número **[1]** para ver de qué página lo sacó.",
+                    "hit": "msg",
+                    "ai": "Usa el programa **Delicado a 30 °C** [1]."
+                  }
+                ],
+                "live": true
+              },
+              "id": "gemini-m7-tap"
             },
             {
               "type": "quiz",
@@ -7482,7 +9061,10 @@
                     "ok": "Eso no se sube a una IA.",
                     "why": "No sirve para estudiar y te expone."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "⬆️",
+                "rightEmoji": "🔒"
               },
               "id": "gemini-m7-s4"
             },
@@ -7571,27 +9153,6 @@
               "explanation": "¡Muy bien! Tus fuentes, la cita y la práctica.",
               "niaHint": "Piensa en qué subes, qué revisas y cómo practicas. ¡Inténtalo otra vez!",
               "id": "gemini-m7-s7"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Gemini.\n\nEn ChatGPT y Claude, un Proyecto con tus documentos hace algo parecido. **Lo distinto de NotebookLM:** responde solo con tus fuentes, cita cada frase y te prepara audio, tarjetas y preguntas.\n\n**Quieres estudiar solo con lo que dice tu manual, con citas. ¿Qué te conviene?**",
-              "options": [
-                "NotebookLM: responde con tus fuentes y cita cada frase.",
-                "Cualquier IA, sin subir nada: todas saben lo de tu manual.",
-                "Buscar en internet: ahí estará tu manual completo.",
-                "Un chat temporal, para que no guarde tus apuntes."
-              ],
-              "correctIndex": 0,
-              "explanation": "¡Exacto! Para estudiar con tus fuentes y citas, NotebookLM. La habilidad, igual en cualquier IA: tus fuentes y que te pregunte.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                null,
-                "Sin tu manual, responde con lo que sabe en general.",
-                "Tu manual es tuyo: súbelo.",
-                "Sin tus apuntes no puede estudiar contigo."
-              ],
-              "id": "gemini-m7-s8"
             },
             {
               "type": "builder",
@@ -7689,6 +9250,53 @@
                 "text": "1. ¿Qué es lo primero que haces ante una persona inconsciente? (pág. 3)\n2. ¿Cuántas compresiones por minuto se hacen en la RCP? (pág. 7)\n…Responde la primera y te digo si vas bien."
               },
               "id": "gemini-m7-s10"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Tienes media hora en el bus",
+                    "left": "Un resumen en audio para escuchar",
+                    "right": "Que te lo explique con un ejemplo",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Un resumen en audio para escuchar.",
+                    "why": "Estudias sin leer."
+                  },
+                  {
+                    "text": "No entiendes un tema",
+                    "left": "Preguntas de práctica sobre todo",
+                    "right": "Que te lo explique con un ejemplo",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Que te lo explique con un ejemplo.",
+                    "why": "Otra forma de verlo."
+                  },
+                  {
+                    "text": "Mañana es la prueba",
+                    "left": "Preguntas de práctica sobre todo",
+                    "right": "Un resumen en audio para escuchar",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Preguntas de práctica sobre todo.",
+                    "why": "Practica como en la prueba."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "gemini-m7-repaso"
             },
             {
               "type": "text",
@@ -7744,17 +9352,20 @@
                 {
                   "tag": "01 · TUS FUENTES",
                   "title": "Solo lo tuyo",
-                  "text": "Tus apuntes, tu manual."
+                  "text": "Tus apuntes, tu manual.",
+                  "emoji": "1️⃣"
                 },
                 {
                   "tag": "02 · PREGUNTA",
                   "title": "Con citas",
-                  "text": "Cada respuesta dice de dónde."
+                  "text": "Cada respuesta dice de dónde.",
+                  "emoji": "🔗"
                 },
                 {
                   "tag": "03 · PRACTICA",
                   "title": "Que te pregunte",
-                  "text": "Así se te queda."
+                  "text": "Así se te queda.",
+                  "emoji": "3️⃣"
                 }
               ],
               "level": "Dominar",
@@ -7774,6 +9385,52 @@
               "id": "gemini-m7-s1",
               "badge": "Gemini",
               "badgeImage": "ruta-gemini"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en NotebookLM",
+              "title": "NotebookLM",
+              "content": "Tu cuaderno con tus propios papeles: responde solo con lo que le subes.",
+              "tap": {
+                "tool": "NotebookLM",
+                "frames": [
+                  {
+                    "cap": "Entra a **notebooklm.google.com** con tu cuenta de Google.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "📓",
+                      "title": "NotebookLM",
+                      "text": "＋ Crear cuaderno"
+                    }
+                  },
+                  {
+                    "cap": "Toca **＋ Crear cuaderno** y sube tus papeles.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "📄",
+                      "title": "Fuentes",
+                      "text": "manual-lavadora.pdf · indicaciones-médico.pdf"
+                    }
+                  },
+                  {
+                    "cap": "Pregunta lo que necesites.",
+                    "hit": "field",
+                    "type": "¿Qué programa uso para la ropa delicada?"
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "¿Qué programa uso para la ropa delicada?"
+                  },
+                  {
+                    "cap": "Toca el número **[1]** para ver de qué página lo sacó.",
+                    "hit": "msg",
+                    "ai": "Usa el programa **Delicado a 30 °C** [1]."
+                  }
+                ],
+                "live": true
+              },
+              "id": "gemini-m7-tap"
             },
             {
               "type": "quiz",
@@ -7826,7 +9483,7 @@
             {
               "type": "text",
               "title": "¿Lo subes?",
-              "content": "Preparas la entrevista para un trabajo nuevo. ¿Qué subirías a tu cuaderno de NotebookLM?",
+              "content": "Vas a empezar un curso de cocina. ¿Qué subirías a tu cuaderno de NotebookLM?",
               "chip": "Práctica",
               "swipe": {
                 "question": "¿Lo subes?",
@@ -7835,15 +9492,15 @@
                 "done": "Sube lo que te ayuda a prepararte; nunca contraseñas ni datos bancarios.",
                 "cards": [
                   {
-                    "text": "La descripción del puesto",
+                    "text": "El programa del curso",
                     "side": "left",
-                    "ok": "Es lo que te van a preguntar.",
+                    "ok": "Es lo que vas a aprender.",
                     "why": "Te ayuda a prepararte."
                   },
                   {
-                    "text": "Tu hoja de vida",
+                    "text": "Tus recetas de siempre",
                     "side": "left",
-                    "ok": "Así practicas cómo contar tu experiencia.",
+                    "ok": "Así relacionas lo nuevo con lo que ya sabes.",
                     "why": "Te ayuda a prepararte."
                   },
                   {
@@ -7853,18 +9510,21 @@
                     "why": "No sirve para estudiar y te expone."
                   },
                   {
-                    "text": "La página de la empresa sobre lo que hace",
+                    "text": "La lista de ingredientes de cada clase",
                     "side": "left",
-                    "ok": "Te ayuda a responder por qué quieres trabajar ahí.",
+                    "ok": "Así llegas con todo a cada clase.",
                     "why": "Te ayuda a prepararte."
                   },
                   {
-                    "text": "Tus datos bancarios para el contrato",
+                    "text": "Tus datos bancarios para pagar el curso",
                     "side": "right",
                     "ok": "Eso no se sube a una IA.",
                     "why": "No sirve para estudiar y te expone."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "⬆️",
+                "rightEmoji": "🔒"
               },
               "id": "gemini-m7-s4"
             },
@@ -7953,27 +9613,6 @@
               "explanation": "¡Muy bien! Tus fuentes, la cita y la práctica.",
               "niaHint": "Piensa en qué subes, qué revisas y cómo practicas. ¡Inténtalo otra vez!",
               "id": "gemini-m7-s7"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Gemini.\n\nEn ChatGPT y Claude, un Proyecto con tus documentos hace algo parecido. **Lo distinto de NotebookLM:** responde solo con tus fuentes, cita cada frase y te prepara audio, tarjetas y preguntas.\n\n**Quieres estudiar solo con lo que dice tu manual, con citas. ¿Qué te conviene?**",
-              "options": [
-                "NotebookLM: responde con tus fuentes y cita cada frase.",
-                "Cualquier IA, sin subir nada: todas saben lo de tu manual.",
-                "Buscar en internet: ahí estará tu manual completo.",
-                "Un chat temporal, para que no guarde tus apuntes."
-              ],
-              "correctIndex": 0,
-              "explanation": "¡Exacto! Para estudiar con tus fuentes y citas, NotebookLM. La habilidad, igual en cualquier IA: tus fuentes y que te pregunte.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                null,
-                "Sin tu manual, responde con lo que sabe en general.",
-                "Tu manual es tuyo: súbelo.",
-                "Sin tus apuntes no puede estudiar contigo."
-              ],
-              "id": "gemini-m7-s8"
             },
             {
               "type": "builder",
@@ -8071,6 +9710,53 @@
                 "text": "1. ¿Qué es lo primero que haces ante una persona inconsciente? (pág. 3)\n2. ¿Cuántas compresiones por minuto se hacen en la RCP? (pág. 7)\n…Responde la primera y te digo si vas bien."
               },
               "id": "gemini-m7-s10"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Tienes media hora en el bus",
+                    "left": "Un resumen en audio para escuchar",
+                    "right": "Que te lo explique con un ejemplo",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Un resumen en audio para escuchar.",
+                    "why": "Estudias sin leer."
+                  },
+                  {
+                    "text": "No entiendes un tema",
+                    "left": "Preguntas de práctica sobre todo",
+                    "right": "Que te lo explique con un ejemplo",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Que te lo explique con un ejemplo.",
+                    "why": "Otra forma de verlo."
+                  },
+                  {
+                    "text": "Mañana es la prueba",
+                    "left": "Preguntas de práctica sobre todo",
+                    "right": "Un resumen en audio para escuchar",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Preguntas de práctica sobre todo.",
+                    "why": "Practica como en la prueba."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "gemini-m7-repaso"
             },
             {
               "type": "text",

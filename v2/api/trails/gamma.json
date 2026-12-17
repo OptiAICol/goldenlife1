@@ -200,6 +200,53 @@
             },
             {
               "type": "text",
+              "chip": "Míralo en Gamma",
+              "title": "Crear con IA",
+              "content": "Escribes tu idea en una frase y Gamma te propone las tarjetas.",
+              "tap": {
+                "tool": "Gamma",
+                "frames": [
+                  {
+                    "cap": "Toca **＋ Crear con IA**.",
+                    "hit": "plus"
+                  },
+                  {
+                    "cap": "Elige **Generar**.",
+                    "hit": "item:0",
+                    "menu": {
+                      "items": [
+                        "✨ Generar",
+                        "📋 Pegar un texto",
+                        "📥 Importar un archivo"
+                      ],
+                      "pick": 0
+                    }
+                  },
+                  {
+                    "cap": "Escribe tu idea en una frase.",
+                    "hit": "field",
+                    "type": "Una huerta en el barrio para que los vecinos cultiven juntos."
+                  },
+                  {
+                    "cap": "Toca la flecha.",
+                    "hit": "send",
+                    "user": "Una huerta en el barrio para que los vecinos cultiven juntos."
+                  },
+                  {
+                    "cap": "Gamma te muestra el **esquema**: las tarjetas que va a crear.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "🗂️",
+                      "title": "Esquema · 7 tarjetas",
+                      "text": "1. La idea · 2. Por qué ahora · 3. Cómo funciona…"
+                    }
+                  }
+                ]
+              },
+              "id": "gamma-m1-tap"
+            },
+            {
+              "type": "text",
               "title": "Dos maneras de pedirla",
               "content": "Mira lo que crea Gamma para una huerta en la terraza de un edificio, con un pedido general y con uno claro. Con el primero sale una presentación sobre huertas en general. Con el segundo, una propuesta: para quién es, la idea y lo que se gana.",
               "decks": [
@@ -414,7 +461,10 @@
                     "ok": "Tiene las tres partes.",
                     "why": "Clara."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "✅",
+                "rightEmoji": "❌"
               },
               "id": "gamma-m1-s7"
             },
@@ -438,27 +488,6 @@
               "explanation": "¡Muy bien! Para quién, qué propones y qué ganan.",
               "niaHint": "Piensa en las tres partes de una idea clara. ¡Inténtalo otra vez!",
               "id": "gamma-m1-s8"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Gamma.\n\nCanva y PowerPoint también tienen funciones de IA para crear presentaciones (algunas son de pago). **La habilidad es la misma:** para quién, qué propones y qué ganan.\n\n**Vas a crear tu presentación en Canva. ¿Por dónde empiezas?**",
-              "options": [
-                "Por elegir la plantilla más bonita, y la idea ya saldrá.",
-                "Por mi idea en una frase: para quién, qué y qué ganan.",
-                "Por buscar muchos datos, para que nadie me pueda discutir.",
-                "Por copiar una presentación parecida de otra persona."
-              ],
-              "correctIndex": 1,
-              "explanation": "¡Exacto! La idea en una frase sirve en cualquier herramienta.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "El diseño no reemplaza una idea clara.",
-                null,
-                "Los datos ayudan después; primero, la idea.",
-                "No es tu idea ni tu público."
-              ],
-              "id": "gamma-m1-s9"
             },
             {
               "type": "builder",
@@ -561,6 +590,53 @@
                 "text": "¡Entendido! Te propongo cinco tarjetas:\n1. Viernes desde casa: más energía para todo el equipo.\n2. Lo que pasa hoy los viernes por la tarde.\n3. La propuesta, paso a paso.\n4. Lo que gana el equipo.\n5. Probémoslo un mes.\n¿Lo creo así o quieres cambiar algo?"
               },
               "id": "gamma-m1-s11"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "¿Para quién es?",
+                    "left": "Quienes viven en el edificio",
+                    "right": "Cajones de cultivo en la terraza",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Quienes viven en el edificio.",
+                    "why": "Cambia el tono y lo que conviene contar."
+                  },
+                  {
+                    "text": "¿Qué propones?",
+                    "left": "Verduras frescas y conocerse",
+                    "right": "Cajones de cultivo en la terraza",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Cajones de cultivo en la terraza.",
+                    "why": "Tu idea, en pocas palabras."
+                  },
+                  {
+                    "text": "¿Qué ganan?",
+                    "left": "Verduras frescas y conocerse",
+                    "right": "Quienes viven en el edificio",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Verduras frescas y conocerse.",
+                    "why": "Es lo que convence."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "gamma-m1-repaso"
             },
             {
               "type": "text",
@@ -690,6 +766,53 @@
             },
             {
               "type": "text",
+              "chip": "Míralo en Gamma",
+              "title": "Crear con IA",
+              "content": "Escribes tu idea en una frase y Gamma te propone las tarjetas.",
+              "tap": {
+                "tool": "Gamma",
+                "frames": [
+                  {
+                    "cap": "Toca **＋ Crear con IA**.",
+                    "hit": "plus"
+                  },
+                  {
+                    "cap": "Elige **Generar**.",
+                    "hit": "item:0",
+                    "menu": {
+                      "items": [
+                        "✨ Generar",
+                        "📋 Pegar un texto",
+                        "📥 Importar un archivo"
+                      ],
+                      "pick": 0
+                    }
+                  },
+                  {
+                    "cap": "Escribe tu idea en una frase.",
+                    "hit": "field",
+                    "type": "Una huerta en el barrio para que los vecinos cultiven juntos."
+                  },
+                  {
+                    "cap": "Toca la flecha.",
+                    "hit": "send",
+                    "user": "Una huerta en el barrio para que los vecinos cultiven juntos."
+                  },
+                  {
+                    "cap": "Gamma te muestra el **esquema**: las tarjetas que va a crear.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "🗂️",
+                      "title": "Esquema · 7 tarjetas",
+                      "text": "1. La idea · 2. Por qué ahora · 3. Cómo funciona…"
+                    }
+                  }
+                ]
+              },
+              "id": "gamma-m1-tap"
+            },
+            {
+              "type": "text",
               "title": "Dos maneras de pedirla",
               "content": "Mira lo que crea Gamma para una huerta en la terraza de un edificio, con un pedido general y con uno claro. Con el primero sale una presentación sobre huertas en general. Con el segundo, una propuesta: para quién es, la idea y lo que se gana.",
               "decks": [
@@ -904,7 +1027,10 @@
                     "ok": "Tiene las tres partes.",
                     "why": "Clara."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "✅",
+                "rightEmoji": "❌"
               },
               "id": "gamma-m1-s7"
             },
@@ -928,27 +1054,6 @@
               "explanation": "¡Muy bien! Para quién, qué propones y qué ganan.",
               "niaHint": "Piensa en las tres partes de una idea clara. ¡Inténtalo otra vez!",
               "id": "gamma-m1-s8"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Gamma.\n\nCanva y PowerPoint también tienen funciones de IA para crear presentaciones (algunas son de pago). **La habilidad es la misma:** para quién, qué propones y qué ganan.\n\n**Vas a crear tu presentación en Canva. ¿Por dónde empiezas?**",
-              "options": [
-                "Por elegir la plantilla más bonita, y la idea ya saldrá.",
-                "Por mi idea en una frase: para quién, qué y qué ganan.",
-                "Por buscar muchos datos, para que nadie me pueda discutir.",
-                "Por copiar una presentación parecida de otra persona."
-              ],
-              "correctIndex": 1,
-              "explanation": "¡Exacto! La idea en una frase sirve en cualquier herramienta.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "El diseño no reemplaza una idea clara.",
-                null,
-                "Los datos ayudan después; primero, la idea.",
-                "No es tu idea ni tu público."
-              ],
-              "id": "gamma-m1-s9"
             },
             {
               "type": "builder",
@@ -1051,6 +1156,53 @@
                 "text": "¡Entendido! Te propongo cinco tarjetas:\n1. Viernes desde casa: más energía para todo el equipo.\n2. Lo que pasa hoy los viernes por la tarde.\n3. La propuesta, paso a paso.\n4. Lo que gana el equipo.\n5. Probémoslo un mes.\n¿Lo creo así o quieres cambiar algo?"
               },
               "id": "gamma-m1-s11"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "¿Para quién es?",
+                    "left": "Quienes viven en el edificio",
+                    "right": "Cajones de cultivo en la terraza",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Quienes viven en el edificio.",
+                    "why": "Cambia el tono y lo que conviene contar."
+                  },
+                  {
+                    "text": "¿Qué propones?",
+                    "left": "Verduras frescas y conocerse",
+                    "right": "Cajones de cultivo en la terraza",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Cajones de cultivo en la terraza.",
+                    "why": "Tu idea, en pocas palabras."
+                  },
+                  {
+                    "text": "¿Qué ganan?",
+                    "left": "Verduras frescas y conocerse",
+                    "right": "Quienes viven en el edificio",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Verduras frescas y conocerse.",
+                    "why": "Es lo que convence."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "gamma-m1-repaso"
             },
             {
               "type": "text",
@@ -1180,6 +1332,53 @@
             },
             {
               "type": "text",
+              "chip": "Míralo en Gamma",
+              "title": "Crear con IA",
+              "content": "Escribes tu idea en una frase y Gamma te propone las tarjetas.",
+              "tap": {
+                "tool": "Gamma",
+                "frames": [
+                  {
+                    "cap": "Toca **＋ Crear con IA**.",
+                    "hit": "plus"
+                  },
+                  {
+                    "cap": "Elige **Generar**.",
+                    "hit": "item:0",
+                    "menu": {
+                      "items": [
+                        "✨ Generar",
+                        "📋 Pegar un texto",
+                        "📥 Importar un archivo"
+                      ],
+                      "pick": 0
+                    }
+                  },
+                  {
+                    "cap": "Escribe tu idea en una frase.",
+                    "hit": "field",
+                    "type": "Una huerta en el barrio para que los vecinos cultiven juntos."
+                  },
+                  {
+                    "cap": "Toca la flecha.",
+                    "hit": "send",
+                    "user": "Una huerta en el barrio para que los vecinos cultiven juntos."
+                  },
+                  {
+                    "cap": "Gamma te muestra el **esquema**: las tarjetas que va a crear.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "🗂️",
+                      "title": "Esquema · 7 tarjetas",
+                      "text": "1. La idea · 2. Por qué ahora · 3. Cómo funciona…"
+                    }
+                  }
+                ]
+              },
+              "id": "gamma-m1-tap"
+            },
+            {
+              "type": "text",
               "title": "Dos maneras de pedirla",
               "content": "Mira lo que crea Gamma para una huerta en la terraza de un edificio, con un pedido general y con uno claro. Con el primero sale una presentación sobre huertas en general. Con el segundo, una propuesta: para quién es, la idea y lo que se gana.",
               "decks": [
@@ -1394,7 +1593,10 @@
                     "ok": "Tiene las tres partes.",
                     "why": "Clara."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "✅",
+                "rightEmoji": "❌"
               },
               "id": "gamma-m1-s7"
             },
@@ -1418,27 +1620,6 @@
               "explanation": "¡Muy bien! Para quién, qué propones y qué ganan.",
               "niaHint": "Piensa en las tres partes de una idea clara. ¡Inténtalo otra vez!",
               "id": "gamma-m1-s8"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Gamma.\n\nCanva y PowerPoint también tienen funciones de IA para crear presentaciones (algunas son de pago). **La habilidad es la misma:** para quién, qué propones y qué ganan.\n\n**Vas a crear tu presentación en Canva. ¿Por dónde empiezas?**",
-              "options": [
-                "Por elegir la plantilla más bonita, y la idea ya saldrá.",
-                "Por mi idea en una frase: para quién, qué y qué ganan.",
-                "Por buscar muchos datos, para que nadie me pueda discutir.",
-                "Por copiar una presentación parecida de otra persona."
-              ],
-              "correctIndex": 1,
-              "explanation": "¡Exacto! La idea en una frase sirve en cualquier herramienta.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "El diseño no reemplaza una idea clara.",
-                null,
-                "Los datos ayudan después; primero, la idea.",
-                "No es tu idea ni tu público."
-              ],
-              "id": "gamma-m1-s9"
             },
             {
               "type": "builder",
@@ -1541,6 +1722,53 @@
                 "text": "¡Entendido! Te propongo cinco tarjetas:\n1. Viernes desde casa: más energía para todo el equipo.\n2. Lo que pasa hoy los viernes por la tarde.\n3. La propuesta, paso a paso.\n4. Lo que gana el equipo.\n5. Probémoslo un mes.\n¿Lo creo así o quieres cambiar algo?"
               },
               "id": "gamma-m1-s11"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "¿Para quién es?",
+                    "left": "Quienes viven en el edificio",
+                    "right": "Cajones de cultivo en la terraza",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Quienes viven en el edificio.",
+                    "why": "Cambia el tono y lo que conviene contar."
+                  },
+                  {
+                    "text": "¿Qué propones?",
+                    "left": "Verduras frescas y conocerse",
+                    "right": "Cajones de cultivo en la terraza",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Cajones de cultivo en la terraza.",
+                    "why": "Tu idea, en pocas palabras."
+                  },
+                  {
+                    "text": "¿Qué ganan?",
+                    "left": "Verduras frescas y conocerse",
+                    "right": "Quienes viven en el edificio",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Verduras frescas y conocerse.",
+                    "why": "Es lo que convence."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "gamma-m1-repaso"
             },
             {
               "type": "text",
@@ -1598,22 +1826,26 @@
                 {
                   "tag": "01",
                   "title": "El problema",
-                  "text": "Lo que pasa hoy."
+                  "text": "Lo que pasa hoy.",
+                  "emoji": "1️⃣"
                 },
                 {
                   "tag": "02",
                   "title": "La idea",
-                  "text": "Tu propuesta."
+                  "text": "Tu propuesta.",
+                  "emoji": "💡"
                 },
                 {
                   "tag": "03",
                   "title": "Cómo funciona",
-                  "text": "Lo concreto."
+                  "text": "Lo concreto.",
+                  "emoji": "3️⃣"
                 },
                 {
                   "tag": "04",
                   "title": "El próximo paso",
-                  "text": "Lo que pides."
+                  "text": "Lo que pides.",
+                  "emoji": "💬"
                 }
               ],
               "level": "Descubrir",
@@ -1630,6 +1862,49 @@
                 "Supera el desafío con Nia."
               ],
               "id": "gamma-m2-s1"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en Gamma",
+              "title": "Editar el esquema",
+              "content": "Antes de diseñar, ordenas las tarjetas como quieres contar tu historia.",
+              "tap": {
+                "tool": "Gamma",
+                "frames": [
+                  {
+                    "cap": "Mira el esquema que propone Gamma.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "🗂️",
+                      "title": "Esquema",
+                      "text": "1. La idea · 2. Cómo funciona · 3. Por qué ahora"
+                    }
+                  },
+                  {
+                    "cap": "Toca un título para cambiarlo, o arrástralo para cambiar el orden.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "↕️",
+                      "title": "Esquema",
+                      "text": "1. La idea · 2. **Por qué ahora** · 3. Cómo funciona"
+                    }
+                  },
+                  {
+                    "cap": "Cuando te guste el orden, toca **Generar**.",
+                    "hit": "send"
+                  },
+                  {
+                    "cap": "Aparecen tus tarjetas diseñadas.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "✨",
+                      "title": "Tu presentación",
+                      "text": "7 tarjetas listas"
+                    }
+                  }
+                ]
+              },
+              "id": "gamma-m2-tap"
             },
             {
               "type": "quiz",
@@ -1809,7 +2084,10 @@
                     "ok": "Es el próximo paso.",
                     "why": "Va."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "✅",
+                "rightEmoji": "❌"
               },
               "id": "gamma-m2-s6"
             },
@@ -1833,27 +2111,6 @@
               "explanation": "¡Excelente! Ese orden funciona para casi cualquier idea.",
               "niaHint": "Piensa en el relato que convence: lo que pasa, lo que propones y lo que pides. ¡Inténtalo otra vez!",
               "id": "gamma-m2-s7"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Gamma.\n\nEste orden convence en cualquier herramienta, y también sin ninguna. En ChatGPT o Claude puedes pedir «ordena mi idea en problema, propuesta, cómo funciona y próximo paso» antes de diseñar.\n\n**Tu presentación termina con una tarjeta que dice «Gracias». ¿Qué le falta?**",
-              "options": [
-                "Una foto bonita de fondo, para cerrar con algo agradable.",
-                "Más datos, para que nadie pueda llevarte la contraria.",
-                "El próximo paso: lo que pido que hagan después.",
-                "Nada: «Gracias» es el mejor cierre para cualquier idea."
-              ],
-              "correctIndex": 2,
-              "explanation": "¡Exacto! Termina siempre con lo que pides.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "La foto no le dice a nadie qué hacer.",
-                "Los datos van antes, no al cierre.",
-                null,
-                "Sin un pedido, todos aplauden y nada pasa."
-              ],
-              "id": "gamma-m2-s8"
             },
             {
               "type": "builder",
@@ -1956,6 +2213,53 @@
                 "text": "Este es tu esquema:\n1. Los viernes por la tarde rendimos poco.\n2. Propuesta: viernes desde casa.\n3. Cómo funcionaría.\n4. Lo que gana el equipo.\n5. Probémoslo un mes.\n¿Lo convierto en tarjetas o quieres cambiar el orden?"
               },
               "id": "gamma-m2-s10"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "El problema",
+                    "left": "«La terraza está vacía»",
+                    "right": "«Una huerta de todos»",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "«La terraza está vacía».",
+                    "why": "Lo que pasa hoy."
+                  },
+                  {
+                    "text": "La idea",
+                    "left": "«¿Nos vemos el sábado en la terraza?»",
+                    "right": "«Una huerta de todos»",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "«Una huerta de todos».",
+                    "why": "Tu propuesta, clara."
+                  },
+                  {
+                    "text": "El próximo paso",
+                    "left": "«¿Nos vemos el sábado en la terraza?»",
+                    "right": "«La terraza está vacía»",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "«¿Nos vemos el sábado en la terraza?».",
+                    "why": "Lo que pides al final."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "gamma-m2-repaso"
             },
             {
               "type": "text",
@@ -2006,22 +2310,26 @@
                 {
                   "tag": "01",
                   "title": "El problema",
-                  "text": "Lo que pasa hoy."
+                  "text": "Lo que pasa hoy.",
+                  "emoji": "1️⃣"
                 },
                 {
                   "tag": "02",
                   "title": "La idea",
-                  "text": "Tu propuesta."
+                  "text": "Tu propuesta.",
+                  "emoji": "💡"
                 },
                 {
                   "tag": "03",
                   "title": "Cómo funciona",
-                  "text": "Lo concreto."
+                  "text": "Lo concreto.",
+                  "emoji": "3️⃣"
                 },
                 {
                   "tag": "04",
                   "title": "El próximo paso",
-                  "text": "Lo que pides."
+                  "text": "Lo que pides.",
+                  "emoji": "💬"
                 }
               ],
               "level": "Descubrir",
@@ -2038,6 +2346,49 @@
                 "Supera el desafío con Nia."
               ],
               "id": "gamma-m2-s1"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en Gamma",
+              "title": "Editar el esquema",
+              "content": "Antes de diseñar, ordenas las tarjetas como quieres contar tu historia.",
+              "tap": {
+                "tool": "Gamma",
+                "frames": [
+                  {
+                    "cap": "Mira el esquema que propone Gamma.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "🗂️",
+                      "title": "Esquema",
+                      "text": "1. La idea · 2. Cómo funciona · 3. Por qué ahora"
+                    }
+                  },
+                  {
+                    "cap": "Toca un título para cambiarlo, o arrástralo para cambiar el orden.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "↕️",
+                      "title": "Esquema",
+                      "text": "1. La idea · 2. **Por qué ahora** · 3. Cómo funciona"
+                    }
+                  },
+                  {
+                    "cap": "Cuando te guste el orden, toca **Generar**.",
+                    "hit": "send"
+                  },
+                  {
+                    "cap": "Aparecen tus tarjetas diseñadas.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "✨",
+                      "title": "Tu presentación",
+                      "text": "7 tarjetas listas"
+                    }
+                  }
+                ]
+              },
+              "id": "gamma-m2-tap"
             },
             {
               "type": "quiz",
@@ -2217,7 +2568,10 @@
                     "ok": "Es el próximo paso.",
                     "why": "Va."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "✅",
+                "rightEmoji": "❌"
               },
               "id": "gamma-m2-s6"
             },
@@ -2241,27 +2595,6 @@
               "explanation": "¡Excelente! Ese orden funciona para casi cualquier idea.",
               "niaHint": "Piensa en el relato que convence: lo que pasa, lo que propones y lo que pides. ¡Inténtalo otra vez!",
               "id": "gamma-m2-s7"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Gamma.\n\nEste orden convence en cualquier herramienta, y también sin ninguna. En ChatGPT o Claude puedes pedir «ordena mi idea en problema, propuesta, cómo funciona y próximo paso» antes de diseñar.\n\n**Tu presentación termina con una tarjeta que dice «Gracias». ¿Qué le falta?**",
-              "options": [
-                "Una foto bonita de fondo, para cerrar con algo agradable.",
-                "Más datos, para que nadie pueda llevarte la contraria.",
-                "El próximo paso: lo que pido que hagan después.",
-                "Nada: «Gracias» es el mejor cierre para cualquier idea."
-              ],
-              "correctIndex": 2,
-              "explanation": "¡Exacto! Termina siempre con lo que pides.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "La foto no le dice a nadie qué hacer.",
-                "Los datos van antes, no al cierre.",
-                null,
-                "Sin un pedido, todos aplauden y nada pasa."
-              ],
-              "id": "gamma-m2-s8"
             },
             {
               "type": "builder",
@@ -2364,6 +2697,53 @@
                 "text": "Este es tu esquema:\n1. Los viernes por la tarde rendimos poco.\n2. Propuesta: viernes desde casa.\n3. Cómo funcionaría.\n4. Lo que gana el equipo.\n5. Probémoslo un mes.\n¿Lo convierto en tarjetas o quieres cambiar el orden?"
               },
               "id": "gamma-m2-s10"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "El problema",
+                    "left": "«La terraza está vacía»",
+                    "right": "«Una huerta de todos»",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "«La terraza está vacía».",
+                    "why": "Lo que pasa hoy."
+                  },
+                  {
+                    "text": "La idea",
+                    "left": "«¿Nos vemos el sábado en la terraza?»",
+                    "right": "«Una huerta de todos»",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "«Una huerta de todos».",
+                    "why": "Tu propuesta, clara."
+                  },
+                  {
+                    "text": "El próximo paso",
+                    "left": "«¿Nos vemos el sábado en la terraza?»",
+                    "right": "«La terraza está vacía»",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "«¿Nos vemos el sábado en la terraza?».",
+                    "why": "Lo que pides al final."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "gamma-m2-repaso"
             },
             {
               "type": "text",
@@ -2414,22 +2794,26 @@
                 {
                   "tag": "01",
                   "title": "El problema",
-                  "text": "Lo que pasa hoy."
+                  "text": "Lo que pasa hoy.",
+                  "emoji": "1️⃣"
                 },
                 {
                   "tag": "02",
                   "title": "La idea",
-                  "text": "Tu propuesta."
+                  "text": "Tu propuesta.",
+                  "emoji": "💡"
                 },
                 {
                   "tag": "03",
                   "title": "Cómo funciona",
-                  "text": "Lo concreto."
+                  "text": "Lo concreto.",
+                  "emoji": "3️⃣"
                 },
                 {
                   "tag": "04",
                   "title": "El próximo paso",
-                  "text": "Lo que pides."
+                  "text": "Lo que pides.",
+                  "emoji": "💬"
                 }
               ],
               "level": "Descubrir",
@@ -2446,6 +2830,49 @@
                 "Supera el desafío con Nia."
               ],
               "id": "gamma-m2-s1"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en Gamma",
+              "title": "Editar el esquema",
+              "content": "Antes de diseñar, ordenas las tarjetas como quieres contar tu historia.",
+              "tap": {
+                "tool": "Gamma",
+                "frames": [
+                  {
+                    "cap": "Mira el esquema que propone Gamma.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "🗂️",
+                      "title": "Esquema",
+                      "text": "1. La idea · 2. Cómo funciona · 3. Por qué ahora"
+                    }
+                  },
+                  {
+                    "cap": "Toca un título para cambiarlo, o arrástralo para cambiar el orden.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "↕️",
+                      "title": "Esquema",
+                      "text": "1. La idea · 2. **Por qué ahora** · 3. Cómo funciona"
+                    }
+                  },
+                  {
+                    "cap": "Cuando te guste el orden, toca **Generar**.",
+                    "hit": "send"
+                  },
+                  {
+                    "cap": "Aparecen tus tarjetas diseñadas.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "✨",
+                      "title": "Tu presentación",
+                      "text": "7 tarjetas listas"
+                    }
+                  }
+                ]
+              },
+              "id": "gamma-m2-tap"
             },
             {
               "type": "quiz",
@@ -2625,7 +3052,10 @@
                     "ok": "Es el próximo paso.",
                     "why": "Va."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "✅",
+                "rightEmoji": "❌"
               },
               "id": "gamma-m2-s6"
             },
@@ -2649,27 +3079,6 @@
               "explanation": "¡Excelente! Ese orden funciona para casi cualquier idea.",
               "niaHint": "Piensa en el relato que convence: lo que pasa, lo que propones y lo que pides. ¡Inténtalo otra vez!",
               "id": "gamma-m2-s7"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Gamma.\n\nEste orden convence en cualquier herramienta, y también sin ninguna. En ChatGPT o Claude puedes pedir «ordena mi idea en problema, propuesta, cómo funciona y próximo paso» antes de diseñar.\n\n**Tu presentación termina con una tarjeta que dice «Gracias». ¿Qué le falta?**",
-              "options": [
-                "Una foto bonita de fondo, para cerrar con algo agradable.",
-                "Más datos, para que nadie pueda llevarte la contraria.",
-                "El próximo paso: lo que pido que hagan después.",
-                "Nada: «Gracias» es el mejor cierre para cualquier idea."
-              ],
-              "correctIndex": 2,
-              "explanation": "¡Exacto! Termina siempre con lo que pides.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "La foto no le dice a nadie qué hacer.",
-                "Los datos van antes, no al cierre.",
-                null,
-                "Sin un pedido, todos aplauden y nada pasa."
-              ],
-              "id": "gamma-m2-s8"
             },
             {
               "type": "builder",
@@ -2772,6 +3181,53 @@
                 "text": "Este es tu esquema:\n1. Los viernes por la tarde rendimos poco.\n2. Propuesta: viernes desde casa.\n3. Cómo funcionaría.\n4. Lo que gana el equipo.\n5. Probémoslo un mes.\n¿Lo convierto en tarjetas o quieres cambiar el orden?"
               },
               "id": "gamma-m2-s10"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "El problema",
+                    "left": "«La terraza está vacía»",
+                    "right": "«Una huerta de todos»",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "«La terraza está vacía».",
+                    "why": "Lo que pasa hoy."
+                  },
+                  {
+                    "text": "La idea",
+                    "left": "«¿Nos vemos el sábado en la terraza?»",
+                    "right": "«Una huerta de todos»",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "«Una huerta de todos».",
+                    "why": "Tu propuesta, clara."
+                  },
+                  {
+                    "text": "El próximo paso",
+                    "left": "«¿Nos vemos el sábado en la terraza?»",
+                    "right": "«La terraza está vacía»",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "«¿Nos vemos el sábado en la terraza?».",
+                    "why": "Lo que pides al final."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "gamma-m2-repaso"
             },
             {
               "type": "text",
@@ -2843,6 +3299,45 @@
               "id": "gamma-m3-s1"
             },
             {
+              "type": "text",
+              "chip": "Míralo en Gamma",
+              "title": "Cambiar el estilo",
+              "content": "Con un toque cambias los colores y las letras de todas las tarjetas.",
+              "tap": {
+                "tool": "Gamma",
+                "frames": [
+                  {
+                    "cap": "Toca el menú **☰** y luego **Tema**.",
+                    "hit": "menu"
+                  },
+                  {
+                    "cap": "Prueba un tema: se aplica a todas las tarjetas.",
+                    "hit": "item:1",
+                    "menu": {
+                      "items": [
+                        "🎨 Claro",
+                        "🎨 Cálido",
+                        "🎨 Elegante"
+                      ],
+                      "pick": 1,
+                      "side": true,
+                      "title": "Tema"
+                    }
+                  },
+                  {
+                    "cap": "Revisa que se lea bien: letra grande y pocos colores.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "🎨",
+                      "title": "Tema «Cálido»",
+                      "text": "Todas las tarjetas cambiaron"
+                    }
+                  }
+                ]
+              },
+              "id": "gamma-m3-tap"
+            },
+            {
               "type": "quiz",
               "title": "Una tarjeta cargada",
               "question": "La tarjeta de tu idea tiene un párrafo de ocho líneas. ¿Qué le pides a Gamma?",
@@ -3004,7 +3499,10 @@
                     "ok": "Da unidad.",
                     "why": "Ayuda."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "✅",
+                "rightEmoji": "❌"
               },
               "id": "gamma-m3-s5"
             },
@@ -3093,27 +3591,6 @@
               "explanation": "¡Muy bien! Así tu idea se entiende de un vistazo.",
               "niaHint": "Piensa en cuánto va en cada tarjeta y qué hace la imagen. ¡Inténtalo otra vez!",
               "id": "gamma-m3-s8"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Gamma.\n\nCanva y PowerPoint también tienen temas y crean imágenes con IA (gratis con límites o de pago, según la función). **La regla es la misma:** una idea por tarjeta, poco texto e imágenes que acompañan.\n\n**Haces una presentación en PowerPoint, sin IA. ¿Qué regla sigues?**",
-              "options": [
-                "Todo el texto posible, para no olvidar nada mientras presento.",
-                "Un color distinto en cada diapositiva, para que no aburra nunca.",
-                "Imágenes bonitas, aunque no tengan nada que ver con la idea.",
-                "Una idea por diapositiva, poco texto e imágenes que ayudan."
-              ],
-              "correctIndex": 3,
-              "explanation": "¡Exacto! La regla vale en cualquier herramienta.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "Una tarjeta cargada no se lee.",
-                "Distrae: mejor un mismo estilo.",
-                "Si no acompañan, confunden.",
-                null
-              ],
-              "id": "gamma-m3-s9"
             },
             {
               "type": "builder",
@@ -3216,6 +3693,53 @@
                 "text": "¡Listo! Apliqué un tema sobrio en azules, dejé una idea por tarjeta con frases cortas y creé para la portada una imagen de una persona trabajando con calma desde casa. ¿Te gusta o pruebo otro estilo?"
               },
               "id": "gamma-m3-s11"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Una huerta en la terraza",
+                    "left": "Natural y cálido, en verdes",
+                    "right": "Sobrio y moderno, en azules",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Natural y cálido, en verdes.",
+                    "why": "Transmite tierra y calma."
+                  },
+                  {
+                    "text": "Una propuesta en el trabajo",
+                    "left": "Alegre, con colores vivos",
+                    "right": "Sobrio y moderno, en azules",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Sobrio y moderno, en azules.",
+                    "why": "Transmite seriedad."
+                  },
+                  {
+                    "text": "Una fiesta de cumpleaños",
+                    "left": "Alegre, con colores vivos",
+                    "right": "Natural y cálido, en verdes",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Alegre, con colores vivos.",
+                    "why": "Transmite celebración."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "gamma-m3-repaso"
             },
             {
               "type": "text",
@@ -3280,6 +3804,45 @@
               "id": "gamma-m3-s1"
             },
             {
+              "type": "text",
+              "chip": "Míralo en Gamma",
+              "title": "Cambiar el estilo",
+              "content": "Con un toque cambias los colores y las letras de todas las tarjetas.",
+              "tap": {
+                "tool": "Gamma",
+                "frames": [
+                  {
+                    "cap": "Toca el menú **☰** y luego **Tema**.",
+                    "hit": "menu"
+                  },
+                  {
+                    "cap": "Prueba un tema: se aplica a todas las tarjetas.",
+                    "hit": "item:1",
+                    "menu": {
+                      "items": [
+                        "🎨 Claro",
+                        "🎨 Cálido",
+                        "🎨 Elegante"
+                      ],
+                      "pick": 1,
+                      "side": true,
+                      "title": "Tema"
+                    }
+                  },
+                  {
+                    "cap": "Revisa que se lea bien: letra grande y pocos colores.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "🎨",
+                      "title": "Tema «Cálido»",
+                      "text": "Todas las tarjetas cambiaron"
+                    }
+                  }
+                ]
+              },
+              "id": "gamma-m3-tap"
+            },
+            {
               "type": "quiz",
               "title": "Una tarjeta cargada",
               "question": "La tarjeta de tu idea tiene un párrafo de ocho líneas. ¿Qué le pides a Gamma?",
@@ -3441,7 +4004,10 @@
                     "ok": "Da unidad.",
                     "why": "Ayuda."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "✅",
+                "rightEmoji": "❌"
               },
               "id": "gamma-m3-s5"
             },
@@ -3530,27 +4096,6 @@
               "explanation": "¡Muy bien! Así tu idea se entiende de un vistazo.",
               "niaHint": "Piensa en cuánto va en cada tarjeta y qué hace la imagen. ¡Inténtalo otra vez!",
               "id": "gamma-m3-s8"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Gamma.\n\nCanva y PowerPoint también tienen temas y crean imágenes con IA (gratis con límites o de pago, según la función). **La regla es la misma:** una idea por tarjeta, poco texto e imágenes que acompañan.\n\n**Haces una presentación en PowerPoint, sin IA. ¿Qué regla sigues?**",
-              "options": [
-                "Todo el texto posible, para no olvidar nada mientras presento.",
-                "Un color distinto en cada diapositiva, para que no aburra nunca.",
-                "Imágenes bonitas, aunque no tengan nada que ver con la idea.",
-                "Una idea por diapositiva, poco texto e imágenes que ayudan."
-              ],
-              "correctIndex": 3,
-              "explanation": "¡Exacto! La regla vale en cualquier herramienta.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "Una tarjeta cargada no se lee.",
-                "Distrae: mejor un mismo estilo.",
-                "Si no acompañan, confunden.",
-                null
-              ],
-              "id": "gamma-m3-s9"
             },
             {
               "type": "builder",
@@ -3653,6 +4198,53 @@
                 "text": "¡Listo! Apliqué un tema sobrio en azules, dejé una idea por tarjeta con frases cortas y creé para la portada una imagen de una persona trabajando con calma desde casa. ¿Te gusta o pruebo otro estilo?"
               },
               "id": "gamma-m3-s11"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Una huerta en la terraza",
+                    "left": "Natural y cálido, en verdes",
+                    "right": "Sobrio y moderno, en azules",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Natural y cálido, en verdes.",
+                    "why": "Transmite tierra y calma."
+                  },
+                  {
+                    "text": "Una propuesta en el trabajo",
+                    "left": "Alegre, con colores vivos",
+                    "right": "Sobrio y moderno, en azules",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Sobrio y moderno, en azules.",
+                    "why": "Transmite seriedad."
+                  },
+                  {
+                    "text": "Una fiesta de cumpleaños",
+                    "left": "Alegre, con colores vivos",
+                    "right": "Natural y cálido, en verdes",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Alegre, con colores vivos.",
+                    "why": "Transmite celebración."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "gamma-m3-repaso"
             },
             {
               "type": "text",
@@ -3717,6 +4309,45 @@
               "id": "gamma-m3-s1"
             },
             {
+              "type": "text",
+              "chip": "Míralo en Gamma",
+              "title": "Cambiar el estilo",
+              "content": "Con un toque cambias los colores y las letras de todas las tarjetas.",
+              "tap": {
+                "tool": "Gamma",
+                "frames": [
+                  {
+                    "cap": "Toca el menú **☰** y luego **Tema**.",
+                    "hit": "menu"
+                  },
+                  {
+                    "cap": "Prueba un tema: se aplica a todas las tarjetas.",
+                    "hit": "item:1",
+                    "menu": {
+                      "items": [
+                        "🎨 Claro",
+                        "🎨 Cálido",
+                        "🎨 Elegante"
+                      ],
+                      "pick": 1,
+                      "side": true,
+                      "title": "Tema"
+                    }
+                  },
+                  {
+                    "cap": "Revisa que se lea bien: letra grande y pocos colores.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "🎨",
+                      "title": "Tema «Cálido»",
+                      "text": "Todas las tarjetas cambiaron"
+                    }
+                  }
+                ]
+              },
+              "id": "gamma-m3-tap"
+            },
+            {
               "type": "quiz",
               "title": "Una tarjeta cargada",
               "question": "La tarjeta de tu idea tiene un párrafo de ocho líneas. ¿Qué le pides a Gamma?",
@@ -3878,7 +4509,10 @@
                     "ok": "Da unidad.",
                     "why": "Ayuda."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "✅",
+                "rightEmoji": "❌"
               },
               "id": "gamma-m3-s5"
             },
@@ -3967,27 +4601,6 @@
               "explanation": "¡Muy bien! Así tu idea se entiende de un vistazo.",
               "niaHint": "Piensa en cuánto va en cada tarjeta y qué hace la imagen. ¡Inténtalo otra vez!",
               "id": "gamma-m3-s8"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Gamma.\n\nCanva y PowerPoint también tienen temas y crean imágenes con IA (gratis con límites o de pago, según la función). **La regla es la misma:** una idea por tarjeta, poco texto e imágenes que acompañan.\n\n**Haces una presentación en PowerPoint, sin IA. ¿Qué regla sigues?**",
-              "options": [
-                "Todo el texto posible, para no olvidar nada mientras presento.",
-                "Un color distinto en cada diapositiva, para que no aburra nunca.",
-                "Imágenes bonitas, aunque no tengan nada que ver con la idea.",
-                "Una idea por diapositiva, poco texto e imágenes que ayudan."
-              ],
-              "correctIndex": 3,
-              "explanation": "¡Exacto! La regla vale en cualquier herramienta.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "Una tarjeta cargada no se lee.",
-                "Distrae: mejor un mismo estilo.",
-                "Si no acompañan, confunden.",
-                null
-              ],
-              "id": "gamma-m3-s9"
             },
             {
               "type": "builder",
@@ -4090,6 +4703,53 @@
                 "text": "¡Listo! Apliqué un tema sobrio en azules, dejé una idea por tarjeta con frases cortas y creé para la portada una imagen de una persona trabajando con calma desde casa. ¿Te gusta o pruebo otro estilo?"
               },
               "id": "gamma-m3-s11"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Una huerta en la terraza",
+                    "left": "Natural y cálido, en verdes",
+                    "right": "Sobrio y moderno, en azules",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Natural y cálido, en verdes.",
+                    "why": "Transmite tierra y calma."
+                  },
+                  {
+                    "text": "Una propuesta en el trabajo",
+                    "left": "Alegre, con colores vivos",
+                    "right": "Sobrio y moderno, en azules",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Sobrio y moderno, en azules.",
+                    "why": "Transmite seriedad."
+                  },
+                  {
+                    "text": "Una fiesta de cumpleaños",
+                    "left": "Alegre, con colores vivos",
+                    "right": "Natural y cálido, en verdes",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Alegre, con colores vivos.",
+                    "why": "Transmite celebración."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "gamma-m3-repaso"
             },
             {
               "type": "text",
@@ -4159,6 +4819,50 @@
               "id": "gamma-m4-s1"
             },
             {
+              "type": "text",
+              "chip": "Míralo en Gamma",
+              "title": "Elegir el formato",
+              "content": "La misma idea puede ser una presentación, un documento o una página.",
+              "tap": {
+                "tool": "Gamma",
+                "frames": [
+                  {
+                    "cap": "Toca **＋ Crear con IA**.",
+                    "hit": "plus"
+                  },
+                  {
+                    "cap": "Elige el formato que necesitas.",
+                    "hit": "item:1",
+                    "menu": {
+                      "items": [
+                        "📊 Presentación",
+                        "📄 Documento",
+                        "🌐 Página web",
+                        "📱 Publicación para redes"
+                      ],
+                      "pick": 1,
+                      "title": "¿Qué quieres crear?"
+                    }
+                  },
+                  {
+                    "cap": "Escribe tu idea y toca la flecha.",
+                    "hit": "send",
+                    "user": "Una guía para los vecinos sobre cómo regar la huerta."
+                  },
+                  {
+                    "cap": "Gamma lo arma en ese formato.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "📄",
+                      "title": "Documento",
+                      "text": "Guía para regar la huerta"
+                    }
+                  }
+                ]
+              },
+              "id": "gamma-m4-tap"
+            },
+            {
               "type": "quiz",
               "title": "Para que la estudien",
               "question": "Quieres enviar tu propuesta por correo a quien dirige tu área, para que la estudie con calma. ¿Qué formato pides?",
@@ -4327,7 +5031,10 @@
                     "ok": "Es para contar.",
                     "why": "Gamma."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "📊",
+                "rightEmoji": "🌐"
               },
               "id": "gamma-m4-s5"
             },
@@ -4351,27 +5058,6 @@
               "explanation": "¡Muy bien! Cada formato tiene su momento.",
               "niaHint": "Piensa en cómo va a recibir tu idea cada persona. ¡Inténtalo otra vez!",
               "id": "gamma-m4-s6"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Gamma.\n\nCanva también convierte un diseño en otros formatos. **La habilidad es la misma:** adaptar el texto a cómo lo va a recibir cada persona.\n\n**Pasas tu presentación a una publicación para redes. ¿Qué haces con el texto?**",
-              "options": [
-                "Lo dejo igual: si sirvió en la presentación, sirve en redes.",
-                "Lo acorto: una frase por tarjeta, para verla al pasar.",
-                "Lo alargo, para que se entienda sin que yo la explique.",
-                "Lo quito todo y dejo solo las fotos, sin ninguna palabra."
-              ],
-              "correctIndex": 1,
-              "explanation": "¡Exacto! Cada formato pide su manera de contar.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "En redes se ve al pasar: menos texto.",
-                null,
-                "Eso es para un documento, no para redes.",
-                "Sin una frase, no se entiende la idea."
-              ],
-              "id": "gamma-m4-s7"
             },
             {
               "type": "builder",
@@ -4474,6 +5160,53 @@
                 "text": "¡Listo! Convertí tu presentación en un documento: amplié las explicaciones para que se entienda sin ti, ordené todo en cuatro secciones y agregué al final la propuesta de prueba de un mes. ¿Quieres que lo haga más corto?"
               },
               "id": "gamma-m4-s9"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Contarla en la reunión del sábado",
+                    "left": "Presentación",
+                    "right": "Documento",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Presentación.",
+                    "why": "Pocas palabras: el resto lo dices tú."
+                  },
+                  {
+                    "text": "Que la estudien con calma por correo",
+                    "left": "Publicación para redes",
+                    "right": "Documento",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Documento.",
+                    "why": "Puede explicar más."
+                  },
+                  {
+                    "text": "Que la vean al pasar mientras navegan",
+                    "left": "Publicación para redes",
+                    "right": "Presentación",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Publicación para redes.",
+                    "why": "Pocas tarjetas, una frase cada una."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "gamma-m4-repaso"
             },
             {
               "type": "text",
@@ -4536,6 +5269,50 @@
               "id": "gamma-m4-s1"
             },
             {
+              "type": "text",
+              "chip": "Míralo en Gamma",
+              "title": "Elegir el formato",
+              "content": "La misma idea puede ser una presentación, un documento o una página.",
+              "tap": {
+                "tool": "Gamma",
+                "frames": [
+                  {
+                    "cap": "Toca **＋ Crear con IA**.",
+                    "hit": "plus"
+                  },
+                  {
+                    "cap": "Elige el formato que necesitas.",
+                    "hit": "item:1",
+                    "menu": {
+                      "items": [
+                        "📊 Presentación",
+                        "📄 Documento",
+                        "🌐 Página web",
+                        "📱 Publicación para redes"
+                      ],
+                      "pick": 1,
+                      "title": "¿Qué quieres crear?"
+                    }
+                  },
+                  {
+                    "cap": "Escribe tu idea y toca la flecha.",
+                    "hit": "send",
+                    "user": "Una guía para los vecinos sobre cómo regar la huerta."
+                  },
+                  {
+                    "cap": "Gamma lo arma en ese formato.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "📄",
+                      "title": "Documento",
+                      "text": "Guía para regar la huerta"
+                    }
+                  }
+                ]
+              },
+              "id": "gamma-m4-tap"
+            },
+            {
               "type": "quiz",
               "title": "Para que la estudien",
               "question": "Quieres enviar tu propuesta por correo a quien dirige tu área, para que la estudie con calma. ¿Qué formato pides?",
@@ -4704,7 +5481,10 @@
                     "ok": "Es para contar.",
                     "why": "Gamma."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "📊",
+                "rightEmoji": "🌐"
               },
               "id": "gamma-m4-s5"
             },
@@ -4728,27 +5508,6 @@
               "explanation": "¡Muy bien! Cada formato tiene su momento.",
               "niaHint": "Piensa en cómo va a recibir tu idea cada persona. ¡Inténtalo otra vez!",
               "id": "gamma-m4-s6"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Gamma.\n\nCanva también convierte un diseño en otros formatos. **La habilidad es la misma:** adaptar el texto a cómo lo va a recibir cada persona.\n\n**Pasas tu presentación a una publicación para redes. ¿Qué haces con el texto?**",
-              "options": [
-                "Lo dejo igual: si sirvió en la presentación, sirve en redes.",
-                "Lo acorto: una frase por tarjeta, para verla al pasar.",
-                "Lo alargo, para que se entienda sin que yo la explique.",
-                "Lo quito todo y dejo solo las fotos, sin ninguna palabra."
-              ],
-              "correctIndex": 1,
-              "explanation": "¡Exacto! Cada formato pide su manera de contar.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "En redes se ve al pasar: menos texto.",
-                null,
-                "Eso es para un documento, no para redes.",
-                "Sin una frase, no se entiende la idea."
-              ],
-              "id": "gamma-m4-s7"
             },
             {
               "type": "builder",
@@ -4851,6 +5610,53 @@
                 "text": "¡Listo! Convertí tu presentación en un documento: amplié las explicaciones para que se entienda sin ti, ordené todo en cuatro secciones y agregué al final la propuesta de prueba de un mes. ¿Quieres que lo haga más corto?"
               },
               "id": "gamma-m4-s9"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Contarla en la reunión del sábado",
+                    "left": "Presentación",
+                    "right": "Documento",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Presentación.",
+                    "why": "Pocas palabras: el resto lo dices tú."
+                  },
+                  {
+                    "text": "Que la estudien con calma por correo",
+                    "left": "Publicación para redes",
+                    "right": "Documento",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Documento.",
+                    "why": "Puede explicar más."
+                  },
+                  {
+                    "text": "Que la vean al pasar mientras navegan",
+                    "left": "Publicación para redes",
+                    "right": "Presentación",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Publicación para redes.",
+                    "why": "Pocas tarjetas, una frase cada una."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "gamma-m4-repaso"
             },
             {
               "type": "text",
@@ -4913,9 +5719,53 @@
               "id": "gamma-m4-s1"
             },
             {
+              "type": "text",
+              "chip": "Míralo en Gamma",
+              "title": "Elegir el formato",
+              "content": "La misma idea puede ser una presentación, un documento o una página.",
+              "tap": {
+                "tool": "Gamma",
+                "frames": [
+                  {
+                    "cap": "Toca **＋ Crear con IA**.",
+                    "hit": "plus"
+                  },
+                  {
+                    "cap": "Elige el formato que necesitas.",
+                    "hit": "item:1",
+                    "menu": {
+                      "items": [
+                        "📊 Presentación",
+                        "📄 Documento",
+                        "🌐 Página web",
+                        "📱 Publicación para redes"
+                      ],
+                      "pick": 1,
+                      "title": "¿Qué quieres crear?"
+                    }
+                  },
+                  {
+                    "cap": "Escribe tu idea y toca la flecha.",
+                    "hit": "send",
+                    "user": "Una guía para los vecinos sobre cómo regar la huerta."
+                  },
+                  {
+                    "cap": "Gamma lo arma en ese formato.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "📄",
+                      "title": "Documento",
+                      "text": "Guía para regar la huerta"
+                    }
+                  }
+                ]
+              },
+              "id": "gamma-m4-tap"
+            },
+            {
               "type": "quiz",
               "title": "Para que la estudien",
-              "question": "Quieres enviar tu propuesta por correo a quien dirige tu área, para que la estudie con calma. ¿Qué formato pides?",
+              "question": "Quieres enviar tu propuesta por correo a la junta de vecinos, para que la estudien con calma. ¿Qué formato pides?",
               "options": [
                 "Una publicación para redes, cuadrada y con una sola frase corta.",
                 "La presentación tal cual, con las mismas tarjetas cortas de siempre.",
@@ -5081,7 +5931,10 @@
                     "ok": "Es para contar.",
                     "why": "Gamma."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "📊",
+                "rightEmoji": "🌐"
               },
               "id": "gamma-m4-s5"
             },
@@ -5105,27 +5958,6 @@
               "explanation": "¡Muy bien! Cada formato tiene su momento.",
               "niaHint": "Piensa en cómo va a recibir tu idea cada persona. ¡Inténtalo otra vez!",
               "id": "gamma-m4-s6"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Gamma.\n\nCanva también convierte un diseño en otros formatos. **La habilidad es la misma:** adaptar el texto a cómo lo va a recibir cada persona.\n\n**Pasas tu presentación a una publicación para redes. ¿Qué haces con el texto?**",
-              "options": [
-                "Lo dejo igual: si sirvió en la presentación, sirve en redes.",
-                "Lo acorto: una frase por tarjeta, para verla al pasar.",
-                "Lo alargo, para que se entienda sin que yo la explique.",
-                "Lo quito todo y dejo solo las fotos, sin ninguna palabra."
-              ],
-              "correctIndex": 1,
-              "explanation": "¡Exacto! Cada formato pide su manera de contar.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "En redes se ve al pasar: menos texto.",
-                null,
-                "Eso es para un documento, no para redes.",
-                "Sin una frase, no se entiende la idea."
-              ],
-              "id": "gamma-m4-s7"
             },
             {
               "type": "builder",
@@ -5190,7 +6022,7 @@
                 }
               ],
               "suggestion": [
-                "Te propongo: «Convierte mi presentación en un documento para enviar por correo a quien dirige mi área. Adapta los textos para que se entiendan sin que yo los explique y agrega al final una propuesta de prueba de un mes.»",
+                "Te propongo: «Convierte mi presentación en un documento para enviar por correo a la junta de vecinos. Adapta los textos para que se entiendan sin que yo los explique y agrega al final una propuesta de prueba de un mes.»",
                 "¡Ahora inténtalo tú con tu propia idea! Usa mi sugerencia como inspiración."
               ],
               "replies": {
@@ -5228,6 +6060,53 @@
                 "text": "¡Listo! Convertí tu presentación en un documento: amplié las explicaciones para que se entienda sin ti, ordené todo en cuatro secciones y agregué al final la propuesta de prueba de un mes. ¿Quieres que lo haga más corto?"
               },
               "id": "gamma-m4-s9"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Contarla en la reunión del sábado",
+                    "left": "Presentación",
+                    "right": "Documento",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Presentación.",
+                    "why": "Pocas palabras: el resto lo dices tú."
+                  },
+                  {
+                    "text": "Que la estudien con calma por correo",
+                    "left": "Publicación para redes",
+                    "right": "Documento",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Documento.",
+                    "why": "Puede explicar más."
+                  },
+                  {
+                    "text": "Que la vean al pasar mientras navegan",
+                    "left": "Publicación para redes",
+                    "right": "Presentación",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Publicación para redes.",
+                    "why": "Pocas tarjetas, una frase cada una."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "gamma-m4-repaso"
             },
             {
               "type": "text",
@@ -5300,6 +6179,45 @@
               "badgeImage": "ruta-gamma"
             },
             {
+              "type": "text",
+              "chip": "Míralo en Gamma",
+              "title": "Presentar",
+              "content": "Gamma pone tus tarjetas en pantalla completa para que las muestres.",
+              "tap": {
+                "tool": "Gamma",
+                "frames": [
+                  {
+                    "cap": "Abre tu presentación y toca **▶ Presentar**.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "▶️",
+                      "title": "Presentar",
+                      "text": "arriba a la derecha"
+                    }
+                  },
+                  {
+                    "cap": "Pasas de tarjeta tocando la pantalla o con las flechas.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "🖥️",
+                      "title": "Tarjeta 1 de 7",
+                      "text": "Una huerta para el barrio"
+                    }
+                  },
+                  {
+                    "cap": "Para compartirla, toca **Compartir** y copia el enlace.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "🔗",
+                      "title": "Compartir",
+                      "text": "Copiar enlace"
+                    }
+                  }
+                ]
+              },
+              "id": "gamma-m5-tap"
+            },
+            {
               "type": "quiz",
               "title": "En la reunión",
               "question": "Vas a presentar tu idea en la reunión. ¿Cómo usas tus tarjetas?",
@@ -5450,7 +6368,10 @@
                     "ok": "Bien.",
                     "why": "Listo."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "✅",
+                "rightEmoji": "❌"
               },
               "id": "gamma-m5-s6"
             },
@@ -5520,27 +6441,6 @@
               "explanation": "¡Perfecto! Así tu idea llega y se pone en marcha.",
               "niaHint": "Piensa en lo que preparas, lo que compartes y cómo terminas. ¡Inténtalo otra vez!",
               "id": "gamma-m5-s8"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Gamma.\n\nCon cualquier herramienta, presentar es lo mismo: las tarjetas acompañan, tú cuentas y terminas con el próximo paso. **ChatGPT o Claude** también pueden hacerte las preguntas difíciles para ensayar.\n\n**¿Cómo te preparas para las preguntas, con cualquier IA?**",
-              "options": [
-                "Le pido las preguntas probables y ensayo respuestas.",
-                "No me preparo: si me preguntan algo, improviso como pueda.",
-                "Pongo todas las respuestas en las tarjetas, por si acaso.",
-                "Pido que nadie haga preguntas al final de la presentación."
-              ],
-              "correctIndex": 0,
-              "explanation": "¡Exacto! Llegas con calma y con respuestas cortas.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                null,
-                "Llegarás con dudas.",
-                "Las tarjetas quedan cargadas.",
-                "Las preguntas son una oportunidad."
-              ],
-              "id": "gamma-m5-s9"
             },
             {
               "type": "builder",
@@ -5653,6 +6553,53 @@
                 "text": "¡Lista! Creé cinco tarjetas en un estilo sobrio en azules: el problema, tu propuesta, cómo funcionaría, lo que gana el equipo y el próximo paso. Para el lunes, usa el modo Present; después, comparte el enlace con Share. ¿Te preparo también las preguntas que te podrían hacer?"
               },
               "id": "gamma-m5-s11"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Estás en la reunión",
+                    "left": "El modo Present",
+                    "right": "El enlace con Share",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "El modo Present.",
+                    "why": "Pantalla completa."
+                  },
+                  {
+                    "text": "Quieres enviarla después",
+                    "left": "Exportar en PDF",
+                    "right": "El enlace con Share",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "El enlace con Share.",
+                    "why": "La abren a su ritmo."
+                  },
+                  {
+                    "text": "Alguien la quiere imprimir",
+                    "left": "Exportar en PDF",
+                    "right": "El modo Present",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Exportar en PDF.",
+                    "why": "Un archivo para guardar."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "gamma-m5-repaso"
             },
             {
               "type": "text",
@@ -5724,6 +6671,45 @@
               "badgeImage": "ruta-gamma"
             },
             {
+              "type": "text",
+              "chip": "Míralo en Gamma",
+              "title": "Presentar",
+              "content": "Gamma pone tus tarjetas en pantalla completa para que las muestres.",
+              "tap": {
+                "tool": "Gamma",
+                "frames": [
+                  {
+                    "cap": "Abre tu presentación y toca **▶ Presentar**.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "▶️",
+                      "title": "Presentar",
+                      "text": "arriba a la derecha"
+                    }
+                  },
+                  {
+                    "cap": "Pasas de tarjeta tocando la pantalla o con las flechas.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "🖥️",
+                      "title": "Tarjeta 1 de 7",
+                      "text": "Una huerta para el barrio"
+                    }
+                  },
+                  {
+                    "cap": "Para compartirla, toca **Compartir** y copia el enlace.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "🔗",
+                      "title": "Compartir",
+                      "text": "Copiar enlace"
+                    }
+                  }
+                ]
+              },
+              "id": "gamma-m5-tap"
+            },
+            {
               "type": "quiz",
               "title": "En la reunión",
               "question": "Vas a presentar tu idea en la reunión. ¿Cómo usas tus tarjetas?",
@@ -5874,7 +6860,10 @@
                     "ok": "Bien.",
                     "why": "Listo."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "✅",
+                "rightEmoji": "❌"
               },
               "id": "gamma-m5-s6"
             },
@@ -5944,27 +6933,6 @@
               "explanation": "¡Perfecto! Así tu idea llega y se pone en marcha.",
               "niaHint": "Piensa en lo que preparas, lo que compartes y cómo terminas. ¡Inténtalo otra vez!",
               "id": "gamma-m5-s8"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Gamma.\n\nCon cualquier herramienta, presentar es lo mismo: las tarjetas acompañan, tú cuentas y terminas con el próximo paso. **ChatGPT o Claude** también pueden hacerte las preguntas difíciles para ensayar.\n\n**¿Cómo te preparas para las preguntas, con cualquier IA?**",
-              "options": [
-                "Le pido las preguntas probables y ensayo respuestas.",
-                "No me preparo: si me preguntan algo, improviso como pueda.",
-                "Pongo todas las respuestas en las tarjetas, por si acaso.",
-                "Pido que nadie haga preguntas al final de la presentación."
-              ],
-              "correctIndex": 0,
-              "explanation": "¡Exacto! Llegas con calma y con respuestas cortas.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                null,
-                "Llegarás con dudas.",
-                "Las tarjetas quedan cargadas.",
-                "Las preguntas son una oportunidad."
-              ],
-              "id": "gamma-m5-s9"
             },
             {
               "type": "builder",
@@ -6077,6 +7045,53 @@
                 "text": "¡Lista! Creé cinco tarjetas en un estilo sobrio en azules: el problema, tu propuesta, cómo funcionaría, lo que gana el equipo y el próximo paso. Para el lunes, usa el modo Present; después, comparte el enlace con Share. ¿Te preparo también las preguntas que te podrían hacer?"
               },
               "id": "gamma-m5-s11"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Estás en la reunión",
+                    "left": "El modo Present",
+                    "right": "El enlace con Share",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "El modo Present.",
+                    "why": "Pantalla completa."
+                  },
+                  {
+                    "text": "Quieres enviarla después",
+                    "left": "Exportar en PDF",
+                    "right": "El enlace con Share",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "El enlace con Share.",
+                    "why": "La abren a su ritmo."
+                  },
+                  {
+                    "text": "Alguien la quiere imprimir",
+                    "left": "Exportar en PDF",
+                    "right": "El modo Present",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Exportar en PDF.",
+                    "why": "Un archivo para guardar."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "gamma-m5-repaso"
             },
             {
               "type": "text",
@@ -6148,6 +7163,45 @@
               "badgeImage": "ruta-gamma"
             },
             {
+              "type": "text",
+              "chip": "Míralo en Gamma",
+              "title": "Presentar",
+              "content": "Gamma pone tus tarjetas en pantalla completa para que las muestres.",
+              "tap": {
+                "tool": "Gamma",
+                "frames": [
+                  {
+                    "cap": "Abre tu presentación y toca **▶ Presentar**.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "▶️",
+                      "title": "Presentar",
+                      "text": "arriba a la derecha"
+                    }
+                  },
+                  {
+                    "cap": "Pasas de tarjeta tocando la pantalla o con las flechas.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "🖥️",
+                      "title": "Tarjeta 1 de 7",
+                      "text": "Una huerta para el barrio"
+                    }
+                  },
+                  {
+                    "cap": "Para compartirla, toca **Compartir** y copia el enlace.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "🔗",
+                      "title": "Compartir",
+                      "text": "Copiar enlace"
+                    }
+                  }
+                ]
+              },
+              "id": "gamma-m5-tap"
+            },
+            {
               "type": "quiz",
               "title": "En la reunión",
               "question": "Vas a presentar tu idea en la reunión. ¿Cómo usas tus tarjetas?",
@@ -6298,7 +7352,10 @@
                     "ok": "Bien.",
                     "why": "Listo."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "✅",
+                "rightEmoji": "❌"
               },
               "id": "gamma-m5-s6"
             },
@@ -6368,27 +7425,6 @@
               "explanation": "¡Perfecto! Así tu idea llega y se pone en marcha.",
               "niaHint": "Piensa en lo que preparas, lo que compartes y cómo terminas. ¡Inténtalo otra vez!",
               "id": "gamma-m5-s8"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Gamma.\n\nCon cualquier herramienta, presentar es lo mismo: las tarjetas acompañan, tú cuentas y terminas con el próximo paso. **ChatGPT o Claude** también pueden hacerte las preguntas difíciles para ensayar.\n\n**¿Cómo te preparas para las preguntas, con cualquier IA?**",
-              "options": [
-                "Le pido las preguntas probables y ensayo respuestas.",
-                "No me preparo: si me preguntan algo, improviso como pueda.",
-                "Pongo todas las respuestas en las tarjetas, por si acaso.",
-                "Pido que nadie haga preguntas al final de la presentación."
-              ],
-              "correctIndex": 0,
-              "explanation": "¡Exacto! Llegas con calma y con respuestas cortas.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                null,
-                "Llegarás con dudas.",
-                "Las tarjetas quedan cargadas.",
-                "Las preguntas son una oportunidad."
-              ],
-              "id": "gamma-m5-s9"
             },
             {
               "type": "builder",
@@ -6501,6 +7537,53 @@
                 "text": "¡Lista! Creé cinco tarjetas en un estilo sobrio en azules: el problema, tu propuesta, cómo funcionaría, lo que gana el equipo y el próximo paso. Para el lunes, usa el modo Present; después, comparte el enlace con Share. ¿Te preparo también las preguntas que te podrían hacer?"
               },
               "id": "gamma-m5-s11"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Estás en la reunión",
+                    "left": "El modo Present",
+                    "right": "El enlace con Share",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "El modo Present.",
+                    "why": "Pantalla completa."
+                  },
+                  {
+                    "text": "Quieres enviarla después",
+                    "left": "Exportar en PDF",
+                    "right": "El enlace con Share",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "El enlace con Share.",
+                    "why": "La abren a su ritmo."
+                  },
+                  {
+                    "text": "Alguien la quiere imprimir",
+                    "left": "Exportar en PDF",
+                    "right": "El modo Present",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Exportar en PDF.",
+                    "why": "Un archivo para guardar."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "gamma-m5-repaso"
             },
             {
               "type": "text",

@@ -121,17 +121,20 @@
                 {
                   "tag": "01 · QUÉ PASÓ",
                   "title": "Los hechos",
-                  "text": "Primero, sin opiniones."
+                  "text": "Primero, sin opiniones.",
+                  "emoji": "💬"
                 },
                 {
                   "tag": "02 · DESDE CUÁNDO",
                   "title": "La fecha",
-                  "text": "Hoy no es hace un mes."
+                  "text": "Hoy no es hace un mes.",
+                  "emoji": "📅"
                 },
                 {
                   "tag": "03 · DE DÓNDE",
                   "title": "Las fuentes",
-                  "text": "Cuentas oficiales y medios."
+                  "text": "Cuentas oficiales y medios.",
+                  "emoji": "📊"
                 }
               ],
               "level": "Descubrir",
@@ -149,6 +152,34 @@
                 "Supera el desafío con Nia."
               ],
               "id": "grok-m1-s1"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en Grok",
+              "title": "Preguntar por lo que pasa hoy",
+              "content": "Grok busca en internet y en X lo de hoy: pide siempre las fuentes.",
+              "tap": {
+                "tool": "Grok",
+                "frames": [
+                  {
+                    "cap": "Escribe qué quieres saber y pide las fuentes.",
+                    "hit": "field",
+                    "type": "¿Qué pasó hoy con el precio del transporte? Dame las fuentes."
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "¿Qué pasó hoy con el precio del transporte? Dame las fuentes."
+                  },
+                  {
+                    "cap": "Toca las fuentes para ver quién lo dice.",
+                    "hit": "msg",
+                    "ai": "Según tres medios 🔗🔗🔗, el pasaje sube desde el lunes…"
+                  }
+                ],
+                "live": true
+              },
+              "id": "grok-m1-tap"
             },
             {
               "type": "quiz",
@@ -250,7 +281,10 @@
                     "ok": "Repetir no es confirmar.",
                     "why": "Sin fuente: rumor."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "✅",
+                "rightEmoji": "🚩"
               },
               "id": "grok-m1-s4"
             },
@@ -341,27 +375,6 @@
               "explanation": "¡Muy bien! Qué pasó, desde cuándo, fuentes y nada de rumores.",
               "niaHint": "Piensa en los hechos, la fecha, el origen y lo que no está confirmado. ¡Inténtalo otra vez!",
               "id": "grok-m1-s7"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Grok.\n\nChatGPT y Gemini también buscan noticias en internet. **Lo distinto de Grok:** lee en tiempo real lo que se publica en X, así que se entera antes… también de los rumores.\n\n**Algo pasó hace 10 minutos. ¿Qué tienes en cuenta?**",
-              "options": [
-                "Que si Grok lo encontró en X, entonces ya es un hecho confirmado.",
-                "Que Grok lo ve antes en X, y que mucho aún no está confirmado.",
-                "Que Grok no puede saber nada de lo que pasó hace tan poco.",
-                "Que conviene esperar una semana para que alguna IA lo sepa."
-              ],
-              "correctIndex": 1,
-              "explanation": "¡Exacto! Rapidez no es verdad: en cualquier IA, pide fuentes y separa lo confirmado.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "Encontrarlo rápido no lo hace cierto.",
-                null,
-                "Sí puede: lee X en tiempo real.",
-                "No hace falta esperar: pide fuentes y separa lo confirmado."
-              ],
-              "id": "grok-m1-s8"
             },
             {
               "type": "builder",
@@ -459,6 +472,53 @@
                 "text": "Confirmado: el Gobierno anunció una subida para el próximo mes (comunicado oficial).\nSin confirmar: el valor exacto; circulan cifras distintas.\nFuentes: el comunicado y dos medios nacionales."
               },
               "id": "grok-m1-s10"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Qué pasó exactamente",
+                    "left": "Solo los hechos, sin opiniones",
+                    "right": "La fecha de cada publicación",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Solo los hechos, sin opiniones.",
+                    "why": "Primero los hechos."
+                  },
+                  {
+                    "text": "Si es de hoy o de antes",
+                    "left": "Que separe lo confirmado de lo que no",
+                    "right": "La fecha de cada publicación",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "La fecha de cada publicación.",
+                    "why": "Muchas noticias viejas vuelven a circular."
+                  },
+                  {
+                    "text": "Si es cierto o un rumor",
+                    "left": "Que separe lo confirmado de lo que no",
+                    "right": "Solo los hechos, sin opiniones",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Que separe lo confirmado de lo que no.",
+                    "why": "Así sabes qué creer."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "grok-m1-repaso"
             },
             {
               "type": "text",
@@ -509,17 +569,20 @@
                 {
                   "tag": "01 · QUÉ PASÓ",
                   "title": "Los hechos",
-                  "text": "Primero, sin opiniones."
+                  "text": "Primero, sin opiniones.",
+                  "emoji": "💬"
                 },
                 {
                   "tag": "02 · DESDE CUÁNDO",
                   "title": "La fecha",
-                  "text": "Hoy no es hace un mes."
+                  "text": "Hoy no es hace un mes.",
+                  "emoji": "📅"
                 },
                 {
                   "tag": "03 · DE DÓNDE",
                   "title": "Las fuentes",
-                  "text": "Cuentas oficiales y medios."
+                  "text": "Cuentas oficiales y medios.",
+                  "emoji": "📊"
                 }
               ],
               "level": "Descubrir",
@@ -537,6 +600,34 @@
                 "Supera el desafío con Nia."
               ],
               "id": "grok-m1-s1"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en Grok",
+              "title": "Preguntar por lo que pasa hoy",
+              "content": "Grok busca en internet y en X lo de hoy: pide siempre las fuentes.",
+              "tap": {
+                "tool": "Grok",
+                "frames": [
+                  {
+                    "cap": "Escribe qué quieres saber y pide las fuentes.",
+                    "hit": "field",
+                    "type": "¿Qué pasó hoy con el precio del transporte? Dame las fuentes."
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "¿Qué pasó hoy con el precio del transporte? Dame las fuentes."
+                  },
+                  {
+                    "cap": "Toca las fuentes para ver quién lo dice.",
+                    "hit": "msg",
+                    "ai": "Según tres medios 🔗🔗🔗, el pasaje sube desde el lunes…"
+                  }
+                ],
+                "live": true
+              },
+              "id": "grok-m1-tap"
             },
             {
               "type": "quiz",
@@ -638,7 +729,10 @@
                     "ok": "Repetir no es confirmar.",
                     "why": "Sin fuente: rumor."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "✅",
+                "rightEmoji": "🚩"
               },
               "id": "grok-m1-s4"
             },
@@ -729,27 +823,6 @@
               "explanation": "¡Muy bien! Qué pasó, desde cuándo, fuentes y nada de rumores.",
               "niaHint": "Piensa en los hechos, la fecha, el origen y lo que no está confirmado. ¡Inténtalo otra vez!",
               "id": "grok-m1-s7"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Grok.\n\nChatGPT y Gemini también buscan noticias en internet. **Lo distinto de Grok:** lee en tiempo real lo que se publica en X, así que se entera antes… también de los rumores.\n\n**Algo pasó hace 10 minutos. ¿Qué tienes en cuenta?**",
-              "options": [
-                "Que si Grok lo encontró en X, entonces ya es un hecho confirmado.",
-                "Que Grok lo ve antes en X, y que mucho aún no está confirmado.",
-                "Que Grok no puede saber nada de lo que pasó hace tan poco.",
-                "Que conviene esperar una semana para que alguna IA lo sepa."
-              ],
-              "correctIndex": 1,
-              "explanation": "¡Exacto! Rapidez no es verdad: en cualquier IA, pide fuentes y separa lo confirmado.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "Encontrarlo rápido no lo hace cierto.",
-                null,
-                "Sí puede: lee X en tiempo real.",
-                "No hace falta esperar: pide fuentes y separa lo confirmado."
-              ],
-              "id": "grok-m1-s8"
             },
             {
               "type": "builder",
@@ -847,6 +920,53 @@
                 "text": "Confirmado: el Gobierno anunció una subida para el próximo mes (comunicado oficial).\nSin confirmar: el valor exacto; circulan cifras distintas.\nFuentes: el comunicado y dos medios nacionales."
               },
               "id": "grok-m1-s10"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Qué pasó exactamente",
+                    "left": "Solo los hechos, sin opiniones",
+                    "right": "La fecha de cada publicación",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Solo los hechos, sin opiniones.",
+                    "why": "Primero los hechos."
+                  },
+                  {
+                    "text": "Si es de hoy o de antes",
+                    "left": "Que separe lo confirmado de lo que no",
+                    "right": "La fecha de cada publicación",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "La fecha de cada publicación.",
+                    "why": "Muchas noticias viejas vuelven a circular."
+                  },
+                  {
+                    "text": "Si es cierto o un rumor",
+                    "left": "Que separe lo confirmado de lo que no",
+                    "right": "Solo los hechos, sin opiniones",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Que separe lo confirmado de lo que no.",
+                    "why": "Así sabes qué creer."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "grok-m1-repaso"
             },
             {
               "type": "text",
@@ -897,17 +1017,20 @@
                 {
                   "tag": "01 · QUÉ PASÓ",
                   "title": "Los hechos",
-                  "text": "Primero, sin opiniones."
+                  "text": "Primero, sin opiniones.",
+                  "emoji": "💬"
                 },
                 {
                   "tag": "02 · DESDE CUÁNDO",
                   "title": "La fecha",
-                  "text": "Hoy no es hace un mes."
+                  "text": "Hoy no es hace un mes.",
+                  "emoji": "📅"
                 },
                 {
                   "tag": "03 · DE DÓNDE",
                   "title": "Las fuentes",
-                  "text": "Cuentas oficiales y medios."
+                  "text": "Cuentas oficiales y medios.",
+                  "emoji": "📊"
                 }
               ],
               "level": "Descubrir",
@@ -925,6 +1048,34 @@
                 "Supera el desafío con Nia."
               ],
               "id": "grok-m1-s1"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en Grok",
+              "title": "Preguntar por lo que pasa hoy",
+              "content": "Grok busca en internet y en X lo de hoy: pide siempre las fuentes.",
+              "tap": {
+                "tool": "Grok",
+                "frames": [
+                  {
+                    "cap": "Escribe qué quieres saber y pide las fuentes.",
+                    "hit": "field",
+                    "type": "¿Qué pasó hoy con el precio del transporte? Dame las fuentes."
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "¿Qué pasó hoy con el precio del transporte? Dame las fuentes."
+                  },
+                  {
+                    "cap": "Toca las fuentes para ver quién lo dice.",
+                    "hit": "msg",
+                    "ai": "Según tres medios 🔗🔗🔗, el pasaje sube desde el lunes…"
+                  }
+                ],
+                "live": true
+              },
+              "id": "grok-m1-tap"
             },
             {
               "type": "quiz",
@@ -1026,7 +1177,10 @@
                     "ok": "Repetir no es confirmar.",
                     "why": "Sin fuente: rumor."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "✅",
+                "rightEmoji": "🚩"
               },
               "id": "grok-m1-s4"
             },
@@ -1117,27 +1271,6 @@
               "explanation": "¡Muy bien! Qué pasó, desde cuándo, fuentes y nada de rumores.",
               "niaHint": "Piensa en los hechos, la fecha, el origen y lo que no está confirmado. ¡Inténtalo otra vez!",
               "id": "grok-m1-s7"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Grok.\n\nChatGPT y Gemini también buscan noticias en internet. **Lo distinto de Grok:** lee en tiempo real lo que se publica en X, así que se entera antes… también de los rumores.\n\n**Algo pasó hace 10 minutos. ¿Qué tienes en cuenta?**",
-              "options": [
-                "Que si Grok lo encontró en X, entonces ya es un hecho confirmado.",
-                "Que Grok lo ve antes en X, y que mucho aún no está confirmado.",
-                "Que Grok no puede saber nada de lo que pasó hace tan poco.",
-                "Que conviene esperar una semana para que alguna IA lo sepa."
-              ],
-              "correctIndex": 1,
-              "explanation": "¡Exacto! Rapidez no es verdad: en cualquier IA, pide fuentes y separa lo confirmado.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "Encontrarlo rápido no lo hace cierto.",
-                null,
-                "Sí puede: lee X en tiempo real.",
-                "No hace falta esperar: pide fuentes y separa lo confirmado."
-              ],
-              "id": "grok-m1-s8"
             },
             {
               "type": "builder",
@@ -1235,6 +1368,53 @@
                 "text": "Confirmado: el Gobierno anunció una subida para el próximo mes (comunicado oficial).\nSin confirmar: el valor exacto; circulan cifras distintas.\nFuentes: el comunicado y dos medios nacionales."
               },
               "id": "grok-m1-s10"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Qué pasó exactamente",
+                    "left": "Solo los hechos, sin opiniones",
+                    "right": "La fecha de cada publicación",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Solo los hechos, sin opiniones.",
+                    "why": "Primero los hechos."
+                  },
+                  {
+                    "text": "Si es de hoy o de antes",
+                    "left": "Que separe lo confirmado de lo que no",
+                    "right": "La fecha de cada publicación",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "La fecha de cada publicación.",
+                    "why": "Muchas noticias viejas vuelven a circular."
+                  },
+                  {
+                    "text": "Si es cierto o un rumor",
+                    "left": "Que separe lo confirmado de lo que no",
+                    "right": "Solo los hechos, sin opiniones",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Que separe lo confirmado de lo que no.",
+                    "why": "Así sabes qué creer."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "grok-m1-repaso"
             },
             {
               "type": "text",
@@ -1292,17 +1472,20 @@
                 {
                   "tag": "01 · QUIÉN",
                   "title": "El origen",
-                  "text": "¿Quién lo dijo primero?"
+                  "text": "¿Quién lo dijo primero?",
+                  "emoji": "🔗"
                 },
                 {
                   "tag": "02 · CUÁNDO",
                   "title": "La fecha",
-                  "text": "¿Es una noticia vieja?"
+                  "text": "¿Es una noticia vieja?",
+                  "emoji": "📅"
                 },
                 {
                   "tag": "03 · QUIÉN CONFIRMA",
                   "title": "Fuentes serias",
-                  "text": "Entidades y medios."
+                  "text": "Entidades y medios.",
+                  "emoji": "🔗"
                 }
               ],
               "level": "Descubrir",
@@ -1320,6 +1503,34 @@
                 "Supera el desafío con Nia."
               ],
               "id": "grok-m2-s1"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en Grok",
+              "title": "Verificar un mensaje",
+              "content": "Pegas el mensaje que te llegó y le preguntas si es cierto.",
+              "tap": {
+                "tool": "Grok",
+                "frames": [
+                  {
+                    "cap": "Mantén el dedo en el cuadro y toca **Pegar**.",
+                    "hit": "field",
+                    "type": "«Mañana cortan el agua en toda la ciudad». ¿Es cierto?"
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "«Mañana cortan el agua en toda la ciudad». ¿Es cierto?"
+                  },
+                  {
+                    "cap": "Si no hay fuente oficial, no lo compartas.",
+                    "hit": "msg",
+                    "ai": "No encontré ningún anuncio oficial de la empresa de agua. Revisa su página antes de reenviarlo."
+                  }
+                ],
+                "live": true
+              },
+              "id": "grok-m2-tap"
             },
             {
               "type": "quiz",
@@ -1402,7 +1613,10 @@
                     "ok": "Puede ser vieja o de otro sitio.",
                     "why": "Sin fecha ni lugar: verifícala."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "📤",
+                "rightEmoji": "🔎"
               },
               "id": "grok-m2-s4"
             },
@@ -1491,27 +1705,6 @@
               "explanation": "¡Muy bien! Origen, fecha y confirmación oficial.",
               "niaHint": "Piensa en quién, de cuándo y quién lo confirma. ¡Inténtalo otra vez!",
               "id": "grok-m2-s7"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Grok.\n\nChatGPT y Gemini también verifican con fuentes. **Lo distinto de Grok:** ve cómo se está regando el rumor en X en este momento y quién lo publicó primero.\n\n**Quieres verificar una noticia, pero solo tienes ChatGPT. ¿Qué haces?**",
-              "options": [
-                "Nada: solo Grok puede verificar noticias que circulan en internet.",
-                "Le pregunto si es verdad y le creo lo que me responda.",
-                "Lo comparto con una nota que diga «no sé si es verdad».",
-                "Lo mismo: quién lo dijo, de cuándo es y fuentes oficiales."
-              ],
-              "correctIndex": 3,
-              "explanation": "¡Exacto! Verificar es una habilidad: sirve en cualquier IA.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "ChatGPT también busca y verifica con fuentes.",
-                "Sin fuentes no puedes comprobarlo: pídelas en cualquier IA.",
-                "Igual lo riegas: verifícalo antes.",
-                null
-              ],
-              "id": "grok-m2-s8"
             },
             {
               "type": "builder",
@@ -1609,6 +1802,53 @@
                 "text": "La empresa de agua anunció cortes solo el martes, de 8 a. m. a 2 p. m., en tres barrios (su cuenta oficial). Lo de «toda la semana» no aparece en ninguna fuente oficial."
               },
               "id": "grok-m2-s10"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Un mensaje que exige reenviarlo a todos",
+                    "left": "Desconfía: así se riegan los rumores",
+                    "right": "Busca de dónde salió primero",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Desconfía: así se riegan los rumores.",
+                    "why": "Las cadenas buscan correr, no informar."
+                  },
+                  {
+                    "text": "Una foto sin fecha ni lugar",
+                    "left": "No lo abras: puede ser una estafa",
+                    "right": "Busca de dónde salió primero",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Busca de dónde salió primero.",
+                    "why": "Muchas fotos son viejas o de otro país."
+                  },
+                  {
+                    "text": "Un enlace que pide tus datos bancarios",
+                    "left": "No lo abras: puede ser una estafa",
+                    "right": "Desconfía: así se riegan los rumores",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "No lo abras: puede ser una estafa.",
+                    "why": "Nadie serio los pide así."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "grok-m2-repaso"
             },
             {
               "type": "text",
@@ -1659,17 +1899,20 @@
                 {
                   "tag": "01 · QUIÉN",
                   "title": "El origen",
-                  "text": "¿Quién lo dijo primero?"
+                  "text": "¿Quién lo dijo primero?",
+                  "emoji": "🔗"
                 },
                 {
                   "tag": "02 · CUÁNDO",
                   "title": "La fecha",
-                  "text": "¿Es una noticia vieja?"
+                  "text": "¿Es una noticia vieja?",
+                  "emoji": "📅"
                 },
                 {
                   "tag": "03 · QUIÉN CONFIRMA",
                   "title": "Fuentes serias",
-                  "text": "Entidades y medios."
+                  "text": "Entidades y medios.",
+                  "emoji": "🔗"
                 }
               ],
               "level": "Descubrir",
@@ -1687,6 +1930,34 @@
                 "Supera el desafío con Nia."
               ],
               "id": "grok-m2-s1"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en Grok",
+              "title": "Verificar un mensaje",
+              "content": "Pegas el mensaje que te llegó y le preguntas si es cierto.",
+              "tap": {
+                "tool": "Grok",
+                "frames": [
+                  {
+                    "cap": "Mantén el dedo en el cuadro y toca **Pegar**.",
+                    "hit": "field",
+                    "type": "«Mañana cortan el agua en toda la ciudad». ¿Es cierto?"
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "«Mañana cortan el agua en toda la ciudad». ¿Es cierto?"
+                  },
+                  {
+                    "cap": "Si no hay fuente oficial, no lo compartas.",
+                    "hit": "msg",
+                    "ai": "No encontré ningún anuncio oficial de la empresa de agua. Revisa su página antes de reenviarlo."
+                  }
+                ],
+                "live": true
+              },
+              "id": "grok-m2-tap"
             },
             {
               "type": "quiz",
@@ -1769,7 +2040,10 @@
                     "ok": "Puede ser vieja o de otro sitio.",
                     "why": "Sin fecha ni lugar: verifícala."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "📤",
+                "rightEmoji": "🔎"
               },
               "id": "grok-m2-s4"
             },
@@ -1858,27 +2132,6 @@
               "explanation": "¡Muy bien! Origen, fecha y confirmación oficial.",
               "niaHint": "Piensa en quién, de cuándo y quién lo confirma. ¡Inténtalo otra vez!",
               "id": "grok-m2-s7"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Grok.\n\nChatGPT y Gemini también verifican con fuentes. **Lo distinto de Grok:** ve cómo se está regando el rumor en X en este momento y quién lo publicó primero.\n\n**Quieres verificar una noticia, pero solo tienes ChatGPT. ¿Qué haces?**",
-              "options": [
-                "Nada: solo Grok puede verificar noticias que circulan en internet.",
-                "Le pregunto si es verdad y le creo lo que me responda.",
-                "Lo comparto con una nota que diga «no sé si es verdad».",
-                "Lo mismo: quién lo dijo, de cuándo es y fuentes oficiales."
-              ],
-              "correctIndex": 3,
-              "explanation": "¡Exacto! Verificar es una habilidad: sirve en cualquier IA.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "ChatGPT también busca y verifica con fuentes.",
-                "Sin fuentes no puedes comprobarlo: pídelas en cualquier IA.",
-                "Igual lo riegas: verifícalo antes.",
-                null
-              ],
-              "id": "grok-m2-s8"
             },
             {
               "type": "builder",
@@ -1976,6 +2229,53 @@
                 "text": "La empresa de agua anunció cortes solo el martes, de 8 a. m. a 2 p. m., en tres barrios (su cuenta oficial). Lo de «toda la semana» no aparece en ninguna fuente oficial."
               },
               "id": "grok-m2-s10"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Un mensaje que exige reenviarlo a todos",
+                    "left": "Desconfía: así se riegan los rumores",
+                    "right": "Busca de dónde salió primero",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Desconfía: así se riegan los rumores.",
+                    "why": "Las cadenas buscan correr, no informar."
+                  },
+                  {
+                    "text": "Una foto sin fecha ni lugar",
+                    "left": "No lo abras: puede ser una estafa",
+                    "right": "Busca de dónde salió primero",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Busca de dónde salió primero.",
+                    "why": "Muchas fotos son viejas o de otro país."
+                  },
+                  {
+                    "text": "Un enlace que pide tus datos bancarios",
+                    "left": "No lo abras: puede ser una estafa",
+                    "right": "Desconfía: así se riegan los rumores",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "No lo abras: puede ser una estafa.",
+                    "why": "Nadie serio los pide así."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "grok-m2-repaso"
             },
             {
               "type": "text",
@@ -2026,17 +2326,20 @@
                 {
                   "tag": "01 · QUIÉN",
                   "title": "El origen",
-                  "text": "¿Quién lo dijo primero?"
+                  "text": "¿Quién lo dijo primero?",
+                  "emoji": "🔗"
                 },
                 {
                   "tag": "02 · CUÁNDO",
                   "title": "La fecha",
-                  "text": "¿Es una noticia vieja?"
+                  "text": "¿Es una noticia vieja?",
+                  "emoji": "📅"
                 },
                 {
                   "tag": "03 · QUIÉN CONFIRMA",
                   "title": "Fuentes serias",
-                  "text": "Entidades y medios."
+                  "text": "Entidades y medios.",
+                  "emoji": "🔗"
                 }
               ],
               "level": "Descubrir",
@@ -2054,6 +2357,34 @@
                 "Supera el desafío con Nia."
               ],
               "id": "grok-m2-s1"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en Grok",
+              "title": "Verificar un mensaje",
+              "content": "Pegas el mensaje que te llegó y le preguntas si es cierto.",
+              "tap": {
+                "tool": "Grok",
+                "frames": [
+                  {
+                    "cap": "Mantén el dedo en el cuadro y toca **Pegar**.",
+                    "hit": "field",
+                    "type": "«Mañana cortan el agua en toda la ciudad». ¿Es cierto?"
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "«Mañana cortan el agua en toda la ciudad». ¿Es cierto?"
+                  },
+                  {
+                    "cap": "Si no hay fuente oficial, no lo compartas.",
+                    "hit": "msg",
+                    "ai": "No encontré ningún anuncio oficial de la empresa de agua. Revisa su página antes de reenviarlo."
+                  }
+                ],
+                "live": true
+              },
+              "id": "grok-m2-tap"
             },
             {
               "type": "quiz",
@@ -2136,7 +2467,10 @@
                     "ok": "Puede ser vieja o de otro sitio.",
                     "why": "Sin fecha ni lugar: verifícala."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "📤",
+                "rightEmoji": "🔎"
               },
               "id": "grok-m2-s4"
             },
@@ -2225,27 +2559,6 @@
               "explanation": "¡Muy bien! Origen, fecha y confirmación oficial.",
               "niaHint": "Piensa en quién, de cuándo y quién lo confirma. ¡Inténtalo otra vez!",
               "id": "grok-m2-s7"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Grok.\n\nChatGPT y Gemini también verifican con fuentes. **Lo distinto de Grok:** ve cómo se está regando el rumor en X en este momento y quién lo publicó primero.\n\n**Quieres verificar una noticia, pero solo tienes ChatGPT. ¿Qué haces?**",
-              "options": [
-                "Nada: solo Grok puede verificar noticias que circulan en internet.",
-                "Le pregunto si es verdad y le creo lo que me responda.",
-                "Lo comparto con una nota que diga «no sé si es verdad».",
-                "Lo mismo: quién lo dijo, de cuándo es y fuentes oficiales."
-              ],
-              "correctIndex": 3,
-              "explanation": "¡Exacto! Verificar es una habilidad: sirve en cualquier IA.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "ChatGPT también busca y verifica con fuentes.",
-                "Sin fuentes no puedes comprobarlo: pídelas en cualquier IA.",
-                "Igual lo riegas: verifícalo antes.",
-                null
-              ],
-              "id": "grok-m2-s8"
             },
             {
               "type": "builder",
@@ -2343,6 +2656,53 @@
                 "text": "La empresa de agua anunció cortes solo el martes, de 8 a. m. a 2 p. m., en tres barrios (su cuenta oficial). Lo de «toda la semana» no aparece en ninguna fuente oficial."
               },
               "id": "grok-m2-s10"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Un mensaje que exige reenviarlo a todos",
+                    "left": "Desconfía: así se riegan los rumores",
+                    "right": "Busca de dónde salió primero",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Desconfía: así se riegan los rumores.",
+                    "why": "Las cadenas buscan correr, no informar."
+                  },
+                  {
+                    "text": "Una foto sin fecha ni lugar",
+                    "left": "No lo abras: puede ser una estafa",
+                    "right": "Busca de dónde salió primero",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Busca de dónde salió primero.",
+                    "why": "Muchas fotos son viejas o de otro país."
+                  },
+                  {
+                    "text": "Un enlace que pide tus datos bancarios",
+                    "left": "No lo abras: puede ser una estafa",
+                    "right": "Desconfía: así se riegan los rumores",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "No lo abras: puede ser una estafa.",
+                    "why": "Nadie serio los pide así."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "grok-m2-repaso"
             },
             {
               "type": "text",
@@ -2400,17 +2760,20 @@
                 {
                   "tag": "01 · LO QUE SE REPITE",
                   "title": "Patrones",
-                  "text": "Un caso no es la regla."
+                  "text": "Un caso no es la regla.",
+                  "emoji": "💬"
                 },
                 {
                   "tag": "02 · LAS DOS CARAS",
                   "title": "A favor y en contra",
-                  "text": "Siempre las dos."
+                  "text": "Siempre las dos.",
+                  "emoji": "💬"
                 },
                 {
                   "tag": "03 · SOSPECHA",
                   "title": "Opiniones pagadas",
-                  "text": "Demasiado perfectas."
+                  "text": "Demasiado perfectas.",
+                  "emoji": "💬"
                 }
               ],
               "level": "Practicar",
@@ -2428,6 +2791,34 @@
                 "Supera el desafío con Nia."
               ],
               "id": "grok-m3-s1"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en Grok",
+              "title": "Resumir opiniones",
+              "content": "Le pides lo bueno y lo malo que dice la gente, con ejemplos.",
+              "tap": {
+                "tool": "Grok",
+                "frames": [
+                  {
+                    "cap": "Escribe qué quieres saber.",
+                    "hit": "field",
+                    "type": "¿Qué opina la gente de este plomero? Lo bueno y lo malo."
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "¿Qué opina la gente de este plomero? Lo bueno y lo malo."
+                  },
+                  {
+                    "cap": "Mira si son muchas opiniones o solo unas pocas.",
+                    "hit": "msg",
+                    "ai": "**Lo bueno:** llega a tiempo. **Lo malo:** dos personas dicen que cobró más de lo acordado."
+                  }
+                ],
+                "live": true
+              },
+              "id": "grok-m3-tap"
             },
             {
               "type": "quiz",
@@ -2510,7 +2901,9 @@
                     "ok": "Puede ser de la propia marca.",
                     "why": "Cuenta nueva y de un solo tema: sospecha."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "rightEmoji": "🚩"
               },
               "id": "grok-m3-s4"
             },
@@ -2599,27 +2992,6 @@
               "explanation": "¡Muy bien! Patrones, las dos caras y ojo con lo pagado.",
               "niaHint": "Piensa en lo que se repite, en las dos caras y en lo sospechoso. ¡Inténtalo otra vez!",
               "id": "grok-m3-s7"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Grok.\n\nChatGPT y Gemini también resumen opiniones de internet. **Lo distinto de Grok:** lee lo que la gente publica en X, que suele ser más espontáneo… y también más exagerado.\n\n**Lees hoy en X muchas quejas de una marca. ¿Qué piensas?**",
-              "options": [
-                "Que la marca es mala siempre, porque en X nadie exagera.",
-                "Que pudo pasar algo hoy; miro si se repite otros días.",
-                "Que las quejas de X no cuentan: solo las de la tienda.",
-                "Que tengo que pasarme hoy mismo a otra marca."
-              ],
-              "correctIndex": 1,
-              "explanation": "¡Exacto! Una ola de quejas en un día puede ser un problema puntual: mira si se repite.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "En X la gente exagera, sobre todo en caliente.",
-                null,
-                "Cuentan, pero mira si se repiten.",
-                "Primero mira si es un problema de hoy o de siempre."
-              ],
-              "id": "grok-m3-s8"
             },
             {
               "type": "builder",
@@ -2717,6 +3089,53 @@
                 "text": "Lo que se repite:\n• Elogios: potente y fácil de limpiar.\n• Quejas: hace mucho ruido.\nOjo: hay varias reseñas de cinco estrellas del mismo día y muy parecidas; podrían ser pagadas."
               },
               "id": "grok-m3-s10"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "La misma queja de muchas personas",
+                    "left": "Tómala en serio: es un patrón",
+                    "right": "Tenla en cuenta, sin generalizar",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Tómala en serio: es un patrón.",
+                    "why": "Si se repite, es real."
+                  },
+                  {
+                    "text": "Una queja de una sola persona",
+                    "left": "Sospecha: pueden ser pagados",
+                    "right": "Tenla en cuenta, sin generalizar",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Tenla en cuenta, sin generalizar.",
+                    "why": "Puede ser un caso aislado."
+                  },
+                  {
+                    "text": "Puros elogios del mismo día",
+                    "left": "Sospecha: pueden ser pagados",
+                    "right": "Tómala en serio: es un patrón",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Sospecha: pueden ser pagados.",
+                    "why": "Lo perfecto y junto es raro."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "grok-m3-repaso"
             },
             {
               "type": "text",
@@ -2767,17 +3186,20 @@
                 {
                   "tag": "01 · LO QUE SE REPITE",
                   "title": "Patrones",
-                  "text": "Un caso no es la regla."
+                  "text": "Un caso no es la regla.",
+                  "emoji": "💬"
                 },
                 {
                   "tag": "02 · LAS DOS CARAS",
                   "title": "A favor y en contra",
-                  "text": "Siempre las dos."
+                  "text": "Siempre las dos.",
+                  "emoji": "💬"
                 },
                 {
                   "tag": "03 · SOSPECHA",
                   "title": "Opiniones pagadas",
-                  "text": "Demasiado perfectas."
+                  "text": "Demasiado perfectas.",
+                  "emoji": "💬"
                 }
               ],
               "level": "Practicar",
@@ -2795,6 +3217,34 @@
                 "Supera el desafío con Nia."
               ],
               "id": "grok-m3-s1"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en Grok",
+              "title": "Resumir opiniones",
+              "content": "Le pides lo bueno y lo malo que dice la gente, con ejemplos.",
+              "tap": {
+                "tool": "Grok",
+                "frames": [
+                  {
+                    "cap": "Escribe qué quieres saber.",
+                    "hit": "field",
+                    "type": "¿Qué opina la gente de este plomero? Lo bueno y lo malo."
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "¿Qué opina la gente de este plomero? Lo bueno y lo malo."
+                  },
+                  {
+                    "cap": "Mira si son muchas opiniones o solo unas pocas.",
+                    "hit": "msg",
+                    "ai": "**Lo bueno:** llega a tiempo. **Lo malo:** dos personas dicen que cobró más de lo acordado."
+                  }
+                ],
+                "live": true
+              },
+              "id": "grok-m3-tap"
             },
             {
               "type": "quiz",
@@ -2877,7 +3327,9 @@
                     "ok": "Puede ser de la propia marca.",
                     "why": "Cuenta nueva y de un solo tema: sospecha."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "rightEmoji": "🚩"
               },
               "id": "grok-m3-s4"
             },
@@ -2966,27 +3418,6 @@
               "explanation": "¡Muy bien! Patrones, las dos caras y ojo con lo pagado.",
               "niaHint": "Piensa en lo que se repite, en las dos caras y en lo sospechoso. ¡Inténtalo otra vez!",
               "id": "grok-m3-s7"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Grok.\n\nChatGPT y Gemini también resumen opiniones de internet. **Lo distinto de Grok:** lee lo que la gente publica en X, que suele ser más espontáneo… y también más exagerado.\n\n**Lees hoy en X muchas quejas de una marca. ¿Qué piensas?**",
-              "options": [
-                "Que la marca es mala siempre, porque en X nadie exagera.",
-                "Que pudo pasar algo hoy; miro si se repite otros días.",
-                "Que las quejas de X no cuentan: solo las de la tienda.",
-                "Que tengo que pasarme hoy mismo a otra marca."
-              ],
-              "correctIndex": 1,
-              "explanation": "¡Exacto! Una ola de quejas en un día puede ser un problema puntual: mira si se repite.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "En X la gente exagera, sobre todo en caliente.",
-                null,
-                "Cuentan, pero mira si se repiten.",
-                "Primero mira si es un problema de hoy o de siempre."
-              ],
-              "id": "grok-m3-s8"
             },
             {
               "type": "builder",
@@ -3084,6 +3515,53 @@
                 "text": "Lo que se repite:\n• Elogios: potente y fácil de limpiar.\n• Quejas: hace mucho ruido.\nOjo: hay varias reseñas de cinco estrellas del mismo día y muy parecidas; podrían ser pagadas."
               },
               "id": "grok-m3-s10"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "La misma queja de muchas personas",
+                    "left": "Tómala en serio: es un patrón",
+                    "right": "Tenla en cuenta, sin generalizar",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Tómala en serio: es un patrón.",
+                    "why": "Si se repite, es real."
+                  },
+                  {
+                    "text": "Una queja de una sola persona",
+                    "left": "Sospecha: pueden ser pagados",
+                    "right": "Tenla en cuenta, sin generalizar",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Tenla en cuenta, sin generalizar.",
+                    "why": "Puede ser un caso aislado."
+                  },
+                  {
+                    "text": "Puros elogios del mismo día",
+                    "left": "Sospecha: pueden ser pagados",
+                    "right": "Tómala en serio: es un patrón",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Sospecha: pueden ser pagados.",
+                    "why": "Lo perfecto y junto es raro."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "grok-m3-repaso"
             },
             {
               "type": "text",
@@ -3134,17 +3612,20 @@
                 {
                   "tag": "01 · LO QUE SE REPITE",
                   "title": "Patrones",
-                  "text": "Un caso no es la regla."
+                  "text": "Un caso no es la regla.",
+                  "emoji": "💬"
                 },
                 {
                   "tag": "02 · LAS DOS CARAS",
                   "title": "A favor y en contra",
-                  "text": "Siempre las dos."
+                  "text": "Siempre las dos.",
+                  "emoji": "💬"
                 },
                 {
                   "tag": "03 · SOSPECHA",
                   "title": "Opiniones pagadas",
-                  "text": "Demasiado perfectas."
+                  "text": "Demasiado perfectas.",
+                  "emoji": "💬"
                 }
               ],
               "level": "Practicar",
@@ -3162,6 +3643,34 @@
                 "Supera el desafío con Nia."
               ],
               "id": "grok-m3-s1"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en Grok",
+              "title": "Resumir opiniones",
+              "content": "Le pides lo bueno y lo malo que dice la gente, con ejemplos.",
+              "tap": {
+                "tool": "Grok",
+                "frames": [
+                  {
+                    "cap": "Escribe qué quieres saber.",
+                    "hit": "field",
+                    "type": "¿Qué opina la gente de este plomero? Lo bueno y lo malo."
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "¿Qué opina la gente de este plomero? Lo bueno y lo malo."
+                  },
+                  {
+                    "cap": "Mira si son muchas opiniones o solo unas pocas.",
+                    "hit": "msg",
+                    "ai": "**Lo bueno:** llega a tiempo. **Lo malo:** dos personas dicen que cobró más de lo acordado."
+                  }
+                ],
+                "live": true
+              },
+              "id": "grok-m3-tap"
             },
             {
               "type": "quiz",
@@ -3244,7 +3753,9 @@
                     "ok": "Puede ser de la propia marca.",
                     "why": "Cuenta nueva y de un solo tema: sospecha."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "rightEmoji": "🚩"
               },
               "id": "grok-m3-s4"
             },
@@ -3333,27 +3844,6 @@
               "explanation": "¡Muy bien! Patrones, las dos caras y ojo con lo pagado.",
               "niaHint": "Piensa en lo que se repite, en las dos caras y en lo sospechoso. ¡Inténtalo otra vez!",
               "id": "grok-m3-s7"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Grok.\n\nChatGPT y Gemini también resumen opiniones de internet. **Lo distinto de Grok:** lee lo que la gente publica en X, que suele ser más espontáneo… y también más exagerado.\n\n**Lees hoy en X muchas quejas de una marca. ¿Qué piensas?**",
-              "options": [
-                "Que la marca es mala siempre, porque en X nadie exagera.",
-                "Que pudo pasar algo hoy; miro si se repite otros días.",
-                "Que las quejas de X no cuentan: solo las de la tienda.",
-                "Que tengo que pasarme hoy mismo a otra marca."
-              ],
-              "correctIndex": 1,
-              "explanation": "¡Exacto! Una ola de quejas en un día puede ser un problema puntual: mira si se repite.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "En X la gente exagera, sobre todo en caliente.",
-                null,
-                "Cuentan, pero mira si se repiten.",
-                "Primero mira si es un problema de hoy o de siempre."
-              ],
-              "id": "grok-m3-s8"
             },
             {
               "type": "builder",
@@ -3451,6 +3941,53 @@
                 "text": "Lo que se repite:\n• Elogios: potente y fácil de limpiar.\n• Quejas: hace mucho ruido.\nOjo: hay varias reseñas de cinco estrellas del mismo día y muy parecidas; podrían ser pagadas."
               },
               "id": "grok-m3-s10"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "La misma queja de muchas personas",
+                    "left": "Tómala en serio: es un patrón",
+                    "right": "Tenla en cuenta, sin generalizar",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Tómala en serio: es un patrón.",
+                    "why": "Si se repite, es real."
+                  },
+                  {
+                    "text": "Una queja de una sola persona",
+                    "left": "Sospecha: pueden ser pagados",
+                    "right": "Tenla en cuenta, sin generalizar",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Tenla en cuenta, sin generalizar.",
+                    "why": "Puede ser un caso aislado."
+                  },
+                  {
+                    "text": "Puros elogios del mismo día",
+                    "left": "Sospecha: pueden ser pagados",
+                    "right": "Tómala en serio: es un patrón",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Sospecha: pueden ser pagados.",
+                    "why": "Lo perfecto y junto es raro."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "grok-m3-repaso"
             },
             {
               "type": "text",
@@ -3508,17 +4045,20 @@
                 {
                   "tag": "01 · SU PAPEL",
                   "title": "Quién es",
-                  "text": "Quien te dirige, quien vende…"
+                  "text": "Quien te dirige, quien vende…",
+                  "emoji": "🔗"
                 },
                 {
                   "tag": "02 · TU SITUACIÓN",
                   "title": "El contexto",
-                  "text": "Qué quieres lograr."
+                  "text": "Qué quieres lograr.",
+                  "emoji": "🧩"
                 },
                 {
                   "tag": "03 · LA CORRECCIÓN",
                   "title": "Al final",
-                  "text": "Qué mejorar."
+                  "text": "Qué mejorar.",
+                  "emoji": "3️⃣"
                 }
               ],
               "level": "Practicar",
@@ -3535,6 +4075,41 @@
                 "Supera el desafío con Nia."
               ],
               "id": "grok-m4-s1"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en Grok",
+              "title": "El modo de voz",
+              "content": "Conversas en voz alta, como con una persona, para ensayar.",
+              "tap": {
+                "tool": "Grok",
+                "frames": [
+                  {
+                    "cap": "Toca el botón de **voz** 〰️.",
+                    "hit": "live"
+                  },
+                  {
+                    "cap": "Dile qué quieres ensayar.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "🎙️",
+                      "title": "Modo voz",
+                      "text": "«Ayúdame a ensayar cómo pedir un descuento en mi plan»"
+                    }
+                  },
+                  {
+                    "cap": "Grok hace el papel de la otra persona y te responde en voz alta.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "🔊",
+                      "title": "Grok te responde",
+                      "text": "«Buenos días, ¿en qué le puedo ayudar?»"
+                    }
+                  }
+                ],
+                "live": true
+              },
+              "id": "grok-m4-tap"
             },
             {
               "type": "quiz",
@@ -3625,7 +4200,10 @@
                     "ok": "Cada vuelta te sale mejor.",
                     "why": "Te prepara."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "✅",
+                "rightEmoji": "❌"
               },
               "id": "grok-m4-s4"
             },
@@ -3695,27 +4273,6 @@
               "explanation": "¡Muy bien! Papel, situación y corrección.",
               "niaHint": "Piensa en quién es, qué pasa y qué te dice al final. ¡Inténtalo otra vez!",
               "id": "grok-m4-s6"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Grok.\n\nChatGPT y Gemini también tienen modo de voz para conversar. La habilidad es la misma: **darle un papel, contarle la situación y pedirle que te corrija**.\n\n**Quieres ensayar tu entrevista con Gemini Live. ¿Qué le dices?**",
-              "options": [
-                "Nada: ensayar en voz alta solo se puede hacer con Grok.",
-                "Que me dé las respuestas perfectas para memorizarlas.",
-                "Que me entreviste, pero sin corregirme, para no darme nervios.",
-                "Que me haga preguntas difíciles y me corrija al final."
-              ],
-              "correctIndex": 3,
-              "explanation": "¡Exacto! Papel, situación y corrección: sirve en cualquier IA con voz.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "Gemini y ChatGPT también conversan por voz.",
-                "Memorizar no es ensayar: practica hablando.",
-                "Sin corrección no mejoras.",
-                null
-              ],
-              "id": "grok-m4-s7"
             },
             {
               "type": "builder",
@@ -3813,6 +4370,53 @@
                 "text": "Empecemos. Primera pregunta: cuéntame de una vez en que atendiste a alguien muy molesto. ¿Qué hiciste?"
               },
               "id": "grok-m4-s9"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Ir a una entrevista de trabajo",
+                    "left": "Quien te hace preguntas difíciles para el puesto",
+                    "right": "Quien atiende el servicio al cliente",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Quien te hace preguntas difíciles para el puesto.",
+                    "why": "Así practicas lo que te preguntarán."
+                  },
+                  {
+                    "text": "Reclamar un cobro mal hecho",
+                    "left": "Alguien del equipo que duda de todo",
+                    "right": "Quien atiende el servicio al cliente",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Quien atiende el servicio al cliente.",
+                    "why": "Ensayas con quien te va a responder."
+                  },
+                  {
+                    "text": "Presentar tu idea en una reunión",
+                    "left": "Alguien del equipo que duda de todo",
+                    "right": "Quien te hace preguntas difíciles para el puesto",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Alguien del equipo que duda de todo.",
+                    "why": "Así preparas las objeciones."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "grok-m4-repaso"
             },
             {
               "type": "text",
@@ -3863,17 +4467,20 @@
                 {
                   "tag": "01 · SU PAPEL",
                   "title": "Quién es",
-                  "text": "Quien te dirige, quien vende…"
+                  "text": "Quien te dirige, quien vende…",
+                  "emoji": "🔗"
                 },
                 {
                   "tag": "02 · TU SITUACIÓN",
                   "title": "El contexto",
-                  "text": "Qué quieres lograr."
+                  "text": "Qué quieres lograr.",
+                  "emoji": "🧩"
                 },
                 {
                   "tag": "03 · LA CORRECCIÓN",
                   "title": "Al final",
-                  "text": "Qué mejorar."
+                  "text": "Qué mejorar.",
+                  "emoji": "3️⃣"
                 }
               ],
               "level": "Practicar",
@@ -3890,6 +4497,41 @@
                 "Supera el desafío con Nia."
               ],
               "id": "grok-m4-s1"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en Grok",
+              "title": "El modo de voz",
+              "content": "Conversas en voz alta, como con una persona, para ensayar.",
+              "tap": {
+                "tool": "Grok",
+                "frames": [
+                  {
+                    "cap": "Toca el botón de **voz** 〰️.",
+                    "hit": "live"
+                  },
+                  {
+                    "cap": "Dile qué quieres ensayar.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "🎙️",
+                      "title": "Modo voz",
+                      "text": "«Ayúdame a ensayar cómo pedir un descuento en mi plan»"
+                    }
+                  },
+                  {
+                    "cap": "Grok hace el papel de la otra persona y te responde en voz alta.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "🔊",
+                      "title": "Grok te responde",
+                      "text": "«Buenos días, ¿en qué le puedo ayudar?»"
+                    }
+                  }
+                ],
+                "live": true
+              },
+              "id": "grok-m4-tap"
             },
             {
               "type": "quiz",
@@ -3980,7 +4622,10 @@
                     "ok": "Cada vuelta te sale mejor.",
                     "why": "Te prepara."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "✅",
+                "rightEmoji": "❌"
               },
               "id": "grok-m4-s4"
             },
@@ -4050,27 +4695,6 @@
               "explanation": "¡Muy bien! Papel, situación y corrección.",
               "niaHint": "Piensa en quién es, qué pasa y qué te dice al final. ¡Inténtalo otra vez!",
               "id": "grok-m4-s6"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Grok.\n\nChatGPT y Gemini también tienen modo de voz para conversar. La habilidad es la misma: **darle un papel, contarle la situación y pedirle que te corrija**.\n\n**Quieres ensayar tu entrevista con Gemini Live. ¿Qué le dices?**",
-              "options": [
-                "Nada: ensayar en voz alta solo se puede hacer con Grok.",
-                "Que me dé las respuestas perfectas para memorizarlas.",
-                "Que me entreviste, pero sin corregirme, para no darme nervios.",
-                "Que me haga preguntas difíciles y me corrija al final."
-              ],
-              "correctIndex": 3,
-              "explanation": "¡Exacto! Papel, situación y corrección: sirve en cualquier IA con voz.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "Gemini y ChatGPT también conversan por voz.",
-                "Memorizar no es ensayar: practica hablando.",
-                "Sin corrección no mejoras.",
-                null
-              ],
-              "id": "grok-m4-s7"
             },
             {
               "type": "builder",
@@ -4168,6 +4792,53 @@
                 "text": "Empecemos. Primera pregunta: cuéntame de una vez en que atendiste a alguien muy molesto. ¿Qué hiciste?"
               },
               "id": "grok-m4-s9"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Ir a una entrevista de trabajo",
+                    "left": "Quien te hace preguntas difíciles para el puesto",
+                    "right": "Quien atiende el servicio al cliente",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Quien te hace preguntas difíciles para el puesto.",
+                    "why": "Así practicas lo que te preguntarán."
+                  },
+                  {
+                    "text": "Reclamar un cobro mal hecho",
+                    "left": "Alguien del equipo que duda de todo",
+                    "right": "Quien atiende el servicio al cliente",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Quien atiende el servicio al cliente.",
+                    "why": "Ensayas con quien te va a responder."
+                  },
+                  {
+                    "text": "Presentar tu idea en una reunión",
+                    "left": "Alguien del equipo que duda de todo",
+                    "right": "Quien te hace preguntas difíciles para el puesto",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Alguien del equipo que duda de todo.",
+                    "why": "Así preparas las objeciones."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "grok-m4-repaso"
             },
             {
               "type": "text",
@@ -4193,7 +4864,7 @@
           "title": "Practica en voz alta",
           "summary": "Ensayar en voz alta una conversación difícil: papel, situación y corrección.",
           "outcome": "",
-          "intro": "¿Tienes que pedir un aumento, negociar un precio o ir a una entrevista? Hoy aprendes a **ensayar una conversación difícil con la IA**: darle un papel, contarle la situación y pedirle que te corrija al final.",
+          "intro": "¿Tienes que hacer un reclamo, negociar un precio o hablar de algo delicado con alguien? Hoy aprendes a **ensayar una conversación difícil con la IA**: darle un papel, contarle la situación y pedirle que te corrija al final.",
           "keyPoints": [],
           "promptExample": "",
           "practice": {
@@ -4213,22 +4884,25 @@
             {
               "type": "text",
               "title": "Practica en voz alta",
-              "content": "¿Tienes que pedir un aumento, negociar un precio o ir a una entrevista? Hoy aprendes a **ensayar una conversación difícil con la IA**: darle un papel, contarle la situación y pedirle que te corrija al final.\n\nEn la app de Grok, el modo de voz te deja hablar con él como en una llamada. En la cuenta gratis tiene límites de uso.",
+              "content": "¿Tienes que hacer un reclamo, negociar un precio o hablar de algo delicado con alguien? Hoy aprendes a **ensayar una conversación difícil con la IA**: darle un papel, contarle la situación y pedirle que te corrija al final.\n\nEn la app de Grok, el modo de voz te deja hablar con él como en una llamada. En la cuenta gratis tiene límites de uso.",
               "flow": [
                 {
                   "tag": "01 · SU PAPEL",
                   "title": "Quién es",
-                  "text": "Quien te dirige, quien vende…"
+                  "text": "Quien te dirige, quien vende…",
+                  "emoji": "🔗"
                 },
                 {
                   "tag": "02 · TU SITUACIÓN",
                   "title": "El contexto",
-                  "text": "Qué quieres lograr."
+                  "text": "Qué quieres lograr.",
+                  "emoji": "🧩"
                 },
                 {
                   "tag": "03 · LA CORRECCIÓN",
                   "title": "Al final",
-                  "text": "Qué mejorar."
+                  "text": "Qué mejorar.",
+                  "emoji": "3️⃣"
                 }
               ],
               "level": "Practicar",
@@ -4247,14 +4921,49 @@
               "id": "grok-m4-s1"
             },
             {
+              "type": "text",
+              "chip": "Míralo en Grok",
+              "title": "El modo de voz",
+              "content": "Conversas en voz alta, como con una persona, para ensayar.",
+              "tap": {
+                "tool": "Grok",
+                "frames": [
+                  {
+                    "cap": "Toca el botón de **voz** 〰️.",
+                    "hit": "live"
+                  },
+                  {
+                    "cap": "Dile qué quieres ensayar.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "🎙️",
+                      "title": "Modo voz",
+                      "text": "«Ayúdame a ensayar cómo pedir un descuento en mi plan»"
+                    }
+                  },
+                  {
+                    "cap": "Grok hace el papel de la otra persona y te responde en voz alta.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "🔊",
+                      "title": "Grok te responde",
+                      "text": "«Buenos días, ¿en qué le puedo ayudar?»"
+                    }
+                  }
+                ],
+                "live": true
+              },
+              "id": "grok-m4-tap"
+            },
+            {
               "type": "quiz",
-              "title": "Pedir un aumento",
-              "question": "La próxima semana vas a pedir un aumento y te dan nervios. ¿Qué le dices a Grok en modo de voz?",
+              "title": "Hablar con tu vecino",
+              "question": "Tu vecino pone música fuerte todas las noches y te dan nervios hablarle. ¿Qué le dices a Grok en modo de voz?",
               "options": [
-                "«Dame consejos generales para pedir un aumento de sueldo en cualquier tipo de trabajo que tenga.»",
-                "«Haz de quien dirige mi área: te pido un aumento; llevo tres años y hago más tareas. Corrígeme.»",
-                "«Haz de quien dirige mi área. Voy a pedirle un aumento de sueldo. Empecemos ya mismo, sin más.»",
-                "«Haz de quien dirige mi área y dime que sí a todo lo que te pida, para sentirme en calma.»"
+                "«Dame consejos generales para hablar con cualquier vecino que haga ruido, en cualquier caso.»",
+                "«Haz de mi vecino: te pido que bajes la música de noche; llevo un mes sin dormir bien. Corrígeme.»",
+                "«Haz de mi vecino. Le voy a pedir que baje la música por la noche. Empecemos ya mismo, sin más.»",
+                "«Haz de mi vecino y dime que sí a todo lo que te pida, para sentirme en calma.»"
               ],
               "correctIndex": 1,
               "explanation": "¡Exacto! Un papel, tu situación y la corrección al final.",
@@ -4335,7 +5044,10 @@
                     "ok": "Cada vuelta te sale mejor.",
                     "why": "Te prepara."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "✅",
+                "rightEmoji": "❌"
               },
               "id": "grok-m4-s4"
             },
@@ -4351,9 +5063,9 @@
                 "done": "Ya sabes armar un buen ensayo.",
                 "left": [
                   {
-                    "text": "Ir a una entrevista de trabajo",
-                    "ok": "Quien te hace preguntas difíciles para el puesto.",
-                    "why": "Así practicas lo que te preguntarán."
+                    "text": "Ir a tu cita con el médico",
+                    "ok": "Tu médico, para preguntar todas tus dudas.",
+                    "why": "Así no se te olvida nada en la consulta."
                   },
                   {
                     "text": "Reclamar un cobro mal hecho",
@@ -4361,17 +5073,17 @@
                     "why": "Ensayas con quien te va a responder."
                   },
                   {
-                    "text": "Presentar tu idea en una reunión",
-                    "ok": "Alguien del equipo que duda de todo.",
+                    "text": "Proponer un cambio en la junta del edificio",
+                    "ok": "Un vecino que duda de todo.",
                     "why": "Así preparas las objeciones."
                   }
                 ],
                 "right": [
                   {
-                    "text": "Alguien del equipo que duda de todo"
+                    "text": "Un vecino que duda de todo"
                   },
                   {
-                    "text": "Quien te hace preguntas difíciles para el puesto"
+                    "text": "Tu médico, para preguntar todas tus dudas"
                   },
                   {
                     "text": "Quien atiende el servicio al cliente"
@@ -4405,27 +5117,6 @@
               "explanation": "¡Muy bien! Papel, situación y corrección.",
               "niaHint": "Piensa en quién es, qué pasa y qué te dice al final. ¡Inténtalo otra vez!",
               "id": "grok-m4-s6"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Grok.\n\nChatGPT y Gemini también tienen modo de voz para conversar. La habilidad es la misma: **darle un papel, contarle la situación y pedirle que te corrija**.\n\n**Quieres ensayar tu entrevista con Gemini Live. ¿Qué le dices?**",
-              "options": [
-                "Nada: ensayar en voz alta solo se puede hacer con Grok.",
-                "Que me dé las respuestas perfectas para memorizarlas.",
-                "Que me entreviste, pero sin corregirme, para no darme nervios.",
-                "Que me haga preguntas difíciles y me corrija al final."
-              ],
-              "correctIndex": 3,
-              "explanation": "¡Exacto! Papel, situación y corrección: sirve en cualquier IA con voz.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "Gemini y ChatGPT también conversan por voz.",
-                "Memorizar no es ensayar: practica hablando.",
-                "Sin corrección no mejoras.",
-                null
-              ],
-              "id": "grok-m4-s7"
             },
             {
               "type": "builder",
@@ -4485,7 +5176,7 @@
                 }
               ],
               "suggestion": [
-                "Te propongo: «Haz de la persona que me va a entrevistar para un trabajo en recepción. Hazme 5 preguntas, una por una, y al final dime qué hice bien y qué mejorar.»",
+                "Te propongo: «Haz de la persona del banco que atiende reclamos. Te explico un cobro que no reconozco; respóndeme como en la vida real y al final dime qué hice bien y qué mejorar.»",
                 "¡Ahora inténtalo tú con algo de tu vida! Usa mi sugerencia como inspiración."
               ],
               "replies": {
@@ -4520,9 +5211,56 @@
               "answer": {
                 "tool": "Grok",
                 "label": "Así podría responderte Grok",
-                "text": "Empecemos. Primera pregunta: cuéntame de una vez en que atendiste a alguien muy molesto. ¿Qué hiciste?"
+                "text": "Buenos días, banco, habla Laura. Cuénteme: ¿qué cobro es el que no reconoce y de qué fecha es?"
               },
               "id": "grok-m4-s9"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Ir a tu cita con el médico",
+                    "left": "Tu médico, para preguntar todas tus dudas",
+                    "right": "Quien atiende el servicio al cliente",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Tu médico, para preguntar todas tus dudas.",
+                    "why": "Así no se te olvida nada en la consulta."
+                  },
+                  {
+                    "text": "Reclamar un cobro mal hecho",
+                    "left": "Un vecino que duda de todo",
+                    "right": "Quien atiende el servicio al cliente",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Quien atiende el servicio al cliente.",
+                    "why": "Ensayas con quien te va a responder."
+                  },
+                  {
+                    "text": "Proponer un cambio en la junta del edificio",
+                    "left": "Un vecino que duda de todo",
+                    "right": "Tu médico, para preguntar todas tus dudas",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Un vecino que duda de todo.",
+                    "why": "Así preparas las objeciones."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "grok-m4-repaso"
             },
             {
               "type": "text",
@@ -4580,17 +5318,20 @@
                 {
                   "tag": "01 · EL CONTEXTO",
                   "title": "Qué pasó antes",
-                  "text": "Nada se entiende suelto."
+                  "text": "Nada se entiende suelto.",
+                  "emoji": "1️⃣"
                 },
                 {
                   "tag": "02 · QUIÉN",
                   "title": "Quién lo dijo",
-                  "text": "Y con qué intención."
+                  "text": "Y con qué intención.",
+                  "emoji": "🔗"
                 },
                 {
                   "tag": "03 · LO QUE FALTA",
                   "title": "Recortes",
-                  "text": "Busca la versión completa."
+                  "text": "Busca la versión completa.",
+                  "emoji": "🚩"
                 }
               ],
               "level": "Dominar",
@@ -4608,6 +5349,38 @@
                 "Supera el desafío con Nia."
               ],
               "id": "grok-m5-s1"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en Grok",
+              "title": "Que te explique una publicación",
+              "content": "En X, Grok te explica una publicación que no entiendes.",
+              "tap": {
+                "tool": "Grok",
+                "frames": [
+                  {
+                    "cap": "En X, toca el ícono de **Grok** en la publicación.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "💬",
+                      "title": "Una publicación de X",
+                      "text": "Toca el ícono de Grok para que te la explique"
+                    }
+                  },
+                  {
+                    "cap": "Lee el contexto que te da.",
+                    "hit": "msg",
+                    "ai": "Esta frase es parte de una discusión más larga. **El contexto:** …"
+                  },
+                  {
+                    "cap": "Pregúntale lo que no entiendas.",
+                    "hit": "field",
+                    "type": "¿Quién lo dijo y por qué causa tanto lío?"
+                  }
+                ],
+                "live": true
+              },
+              "id": "grok-m5-tap"
             },
             {
               "type": "quiz",
@@ -4690,7 +5463,10 @@
                     "ok": "Falta lo de antes y lo de después.",
                     "why": "Recortado: pide contexto."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "💡",
+                "rightEmoji": "🔎"
               },
               "id": "grok-m5-s4"
             },
@@ -4779,27 +5555,6 @@
               "explanation": "¡Muy bien! Contexto, origen y versión completa.",
               "niaHint": "Piensa en lo que pasó antes, en quién y en el recorte. ¡Inténtalo otra vez!",
               "id": "grok-m5-s7"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Grok.\n\nChatGPT y Gemini también explican lo que les pegas. **Lo distinto de Grok:** está dentro de X y conoce la conversación de hoy alrededor de cada publicación.\n\n**Te pasan la captura de un post y no la entiendes. No usas X. ¿Qué haces?**",
-              "options": [
-                "La comparto y le pregunto a todo el mundo qué significa.",
-                "Opino igual, aunque no la entienda del todo.",
-                "Se la paso a ChatGPT o a Gemini y les pido el contexto.",
-                "Nada: solo Grok puede explicar lo que se publica en X."
-              ],
-              "correctIndex": 2,
-              "explanation": "¡Exacto! Pedir el contexto es una habilidad: sirve en cualquier IA.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "Así la riegas sin entenderla.",
-                "Primero entender, después opinar.",
-                null,
-                "ChatGPT y Gemini también explican lo que les pegas."
-              ],
-              "id": "grok-m5-s8"
             },
             {
               "type": "builder",
@@ -4897,6 +5652,53 @@
                 "text": "Es una cuenta de humor que se burla del nuevo horario de un banco, anunciado ayer en su cuenta oficial. El horario es real; lo demás es exageración para hacer reír."
               },
               "id": "grok-m5-s10"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Un video muy corto y polémico",
+                    "left": "Dónde está la versión completa",
+                    "right": "A qué hace referencia",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Dónde está la versión completa.",
+                    "why": "Un recorte puede cambiar el sentido."
+                  },
+                  {
+                    "text": "Un chiste que no entiendes",
+                    "left": "Qué se dijo antes y después",
+                    "right": "A qué hace referencia",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "A qué hace referencia.",
+                    "why": "Muchos chistes hablan de otra cosa."
+                  },
+                  {
+                    "text": "La captura de un mensaje",
+                    "left": "Qué se dijo antes y después",
+                    "right": "Dónde está la versión completa",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Qué se dijo antes y después.",
+                    "why": "La conversación completa cambia todo."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "grok-m5-repaso"
             },
             {
               "type": "text",
@@ -4947,17 +5749,20 @@
                 {
                   "tag": "01 · EL CONTEXTO",
                   "title": "Qué pasó antes",
-                  "text": "Nada se entiende suelto."
+                  "text": "Nada se entiende suelto.",
+                  "emoji": "1️⃣"
                 },
                 {
                   "tag": "02 · QUIÉN",
                   "title": "Quién lo dijo",
-                  "text": "Y con qué intención."
+                  "text": "Y con qué intención.",
+                  "emoji": "🔗"
                 },
                 {
                   "tag": "03 · LO QUE FALTA",
                   "title": "Recortes",
-                  "text": "Busca la versión completa."
+                  "text": "Busca la versión completa.",
+                  "emoji": "🚩"
                 }
               ],
               "level": "Dominar",
@@ -4975,6 +5780,38 @@
                 "Supera el desafío con Nia."
               ],
               "id": "grok-m5-s1"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en Grok",
+              "title": "Que te explique una publicación",
+              "content": "En X, Grok te explica una publicación que no entiendes.",
+              "tap": {
+                "tool": "Grok",
+                "frames": [
+                  {
+                    "cap": "En X, toca el ícono de **Grok** en la publicación.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "💬",
+                      "title": "Una publicación de X",
+                      "text": "Toca el ícono de Grok para que te la explique"
+                    }
+                  },
+                  {
+                    "cap": "Lee el contexto que te da.",
+                    "hit": "msg",
+                    "ai": "Esta frase es parte de una discusión más larga. **El contexto:** …"
+                  },
+                  {
+                    "cap": "Pregúntale lo que no entiendas.",
+                    "hit": "field",
+                    "type": "¿Quién lo dijo y por qué causa tanto lío?"
+                  }
+                ],
+                "live": true
+              },
+              "id": "grok-m5-tap"
             },
             {
               "type": "quiz",
@@ -5057,7 +5894,10 @@
                     "ok": "Falta lo de antes y lo de después.",
                     "why": "Recortado: pide contexto."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "💡",
+                "rightEmoji": "🔎"
               },
               "id": "grok-m5-s4"
             },
@@ -5146,27 +5986,6 @@
               "explanation": "¡Muy bien! Contexto, origen y versión completa.",
               "niaHint": "Piensa en lo que pasó antes, en quién y en el recorte. ¡Inténtalo otra vez!",
               "id": "grok-m5-s7"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Grok.\n\nChatGPT y Gemini también explican lo que les pegas. **Lo distinto de Grok:** está dentro de X y conoce la conversación de hoy alrededor de cada publicación.\n\n**Te pasan la captura de un post y no la entiendes. No usas X. ¿Qué haces?**",
-              "options": [
-                "La comparto y le pregunto a todo el mundo qué significa.",
-                "Opino igual, aunque no la entienda del todo.",
-                "Se la paso a ChatGPT o a Gemini y les pido el contexto.",
-                "Nada: solo Grok puede explicar lo que se publica en X."
-              ],
-              "correctIndex": 2,
-              "explanation": "¡Exacto! Pedir el contexto es una habilidad: sirve en cualquier IA.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "Así la riegas sin entenderla.",
-                "Primero entender, después opinar.",
-                null,
-                "ChatGPT y Gemini también explican lo que les pegas."
-              ],
-              "id": "grok-m5-s8"
             },
             {
               "type": "builder",
@@ -5264,6 +6083,53 @@
                 "text": "Es una cuenta de humor que se burla del nuevo horario de un banco, anunciado ayer en su cuenta oficial. El horario es real; lo demás es exageración para hacer reír."
               },
               "id": "grok-m5-s10"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Un video muy corto y polémico",
+                    "left": "Dónde está la versión completa",
+                    "right": "A qué hace referencia",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Dónde está la versión completa.",
+                    "why": "Un recorte puede cambiar el sentido."
+                  },
+                  {
+                    "text": "Un chiste que no entiendes",
+                    "left": "Qué se dijo antes y después",
+                    "right": "A qué hace referencia",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "A qué hace referencia.",
+                    "why": "Muchos chistes hablan de otra cosa."
+                  },
+                  {
+                    "text": "La captura de un mensaje",
+                    "left": "Qué se dijo antes y después",
+                    "right": "Dónde está la versión completa",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Qué se dijo antes y después.",
+                    "why": "La conversación completa cambia todo."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "grok-m5-repaso"
             },
             {
               "type": "text",
@@ -5314,17 +6180,20 @@
                 {
                   "tag": "01 · EL CONTEXTO",
                   "title": "Qué pasó antes",
-                  "text": "Nada se entiende suelto."
+                  "text": "Nada se entiende suelto.",
+                  "emoji": "1️⃣"
                 },
                 {
                   "tag": "02 · QUIÉN",
                   "title": "Quién lo dijo",
-                  "text": "Y con qué intención."
+                  "text": "Y con qué intención.",
+                  "emoji": "🔗"
                 },
                 {
                   "tag": "03 · LO QUE FALTA",
                   "title": "Recortes",
-                  "text": "Busca la versión completa."
+                  "text": "Busca la versión completa.",
+                  "emoji": "🚩"
                 }
               ],
               "level": "Dominar",
@@ -5342,6 +6211,38 @@
                 "Supera el desafío con Nia."
               ],
               "id": "grok-m5-s1"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en Grok",
+              "title": "Que te explique una publicación",
+              "content": "En X, Grok te explica una publicación que no entiendes.",
+              "tap": {
+                "tool": "Grok",
+                "frames": [
+                  {
+                    "cap": "En X, toca el ícono de **Grok** en la publicación.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "💬",
+                      "title": "Una publicación de X",
+                      "text": "Toca el ícono de Grok para que te la explique"
+                    }
+                  },
+                  {
+                    "cap": "Lee el contexto que te da.",
+                    "hit": "msg",
+                    "ai": "Esta frase es parte de una discusión más larga. **El contexto:** …"
+                  },
+                  {
+                    "cap": "Pregúntale lo que no entiendas.",
+                    "hit": "field",
+                    "type": "¿Quién lo dijo y por qué causa tanto lío?"
+                  }
+                ],
+                "live": true
+              },
+              "id": "grok-m5-tap"
             },
             {
               "type": "quiz",
@@ -5424,7 +6325,10 @@
                     "ok": "Falta lo de antes y lo de después.",
                     "why": "Recortado: pide contexto."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "💡",
+                "rightEmoji": "🔎"
               },
               "id": "grok-m5-s4"
             },
@@ -5513,27 +6417,6 @@
               "explanation": "¡Muy bien! Contexto, origen y versión completa.",
               "niaHint": "Piensa en lo que pasó antes, en quién y en el recorte. ¡Inténtalo otra vez!",
               "id": "grok-m5-s7"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Grok.\n\nChatGPT y Gemini también explican lo que les pegas. **Lo distinto de Grok:** está dentro de X y conoce la conversación de hoy alrededor de cada publicación.\n\n**Te pasan la captura de un post y no la entiendes. No usas X. ¿Qué haces?**",
-              "options": [
-                "La comparto y le pregunto a todo el mundo qué significa.",
-                "Opino igual, aunque no la entienda del todo.",
-                "Se la paso a ChatGPT o a Gemini y les pido el contexto.",
-                "Nada: solo Grok puede explicar lo que se publica en X."
-              ],
-              "correctIndex": 2,
-              "explanation": "¡Exacto! Pedir el contexto es una habilidad: sirve en cualquier IA.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "Así la riegas sin entenderla.",
-                "Primero entender, después opinar.",
-                null,
-                "ChatGPT y Gemini también explican lo que les pegas."
-              ],
-              "id": "grok-m5-s8"
             },
             {
               "type": "builder",
@@ -5631,6 +6514,53 @@
                 "text": "Es una cuenta de humor que se burla del nuevo horario de un banco, anunciado ayer en su cuenta oficial. El horario es real; lo demás es exageración para hacer reír."
               },
               "id": "grok-m5-s10"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Un video muy corto y polémico",
+                    "left": "Dónde está la versión completa",
+                    "right": "A qué hace referencia",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Dónde está la versión completa.",
+                    "why": "Un recorte puede cambiar el sentido."
+                  },
+                  {
+                    "text": "Un chiste que no entiendes",
+                    "left": "Qué se dijo antes y después",
+                    "right": "A qué hace referencia",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "A qué hace referencia.",
+                    "why": "Muchos chistes hablan de otra cosa."
+                  },
+                  {
+                    "text": "La captura de un mensaje",
+                    "left": "Qué se dijo antes y después",
+                    "right": "Dónde está la versión completa",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Qué se dijo antes y después.",
+                    "why": "La conversación completa cambia todo."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "grok-m5-repaso"
             },
             {
               "type": "text",
@@ -5688,17 +6618,20 @@
                 {
                   "tag": "01 · ENTIENDE",
                   "title": "De qué va",
-                  "text": "Antes de usarla."
+                  "text": "Antes de usarla.",
+                  "emoji": "1️⃣"
                 },
                 {
                   "tag": "02 · ¿ENCAJA?",
                   "title": "Contigo",
-                  "text": "No todas sirven."
+                  "text": "No todas sirven.",
+                  "emoji": "2️⃣"
                 },
                 {
                   "tag": "03 · ADAPTA",
                   "title": "Tu voz",
-                  "text": "Nunca una copia."
+                  "text": "Nunca una copia.",
+                  "emoji": "🎙️"
                 }
               ],
               "level": "Dominar",
@@ -5717,6 +6650,34 @@
               "id": "grok-m6-s1",
               "badge": "Grok",
               "badgeImage": "ruta-grok"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en Grok",
+              "title": "Ideas con tu estilo",
+              "content": "Le cuentas la tendencia y tu estilo, y te propone ideas que encajan contigo.",
+              "tap": {
+                "tool": "Grok",
+                "frames": [
+                  {
+                    "cap": "Cuéntale la tendencia y quién eres.",
+                    "hit": "field",
+                    "type": "Dame 3 ideas para sumarme a esta tendencia con mi estilo: cocino recetas de mi abuela."
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "Dame 3 ideas para sumarme a esta tendencia con mi estilo: cocino recetas de mi abuela."
+                  },
+                  {
+                    "cap": "Elige la que se parece a ti y descarta el resto.",
+                    "hit": "msg",
+                    "ai": "**1.** La receta en 30 segundos. **2.** Antes y después del plato. **3.** El secreto de la abuela."
+                  }
+                ],
+                "live": true
+              },
+              "id": "grok-m6-tap"
             },
             {
               "type": "quiz",
@@ -5799,7 +6760,10 @@
                     "ok": "Puedes contar cómo es hacer pan.",
                     "why": "Muestra tu trabajo."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "✅",
+                "rightEmoji": "❌"
               },
               "id": "grok-m6-s4"
             },
@@ -5869,27 +6833,6 @@
               "explanation": "¡Muy bien! Entender, ver si encaja y adaptarla.",
               "niaHint": "Piensa en de qué trata, si es para ti y cómo suena. ¡Inténtalo otra vez!",
               "id": "grok-m6-s6"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Grok.\n\nChatGPT y Gemini también te dan ideas de contenido. **Lo distinto de Grok:** sabe qué es tendencia en X en este momento. Para la imagen: en Grok es de pago, y ChatGPT y Gemini crean imágenes gratis con límites.\n\n**Ya tienes la idea y quieres la imagen, sin pagar. ¿Qué haces?**",
-              "options": [
-                "Pago Grok, porque solo Grok crea imágenes para redes.",
-                "Uso ChatGPT o Gemini: crean imágenes gratis, con límites.",
-                "Copio una imagen de la tendencia que encontré en X.",
-                "Publico sin imagen: en las tendencias nunca se usan imágenes."
-              ],
-              "correctIndex": 1,
-              "explanation": "¡Exacto! La idea con Grok y la imagen donde te salga gratis.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "ChatGPT y Gemini también crean imágenes, gratis con límites.",
-                null,
-                "Puede ser de otra persona: crea la tuya.",
-                "La imagen ayuda; créala gratis en otra IA."
-              ],
-              "id": "grok-m6-s7"
             },
             {
               "type": "builder",
@@ -5987,6 +6930,53 @@
                 "text": "La tendencia es mostrar un cambio en dos fotos o un video corto. Encaja muy bien:\n1. Una prenda rota y la misma, arreglada.\n2. Una tela y la prenda terminada.\n3. Tu taller desordenado el lunes y listo el viernes."
               },
               "id": "grok-m6-s9"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Saber si una tendencia es segura",
+                    "left": "Que te diga de dónde salió y si hay polémica",
+                    "right": "Que use tus palabras y tu tono",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Que te diga de dónde salió y si hay polémica.",
+                    "why": "Así evitas meterte en un problema."
+                  },
+                  {
+                    "text": "Que la publicación suene a ti",
+                    "left": "Tres ideas distintas para la semana",
+                    "right": "Que use tus palabras y tu tono",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Que use tus palabras y tu tono.",
+                    "why": "Tu voz es lo que te distingue."
+                  },
+                  {
+                    "text": "No quedarte en una sola publicación",
+                    "left": "Tres ideas distintas para la semana",
+                    "right": "Que te diga de dónde salió y si hay polémica",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Tres ideas distintas para la semana.",
+                    "why": "Así le sacas más provecho."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "grok-m6-repaso"
             },
             {
               "type": "text",
@@ -6043,17 +7033,20 @@
                 {
                   "tag": "01 · ENTIENDE",
                   "title": "De qué va",
-                  "text": "Antes de usarla."
+                  "text": "Antes de usarla.",
+                  "emoji": "1️⃣"
                 },
                 {
                   "tag": "02 · ¿ENCAJA?",
                   "title": "Contigo",
-                  "text": "No todas sirven."
+                  "text": "No todas sirven.",
+                  "emoji": "2️⃣"
                 },
                 {
                   "tag": "03 · ADAPTA",
                   "title": "Tu voz",
-                  "text": "Nunca una copia."
+                  "text": "Nunca una copia.",
+                  "emoji": "🎙️"
                 }
               ],
               "level": "Dominar",
@@ -6072,6 +7065,34 @@
               "id": "grok-m6-s1",
               "badge": "Grok",
               "badgeImage": "ruta-grok"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en Grok",
+              "title": "Ideas con tu estilo",
+              "content": "Le cuentas la tendencia y tu estilo, y te propone ideas que encajan contigo.",
+              "tap": {
+                "tool": "Grok",
+                "frames": [
+                  {
+                    "cap": "Cuéntale la tendencia y quién eres.",
+                    "hit": "field",
+                    "type": "Dame 3 ideas para sumarme a esta tendencia con mi estilo: cocino recetas de mi abuela."
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "Dame 3 ideas para sumarme a esta tendencia con mi estilo: cocino recetas de mi abuela."
+                  },
+                  {
+                    "cap": "Elige la que se parece a ti y descarta el resto.",
+                    "hit": "msg",
+                    "ai": "**1.** La receta en 30 segundos. **2.** Antes y después del plato. **3.** El secreto de la abuela."
+                  }
+                ],
+                "live": true
+              },
+              "id": "grok-m6-tap"
             },
             {
               "type": "quiz",
@@ -6154,7 +7175,10 @@
                     "ok": "Puedes contar cómo es hacer pan.",
                     "why": "Muestra tu trabajo."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "✅",
+                "rightEmoji": "❌"
               },
               "id": "grok-m6-s4"
             },
@@ -6224,27 +7248,6 @@
               "explanation": "¡Muy bien! Entender, ver si encaja y adaptarla.",
               "niaHint": "Piensa en de qué trata, si es para ti y cómo suena. ¡Inténtalo otra vez!",
               "id": "grok-m6-s6"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Grok.\n\nChatGPT y Gemini también te dan ideas de contenido. **Lo distinto de Grok:** sabe qué es tendencia en X en este momento. Para la imagen: en Grok es de pago, y ChatGPT y Gemini crean imágenes gratis con límites.\n\n**Ya tienes la idea y quieres la imagen, sin pagar. ¿Qué haces?**",
-              "options": [
-                "Pago Grok, porque solo Grok crea imágenes para redes.",
-                "Uso ChatGPT o Gemini: crean imágenes gratis, con límites.",
-                "Copio una imagen de la tendencia que encontré en X.",
-                "Publico sin imagen: en las tendencias nunca se usan imágenes."
-              ],
-              "correctIndex": 1,
-              "explanation": "¡Exacto! La idea con Grok y la imagen donde te salga gratis.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "ChatGPT y Gemini también crean imágenes, gratis con límites.",
-                null,
-                "Puede ser de otra persona: crea la tuya.",
-                "La imagen ayuda; créala gratis en otra IA."
-              ],
-              "id": "grok-m6-s7"
             },
             {
               "type": "builder",
@@ -6342,6 +7345,53 @@
                 "text": "La tendencia es mostrar un cambio en dos fotos o un video corto. Encaja muy bien:\n1. Una prenda rota y la misma, arreglada.\n2. Una tela y la prenda terminada.\n3. Tu taller desordenado el lunes y listo el viernes."
               },
               "id": "grok-m6-s9"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Saber si una tendencia es segura",
+                    "left": "Que te diga de dónde salió y si hay polémica",
+                    "right": "Que use tus palabras y tu tono",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Que te diga de dónde salió y si hay polémica.",
+                    "why": "Así evitas meterte en un problema."
+                  },
+                  {
+                    "text": "Que la publicación suene a ti",
+                    "left": "Tres ideas distintas para la semana",
+                    "right": "Que use tus palabras y tu tono",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Que use tus palabras y tu tono.",
+                    "why": "Tu voz es lo que te distingue."
+                  },
+                  {
+                    "text": "No quedarte en una sola publicación",
+                    "left": "Tres ideas distintas para la semana",
+                    "right": "Que te diga de dónde salió y si hay polémica",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Tres ideas distintas para la semana.",
+                    "why": "Así le sacas más provecho."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "grok-m6-repaso"
             },
             {
               "type": "text",
@@ -6398,17 +7448,20 @@
                 {
                   "tag": "01 · ENTIENDE",
                   "title": "De qué va",
-                  "text": "Antes de usarla."
+                  "text": "Antes de usarla.",
+                  "emoji": "1️⃣"
                 },
                 {
                   "tag": "02 · ¿ENCAJA?",
                   "title": "Contigo",
-                  "text": "No todas sirven."
+                  "text": "No todas sirven.",
+                  "emoji": "2️⃣"
                 },
                 {
                   "tag": "03 · ADAPTA",
                   "title": "Tu voz",
-                  "text": "Nunca una copia."
+                  "text": "Nunca una copia.",
+                  "emoji": "🎙️"
                 }
               ],
               "level": "Dominar",
@@ -6427,6 +7480,34 @@
               "id": "grok-m6-s1",
               "badge": "Grok",
               "badgeImage": "ruta-grok"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en Grok",
+              "title": "Ideas con tu estilo",
+              "content": "Le cuentas la tendencia y tu estilo, y te propone ideas que encajan contigo.",
+              "tap": {
+                "tool": "Grok",
+                "frames": [
+                  {
+                    "cap": "Cuéntale la tendencia y quién eres.",
+                    "hit": "field",
+                    "type": "Dame 3 ideas para sumarme a esta tendencia con mi estilo: cocino recetas de mi abuela."
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "Dame 3 ideas para sumarme a esta tendencia con mi estilo: cocino recetas de mi abuela."
+                  },
+                  {
+                    "cap": "Elige la que se parece a ti y descarta el resto.",
+                    "hit": "msg",
+                    "ai": "**1.** La receta en 30 segundos. **2.** Antes y después del plato. **3.** El secreto de la abuela."
+                  }
+                ],
+                "live": true
+              },
+              "id": "grok-m6-tap"
             },
             {
               "type": "quiz",
@@ -6509,7 +7590,10 @@
                     "ok": "Puedes contar cómo es hacer pan.",
                     "why": "Muestra tu trabajo."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "✅",
+                "rightEmoji": "❌"
               },
               "id": "grok-m6-s4"
             },
@@ -6579,27 +7663,6 @@
               "explanation": "¡Muy bien! Entender, ver si encaja y adaptarla.",
               "niaHint": "Piensa en de qué trata, si es para ti y cómo suena. ¡Inténtalo otra vez!",
               "id": "grok-m6-s6"
-            },
-            {
-              "type": "quiz",
-              "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Grok.\n\nChatGPT y Gemini también te dan ideas de contenido. **Lo distinto de Grok:** sabe qué es tendencia en X en este momento. Para la imagen: en Grok es de pago, y ChatGPT y Gemini crean imágenes gratis con límites.\n\n**Ya tienes la idea y quieres la imagen, sin pagar. ¿Qué haces?**",
-              "options": [
-                "Pago Grok, porque solo Grok crea imágenes para redes.",
-                "Uso ChatGPT o Gemini: crean imágenes gratis, con límites.",
-                "Copio una imagen de la tendencia que encontré en X.",
-                "Publico sin imagen: en las tendencias nunca se usan imágenes."
-              ],
-              "correctIndex": 1,
-              "explanation": "¡Exacto! La idea con Grok y la imagen donde te salga gratis.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "ChatGPT y Gemini también crean imágenes, gratis con límites.",
-                null,
-                "Puede ser de otra persona: crea la tuya.",
-                "La imagen ayuda; créala gratis en otra IA."
-              ],
-              "id": "grok-m6-s7"
             },
             {
               "type": "builder",
@@ -6697,6 +7760,53 @@
                 "text": "La tendencia es mostrar un cambio en dos fotos o un video corto. Encaja muy bien:\n1. Una prenda rota y la misma, arreglada.\n2. Una tela y la prenda terminada.\n3. Tu taller desordenado el lunes y listo el viernes."
               },
               "id": "grok-m6-s9"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Saber si una tendencia es segura",
+                    "left": "Que te diga de dónde salió y si hay polémica",
+                    "right": "Que use tus palabras y tu tono",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Que te diga de dónde salió y si hay polémica.",
+                    "why": "Así evitas meterte en un problema."
+                  },
+                  {
+                    "text": "Que la publicación suene a ti",
+                    "left": "Tres ideas distintas para la semana",
+                    "right": "Que use tus palabras y tu tono",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Que use tus palabras y tu tono.",
+                    "why": "Tu voz es lo que te distingue."
+                  },
+                  {
+                    "text": "No quedarte en una sola publicación",
+                    "left": "Tres ideas distintas para la semana",
+                    "right": "Que te diga de dónde salió y si hay polémica",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Tres ideas distintas para la semana.",
+                    "why": "Así le sacas más provecho."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "grok-m6-repaso"
             },
             {
               "type": "text",

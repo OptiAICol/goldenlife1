@@ -121,17 +121,20 @@
                 {
                   "tag": "01 · TUS CIFRAS",
                   "title": "Datos reales",
-                  "text": "Nada de «más o menos»."
+                  "text": "Nada de «más o menos».",
+                  "emoji": "📊"
                 },
                 {
                   "tag": "02 · QUE PIENSE",
                   "title": "Varios pasos",
-                  "text": "Pídele el cálculo."
+                  "text": "Pídele el cálculo.",
+                  "emoji": "💬"
                 },
                 {
                   "tag": "03 · REVÍSALO",
                   "title": "Que no te engañe",
-                  "text": "Si un número te parece raro, pregúntale."
+                  "text": "Si un número te parece raro, pregúntale.",
+                  "emoji": "🚩"
                 }
               ],
               "level": "Descubrir",
@@ -185,6 +188,58 @@
                 }
               ],
               "id": "chatgpt-m1-s3"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en ChatGPT",
+              "title": "La foto de tu factura",
+              "content": "No hace falta escribir cada número: le mandas la foto y la IA la lee.",
+              "tap": {
+                "tool": "ChatGPT",
+                "frames": [
+                  {
+                    "cap": "Toca el botón **＋**.",
+                    "hit": "plus"
+                  },
+                  {
+                    "cap": "Elige **Fotos** y busca la foto de tu factura.",
+                    "hit": "item:1",
+                    "menu": {
+                      "items": [
+                        "📷 Cámara",
+                        "🖼️ Fotos",
+                        "📎 Archivos"
+                      ],
+                      "pick": 1
+                    }
+                  },
+                  {
+                    "cap": "Escribe tu pregunta debajo de la foto.",
+                    "hit": "field",
+                    "attach": "🧾 factura.jpg",
+                    "type": "Mi plan es de $70.000. ¿Qué me cobraron de más?"
+                  },
+                  {
+                    "cap": "Para las cuentas, toca **Pensar**: revisa mejor antes de responder.",
+                    "hit": "chip:0",
+                    "toggle": "💡 Pensar"
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "Mi plan es de $70.000. ¿Qué me cobraron de más?"
+                  },
+                  {
+                    "cap": "Lee la respuesta y revisa la cuenta con la factura en la mano.",
+                    "hit": "msg",
+                    "ai": "Te cobraron **$25.000 de más**: un servicio de contenidos ($15.000) y llamadas fuera del plan ($10.000)."
+                  }
+                ],
+                "chips": [
+                  "💡 Pensar"
+                ]
+              },
+              "id": "chatgpt-m1-tap"
             },
             {
               "type": "quiz",
@@ -248,7 +303,10 @@
                     "ok": "Hay que multiplicar por días y meses.",
                     "why": "Aunque parezca simple, son varias cuentas."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "⚡",
+                "rightEmoji": "💡"
               },
               "id": "chatgpt-m1-s4"
             },
@@ -337,12 +395,6 @@
               "explanation": "¡Eso es! Con esta regla, la IA te ayuda a decidir sin que se te pase un error.",
               "niaHint": "Piensa en lo que le das, lo que le pides y lo que preguntas. ¡Inténtalo otra vez!",
               "id": "chatgpt-m1-s7"
-            },
-            {
-              "type": "text",
-              "title": "Y en otras herramientas",
-              "content": "Lo que aprendiste hoy no es solo de ChatGPT.\n\nGemini y Claude también tienen un modo que piensa más antes de responder: solo cambia el nombre del botón. La habilidad es la misma: **dar los datos y pedir el cálculo**.",
-              "id": "chatgpt-m1-s8"
             },
             {
               "type": "builder",
@@ -441,6 +493,53 @@
                 "text": "Gastos: $900.000 + $1.000.000 = $1.900.000.\nTe quedan: $2.500.000 − $1.900.000 = $600.000.\nSi ahorras $300.000, te quedan $300.000 para imprevistos. Sí te alcanza, con poco margen."
               },
               "id": "chatgpt-m1-s10"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Te da un total sin mostrar las cuentas",
+                    "left": "Pídele el paso a paso",
+                    "right": "Pregúntale de dónde sale",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Pídele el paso a paso.",
+                    "why": "Sin las cuentas no puedes revisarlo."
+                  },
+                  {
+                    "text": "Te da una cifra que no te cuadra",
+                    "left": "Dale tus cifras reales",
+                    "right": "Pregúntale de dónde sale",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Pregúntale de dónde sale.",
+                    "why": "Que te explique ese paso."
+                  },
+                  {
+                    "text": "Responde «depende de tu situación»",
+                    "left": "Dale tus cifras reales",
+                    "right": "Pídele el paso a paso",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Dale tus cifras reales.",
+                    "why": "Sin tus datos, solo puede dar generalidades."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "chatgpt-m1-repaso"
             },
             {
               "type": "text",
@@ -491,17 +590,20 @@
                 {
                   "tag": "01 · TUS CIFRAS",
                   "title": "Datos reales",
-                  "text": "Nada de «más o menos»."
+                  "text": "Nada de «más o menos».",
+                  "emoji": "📊"
                 },
                 {
                   "tag": "02 · QUE PIENSE",
                   "title": "Varios pasos",
-                  "text": "Pídele el cálculo."
+                  "text": "Pídele el cálculo.",
+                  "emoji": "💬"
                 },
                 {
                   "tag": "03 · REVÍSALO",
                   "title": "Que no te engañe",
-                  "text": "Si un número te parece raro, pregúntale."
+                  "text": "Si un número te parece raro, pregúntale.",
+                  "emoji": "🚩"
                 }
               ],
               "level": "Descubrir",
@@ -555,6 +657,58 @@
                 }
               ],
               "id": "chatgpt-m1-s3"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en ChatGPT",
+              "title": "La foto de tu factura",
+              "content": "No hace falta escribir cada número: le mandas la foto y la IA la lee.",
+              "tap": {
+                "tool": "ChatGPT",
+                "frames": [
+                  {
+                    "cap": "Toca el botón **＋**.",
+                    "hit": "plus"
+                  },
+                  {
+                    "cap": "Elige **Fotos** y busca la foto de tu factura.",
+                    "hit": "item:1",
+                    "menu": {
+                      "items": [
+                        "📷 Cámara",
+                        "🖼️ Fotos",
+                        "📎 Archivos"
+                      ],
+                      "pick": 1
+                    }
+                  },
+                  {
+                    "cap": "Escribe tu pregunta debajo de la foto.",
+                    "hit": "field",
+                    "attach": "🧾 factura.jpg",
+                    "type": "Mi plan es de $70.000. ¿Qué me cobraron de más?"
+                  },
+                  {
+                    "cap": "Para las cuentas, toca **Pensar**: revisa mejor antes de responder.",
+                    "hit": "chip:0",
+                    "toggle": "💡 Pensar"
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "Mi plan es de $70.000. ¿Qué me cobraron de más?"
+                  },
+                  {
+                    "cap": "Lee la respuesta y revisa la cuenta con la factura en la mano.",
+                    "hit": "msg",
+                    "ai": "Te cobraron **$25.000 de más**: un servicio de contenidos ($15.000) y llamadas fuera del plan ($10.000)."
+                  }
+                ],
+                "chips": [
+                  "💡 Pensar"
+                ]
+              },
+              "id": "chatgpt-m1-tap"
             },
             {
               "type": "quiz",
@@ -618,7 +772,10 @@
                     "ok": "Hay que multiplicar por días y meses.",
                     "why": "Aunque parezca simple, son varias cuentas."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "⚡",
+                "rightEmoji": "💡"
               },
               "id": "chatgpt-m1-s4"
             },
@@ -707,12 +864,6 @@
               "explanation": "¡Eso es! Con esta regla, la IA te ayuda a decidir sin que se te pase un error.",
               "niaHint": "Piensa en lo que le das, lo que le pides y lo que preguntas. ¡Inténtalo otra vez!",
               "id": "chatgpt-m1-s7"
-            },
-            {
-              "type": "text",
-              "title": "Y en otras herramientas",
-              "content": "Lo que aprendiste hoy no es solo de ChatGPT.\n\nGemini y Claude también tienen un modo que piensa más antes de responder: solo cambia el nombre del botón. La habilidad es la misma: **dar los datos y pedir el cálculo**.",
-              "id": "chatgpt-m1-s8"
             },
             {
               "type": "builder",
@@ -811,6 +962,53 @@
                 "text": "Gastos: $900.000 + $1.000.000 = $1.900.000.\nTe quedan: $2.500.000 − $1.900.000 = $600.000.\nSi ahorras $300.000, te quedan $300.000 para imprevistos. Sí te alcanza, con poco margen."
               },
               "id": "chatgpt-m1-s10"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Te da un total sin mostrar las cuentas",
+                    "left": "Pídele el paso a paso",
+                    "right": "Pregúntale de dónde sale",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Pídele el paso a paso.",
+                    "why": "Sin las cuentas no puedes revisarlo."
+                  },
+                  {
+                    "text": "Te da una cifra que no te cuadra",
+                    "left": "Dale tus cifras reales",
+                    "right": "Pregúntale de dónde sale",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Pregúntale de dónde sale.",
+                    "why": "Que te explique ese paso."
+                  },
+                  {
+                    "text": "Responde «depende de tu situación»",
+                    "left": "Dale tus cifras reales",
+                    "right": "Pídele el paso a paso",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Dale tus cifras reales.",
+                    "why": "Sin tus datos, solo puede dar generalidades."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "chatgpt-m1-repaso"
             },
             {
               "type": "text",
@@ -836,7 +1034,7 @@
           "title": "Decide con números",
           "summary": "Usar la IA para decidir con tus números: dar los datos, pedir el cálculo y revisarlo.",
           "outcome": "",
-          "intro": "¿Te alcanza el sueldo este mes? ¿Compras de contado o a cuotas? Hoy aprendes a **decidir con números** usando la IA: darle tus cifras, pedirle que piense y no creerle un número sin revisarlo.",
+          "intro": "¿Te alcanza el dinero este mes? ¿Compras de contado o a cuotas? Hoy aprendes a **decidir con números** usando la IA: darle tus cifras, pedirle que piense y no creerle un número sin revisarlo.",
           "keyPoints": [],
           "promptExample": "",
           "practice": {
@@ -856,22 +1054,25 @@
             {
               "type": "text",
               "title": "Decide con números",
-              "content": "¿Te alcanza el sueldo este mes? ¿Compras de contado o a cuotas? Hoy aprendes a **decidir con números** usando la IA: darle tus cifras, pedirle que piense y no creerle un número sin revisarlo.\n\nEn ChatGPT, para lo que tiene varios pasos, eliges que **piense más** antes de responder (el botón de pensar o «Think»).",
+              "content": "¿Te alcanza el dinero este mes? ¿Compras de contado o a cuotas? Hoy aprendes a **decidir con números** usando la IA: darle tus cifras, pedirle que piense y no creerle un número sin revisarlo.\n\nEn ChatGPT, para lo que tiene varios pasos, eliges que **piense más** antes de responder (el botón de pensar o «Think»).",
               "flow": [
                 {
                   "tag": "01 · TUS CIFRAS",
                   "title": "Datos reales",
-                  "text": "Nada de «más o menos»."
+                  "text": "Nada de «más o menos».",
+                  "emoji": "📊"
                 },
                 {
                   "tag": "02 · QUE PIENSE",
                   "title": "Varios pasos",
-                  "text": "Pídele el cálculo."
+                  "text": "Pídele el cálculo.",
+                  "emoji": "💬"
                 },
                 {
                   "tag": "03 · REVÍSALO",
                   "title": "Que no te engañe",
-                  "text": "Si un número te parece raro, pregúntale."
+                  "text": "Si un número te parece raro, pregúntale.",
+                  "emoji": "🚩"
                 }
               ],
               "level": "Descubrir",
@@ -927,6 +1128,58 @@
               "id": "chatgpt-m1-s3"
             },
             {
+              "type": "text",
+              "chip": "Míralo en ChatGPT",
+              "title": "La foto de tu factura",
+              "content": "No hace falta escribir cada número: le mandas la foto y la IA la lee.",
+              "tap": {
+                "tool": "ChatGPT",
+                "frames": [
+                  {
+                    "cap": "Toca el botón **＋**.",
+                    "hit": "plus"
+                  },
+                  {
+                    "cap": "Elige **Fotos** y busca la foto de tu factura.",
+                    "hit": "item:1",
+                    "menu": {
+                      "items": [
+                        "📷 Cámara",
+                        "🖼️ Fotos",
+                        "📎 Archivos"
+                      ],
+                      "pick": 1
+                    }
+                  },
+                  {
+                    "cap": "Escribe tu pregunta debajo de la foto.",
+                    "hit": "field",
+                    "attach": "🧾 factura.jpg",
+                    "type": "Mi plan es de $70.000. ¿Qué me cobraron de más?"
+                  },
+                  {
+                    "cap": "Para las cuentas, toca **Pensar**: revisa mejor antes de responder.",
+                    "hit": "chip:0",
+                    "toggle": "💡 Pensar"
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "Mi plan es de $70.000. ¿Qué me cobraron de más?"
+                  },
+                  {
+                    "cap": "Lee la respuesta y revisa la cuenta con la factura en la mano.",
+                    "hit": "msg",
+                    "ai": "Te cobraron **$25.000 de más**: un servicio de contenidos ($15.000) y llamadas fuera del plan ($10.000)."
+                  }
+                ],
+                "chips": [
+                  "💡 Pensar"
+                ]
+              },
+              "id": "chatgpt-m1-tap"
+            },
+            {
               "type": "quiz",
               "title": "Las cuentas del viaje",
               "question": "Vuelves de un viaje con dos amistades. Tú pagaste el hotel, Sara la gasolina y Leo las comidas. ¿Qué prompt te deja saber, sin dudas, quién le debe a quién?",
@@ -965,7 +1218,7 @@
                     "why": "Para ideas basta una respuesta rápida."
                   },
                   {
-                    "text": "Saber si te alcanza el sueldo hasta fin de mes",
+                    "text": "Saber si te alcanza el dinero hasta fin de mes",
                     "side": "right",
                     "ok": "Hay que sumar y restar con cuidado.",
                     "why": "Hay cuentas: que piense y te las muestre."
@@ -988,7 +1241,10 @@
                     "ok": "Hay que multiplicar por días y meses.",
                     "why": "Aunque parezca simple, son varias cuentas."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "⚡",
+                "rightEmoji": "💡"
               },
               "id": "chatgpt-m1-s4"
             },
@@ -1079,12 +1335,6 @@
               "id": "chatgpt-m1-s7"
             },
             {
-              "type": "text",
-              "title": "Y en otras herramientas",
-              "content": "Lo que aprendiste hoy no es solo de ChatGPT.\n\nGemini y Claude también tienen un modo que piensa más antes de responder: solo cambia el nombre del botón. La habilidad es la misma: **dar los datos y pedir el cálculo**.",
-              "id": "chatgpt-m1-s8"
-            },
-            {
               "type": "builder",
               "title": "Arma tu prompt",
               "instruction": "Elige la decisión que más se parezca a la tuya.",
@@ -1093,7 +1343,7 @@
                 {
                   "label": "Tu decisión",
                   "options": [
-                    "¿Me alcanza el sueldo? Gano $2.400.000 y gasto $2.100.000",
+                    "¿Me alcanza el dinero? Recibo $2.400.000 y gasto $2.100.000",
                     "¿Compro de contado o a cuotas? $900.000 o 6 cuotas de $165.000",
                     "¿Moto o transporte público? Moto: $350.000 al mes; bus: $160.000"
                   ]
@@ -1116,7 +1366,7 @@
                 }
               ],
               "answers": [
-                "¿Me alcanza el sueldo? Gano $2.400.000 y gasto $2.100.000",
+                "¿Me alcanza el dinero? Recibo $2.400.000 y gasto $2.100.000",
                 "Quiero ahorrar $200.000 al mes",
                 "Muéstrame el cálculo"
               ],
@@ -1181,6 +1431,53 @@
                 "text": "Gastos: $900.000 + $1.000.000 = $1.900.000.\nTe quedan: $2.500.000 − $1.900.000 = $600.000.\nSi ahorras $300.000, te quedan $300.000 para imprevistos. Sí te alcanza, con poco margen."
               },
               "id": "chatgpt-m1-s10"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Te da un total sin mostrar las cuentas",
+                    "left": "Pídele el paso a paso",
+                    "right": "Pregúntale de dónde sale",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Pídele el paso a paso.",
+                    "why": "Sin las cuentas no puedes revisarlo."
+                  },
+                  {
+                    "text": "Te da una cifra que no te cuadra",
+                    "left": "Dale tus cifras reales",
+                    "right": "Pregúntale de dónde sale",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Pregúntale de dónde sale.",
+                    "why": "Que te explique ese paso."
+                  },
+                  {
+                    "text": "Responde «depende de tu situación»",
+                    "left": "Dale tus cifras reales",
+                    "right": "Pídele el paso a paso",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Dale tus cifras reales.",
+                    "why": "Sin tus datos, solo puede dar generalidades."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "chatgpt-m1-repaso"
             },
             {
               "type": "text",
@@ -1236,17 +1533,20 @@
                 {
                   "tag": "01 · BUSCA",
                   "title": "Lo actual",
-                  "text": "Precios, horarios, trámites."
+                  "text": "Precios, horarios, trámites.",
+                  "emoji": "📅"
                 },
                 {
                   "tag": "02 · INVESTIGA",
                   "title": "A fondo",
-                  "text": "Para decisiones grandes."
+                  "text": "Para decisiones grandes.",
+                  "emoji": "2️⃣"
                 },
                 {
                   "tag": "03 · JUZGA",
                   "title": "La fuente",
-                  "text": "¿De dónde sale?"
+                  "text": "¿De dónde sale?",
+                  "emoji": "🔗"
                 }
               ],
               "level": "Descubrir",
@@ -1262,6 +1562,41 @@
                 "Supera el desafío con Nia."
               ],
               "id": "chatgpt-m2-s1"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en ChatGPT",
+              "title": "Buscar con fuentes",
+              "content": "Le pides que busque en internet y que te pase el enlace oficial.",
+              "tap": {
+                "tool": "ChatGPT",
+                "frames": [
+                  {
+                    "cap": "Toca **Buscar** para que busque en internet.",
+                    "hit": "chip:0",
+                    "toggle": "🌐 Buscar"
+                  },
+                  {
+                    "cap": "Escribe qué quieres saber y pide la página oficial.",
+                    "hit": "field",
+                    "type": "¿Cuánto cuesta hoy el pasaporte en mi país? Pásame la página oficial."
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "¿Cuánto cuesta hoy el pasaporte en mi país? Pásame la página oficial."
+                  },
+                  {
+                    "cap": "La respuesta trae la fuente: tócala para comprobar el dato tú.",
+                    "hit": "msg",
+                    "ai": "Según la **página oficial del gobierno** 🔗, el valor actual es… Revisa el enlace antes de pagar."
+                  }
+                ],
+                "chips": [
+                  "🌐 Buscar"
+                ]
+              },
+              "id": "chatgpt-m2-tap"
             },
             {
               "type": "quiz",
@@ -1363,7 +1698,10 @@
                     "ok": "Es un dato puntual.",
                     "why": "Un dato: basta buscar."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "🌐",
+                "rightEmoji": "🔬"
               },
               "id": "chatgpt-m2-s4"
             },
@@ -1454,12 +1792,6 @@
               "explanation": "¡Muy bien! Buscar, pedir enlaces, investigar a fondo y revisar la fuente.",
               "niaHint": "Piensa en buscar, enlaces, a fondo y revisar. ¡Inténtalo otra vez!",
               "id": "chatgpt-m2-s7"
-            },
-            {
-              "type": "text",
-              "title": "Y en otras herramientas",
-              "content": "Lo que aprendiste hoy no es solo de ChatGPT.\n\nGemini y Claude también buscan en internet con fuentes y hacen investigaciones a fondo. **Lo distinto de Gemini:** también puede buscar en tu Gmail y tu Drive, si le das permiso.",
-              "id": "chatgpt-m2-s8"
             },
             {
               "type": "builder",
@@ -1558,6 +1890,53 @@
                 "text": "Encontré el valor vigente en la página de la Secretaría de Movilidad.\nTe dejo el enlace oficial para que confirmes el monto y los requisitos antes de pagar."
               },
               "id": "chatgpt-m2-s10"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "La página oficial de la entidad",
+                    "left": "Es lo más confiable: úsala",
+                    "right": "Compruébalo en otra parte",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Es lo más confiable: úsala.",
+                    "why": "La entidad es quien fija el dato."
+                  },
+                  {
+                    "text": "Un blog sin fecha",
+                    "left": "Pide de dónde lo sacó",
+                    "right": "Compruébalo en otra parte",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Compruébalo en otra parte.",
+                    "why": "Puede estar desactualizado."
+                  },
+                  {
+                    "text": "Una respuesta sin enlaces",
+                    "left": "Pide de dónde lo sacó",
+                    "right": "Es lo más confiable: úsala",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Pide de dónde lo sacó.",
+                    "why": "Sin origen no puedes comprobarlo."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "chatgpt-m2-repaso"
             },
             {
               "type": "text",
@@ -1607,17 +1986,20 @@
                 {
                   "tag": "01 · BUSCA",
                   "title": "Lo actual",
-                  "text": "Precios, horarios, trámites."
+                  "text": "Precios, horarios, trámites.",
+                  "emoji": "📅"
                 },
                 {
                   "tag": "02 · INVESTIGA",
                   "title": "A fondo",
-                  "text": "Para decisiones grandes."
+                  "text": "Para decisiones grandes.",
+                  "emoji": "2️⃣"
                 },
                 {
                   "tag": "03 · JUZGA",
                   "title": "La fuente",
-                  "text": "¿De dónde sale?"
+                  "text": "¿De dónde sale?",
+                  "emoji": "🔗"
                 }
               ],
               "level": "Descubrir",
@@ -1633,6 +2015,41 @@
                 "Supera el desafío con Nia."
               ],
               "id": "chatgpt-m2-s1"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en ChatGPT",
+              "title": "Buscar con fuentes",
+              "content": "Le pides que busque en internet y que te pase el enlace oficial.",
+              "tap": {
+                "tool": "ChatGPT",
+                "frames": [
+                  {
+                    "cap": "Toca **Buscar** para que busque en internet.",
+                    "hit": "chip:0",
+                    "toggle": "🌐 Buscar"
+                  },
+                  {
+                    "cap": "Escribe qué quieres saber y pide la página oficial.",
+                    "hit": "field",
+                    "type": "¿Cuánto cuesta hoy el pasaporte en mi país? Pásame la página oficial."
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "¿Cuánto cuesta hoy el pasaporte en mi país? Pásame la página oficial."
+                  },
+                  {
+                    "cap": "La respuesta trae la fuente: tócala para comprobar el dato tú.",
+                    "hit": "msg",
+                    "ai": "Según la **página oficial del gobierno** 🔗, el valor actual es… Revisa el enlace antes de pagar."
+                  }
+                ],
+                "chips": [
+                  "🌐 Buscar"
+                ]
+              },
+              "id": "chatgpt-m2-tap"
             },
             {
               "type": "quiz",
@@ -1734,7 +2151,10 @@
                     "ok": "Es un dato puntual.",
                     "why": "Un dato: basta buscar."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "🌐",
+                "rightEmoji": "🔬"
               },
               "id": "chatgpt-m2-s4"
             },
@@ -1825,12 +2245,6 @@
               "explanation": "¡Muy bien! Buscar, pedir enlaces, investigar a fondo y revisar la fuente.",
               "niaHint": "Piensa en buscar, enlaces, a fondo y revisar. ¡Inténtalo otra vez!",
               "id": "chatgpt-m2-s7"
-            },
-            {
-              "type": "text",
-              "title": "Y en otras herramientas",
-              "content": "Lo que aprendiste hoy no es solo de ChatGPT.\n\nGemini y Claude también buscan en internet con fuentes y hacen investigaciones a fondo. **Lo distinto de Gemini:** también puede buscar en tu Gmail y tu Drive, si le das permiso.",
-              "id": "chatgpt-m2-s8"
             },
             {
               "type": "builder",
@@ -1929,6 +2343,53 @@
                 "text": "Encontré el valor vigente en la página de la Secretaría de Movilidad.\nTe dejo el enlace oficial para que confirmes el monto y los requisitos antes de pagar."
               },
               "id": "chatgpt-m2-s10"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "La página oficial de la entidad",
+                    "left": "Es lo más confiable: úsala",
+                    "right": "Compruébalo en otra parte",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Es lo más confiable: úsala.",
+                    "why": "La entidad es quien fija el dato."
+                  },
+                  {
+                    "text": "Un blog sin fecha",
+                    "left": "Pide de dónde lo sacó",
+                    "right": "Compruébalo en otra parte",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Compruébalo en otra parte.",
+                    "why": "Puede estar desactualizado."
+                  },
+                  {
+                    "text": "Una respuesta sin enlaces",
+                    "left": "Pide de dónde lo sacó",
+                    "right": "Es lo más confiable: úsala",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Pide de dónde lo sacó.",
+                    "why": "Sin origen no puedes comprobarlo."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "chatgpt-m2-repaso"
             },
             {
               "type": "text",
@@ -1978,17 +2439,20 @@
                 {
                   "tag": "01 · BUSCA",
                   "title": "Lo actual",
-                  "text": "Precios, horarios, trámites."
+                  "text": "Precios, horarios, trámites.",
+                  "emoji": "📅"
                 },
                 {
                   "tag": "02 · INVESTIGA",
                   "title": "A fondo",
-                  "text": "Para decisiones grandes."
+                  "text": "Para decisiones grandes.",
+                  "emoji": "2️⃣"
                 },
                 {
                   "tag": "03 · JUZGA",
                   "title": "La fuente",
-                  "text": "¿De dónde sale?"
+                  "text": "¿De dónde sale?",
+                  "emoji": "🔗"
                 }
               ],
               "level": "Descubrir",
@@ -2004,6 +2468,41 @@
                 "Supera el desafío con Nia."
               ],
               "id": "chatgpt-m2-s1"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en ChatGPT",
+              "title": "Buscar con fuentes",
+              "content": "Le pides que busque en internet y que te pase el enlace oficial.",
+              "tap": {
+                "tool": "ChatGPT",
+                "frames": [
+                  {
+                    "cap": "Toca **Buscar** para que busque en internet.",
+                    "hit": "chip:0",
+                    "toggle": "🌐 Buscar"
+                  },
+                  {
+                    "cap": "Escribe qué quieres saber y pide la página oficial.",
+                    "hit": "field",
+                    "type": "¿Cuánto cuesta hoy el pasaporte en mi país? Pásame la página oficial."
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "¿Cuánto cuesta hoy el pasaporte en mi país? Pásame la página oficial."
+                  },
+                  {
+                    "cap": "La respuesta trae la fuente: tócala para comprobar el dato tú.",
+                    "hit": "msg",
+                    "ai": "Según la **página oficial del gobierno** 🔗, el valor actual es… Revisa el enlace antes de pagar."
+                  }
+                ],
+                "chips": [
+                  "🌐 Buscar"
+                ]
+              },
+              "id": "chatgpt-m2-tap"
             },
             {
               "type": "quiz",
@@ -2105,7 +2604,10 @@
                     "ok": "Es un dato puntual.",
                     "why": "Un dato: basta buscar."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "🌐",
+                "rightEmoji": "🔬"
               },
               "id": "chatgpt-m2-s4"
             },
@@ -2196,12 +2698,6 @@
               "explanation": "¡Muy bien! Buscar, pedir enlaces, investigar a fondo y revisar la fuente.",
               "niaHint": "Piensa en buscar, enlaces, a fondo y revisar. ¡Inténtalo otra vez!",
               "id": "chatgpt-m2-s7"
-            },
-            {
-              "type": "text",
-              "title": "Y en otras herramientas",
-              "content": "Lo que aprendiste hoy no es solo de ChatGPT.\n\nGemini y Claude también buscan en internet con fuentes y hacen investigaciones a fondo. **Lo distinto de Gemini:** también puede buscar en tu Gmail y tu Drive, si le das permiso.",
-              "id": "chatgpt-m2-s8"
             },
             {
               "type": "builder",
@@ -2300,6 +2796,53 @@
                 "text": "Encontré el valor vigente en la página de la Secretaría de Movilidad.\nTe dejo el enlace oficial para que confirmes el monto y los requisitos antes de pagar."
               },
               "id": "chatgpt-m2-s10"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "La página oficial de la entidad",
+                    "left": "Es lo más confiable: úsala",
+                    "right": "Compruébalo en otra parte",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Es lo más confiable: úsala.",
+                    "why": "La entidad es quien fija el dato."
+                  },
+                  {
+                    "text": "Un blog sin fecha",
+                    "left": "Pide de dónde lo sacó",
+                    "right": "Compruébalo en otra parte",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Compruébalo en otra parte.",
+                    "why": "Puede estar desactualizado."
+                  },
+                  {
+                    "text": "Una respuesta sin enlaces",
+                    "left": "Pide de dónde lo sacó",
+                    "right": "Es lo más confiable: úsala",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Pide de dónde lo sacó.",
+                    "why": "Sin origen no puedes comprobarlo."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "chatgpt-m2-repaso"
             },
             {
               "type": "text",
@@ -2356,17 +2899,20 @@
                 {
                   "tag": "01 · MEMORIA",
                   "title": "Lo de siempre",
-                  "text": "Quién eres y cómo te gusta."
+                  "text": "Quién eres y cómo te gusta.",
+                  "emoji": "📅"
                 },
                 {
                   "tag": "02 · PROYECTOS",
                   "title": "Por tema",
-                  "text": "Tu mudanza, tu boda, tu tesis."
+                  "text": "Tu mudanza, tu boda, tu tesis.",
+                  "emoji": "2️⃣"
                 },
                 {
                   "tag": "03 · TU CONTROL",
                   "title": "Revísalo",
-                  "text": "Cambia u olvida lo que sabe."
+                  "text": "Cambia u olvida lo que sabe.",
+                  "emoji": "🔎"
                 }
               ],
               "level": "Practicar",
@@ -2381,6 +2927,60 @@
                 "Supera el desafío con Nia."
               ],
               "id": "chatgpt-m3-s1"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en ChatGPT",
+              "title": "La memoria",
+              "content": "Le cuentas algo una vez y ChatGPT lo recuerda en los próximos chats.",
+              "tap": {
+                "tool": "ChatGPT",
+                "frames": [
+                  {
+                    "cap": "Escribe lo que quieres que recuerde.",
+                    "hit": "field",
+                    "type": "Recuerda que no como carne."
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "Recuerda que no como carne."
+                  },
+                  {
+                    "cap": "Aparece **«Memoria actualizada»**: ya lo guardó.",
+                    "hit": "msg",
+                    "ai": "¡Anotado! En tus próximas recetas no incluiré carne.",
+                    "toast": "✓ Memoria actualizada"
+                  },
+                  {
+                    "cap": "Para ver o borrar lo guardado, abre el menú **☰**.",
+                    "hit": "menu"
+                  },
+                  {
+                    "cap": "Entra a **Configuración** → **Personalización** → **Memoria**.",
+                    "hit": "item:0",
+                    "menu": {
+                      "items": [
+                        "⚙️ Configuración",
+                        "📁 Proyectos",
+                        "💬 Chats"
+                      ],
+                      "pick": 0,
+                      "side": true
+                    }
+                  },
+                  {
+                    "cap": "Ahí ves todo lo que recuerda y lo borras si algo cambió.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "🧠",
+                      "title": "Memoria",
+                      "text": "«No come carne» · 🗑️ Borrar"
+                    }
+                  }
+                ]
+              },
+              "id": "chatgpt-m3-tap"
             },
             {
               "type": "quiz",
@@ -2471,7 +3071,10 @@
                     "ok": "Así adapta horarios y consejos.",
                     "why": "Es sobre ti: memoria."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "📒",
+                "rightEmoji": "📁"
               },
               "id": "chatgpt-m3-s4"
             },
@@ -2541,12 +3144,6 @@
               "explanation": "¡Perfecto! Memoria, Proyectos y tú al mando.",
               "niaHint": "Recuerda las herramientas del día. ¡Inténtalo otra vez!",
               "id": "chatgpt-m3-s6"
-            },
-            {
-              "type": "text",
-              "title": "Y en otras herramientas",
-              "content": "Lo que aprendiste hoy no es solo de ChatGPT.\n\nClaude también tiene Proyectos y memoria, y Gemini guarda tus preferencias. La habilidad es la misma: **decirle una vez quién eres y cómo trabajas**.",
-              "id": "chatgpt-m3-s7"
             },
             {
               "type": "builder",
@@ -2645,6 +3242,53 @@
                 "text": "¡Memoria actualizada! Recordaré que trabajas en ventas, que tienes poco tiempo y que prefieres respuestas cortas con un ejemplo."
               },
               "id": "chatgpt-m3-s9"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "La IA usa un dato tuyo que ya cambió",
+                    "left": "Dile cómo es ahora para que lo actualice",
+                    "right": "Pregúntale «¿qué recuerdas de mí?»",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Dile cómo es ahora para que lo actualice.",
+                    "why": "La memoria se puede corregir."
+                  },
+                  {
+                    "text": "Quieres ver qué sabe de ti",
+                    "left": "Usa un chat temporal",
+                    "right": "Pregúntale «¿qué recuerdas de mí?»",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Pregúntale «¿qué recuerdas de mí?».",
+                    "why": "También puedes revisarlo en la configuración."
+                  },
+                  {
+                    "text": "Una consulta que prefieres no guardar",
+                    "left": "Usa un chat temporal",
+                    "right": "Dile cómo es ahora para que lo actualice",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Usa un chat temporal.",
+                    "why": "No queda en el historial ni en la memoria."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "chatgpt-m3-repaso"
             },
             {
               "type": "text",
@@ -2694,17 +3338,20 @@
                 {
                   "tag": "01 · MEMORIA",
                   "title": "Lo de siempre",
-                  "text": "Quién eres y cómo te gusta."
+                  "text": "Quién eres y cómo te gusta.",
+                  "emoji": "📅"
                 },
                 {
                   "tag": "02 · PROYECTOS",
                   "title": "Por tema",
-                  "text": "Tu mudanza, tu boda, tu tesis."
+                  "text": "Tu mudanza, tu boda, tu tesis.",
+                  "emoji": "2️⃣"
                 },
                 {
                   "tag": "03 · TU CONTROL",
                   "title": "Revísalo",
-                  "text": "Cambia u olvida lo que sabe."
+                  "text": "Cambia u olvida lo que sabe.",
+                  "emoji": "🔎"
                 }
               ],
               "level": "Practicar",
@@ -2719,6 +3366,60 @@
                 "Supera el desafío con Nia."
               ],
               "id": "chatgpt-m3-s1"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en ChatGPT",
+              "title": "La memoria",
+              "content": "Le cuentas algo una vez y ChatGPT lo recuerda en los próximos chats.",
+              "tap": {
+                "tool": "ChatGPT",
+                "frames": [
+                  {
+                    "cap": "Escribe lo que quieres que recuerde.",
+                    "hit": "field",
+                    "type": "Recuerda que no como carne."
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "Recuerda que no como carne."
+                  },
+                  {
+                    "cap": "Aparece **«Memoria actualizada»**: ya lo guardó.",
+                    "hit": "msg",
+                    "ai": "¡Anotado! En tus próximas recetas no incluiré carne.",
+                    "toast": "✓ Memoria actualizada"
+                  },
+                  {
+                    "cap": "Para ver o borrar lo guardado, abre el menú **☰**.",
+                    "hit": "menu"
+                  },
+                  {
+                    "cap": "Entra a **Configuración** → **Personalización** → **Memoria**.",
+                    "hit": "item:0",
+                    "menu": {
+                      "items": [
+                        "⚙️ Configuración",
+                        "📁 Proyectos",
+                        "💬 Chats"
+                      ],
+                      "pick": 0,
+                      "side": true
+                    }
+                  },
+                  {
+                    "cap": "Ahí ves todo lo que recuerda y lo borras si algo cambió.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "🧠",
+                      "title": "Memoria",
+                      "text": "«No come carne» · 🗑️ Borrar"
+                    }
+                  }
+                ]
+              },
+              "id": "chatgpt-m3-tap"
             },
             {
               "type": "quiz",
@@ -2809,7 +3510,10 @@
                     "ok": "Así adapta horarios y consejos.",
                     "why": "Es sobre ti: memoria."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "📒",
+                "rightEmoji": "📁"
               },
               "id": "chatgpt-m3-s4"
             },
@@ -2879,12 +3583,6 @@
               "explanation": "¡Perfecto! Memoria, Proyectos y tú al mando.",
               "niaHint": "Recuerda las herramientas del día. ¡Inténtalo otra vez!",
               "id": "chatgpt-m3-s6"
-            },
-            {
-              "type": "text",
-              "title": "Y en otras herramientas",
-              "content": "Lo que aprendiste hoy no es solo de ChatGPT.\n\nClaude también tiene Proyectos y memoria, y Gemini guarda tus preferencias. La habilidad es la misma: **decirle una vez quién eres y cómo trabajas**.",
-              "id": "chatgpt-m3-s7"
             },
             {
               "type": "builder",
@@ -2983,6 +3681,53 @@
                 "text": "¡Memoria actualizada! Recordaré que trabajas en ventas, que tienes poco tiempo y que prefieres respuestas cortas con un ejemplo."
               },
               "id": "chatgpt-m3-s9"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "La IA usa un dato tuyo que ya cambió",
+                    "left": "Dile cómo es ahora para que lo actualice",
+                    "right": "Pregúntale «¿qué recuerdas de mí?»",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Dile cómo es ahora para que lo actualice.",
+                    "why": "La memoria se puede corregir."
+                  },
+                  {
+                    "text": "Quieres ver qué sabe de ti",
+                    "left": "Usa un chat temporal",
+                    "right": "Pregúntale «¿qué recuerdas de mí?»",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Pregúntale «¿qué recuerdas de mí?».",
+                    "why": "También puedes revisarlo en la configuración."
+                  },
+                  {
+                    "text": "Una consulta que prefieres no guardar",
+                    "left": "Usa un chat temporal",
+                    "right": "Dile cómo es ahora para que lo actualice",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Usa un chat temporal.",
+                    "why": "No queda en el historial ni en la memoria."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "chatgpt-m3-repaso"
             },
             {
               "type": "text",
@@ -3032,17 +3777,20 @@
                 {
                   "tag": "01 · MEMORIA",
                   "title": "Lo de siempre",
-                  "text": "Quién eres y cómo te gusta."
+                  "text": "Quién eres y cómo te gusta.",
+                  "emoji": "📅"
                 },
                 {
                   "tag": "02 · PROYECTOS",
                   "title": "Por tema",
-                  "text": "Tu mudanza, tu boda, tu tesis."
+                  "text": "Tu mudanza, tu boda, tu tesis.",
+                  "emoji": "2️⃣"
                 },
                 {
                   "tag": "03 · TU CONTROL",
                   "title": "Revísalo",
-                  "text": "Cambia u olvida lo que sabe."
+                  "text": "Cambia u olvida lo que sabe.",
+                  "emoji": "🔎"
                 }
               ],
               "level": "Practicar",
@@ -3057,6 +3805,60 @@
                 "Supera el desafío con Nia."
               ],
               "id": "chatgpt-m3-s1"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en ChatGPT",
+              "title": "La memoria",
+              "content": "Le cuentas algo una vez y ChatGPT lo recuerda en los próximos chats.",
+              "tap": {
+                "tool": "ChatGPT",
+                "frames": [
+                  {
+                    "cap": "Escribe lo que quieres que recuerde.",
+                    "hit": "field",
+                    "type": "Recuerda que no como carne."
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "Recuerda que no como carne."
+                  },
+                  {
+                    "cap": "Aparece **«Memoria actualizada»**: ya lo guardó.",
+                    "hit": "msg",
+                    "ai": "¡Anotado! En tus próximas recetas no incluiré carne.",
+                    "toast": "✓ Memoria actualizada"
+                  },
+                  {
+                    "cap": "Para ver o borrar lo guardado, abre el menú **☰**.",
+                    "hit": "menu"
+                  },
+                  {
+                    "cap": "Entra a **Configuración** → **Personalización** → **Memoria**.",
+                    "hit": "item:0",
+                    "menu": {
+                      "items": [
+                        "⚙️ Configuración",
+                        "📁 Proyectos",
+                        "💬 Chats"
+                      ],
+                      "pick": 0,
+                      "side": true
+                    }
+                  },
+                  {
+                    "cap": "Ahí ves todo lo que recuerda y lo borras si algo cambió.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "🧠",
+                      "title": "Memoria",
+                      "text": "«No come carne» · 🗑️ Borrar"
+                    }
+                  }
+                ]
+              },
+              "id": "chatgpt-m3-tap"
             },
             {
               "type": "quiz",
@@ -3147,7 +3949,10 @@
                     "ok": "Así adapta horarios y consejos.",
                     "why": "Es sobre ti: memoria."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "📒",
+                "rightEmoji": "📁"
               },
               "id": "chatgpt-m3-s4"
             },
@@ -3217,12 +4022,6 @@
               "explanation": "¡Perfecto! Memoria, Proyectos y tú al mando.",
               "niaHint": "Recuerda las herramientas del día. ¡Inténtalo otra vez!",
               "id": "chatgpt-m3-s6"
-            },
-            {
-              "type": "text",
-              "title": "Y en otras herramientas",
-              "content": "Lo que aprendiste hoy no es solo de ChatGPT.\n\nClaude también tiene Proyectos y memoria, y Gemini guarda tus preferencias. La habilidad es la misma: **decirle una vez quién eres y cómo trabajas**.",
-              "id": "chatgpt-m3-s7"
             },
             {
               "type": "builder",
@@ -3321,6 +4120,53 @@
                 "text": "¡Memoria actualizada! Recordaré que trabajas en ventas, que tienes poco tiempo y que prefieres respuestas cortas con un ejemplo."
               },
               "id": "chatgpt-m3-s9"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "La IA usa un dato tuyo que ya cambió",
+                    "left": "Dile cómo es ahora para que lo actualice",
+                    "right": "Pregúntale «¿qué recuerdas de mí?»",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Dile cómo es ahora para que lo actualice.",
+                    "why": "La memoria se puede corregir."
+                  },
+                  {
+                    "text": "Quieres ver qué sabe de ti",
+                    "left": "Usa un chat temporal",
+                    "right": "Pregúntale «¿qué recuerdas de mí?»",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Pregúntale «¿qué recuerdas de mí?».",
+                    "why": "También puedes revisarlo en la configuración."
+                  },
+                  {
+                    "text": "Una consulta que prefieres no guardar",
+                    "left": "Usa un chat temporal",
+                    "right": "Dile cómo es ahora para que lo actualice",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Usa un chat temporal.",
+                    "why": "No queda en el historial ni en la memoria."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "chatgpt-m3-repaso"
             },
             {
               "type": "text",
@@ -3377,17 +4223,20 @@
                 {
                   "tag": "01 · EDITA",
                   "title": "Tu foto",
-                  "text": "Cambia solo lo que quieras."
+                  "text": "Cambia solo lo que quieras.",
+                  "emoji": "📷"
                 },
                 {
                   "tag": "02 · MANTÉN",
                   "title": "Un estilo",
-                  "text": "Varias imágenes, mismo aire."
+                  "text": "Varias imágenes, mismo aire.",
+                  "emoji": "🖼️"
                 },
                 {
                   "tag": "03 · ESCRIBE",
                   "title": "Texto",
-                  "text": "Entre comillas y revisado."
+                  "text": "Entre comillas y revisado.",
+                  "emoji": "🔎"
                 }
               ],
               "level": "Practicar",
@@ -3402,6 +4251,50 @@
                 "Supera el desafío con Nia."
               ],
               "id": "chatgpt-m4-s1"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en ChatGPT",
+              "title": "Editar tu foto",
+              "content": "Subes la foto y pides un solo cambio, diciendo qué debe quedar igual.",
+              "tap": {
+                "tool": "ChatGPT",
+                "frames": [
+                  {
+                    "cap": "Toca el botón **＋**.",
+                    "hit": "plus"
+                  },
+                  {
+                    "cap": "Elige **Fotos** y la foto de tu sala.",
+                    "hit": "item:1",
+                    "menu": {
+                      "items": [
+                        "📷 Cámara",
+                        "🖼️ Fotos",
+                        "📎 Archivos"
+                      ],
+                      "pick": 1
+                    }
+                  },
+                  {
+                    "cap": "Pide el cambio y lo que no se toca.",
+                    "hit": "field",
+                    "attach": "🛋️ sala.jpg",
+                    "type": "Cambia solo la pared a verde salvia. Deja todo lo demás igual."
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "Cambia solo la pared a verde salvia. Deja todo lo demás igual."
+                  },
+                  {
+                    "cap": "Mira la foto nueva: revisa que solo cambió la pared.",
+                    "hit": "msg",
+                    "ai": "🖼️ Aquí está tu sala con la pared verde salvia."
+                  }
+                ]
+              },
+              "id": "chatgpt-m4-tap"
             },
             {
               "type": "quiz",
@@ -3488,7 +4381,10 @@
                     "ok": "Todas para el mismo lugar del feed.",
                     "why": "El formato se mantiene."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "📌",
+                "rightEmoji": "🔄"
               },
               "gallery": [
                 {
@@ -3584,12 +4480,6 @@
               "explanation": "¡Muy bien! Así se edita con precisión.",
               "niaHint": "Piensa: qué cambia, qué se queda, comillas y revisar. ¡Inténtalo otra vez!",
               "id": "chatgpt-m4-s6"
-            },
-            {
-              "type": "text",
-              "title": "Y en otras herramientas",
-              "content": "Lo que aprendiste hoy no es solo de ChatGPT.\n\nGemini también crea y edita imágenes, incluso tus fotos. **Claude no crea imágenes**, pero puede ayudarte a escribir el prompt.",
-              "id": "chatgpt-m4-s7"
             },
             {
               "type": "builder",
@@ -3688,6 +4578,53 @@
                 "text": "¡Listo! Pinté los gabinetes de blanco y dejé el piso, la nevera y la luz como estaban. ¿Quieres probar otro color?"
               },
               "id": "chatgpt-m4-s9"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Cambiar solo el fondo de tu foto",
+                    "left": "Di también qué se queda igual",
+                    "right": "Escríbelo entre comillas y revísalo",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Di también qué se queda igual.",
+                    "why": "Si no, puede cambiarlo todo."
+                  },
+                  {
+                    "text": "Un texto dentro de la imagen",
+                    "left": "Pide que repita colores y trazo de la anterior",
+                    "right": "Escríbelo entre comillas y revísalo",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Escríbelo entre comillas y revísalo.",
+                    "why": "A veces cambia letras."
+                  },
+                  {
+                    "text": "Varias imágenes con el mismo estilo",
+                    "left": "Pide que repita colores y trazo de la anterior",
+                    "right": "Di también qué se queda igual",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Pide que repita colores y trazo de la anterior.",
+                    "why": "Así parecen de la misma marca."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "chatgpt-m4-repaso"
             },
             {
               "type": "text",
@@ -3737,17 +4674,20 @@
                 {
                   "tag": "01 · EDITA",
                   "title": "Tu foto",
-                  "text": "Cambia solo lo que quieras."
+                  "text": "Cambia solo lo que quieras.",
+                  "emoji": "📷"
                 },
                 {
                   "tag": "02 · MANTÉN",
                   "title": "Un estilo",
-                  "text": "Varias imágenes, mismo aire."
+                  "text": "Varias imágenes, mismo aire.",
+                  "emoji": "🖼️"
                 },
                 {
                   "tag": "03 · ESCRIBE",
                   "title": "Texto",
-                  "text": "Entre comillas y revisado."
+                  "text": "Entre comillas y revisado.",
+                  "emoji": "🔎"
                 }
               ],
               "level": "Practicar",
@@ -3762,6 +4702,50 @@
                 "Supera el desafío con Nia."
               ],
               "id": "chatgpt-m4-s1"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en ChatGPT",
+              "title": "Editar tu foto",
+              "content": "Subes la foto y pides un solo cambio, diciendo qué debe quedar igual.",
+              "tap": {
+                "tool": "ChatGPT",
+                "frames": [
+                  {
+                    "cap": "Toca el botón **＋**.",
+                    "hit": "plus"
+                  },
+                  {
+                    "cap": "Elige **Fotos** y la foto de tu sala.",
+                    "hit": "item:1",
+                    "menu": {
+                      "items": [
+                        "📷 Cámara",
+                        "🖼️ Fotos",
+                        "📎 Archivos"
+                      ],
+                      "pick": 1
+                    }
+                  },
+                  {
+                    "cap": "Pide el cambio y lo que no se toca.",
+                    "hit": "field",
+                    "attach": "🛋️ sala.jpg",
+                    "type": "Cambia solo la pared a verde salvia. Deja todo lo demás igual."
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "Cambia solo la pared a verde salvia. Deja todo lo demás igual."
+                  },
+                  {
+                    "cap": "Mira la foto nueva: revisa que solo cambió la pared.",
+                    "hit": "msg",
+                    "ai": "🖼️ Aquí está tu sala con la pared verde salvia."
+                  }
+                ]
+              },
+              "id": "chatgpt-m4-tap"
             },
             {
               "type": "quiz",
@@ -3848,7 +4832,10 @@
                     "ok": "Todas para el mismo lugar del feed.",
                     "why": "El formato se mantiene."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "📌",
+                "rightEmoji": "🔄"
               },
               "gallery": [
                 {
@@ -3944,12 +4931,6 @@
               "explanation": "¡Muy bien! Así se edita con precisión.",
               "niaHint": "Piensa: qué cambia, qué se queda, comillas y revisar. ¡Inténtalo otra vez!",
               "id": "chatgpt-m4-s6"
-            },
-            {
-              "type": "text",
-              "title": "Y en otras herramientas",
-              "content": "Lo que aprendiste hoy no es solo de ChatGPT.\n\nGemini también crea y edita imágenes, incluso tus fotos. **Claude no crea imágenes**, pero puede ayudarte a escribir el prompt.",
-              "id": "chatgpt-m4-s7"
             },
             {
               "type": "builder",
@@ -4048,6 +5029,53 @@
                 "text": "¡Listo! Pinté los gabinetes de blanco y dejé el piso, la nevera y la luz como estaban. ¿Quieres probar otro color?"
               },
               "id": "chatgpt-m4-s9"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Cambiar solo el fondo de tu foto",
+                    "left": "Di también qué se queda igual",
+                    "right": "Escríbelo entre comillas y revísalo",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Di también qué se queda igual.",
+                    "why": "Si no, puede cambiarlo todo."
+                  },
+                  {
+                    "text": "Un texto dentro de la imagen",
+                    "left": "Pide que repita colores y trazo de la anterior",
+                    "right": "Escríbelo entre comillas y revísalo",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Escríbelo entre comillas y revísalo.",
+                    "why": "A veces cambia letras."
+                  },
+                  {
+                    "text": "Varias imágenes con el mismo estilo",
+                    "left": "Pide que repita colores y trazo de la anterior",
+                    "right": "Di también qué se queda igual",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Pide que repita colores y trazo de la anterior.",
+                    "why": "Así parecen de la misma marca."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "chatgpt-m4-repaso"
             },
             {
               "type": "text",
@@ -4097,17 +5125,20 @@
                 {
                   "tag": "01 · EDITA",
                   "title": "Tu foto",
-                  "text": "Cambia solo lo que quieras."
+                  "text": "Cambia solo lo que quieras.",
+                  "emoji": "📷"
                 },
                 {
                   "tag": "02 · MANTÉN",
                   "title": "Un estilo",
-                  "text": "Varias imágenes, mismo aire."
+                  "text": "Varias imágenes, mismo aire.",
+                  "emoji": "🖼️"
                 },
                 {
                   "tag": "03 · ESCRIBE",
                   "title": "Texto",
-                  "text": "Entre comillas y revisado."
+                  "text": "Entre comillas y revisado.",
+                  "emoji": "🔎"
                 }
               ],
               "level": "Practicar",
@@ -4122,6 +5153,50 @@
                 "Supera el desafío con Nia."
               ],
               "id": "chatgpt-m4-s1"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en ChatGPT",
+              "title": "Editar tu foto",
+              "content": "Subes la foto y pides un solo cambio, diciendo qué debe quedar igual.",
+              "tap": {
+                "tool": "ChatGPT",
+                "frames": [
+                  {
+                    "cap": "Toca el botón **＋**.",
+                    "hit": "plus"
+                  },
+                  {
+                    "cap": "Elige **Fotos** y la foto de tu sala.",
+                    "hit": "item:1",
+                    "menu": {
+                      "items": [
+                        "📷 Cámara",
+                        "🖼️ Fotos",
+                        "📎 Archivos"
+                      ],
+                      "pick": 1
+                    }
+                  },
+                  {
+                    "cap": "Pide el cambio y lo que no se toca.",
+                    "hit": "field",
+                    "attach": "🛋️ sala.jpg",
+                    "type": "Cambia solo la pared a verde salvia. Deja todo lo demás igual."
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "Cambia solo la pared a verde salvia. Deja todo lo demás igual."
+                  },
+                  {
+                    "cap": "Mira la foto nueva: revisa que solo cambió la pared.",
+                    "hit": "msg",
+                    "ai": "🖼️ Aquí está tu sala con la pared verde salvia."
+                  }
+                ]
+              },
+              "id": "chatgpt-m4-tap"
             },
             {
               "type": "quiz",
@@ -4208,7 +5283,10 @@
                     "ok": "Todas para el mismo lugar del feed.",
                     "why": "El formato se mantiene."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "📌",
+                "rightEmoji": "🔄"
               },
               "gallery": [
                 {
@@ -4304,12 +5382,6 @@
               "explanation": "¡Muy bien! Así se edita con precisión.",
               "niaHint": "Piensa: qué cambia, qué se queda, comillas y revisar. ¡Inténtalo otra vez!",
               "id": "chatgpt-m4-s6"
-            },
-            {
-              "type": "text",
-              "title": "Y en otras herramientas",
-              "content": "Lo que aprendiste hoy no es solo de ChatGPT.\n\nGemini también crea y edita imágenes, incluso tus fotos. **Claude no crea imágenes**, pero puede ayudarte a escribir el prompt.",
-              "id": "chatgpt-m4-s7"
             },
             {
               "type": "builder",
@@ -4408,6 +5480,53 @@
                 "text": "¡Listo! Pinté los gabinetes de blanco y dejé el piso, la nevera y la luz como estaban. ¿Quieres probar otro color?"
               },
               "id": "chatgpt-m4-s9"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Cambiar solo el fondo de tu foto",
+                    "left": "Di también qué se queda igual",
+                    "right": "Escríbelo entre comillas y revísalo",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Di también qué se queda igual.",
+                    "why": "Si no, puede cambiarlo todo."
+                  },
+                  {
+                    "text": "Un texto dentro de la imagen",
+                    "left": "Pide que repita colores y trazo de la anterior",
+                    "right": "Escríbelo entre comillas y revísalo",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Escríbelo entre comillas y revísalo.",
+                    "why": "A veces cambia letras."
+                  },
+                  {
+                    "text": "Varias imágenes con el mismo estilo",
+                    "left": "Pide que repita colores y trazo de la anterior",
+                    "right": "Di también qué se queda igual",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Pide que repita colores y trazo de la anterior.",
+                    "why": "Así parecen de la misma marca."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "chatgpt-m4-repaso"
             },
             {
               "type": "text",
@@ -4464,17 +5583,20 @@
                 {
                   "tag": "01 · TU VOZ",
                   "title": "Que suene a ti",
-                  "text": "Dale tus textos de ejemplo."
+                  "text": "Dale tus textos de ejemplo.",
+                  "emoji": "🗣️"
                 },
                 {
                   "tag": "02 · PLANEA",
                   "title": "Tu semana",
-                  "text": "Día, tema y formato."
+                  "text": "Día, tema y formato.",
+                  "emoji": "🖼️"
                 },
                 {
                   "tag": "03 · ADAPTA",
                   "title": "A cada formato",
-                  "text": "Video, carrusel o historia."
+                  "text": "Video, carrusel o historia.",
+                  "emoji": "🎬"
                 }
               ],
               "level": "Crear",
@@ -4489,6 +5611,46 @@
                 "Supera el desafío con Nia."
               ],
               "id": "chatgpt-m5-s1"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en ChatGPT",
+              "title": "Hablarle con tu voz",
+              "content": "Si escribir te cansa, le cuentas tu idea en voz alta.",
+              "tap": {
+                "tool": "ChatGPT",
+                "frames": [
+                  {
+                    "cap": "Toca el **micrófono** 🎙️.",
+                    "hit": "mic"
+                  },
+                  {
+                    "cap": "Habla con calma, como si le contaras a una amiga.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "🎙️",
+                      "title": "Te escucho…",
+                      "text": "«Quiero tres ideas para mostrar mis tejidos esta semana»"
+                    }
+                  },
+                  {
+                    "cap": "Tus palabras aparecen escritas: revísalas.",
+                    "hit": "field",
+                    "type": "Quiero tres ideas para mostrar mis tejidos esta semana"
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "Quiero tres ideas para mostrar mis tejidos esta semana"
+                  },
+                  {
+                    "cap": "Elige la idea que más se parece a ti.",
+                    "hit": "msg",
+                    "ai": "**Lunes:** foto del ovillo al tejido. **Miércoles:** un video corto de tus manos. **Viernes:** la historia de una prenda."
+                  }
+                ]
+              },
+              "id": "chatgpt-m5-tap"
             },
             {
               "type": "quiz",
@@ -4590,7 +5752,10 @@
                     "ok": "Ajusta el tono a tu gente.",
                     "why": "Hablas distinto a cada público."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "✅",
+                "rightEmoji": "❌"
               },
               "id": "chatgpt-m5-s4"
             },
@@ -4662,12 +5827,6 @@
               "explanation": "¡Muy bien! Así sale una semana que suena a ti.",
               "niaHint": "Piensa en tus ejemplos, tu público, el formato y el guion. ¡Inténtalo otra vez!",
               "id": "chatgpt-m5-s6"
-            },
-            {
-              "type": "text",
-              "title": "Y en otras herramientas",
-              "content": "Lo que aprendiste hoy no es solo de ChatGPT.\n\nLos tres escriben tu calendario, tus textos y tus guiones. Para la imagen de cada publicación, usa ChatGPT o Gemini.",
-              "id": "chatgpt-m5-s7"
             },
             {
               "type": "builder",
@@ -4775,6 +5934,53 @@
                 "text": "Lunes · Respira 1 minuto · Video corto.\nMiércoles · 3 posturas para la espalda · Carrusel.\nViernes · Tu clase por dentro · Historia.\nGuion (30 s): 0-5 s saludo · 5-25 s ejercicio · 25-30 s invitación a la clase."
               },
               "id": "chatgpt-m5-s9"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Un video corto",
+                    "left": "Un guion de 30 segundos con tiempos",
+                    "right": "Un texto dividido en 5 partes cortas",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Un guion de 30 segundos con tiempos.",
+                    "why": "El video necesita guion."
+                  },
+                  {
+                    "text": "Un carrusel",
+                    "left": "Un calendario con día, tema y formato",
+                    "right": "Un texto dividido en 5 partes cortas",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Un texto dividido en 5 partes cortas.",
+                    "why": "Se lee deslizando."
+                  },
+                  {
+                    "text": "Ideas para toda la semana",
+                    "left": "Un calendario con día, tema y formato",
+                    "right": "Un guion de 30 segundos con tiempos",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Un calendario con día, tema y formato.",
+                    "why": "Así ves la semana completa."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "chatgpt-m5-repaso"
             },
             {
               "type": "text",
@@ -4824,17 +6030,20 @@
                 {
                   "tag": "01 · TU VOZ",
                   "title": "Que suene a ti",
-                  "text": "Dale tus textos de ejemplo."
+                  "text": "Dale tus textos de ejemplo.",
+                  "emoji": "🗣️"
                 },
                 {
                   "tag": "02 · PLANEA",
                   "title": "Tu semana",
-                  "text": "Día, tema y formato."
+                  "text": "Día, tema y formato.",
+                  "emoji": "🖼️"
                 },
                 {
                   "tag": "03 · ADAPTA",
                   "title": "A cada formato",
-                  "text": "Video, carrusel o historia."
+                  "text": "Video, carrusel o historia.",
+                  "emoji": "🎬"
                 }
               ],
               "level": "Crear",
@@ -4849,6 +6058,46 @@
                 "Supera el desafío con Nia."
               ],
               "id": "chatgpt-m5-s1"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en ChatGPT",
+              "title": "Hablarle con tu voz",
+              "content": "Si escribir te cansa, le cuentas tu idea en voz alta.",
+              "tap": {
+                "tool": "ChatGPT",
+                "frames": [
+                  {
+                    "cap": "Toca el **micrófono** 🎙️.",
+                    "hit": "mic"
+                  },
+                  {
+                    "cap": "Habla con calma, como si le contaras a una amiga.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "🎙️",
+                      "title": "Te escucho…",
+                      "text": "«Quiero tres ideas para mostrar mis tejidos esta semana»"
+                    }
+                  },
+                  {
+                    "cap": "Tus palabras aparecen escritas: revísalas.",
+                    "hit": "field",
+                    "type": "Quiero tres ideas para mostrar mis tejidos esta semana"
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "Quiero tres ideas para mostrar mis tejidos esta semana"
+                  },
+                  {
+                    "cap": "Elige la idea que más se parece a ti.",
+                    "hit": "msg",
+                    "ai": "**Lunes:** foto del ovillo al tejido. **Miércoles:** un video corto de tus manos. **Viernes:** la historia de una prenda."
+                  }
+                ]
+              },
+              "id": "chatgpt-m5-tap"
             },
             {
               "type": "quiz",
@@ -4950,7 +6199,10 @@
                     "ok": "Ajusta el tono a tu gente.",
                     "why": "Hablas distinto a cada público."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "✅",
+                "rightEmoji": "❌"
               },
               "id": "chatgpt-m5-s4"
             },
@@ -5022,12 +6274,6 @@
               "explanation": "¡Muy bien! Así sale una semana que suena a ti.",
               "niaHint": "Piensa en tus ejemplos, tu público, el formato y el guion. ¡Inténtalo otra vez!",
               "id": "chatgpt-m5-s6"
-            },
-            {
-              "type": "text",
-              "title": "Y en otras herramientas",
-              "content": "Lo que aprendiste hoy no es solo de ChatGPT.\n\nLos tres escriben tu calendario, tus textos y tus guiones. Para la imagen de cada publicación, usa ChatGPT o Gemini.",
-              "id": "chatgpt-m5-s7"
             },
             {
               "type": "builder",
@@ -5135,6 +6381,53 @@
                 "text": "Lunes · Respira 1 minuto · Video corto.\nMiércoles · 3 posturas para la espalda · Carrusel.\nViernes · Tu clase por dentro · Historia.\nGuion (30 s): 0-5 s saludo · 5-25 s ejercicio · 25-30 s invitación a la clase."
               },
               "id": "chatgpt-m5-s9"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Un video corto",
+                    "left": "Un guion de 30 segundos con tiempos",
+                    "right": "Un texto dividido en 5 partes cortas",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Un guion de 30 segundos con tiempos.",
+                    "why": "El video necesita guion."
+                  },
+                  {
+                    "text": "Un carrusel",
+                    "left": "Un calendario con día, tema y formato",
+                    "right": "Un texto dividido en 5 partes cortas",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Un texto dividido en 5 partes cortas.",
+                    "why": "Se lee deslizando."
+                  },
+                  {
+                    "text": "Ideas para toda la semana",
+                    "left": "Un calendario con día, tema y formato",
+                    "right": "Un guion de 30 segundos con tiempos",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Un calendario con día, tema y formato.",
+                    "why": "Así ves la semana completa."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "chatgpt-m5-repaso"
             },
             {
               "type": "text",
@@ -5184,17 +6477,20 @@
                 {
                   "tag": "01 · TU VOZ",
                   "title": "Que suene a ti",
-                  "text": "Dale tus textos de ejemplo."
+                  "text": "Dale tus textos de ejemplo.",
+                  "emoji": "🗣️"
                 },
                 {
                   "tag": "02 · PLANEA",
                   "title": "Tu semana",
-                  "text": "Día, tema y formato."
+                  "text": "Día, tema y formato.",
+                  "emoji": "🖼️"
                 },
                 {
                   "tag": "03 · ADAPTA",
                   "title": "A cada formato",
-                  "text": "Video, carrusel o historia."
+                  "text": "Video, carrusel o historia.",
+                  "emoji": "🎬"
                 }
               ],
               "level": "Crear",
@@ -5209,6 +6505,46 @@
                 "Supera el desafío con Nia."
               ],
               "id": "chatgpt-m5-s1"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en ChatGPT",
+              "title": "Hablarle con tu voz",
+              "content": "Si escribir te cansa, le cuentas tu idea en voz alta.",
+              "tap": {
+                "tool": "ChatGPT",
+                "frames": [
+                  {
+                    "cap": "Toca el **micrófono** 🎙️.",
+                    "hit": "mic"
+                  },
+                  {
+                    "cap": "Habla con calma, como si le contaras a una amiga.",
+                    "hit": "screen",
+                    "screen": {
+                      "emoji": "🎙️",
+                      "title": "Te escucho…",
+                      "text": "«Quiero tres ideas para mostrar mis tejidos esta semana»"
+                    }
+                  },
+                  {
+                    "cap": "Tus palabras aparecen escritas: revísalas.",
+                    "hit": "field",
+                    "type": "Quiero tres ideas para mostrar mis tejidos esta semana"
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "Quiero tres ideas para mostrar mis tejidos esta semana"
+                  },
+                  {
+                    "cap": "Elige la idea que más se parece a ti.",
+                    "hit": "msg",
+                    "ai": "**Lunes:** foto del ovillo al tejido. **Miércoles:** un video corto de tus manos. **Viernes:** la historia de una prenda."
+                  }
+                ]
+              },
+              "id": "chatgpt-m5-tap"
             },
             {
               "type": "quiz",
@@ -5310,7 +6646,10 @@
                     "ok": "Ajusta el tono a tu gente.",
                     "why": "Hablas distinto a cada público."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "✅",
+                "rightEmoji": "❌"
               },
               "id": "chatgpt-m5-s4"
             },
@@ -5382,12 +6721,6 @@
               "explanation": "¡Muy bien! Así sale una semana que suena a ti.",
               "niaHint": "Piensa en tus ejemplos, tu público, el formato y el guion. ¡Inténtalo otra vez!",
               "id": "chatgpt-m5-s6"
-            },
-            {
-              "type": "text",
-              "title": "Y en otras herramientas",
-              "content": "Lo que aprendiste hoy no es solo de ChatGPT.\n\nLos tres escriben tu calendario, tus textos y tus guiones. Para la imagen de cada publicación, usa ChatGPT o Gemini.",
-              "id": "chatgpt-m5-s7"
             },
             {
               "type": "builder",
@@ -5495,6 +6828,53 @@
                 "text": "Lunes · Respira 1 minuto · Video corto.\nMiércoles · 3 posturas para la espalda · Carrusel.\nViernes · Tu clase por dentro · Historia.\nGuion (30 s): 0-5 s saludo · 5-25 s ejercicio · 25-30 s invitación a la clase."
               },
               "id": "chatgpt-m5-s9"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Un video corto",
+                    "left": "Un guion de 30 segundos con tiempos",
+                    "right": "Un texto dividido en 5 partes cortas",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Un guion de 30 segundos con tiempos.",
+                    "why": "El video necesita guion."
+                  },
+                  {
+                    "text": "Un carrusel",
+                    "left": "Un calendario con día, tema y formato",
+                    "right": "Un texto dividido en 5 partes cortas",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Un texto dividido en 5 partes cortas.",
+                    "why": "Se lee deslizando."
+                  },
+                  {
+                    "text": "Ideas para toda la semana",
+                    "left": "Un calendario con día, tema y formato",
+                    "right": "Un guion de 30 segundos con tiempos",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Un calendario con día, tema y formato.",
+                    "why": "Así ves la semana completa."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "chatgpt-m5-repaso"
             },
             {
               "type": "text",
@@ -5551,17 +6931,20 @@
                 {
                   "tag": "01 · PEGA",
                   "title": "Tu texto",
-                  "text": "El tuyo, no uno nuevo."
+                  "text": "El tuyo, no uno nuevo.",
+                  "emoji": "✍️"
                 },
                 {
                   "tag": "02 · PIDE",
                   "title": "Cambios concretos",
-                  "text": "Qué mejorar y qué no tocar."
+                  "text": "Qué mejorar y qué no tocar.",
+                  "emoji": "2️⃣"
                 },
                 {
                   "tag": "03 · REVISA",
                   "title": "Lo que cambió",
-                  "text": "Datos, fechas y tu estilo."
+                  "text": "Datos, fechas y tu estilo.",
+                  "emoji": "📅"
                 }
               ],
               "level": "Crear",
@@ -5577,6 +6960,38 @@
                 "Supera el desafío con Nia."
               ],
               "id": "chatgpt-m6-s1"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en ChatGPT",
+              "title": "Mejorar tu texto",
+              "content": "Pegas tu texto y pides un cambio concreto, diciendo qué no debe tocar.",
+              "tap": {
+                "tool": "ChatGPT",
+                "frames": [
+                  {
+                    "cap": "Mantén el dedo en el cuadro y toca **Pegar**.",
+                    "hit": "field",
+                    "type": "Hola, les escribo por la fuga del baño que empezó el 3 de mayo…"
+                  },
+                  {
+                    "cap": "Debajo, di qué cambio quieres y qué no debe tocar.",
+                    "hit": "field",
+                    "type": "Hazlo más claro y amable. No cambies las fechas."
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "Hazlo más claro y amable. No cambies las fechas."
+                  },
+                  {
+                    "cap": "Compara con tu texto y revisa fechas y cifras.",
+                    "hit": "msg",
+                    "ai": "Buenos días. Les escribo por la fuga del baño que empezó **el 3 de mayo**…"
+                  }
+                ]
+              },
+              "id": "chatgpt-m6-tap"
             },
             {
               "type": "quiz",
@@ -5659,7 +7074,10 @@
                     "ok": "Dice el tono y el límite.",
                     "why": "Concreto."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "✅",
+                "rightEmoji": "❌"
               },
               "id": "chatgpt-m6-s4"
             },
@@ -5748,12 +7166,6 @@
               "explanation": "¡Perfecto! Un cambio, un límite y una revisión.",
               "niaHint": "Piensa en cómo pides y qué revisas al final. ¡Inténtalo otra vez!",
               "id": "chatgpt-m6-s7"
-            },
-            {
-              "type": "text",
-              "title": "Y en otras herramientas",
-              "content": "Lo que aprendiste hoy no es solo de ChatGPT.\n\nGemini y Claude también mejoran tus textos con la cuenta gratis. La habilidad es la misma: **un cambio concreto a la vez, decir qué no tocar y revisar cifras y fechas**.",
-              "id": "chatgpt-m6-s8"
             },
             {
               "type": "builder",
@@ -5852,6 +7264,53 @@
                 "text": "¡Listo! Lo dejé en cinco líneas, más directo y con tus mismas fechas y números. Te marqué en negrita las dos frases que cambié para que las revises."
               },
               "id": "chatgpt-m6-s10"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Está muy largo",
+                    "left": "«Déjalo en la mitad, sin perder lo importante»",
+                    "right": "«Cambia el tono a amable pero firme»",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "«Déjalo en la mitad, sin perder lo importante».",
+                    "why": "Pides el largo."
+                  },
+                  {
+                    "text": "Suena molesto",
+                    "left": "«Usa mis palabras; cambia solo lo necesario»",
+                    "right": "«Cambia el tono a amable pero firme»",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "«Cambia el tono a amable pero firme».",
+                    "why": "Pides el tono."
+                  },
+                  {
+                    "text": "Ya no suena a ti",
+                    "left": "«Usa mis palabras; cambia solo lo necesario»",
+                    "right": "«Déjalo en la mitad, sin perder lo importante»",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "«Usa mis palabras; cambia solo lo necesario».",
+                    "why": "Proteges tu voz."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "chatgpt-m6-repaso"
             },
             {
               "type": "text",
@@ -5901,17 +7360,20 @@
                 {
                   "tag": "01 · PEGA",
                   "title": "Tu texto",
-                  "text": "El tuyo, no uno nuevo."
+                  "text": "El tuyo, no uno nuevo.",
+                  "emoji": "✍️"
                 },
                 {
                   "tag": "02 · PIDE",
                   "title": "Cambios concretos",
-                  "text": "Qué mejorar y qué no tocar."
+                  "text": "Qué mejorar y qué no tocar.",
+                  "emoji": "2️⃣"
                 },
                 {
                   "tag": "03 · REVISA",
                   "title": "Lo que cambió",
-                  "text": "Datos, fechas y tu estilo."
+                  "text": "Datos, fechas y tu estilo.",
+                  "emoji": "📅"
                 }
               ],
               "level": "Crear",
@@ -5927,6 +7389,38 @@
                 "Supera el desafío con Nia."
               ],
               "id": "chatgpt-m6-s1"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en ChatGPT",
+              "title": "Mejorar tu texto",
+              "content": "Pegas tu texto y pides un cambio concreto, diciendo qué no debe tocar.",
+              "tap": {
+                "tool": "ChatGPT",
+                "frames": [
+                  {
+                    "cap": "Mantén el dedo en el cuadro y toca **Pegar**.",
+                    "hit": "field",
+                    "type": "Hola, les escribo por la fuga del baño que empezó el 3 de mayo…"
+                  },
+                  {
+                    "cap": "Debajo, di qué cambio quieres y qué no debe tocar.",
+                    "hit": "field",
+                    "type": "Hazlo más claro y amable. No cambies las fechas."
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "Hazlo más claro y amable. No cambies las fechas."
+                  },
+                  {
+                    "cap": "Compara con tu texto y revisa fechas y cifras.",
+                    "hit": "msg",
+                    "ai": "Buenos días. Les escribo por la fuga del baño que empezó **el 3 de mayo**…"
+                  }
+                ]
+              },
+              "id": "chatgpt-m6-tap"
             },
             {
               "type": "quiz",
@@ -6009,7 +7503,10 @@
                     "ok": "Dice el tono y el límite.",
                     "why": "Concreto."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "✅",
+                "rightEmoji": "❌"
               },
               "id": "chatgpt-m6-s4"
             },
@@ -6098,12 +7595,6 @@
               "explanation": "¡Perfecto! Un cambio, un límite y una revisión.",
               "niaHint": "Piensa en cómo pides y qué revisas al final. ¡Inténtalo otra vez!",
               "id": "chatgpt-m6-s7"
-            },
-            {
-              "type": "text",
-              "title": "Y en otras herramientas",
-              "content": "Lo que aprendiste hoy no es solo de ChatGPT.\n\nGemini y Claude también mejoran tus textos con la cuenta gratis. La habilidad es la misma: **un cambio concreto a la vez, decir qué no tocar y revisar cifras y fechas**.",
-              "id": "chatgpt-m6-s8"
             },
             {
               "type": "builder",
@@ -6202,6 +7693,53 @@
                 "text": "¡Listo! Lo dejé en cinco líneas, más directo y con tus mismas fechas y números. Te marqué en negrita las dos frases que cambié para que las revises."
               },
               "id": "chatgpt-m6-s10"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Está muy largo",
+                    "left": "«Déjalo en la mitad, sin perder lo importante»",
+                    "right": "«Cambia el tono a amable pero firme»",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "«Déjalo en la mitad, sin perder lo importante».",
+                    "why": "Pides el largo."
+                  },
+                  {
+                    "text": "Suena molesto",
+                    "left": "«Usa mis palabras; cambia solo lo necesario»",
+                    "right": "«Cambia el tono a amable pero firme»",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "«Cambia el tono a amable pero firme».",
+                    "why": "Pides el tono."
+                  },
+                  {
+                    "text": "Ya no suena a ti",
+                    "left": "«Usa mis palabras; cambia solo lo necesario»",
+                    "right": "«Déjalo en la mitad, sin perder lo importante»",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "«Usa mis palabras; cambia solo lo necesario».",
+                    "why": "Proteges tu voz."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "chatgpt-m6-repaso"
             },
             {
               "type": "text",
@@ -6251,17 +7789,20 @@
                 {
                   "tag": "01 · PEGA",
                   "title": "Tu texto",
-                  "text": "El tuyo, no uno nuevo."
+                  "text": "El tuyo, no uno nuevo.",
+                  "emoji": "✍️"
                 },
                 {
                   "tag": "02 · PIDE",
                   "title": "Cambios concretos",
-                  "text": "Qué mejorar y qué no tocar."
+                  "text": "Qué mejorar y qué no tocar.",
+                  "emoji": "2️⃣"
                 },
                 {
                   "tag": "03 · REVISA",
                   "title": "Lo que cambió",
-                  "text": "Datos, fechas y tu estilo."
+                  "text": "Datos, fechas y tu estilo.",
+                  "emoji": "📅"
                 }
               ],
               "level": "Crear",
@@ -6277,6 +7818,38 @@
                 "Supera el desafío con Nia."
               ],
               "id": "chatgpt-m6-s1"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en ChatGPT",
+              "title": "Mejorar tu texto",
+              "content": "Pegas tu texto y pides un cambio concreto, diciendo qué no debe tocar.",
+              "tap": {
+                "tool": "ChatGPT",
+                "frames": [
+                  {
+                    "cap": "Mantén el dedo en el cuadro y toca **Pegar**.",
+                    "hit": "field",
+                    "type": "Hola, les escribo por la fuga del baño que empezó el 3 de mayo…"
+                  },
+                  {
+                    "cap": "Debajo, di qué cambio quieres y qué no debe tocar.",
+                    "hit": "field",
+                    "type": "Hazlo más claro y amable. No cambies las fechas."
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "Hazlo más claro y amable. No cambies las fechas."
+                  },
+                  {
+                    "cap": "Compara con tu texto y revisa fechas y cifras.",
+                    "hit": "msg",
+                    "ai": "Buenos días. Les escribo por la fuga del baño que empezó **el 3 de mayo**…"
+                  }
+                ]
+              },
+              "id": "chatgpt-m6-tap"
             },
             {
               "type": "quiz",
@@ -6359,7 +7932,10 @@
                     "ok": "Dice el tono y el límite.",
                     "why": "Concreto."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "✅",
+                "rightEmoji": "❌"
               },
               "id": "chatgpt-m6-s4"
             },
@@ -6448,12 +8024,6 @@
               "explanation": "¡Perfecto! Un cambio, un límite y una revisión.",
               "niaHint": "Piensa en cómo pides y qué revisas al final. ¡Inténtalo otra vez!",
               "id": "chatgpt-m6-s7"
-            },
-            {
-              "type": "text",
-              "title": "Y en otras herramientas",
-              "content": "Lo que aprendiste hoy no es solo de ChatGPT.\n\nGemini y Claude también mejoran tus textos con la cuenta gratis. La habilidad es la misma: **un cambio concreto a la vez, decir qué no tocar y revisar cifras y fechas**.",
-              "id": "chatgpt-m6-s8"
             },
             {
               "type": "builder",
@@ -6552,6 +8122,53 @@
                 "text": "¡Listo! Lo dejé en cinco líneas, más directo y con tus mismas fechas y números. Te marqué en negrita las dos frases que cambié para que las revises."
               },
               "id": "chatgpt-m6-s10"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "Está muy largo",
+                    "left": "«Déjalo en la mitad, sin perder lo importante»",
+                    "right": "«Cambia el tono a amable pero firme»",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "«Déjalo en la mitad, sin perder lo importante».",
+                    "why": "Pides el largo."
+                  },
+                  {
+                    "text": "Suena molesto",
+                    "left": "«Usa mis palabras; cambia solo lo necesario»",
+                    "right": "«Cambia el tono a amable pero firme»",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "«Cambia el tono a amable pero firme».",
+                    "why": "Pides el tono."
+                  },
+                  {
+                    "text": "Ya no suena a ti",
+                    "left": "«Usa mis palabras; cambia solo lo necesario»",
+                    "right": "«Déjalo en la mitad, sin perder lo importante»",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "«Usa mis palabras; cambia solo lo necesario».",
+                    "why": "Proteges tu voz."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "chatgpt-m6-repaso"
             },
             {
               "type": "text",
@@ -6608,17 +8225,20 @@
                 {
                   "tag": "01 · SUBE",
                   "title": "Tu archivo",
-                  "text": "Excel, CSV o PDF."
+                  "text": "Excel, CSV o PDF.",
+                  "emoji": "📄"
                 },
                 {
                   "tag": "02 · PREGUNTA",
                   "title": "En concreto",
-                  "text": "«¿En qué gasté más?»"
+                  "text": "«¿En qué gasté más?»",
+                  "emoji": "2️⃣"
                 },
                 {
                   "tag": "03 · REVISA",
                   "title": "Los totales",
-                  "text": "Que cuadren."
+                  "text": "Que cuadren.",
+                  "emoji": "📊"
                 }
               ],
               "level": "Dominar",
@@ -6634,6 +8254,50 @@
                 "Supera el desafío con Nia."
               ],
               "id": "chatgpt-m7-s1"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en ChatGPT",
+              "title": "Subir un archivo",
+              "content": "Le das tu archivo y te responde con un gráfico.",
+              "tap": {
+                "tool": "ChatGPT",
+                "frames": [
+                  {
+                    "cap": "Toca el botón **＋**.",
+                    "hit": "plus"
+                  },
+                  {
+                    "cap": "Elige **Archivos** y tu hoja de gastos.",
+                    "hit": "item:2",
+                    "menu": {
+                      "items": [
+                        "📷 Cámara",
+                        "🖼️ Fotos",
+                        "📎 Archivos"
+                      ],
+                      "pick": 2
+                    }
+                  },
+                  {
+                    "cap": "Pide lo que quieres ver.",
+                    "hit": "field",
+                    "attach": "📊 gastos.xlsx",
+                    "type": "Hazme un gráfico de mis gastos por mes."
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "Hazme un gráfico de mis gastos por mes."
+                  },
+                  {
+                    "cap": "Mira el gráfico y pregúntale lo que no entiendas.",
+                    "hit": "msg",
+                    "ai": "📊 Listo. El mes más alto fue **diciembre**, por los regalos."
+                  }
+                ]
+              },
+              "id": "chatgpt-m7-tap"
             },
             {
               "type": "quiz",
@@ -6710,7 +8374,10 @@
                     "ok": "Puede estimar, pero no asegurar.",
                     "why": "El futuro no está en el archivo."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "✅",
+                "rightEmoji": "❌"
               },
               "id": "chatgpt-m7-s4"
             },
@@ -6801,12 +8468,6 @@
               "explanation": "¡Muy bien! Archivo, pregunta concreta, gráfico y revisar.",
               "niaHint": "Piensa en archivo, pregunta, gráfico y revisar. ¡Inténtalo otra vez!",
               "id": "chatgpt-m7-s7"
-            },
-            {
-              "type": "text",
-              "title": "Y en otras herramientas",
-              "content": "Lo que aprendiste hoy no es solo de ChatGPT.\n\nClaude y Gemini también analizan archivos y hacen gráficos. **Lo distinto de Gemini:** abre directo tus hojas de cálculo de Google.",
-              "id": "chatgpt-m7-s8"
             },
             {
               "type": "builder",
@@ -6905,6 +8566,53 @@
                 "text": "El mes con más gastos fue diciembre ($3.200.000), por regalos y viajes.\n[Gráfico de líneas por mes]\nConclusión: si apartas $150.000 al mes desde agosto, diciembre no te tomará por sorpresa."
               },
               "id": "chatgpt-m7-s10"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "El total no coincide con tu suma",
+                    "left": "Pídele que muestre la fórmula",
+                    "right": "Pregúntale qué filas leyó",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Pídele que muestre la fórmula.",
+                    "why": "Así ves dónde se equivocó."
+                  },
+                  {
+                    "text": "Faltan meses en el gráfico",
+                    "left": "Pide los datos en que se basa",
+                    "right": "Pregúntale qué filas leyó",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Pregúntale qué filas leyó.",
+                    "why": "Quizá no leyó todo el archivo."
+                  },
+                  {
+                    "text": "Una conclusión que no te convence",
+                    "left": "Pide los datos en que se basa",
+                    "right": "Pídele que muestre la fórmula",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Pide los datos en que se basa.",
+                    "why": "Que te muestre de dónde sale."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "chatgpt-m7-repaso"
             },
             {
               "type": "text",
@@ -6954,17 +8662,20 @@
                 {
                   "tag": "01 · SUBE",
                   "title": "Tu archivo",
-                  "text": "Excel, CSV o PDF."
+                  "text": "Excel, CSV o PDF.",
+                  "emoji": "📄"
                 },
                 {
                   "tag": "02 · PREGUNTA",
                   "title": "En concreto",
-                  "text": "«¿En qué gasté más?»"
+                  "text": "«¿En qué gasté más?»",
+                  "emoji": "2️⃣"
                 },
                 {
                   "tag": "03 · REVISA",
                   "title": "Los totales",
-                  "text": "Que cuadren."
+                  "text": "Que cuadren.",
+                  "emoji": "📊"
                 }
               ],
               "level": "Dominar",
@@ -6980,6 +8691,50 @@
                 "Supera el desafío con Nia."
               ],
               "id": "chatgpt-m7-s1"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en ChatGPT",
+              "title": "Subir un archivo",
+              "content": "Le das tu archivo y te responde con un gráfico.",
+              "tap": {
+                "tool": "ChatGPT",
+                "frames": [
+                  {
+                    "cap": "Toca el botón **＋**.",
+                    "hit": "plus"
+                  },
+                  {
+                    "cap": "Elige **Archivos** y tu hoja de gastos.",
+                    "hit": "item:2",
+                    "menu": {
+                      "items": [
+                        "📷 Cámara",
+                        "🖼️ Fotos",
+                        "📎 Archivos"
+                      ],
+                      "pick": 2
+                    }
+                  },
+                  {
+                    "cap": "Pide lo que quieres ver.",
+                    "hit": "field",
+                    "attach": "📊 gastos.xlsx",
+                    "type": "Hazme un gráfico de mis gastos por mes."
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "Hazme un gráfico de mis gastos por mes."
+                  },
+                  {
+                    "cap": "Mira el gráfico y pregúntale lo que no entiendas.",
+                    "hit": "msg",
+                    "ai": "📊 Listo. El mes más alto fue **diciembre**, por los regalos."
+                  }
+                ]
+              },
+              "id": "chatgpt-m7-tap"
             },
             {
               "type": "quiz",
@@ -7056,7 +8811,10 @@
                     "ok": "Puede estimar, pero no asegurar.",
                     "why": "El futuro no está en el archivo."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "✅",
+                "rightEmoji": "❌"
               },
               "id": "chatgpt-m7-s4"
             },
@@ -7147,12 +8905,6 @@
               "explanation": "¡Muy bien! Archivo, pregunta concreta, gráfico y revisar.",
               "niaHint": "Piensa en archivo, pregunta, gráfico y revisar. ¡Inténtalo otra vez!",
               "id": "chatgpt-m7-s7"
-            },
-            {
-              "type": "text",
-              "title": "Y en otras herramientas",
-              "content": "Lo que aprendiste hoy no es solo de ChatGPT.\n\nClaude y Gemini también analizan archivos y hacen gráficos. **Lo distinto de Gemini:** abre directo tus hojas de cálculo de Google.",
-              "id": "chatgpt-m7-s8"
             },
             {
               "type": "builder",
@@ -7251,6 +9003,53 @@
                 "text": "El mes con más gastos fue diciembre ($3.200.000), por regalos y viajes.\n[Gráfico de líneas por mes]\nConclusión: si apartas $150.000 al mes desde agosto, diciembre no te tomará por sorpresa."
               },
               "id": "chatgpt-m7-s10"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "El total no coincide con tu suma",
+                    "left": "Pídele que muestre la fórmula",
+                    "right": "Pregúntale qué filas leyó",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Pídele que muestre la fórmula.",
+                    "why": "Así ves dónde se equivocó."
+                  },
+                  {
+                    "text": "Faltan meses en el gráfico",
+                    "left": "Pide los datos en que se basa",
+                    "right": "Pregúntale qué filas leyó",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Pregúntale qué filas leyó.",
+                    "why": "Quizá no leyó todo el archivo."
+                  },
+                  {
+                    "text": "Una conclusión que no te convence",
+                    "left": "Pide los datos en que se basa",
+                    "right": "Pídele que muestre la fórmula",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Pide los datos en que se basa.",
+                    "why": "Que te muestre de dónde sale."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "chatgpt-m7-repaso"
             },
             {
               "type": "text",
@@ -7300,17 +9099,20 @@
                 {
                   "tag": "01 · SUBE",
                   "title": "Tu archivo",
-                  "text": "Excel, CSV o PDF."
+                  "text": "Excel, CSV o PDF.",
+                  "emoji": "📄"
                 },
                 {
                   "tag": "02 · PREGUNTA",
                   "title": "En concreto",
-                  "text": "«¿En qué gasté más?»"
+                  "text": "«¿En qué gasté más?»",
+                  "emoji": "2️⃣"
                 },
                 {
                   "tag": "03 · REVISA",
                   "title": "Los totales",
-                  "text": "Que cuadren."
+                  "text": "Que cuadren.",
+                  "emoji": "📊"
                 }
               ],
               "level": "Dominar",
@@ -7326,6 +9128,50 @@
                 "Supera el desafío con Nia."
               ],
               "id": "chatgpt-m7-s1"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en ChatGPT",
+              "title": "Subir un archivo",
+              "content": "Le das tu archivo y te responde con un gráfico.",
+              "tap": {
+                "tool": "ChatGPT",
+                "frames": [
+                  {
+                    "cap": "Toca el botón **＋**.",
+                    "hit": "plus"
+                  },
+                  {
+                    "cap": "Elige **Archivos** y tu hoja de gastos.",
+                    "hit": "item:2",
+                    "menu": {
+                      "items": [
+                        "📷 Cámara",
+                        "🖼️ Fotos",
+                        "📎 Archivos"
+                      ],
+                      "pick": 2
+                    }
+                  },
+                  {
+                    "cap": "Pide lo que quieres ver.",
+                    "hit": "field",
+                    "attach": "📊 gastos.xlsx",
+                    "type": "Hazme un gráfico de mis gastos por mes."
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "Hazme un gráfico de mis gastos por mes."
+                  },
+                  {
+                    "cap": "Mira el gráfico y pregúntale lo que no entiendas.",
+                    "hit": "msg",
+                    "ai": "📊 Listo. El mes más alto fue **diciembre**, por los regalos."
+                  }
+                ]
+              },
+              "id": "chatgpt-m7-tap"
             },
             {
               "type": "quiz",
@@ -7402,7 +9248,10 @@
                     "ok": "Puede estimar, pero no asegurar.",
                     "why": "El futuro no está en el archivo."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "✅",
+                "rightEmoji": "❌"
               },
               "id": "chatgpt-m7-s4"
             },
@@ -7493,12 +9342,6 @@
               "explanation": "¡Muy bien! Archivo, pregunta concreta, gráfico y revisar.",
               "niaHint": "Piensa en archivo, pregunta, gráfico y revisar. ¡Inténtalo otra vez!",
               "id": "chatgpt-m7-s7"
-            },
-            {
-              "type": "text",
-              "title": "Y en otras herramientas",
-              "content": "Lo que aprendiste hoy no es solo de ChatGPT.\n\nClaude y Gemini también analizan archivos y hacen gráficos. **Lo distinto de Gemini:** abre directo tus hojas de cálculo de Google.",
-              "id": "chatgpt-m7-s8"
             },
             {
               "type": "builder",
@@ -7597,6 +9440,53 @@
                 "text": "El mes con más gastos fue diciembre ($3.200.000), por regalos y viajes.\n[Gráfico de líneas por mes]\nConclusión: si apartas $150.000 al mes desde agosto, diciembre no te tomará por sorpresa."
               },
               "id": "chatgpt-m7-s10"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "El total no coincide con tu suma",
+                    "left": "Pídele que muestre la fórmula",
+                    "right": "Pregúntale qué filas leyó",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Pídele que muestre la fórmula.",
+                    "why": "Así ves dónde se equivocó."
+                  },
+                  {
+                    "text": "Faltan meses en el gráfico",
+                    "left": "Pide los datos en que se basa",
+                    "right": "Pregúntale qué filas leyó",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Pregúntale qué filas leyó.",
+                    "why": "Quizá no leyó todo el archivo."
+                  },
+                  {
+                    "text": "Una conclusión que no te convence",
+                    "left": "Pide los datos en que se basa",
+                    "right": "Pídele que muestre la fórmula",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "Pide los datos en que se basa.",
+                    "why": "Que te muestre de dónde sale."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "chatgpt-m7-repaso"
             },
             {
               "type": "text",
@@ -7653,17 +9543,20 @@
                 {
                   "tag": "01 · TU NIVEL",
                   "title": "Desde donde estás",
-                  "text": "Cuéntale qué sabes."
+                  "text": "Cuéntale qué sabes.",
+                  "emoji": "📊"
                 },
                 {
                   "tag": "02 · TE GUÍA",
                   "title": "Paso a paso",
-                  "text": "Con preguntas, no respuestas."
+                  "text": "Con preguntas, no respuestas.",
+                  "emoji": "👣"
                 },
                 {
                   "tag": "03 · PRACTICA",
                   "title": "Te evalúa",
-                  "text": "Y te corrige."
+                  "text": "Y te corrige.",
+                  "emoji": "3️⃣"
                 }
               ],
               "level": "Dominar",
@@ -7680,6 +9573,50 @@
               "id": "chatgpt-m8-s1",
               "badge": "ChatGPT",
               "badgeImage": "ruta-chatgpt"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en ChatGPT",
+              "title": "Aprender paso a paso",
+              "content": "Le pides que te enseñe con preguntas, a tu ritmo.",
+              "tap": {
+                "tool": "ChatGPT",
+                "frames": [
+                  {
+                    "cap": "Toca el botón **＋**.",
+                    "hit": "plus"
+                  },
+                  {
+                    "cap": "Elige **Estudiar y aprender**.",
+                    "hit": "item:3",
+                    "menu": {
+                      "items": [
+                        "📷 Cámara",
+                        "🖼️ Fotos",
+                        "📎 Archivos",
+                        "📚 Estudiar y aprender"
+                      ],
+                      "pick": 3
+                    }
+                  },
+                  {
+                    "cap": "Cuéntale qué quieres aprender.",
+                    "hit": "field",
+                    "type": "Enséñame a mandar un correo con una foto."
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "Enséñame a mandar un correo con una foto."
+                  },
+                  {
+                    "cap": "Te enseña con preguntas: responde con calma.",
+                    "hit": "msg",
+                    "ai": "¡Vamos! Primero dime: ¿ya tienes abierta tu cuenta de correo?"
+                  }
+                ]
+              },
+              "id": "chatgpt-m8-tap"
             },
             {
               "type": "quiz",
@@ -7764,7 +9701,10 @@
                     "ok": "Los errores enseñan.",
                     "why": "Sin corrección no mejoras."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "✅",
+                "rightEmoji": "❌"
               },
               "id": "chatgpt-m8-s4"
             },
@@ -7834,12 +9774,6 @@
               "explanation": "¡Muy bien! Nivel, tiempo y práctica.",
               "niaHint": "Piensa en nivel, tiempo y preguntas. ¡Inténtalo otra vez!",
               "id": "chatgpt-m8-s6"
-            },
-            {
-              "type": "text",
-              "title": "Y en otras herramientas",
-              "content": "Lo que aprendiste hoy no es solo de ChatGPT.\n\nGemini tiene el aprendizaje guiado y Claude un modo de aprendizaje. La idea es la misma: **que te guíe con preguntas en vez de darte la respuesta**.",
-              "id": "chatgpt-m8-s7"
             },
             {
               "type": "builder",
@@ -7947,6 +9881,53 @@
                 "text": "¡Gran decisión! Empecemos por saludar.\nSi un turista entra y te dice «Good morning», ¿qué le responderías? Inténtalo y te ayudo."
               },
               "id": "chatgpt-m8-s9"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "No entiendes una explicación",
+                    "left": "«Dímelo con un ejemplo de mi vida»",
+                    "right": "«Hazme un simulacro con 10 preguntas»",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "«Dímelo con un ejemplo de mi vida».",
+                    "why": "Pide otra forma de verlo."
+                  },
+                  {
+                    "text": "Tienes un examen pronto",
+                    "left": "«Dame un plan de 15 minutos al día»",
+                    "right": "«Hazme un simulacro con 10 preguntas»",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "«Hazme un simulacro con 10 preguntas».",
+                    "why": "Practica como en el examen."
+                  },
+                  {
+                    "text": "Tienes poco tiempo",
+                    "left": "«Dame un plan de 15 minutos al día»",
+                    "right": "«Dímelo con un ejemplo de mi vida»",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "«Dame un plan de 15 minutos al día».",
+                    "why": "Que se adapte a tu agenda."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "chatgpt-m8-repaso"
             },
             {
               "type": "text",
@@ -8002,17 +9983,20 @@
                 {
                   "tag": "01 · TU NIVEL",
                   "title": "Desde donde estás",
-                  "text": "Cuéntale qué sabes."
+                  "text": "Cuéntale qué sabes.",
+                  "emoji": "📊"
                 },
                 {
                   "tag": "02 · TE GUÍA",
                   "title": "Paso a paso",
-                  "text": "Con preguntas, no respuestas."
+                  "text": "Con preguntas, no respuestas.",
+                  "emoji": "👣"
                 },
                 {
                   "tag": "03 · PRACTICA",
                   "title": "Te evalúa",
-                  "text": "Y te corrige."
+                  "text": "Y te corrige.",
+                  "emoji": "3️⃣"
                 }
               ],
               "level": "Dominar",
@@ -8029,6 +10013,50 @@
               "id": "chatgpt-m8-s1",
               "badge": "ChatGPT",
               "badgeImage": "ruta-chatgpt"
+            },
+            {
+              "type": "text",
+              "chip": "Míralo en ChatGPT",
+              "title": "Aprender paso a paso",
+              "content": "Le pides que te enseñe con preguntas, a tu ritmo.",
+              "tap": {
+                "tool": "ChatGPT",
+                "frames": [
+                  {
+                    "cap": "Toca el botón **＋**.",
+                    "hit": "plus"
+                  },
+                  {
+                    "cap": "Elige **Estudiar y aprender**.",
+                    "hit": "item:3",
+                    "menu": {
+                      "items": [
+                        "📷 Cámara",
+                        "🖼️ Fotos",
+                        "📎 Archivos",
+                        "📚 Estudiar y aprender"
+                      ],
+                      "pick": 3
+                    }
+                  },
+                  {
+                    "cap": "Cuéntale qué quieres aprender.",
+                    "hit": "field",
+                    "type": "Enséñame a mandar un correo con una foto."
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "Enséñame a mandar un correo con una foto."
+                  },
+                  {
+                    "cap": "Te enseña con preguntas: responde con calma.",
+                    "hit": "msg",
+                    "ai": "¡Vamos! Primero dime: ¿ya tienes abierta tu cuenta de correo?"
+                  }
+                ]
+              },
+              "id": "chatgpt-m8-tap"
             },
             {
               "type": "quiz",
@@ -8113,7 +10141,10 @@
                     "ok": "Los errores enseñan.",
                     "why": "Sin corrección no mejoras."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "✅",
+                "rightEmoji": "❌"
               },
               "id": "chatgpt-m8-s4"
             },
@@ -8183,12 +10214,6 @@
               "explanation": "¡Muy bien! Nivel, tiempo y práctica.",
               "niaHint": "Piensa en nivel, tiempo y preguntas. ¡Inténtalo otra vez!",
               "id": "chatgpt-m8-s6"
-            },
-            {
-              "type": "text",
-              "title": "Y en otras herramientas",
-              "content": "Lo que aprendiste hoy no es solo de ChatGPT.\n\nGemini tiene el aprendizaje guiado y Claude un modo de aprendizaje. La idea es la misma: **que te guíe con preguntas en vez de darte la respuesta**.",
-              "id": "chatgpt-m8-s7"
             },
             {
               "type": "builder",
@@ -8296,6 +10321,53 @@
                 "text": "¡Gran decisión! Empecemos por saludar.\nSi un turista entra y te dice «Good morning», ¿qué le responderías? Inténtalo y te ayudo."
               },
               "id": "chatgpt-m8-s9"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "No entiendes una explicación",
+                    "left": "«Dímelo con un ejemplo de mi vida»",
+                    "right": "«Hazme un simulacro con 10 preguntas»",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "«Dímelo con un ejemplo de mi vida».",
+                    "why": "Pide otra forma de verlo."
+                  },
+                  {
+                    "text": "Tienes un examen pronto",
+                    "left": "«Dame un plan de 15 minutos al día»",
+                    "right": "«Hazme un simulacro con 10 preguntas»",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "«Hazme un simulacro con 10 preguntas».",
+                    "why": "Practica como en el examen."
+                  },
+                  {
+                    "text": "Tienes poco tiempo",
+                    "left": "«Dame un plan de 15 minutos al día»",
+                    "right": "«Dímelo con un ejemplo de mi vida»",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "«Dame un plan de 15 minutos al día».",
+                    "why": "Que se adapte a tu agenda."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "chatgpt-m8-repaso"
             },
             {
               "type": "text",
@@ -8351,17 +10423,20 @@
                 {
                   "tag": "01 · TU NIVEL",
                   "title": "Desde donde estás",
-                  "text": "Cuéntale qué sabes."
+                  "text": "Cuéntale qué sabes.",
+                  "emoji": "📊"
                 },
                 {
                   "tag": "02 · TE GUÍA",
                   "title": "Paso a paso",
-                  "text": "Con preguntas, no respuestas."
+                  "text": "Con preguntas, no respuestas.",
+                  "emoji": "👣"
                 },
                 {
                   "tag": "03 · PRACTICA",
                   "title": "Te evalúa",
-                  "text": "Y te corrige."
+                  "text": "Y te corrige.",
+                  "emoji": "3️⃣"
                 }
               ],
               "level": "Dominar",
@@ -8380,14 +10455,58 @@
               "badgeImage": "ruta-chatgpt"
             },
             {
+              "type": "text",
+              "chip": "Míralo en ChatGPT",
+              "title": "Aprender paso a paso",
+              "content": "Le pides que te enseñe con preguntas, a tu ritmo.",
+              "tap": {
+                "tool": "ChatGPT",
+                "frames": [
+                  {
+                    "cap": "Toca el botón **＋**.",
+                    "hit": "plus"
+                  },
+                  {
+                    "cap": "Elige **Estudiar y aprender**.",
+                    "hit": "item:3",
+                    "menu": {
+                      "items": [
+                        "📷 Cámara",
+                        "🖼️ Fotos",
+                        "📎 Archivos",
+                        "📚 Estudiar y aprender"
+                      ],
+                      "pick": 3
+                    }
+                  },
+                  {
+                    "cap": "Cuéntale qué quieres aprender.",
+                    "hit": "field",
+                    "type": "Enséñame a mandar un correo con una foto."
+                  },
+                  {
+                    "cap": "Toca la flecha para enviar.",
+                    "hit": "send",
+                    "user": "Enséñame a mandar un correo con una foto."
+                  },
+                  {
+                    "cap": "Te enseña con preguntas: responde con calma.",
+                    "hit": "msg",
+                    "ai": "¡Vamos! Primero dime: ¿ya tienes abierta tu cuenta de correo?"
+                  }
+                ]
+              },
+              "id": "chatgpt-m8-tap"
+            },
+            {
               "type": "quiz",
               "title": "Lo dejas a los pocos días",
-              "question": "Quieres aprender inglés para tu trabajo y siempre lo dejas a los pocos días. ¿Qué le pides a la IA?",
+              "question": "Quieres aprender inglés para tu próximo viaje y siempre lo dejas a los pocos días. ¿Qué le pides a la IA?",
               "options": [
                 "«Enséñame inglés desde cero, con calma. Tengo solo 15 minutos al día para estudiar.»",
-                "«Quiero inglés para atender clientes, desde cero, 15 minutos al día. Guíame con preguntas.»",
-                "«Dame las 500 palabras en inglés más usadas para atender clientes en una tienda.»",
-                "«Quiero inglés para atender clientes. Tradúceme todo lo que necesite decirles en el trabajo.»"
+                "«Quiero inglés para viajar, desde cero, 15 minutos al día. Guíame con preguntas.»",
+                "«Dame las 500 palabras en inglés más usadas para viajar, como en un aeropuerto.»",
+                "«Quiero inglés para viajar. Tradúceme todo lo que necesite decir en el viaje.»"
               ],
               "correctIndex": 1,
               "explanation": "¡Exacto! Para qué lo quieres, tu nivel, tu tiempo y cómo practicar. Así el plan se adapta a tu vida.",
@@ -8462,7 +10581,10 @@
                     "ok": "Los errores enseñan.",
                     "why": "Sin corrección no mejoras."
                   }
-                ]
+                ],
+                "mode": "botones",
+                "leftEmoji": "✅",
+                "rightEmoji": "❌"
               },
               "id": "chatgpt-m8-s4"
             },
@@ -8532,12 +10654,6 @@
               "explanation": "¡Muy bien! Nivel, tiempo y práctica.",
               "niaHint": "Piensa en nivel, tiempo y preguntas. ¡Inténtalo otra vez!",
               "id": "chatgpt-m8-s6"
-            },
-            {
-              "type": "text",
-              "title": "Y en otras herramientas",
-              "content": "Lo que aprendiste hoy no es solo de ChatGPT.\n\nGemini tiene el aprendizaje guiado y Claude un modo de aprendizaje. La idea es la misma: **que te guíe con preguntas en vez de darte la respuesta**.",
-              "id": "chatgpt-m8-s7"
             },
             {
               "type": "builder",
@@ -8645,6 +10761,53 @@
                 "text": "¡Gran decisión! Empecemos por saludar.\nSi un turista entra y te dice «Good morning», ¿qué le responderías? Inténtalo y te ayudo."
               },
               "id": "chatgpt-m8-s9"
+            },
+            {
+              "type": "text",
+              "chip": "Repaso",
+              "title": "Repaso rápido",
+              "content": "Comprueba lo que aprendiste hoy. 💪",
+              "swipe": {
+                "mode": "botones",
+                "question": "¿Qué va con este caso?",
+                "left": "A",
+                "right": "B",
+                "cards": [
+                  {
+                    "text": "No entiendes una explicación",
+                    "left": "«Dímelo con un ejemplo de mi vida»",
+                    "right": "«Hazme un simulacro con 10 preguntas»",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "«Dímelo con un ejemplo de mi vida».",
+                    "why": "Pide otra forma de verlo."
+                  },
+                  {
+                    "text": "Tienes un examen pronto",
+                    "left": "«Dame un plan de 15 minutos al día»",
+                    "right": "«Hazme un simulacro con 10 preguntas»",
+                    "side": "right",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "«Hazme un simulacro con 10 preguntas».",
+                    "why": "Practica como en el examen."
+                  },
+                  {
+                    "text": "Tienes poco tiempo",
+                    "left": "«Dame un plan de 15 minutos al día»",
+                    "right": "«Dímelo con un ejemplo de mi vida»",
+                    "side": "left",
+                    "leftEmoji": "🅰️",
+                    "rightEmoji": "🅱️",
+                    "ok": "«Dame un plan de 15 minutos al día».",
+                    "why": "Que se adapte a tu agenda."
+                  }
+                ],
+                "doneTitle": "¡Repaso completo!",
+                "done": "Ya puedes cerrar el módulo."
+              },
+              "id": "chatgpt-m8-repaso"
             },
             {
               "type": "text",
