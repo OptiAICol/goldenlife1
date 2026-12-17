@@ -218,7 +218,7 @@ html[data-theme=dark] .academy-logo b { background-image: linear-gradient(120deg
   .ing-flow article { position:relative; }
   .ing-flow article > h3 .ing-emo { left:14px; top:50%; translate:0 -50%; font-size:30px; }
   .ing-flow article > :not(small):not(h3):not(p) { grid-column:1 / -1; }
-  .journey .ing-cards { grid-template-columns:1fr 1fr; gap:10px; }
+  .journey .ing-cards { grid-template-columns:1fr; gap:10px; }
 }
 
 /* Mapa en el celular: todas las misiones en una pantalla */
@@ -243,3 +243,43 @@ html[data-theme=dark] .vuelo-map.is-compact .vuelo-node-text { background:color-
 .journey .journey-brand-mark svg { visibility: hidden; }
 .journey .journey-brand b { display: block !important; font: 800 18px/1 Bomstad, Gotham, system-ui, sans-serif; letter-spacing: -.02em; background: linear-gradient(120deg, #0E8A8E, #14B4B9 60%, #7C5CD6); -webkit-background-clip: text; background-clip: text; color: transparent; }
 html[data-theme=dark] .journey .journey-brand b { background-image: linear-gradient(120deg, #7FE0E2, #5ED3D6 60%, #B9A0F0); }
+
+/* ═══ Orden visual en el celular (2026-12-17) ═══════════════════════════════
+   Escala única: título 30 · entrada y preguntas 20 · lectura 17 · secundario 15 · etiquetas 12.
+   Alineación: centrados la etiqueta, el título, la entrada corta y las preguntas;
+   los párrafos largos y todo lo que va en cuadros, a la izquierda.
+   Esquinas: 12 (piezas pequeñas), 16 (cuadros), 999 (pastillas). */
+@media (max-width: 640px) {
+  .journey .journey-lesson > h1 { font-size: 30px !important; line-height: 1.15; }
+  .journey .journey-lesson > .journey-reading-lead,
+  .journey .ing-swipe-question, .journey .journey-quiz-panel #journey-question { font-size: 20px !important; line-height: 1.45; }
+  .journey .journey-lesson > .journey-reading-lead.is-largo { text-align: left !important; font-size: 17px !important; }
+  .journey .journey-lesson > p, .journey .journey-reading-note p, .journey .journey-reading-cards article p,
+  .journey .nia-say p, .journey .ing-objective p, .journey .ing-card-back p,
+  .journey .journey-quiz-option, .journey .ing-swipe-card p, .journey .ing-swipe.is-buttons .ing-swipe-card p,
+  .journey .ing-card-front b, .journey .ing-flow article > h3 { font-size: 17px !important; line-height: 1.5; }
+  .journey .ing-flow article > p, .journey .ing-msg > div, .journey .journey-lesson-chip,
+  .journey .journey-step-back, .journey .ing-doc p { font-size: 15px !important; }
+  .journey .ing-card-front small, .journey .ing-connect-col > small, .journey .ing-msg small,
+  .journey .ing-chat figcaption, .journey .ing-flow article > small, .journey .ing-ph b { font-size: 12px !important; }
+  .journey .ing-card-back, .journey .ing-card-back * { text-align: left !important; }
+  .journey .ing-card-back { justify-content: center; align-items: stretch !important; }
+  .journey .ing-card-back > * { align-self: stretch !important; }
+  .journey .ing-card:not(:has(.ing-figure)) { min-height: 140px; }
+  .journey .journey-opening-copy > p:not(.ing-level), .journey .ing-card-back b { font-size: 17px !important; }
+  .journey .journey-opening .ing-level, .journey .journey-opening .ing-level b { font-size: 15px !important; }
+  .journey :is(.ing-pick:not(.ing-big-pick), .journey-practice-action .journey-step-next, .journey-quiz-panel > p,
+    .ing-group > legend, .ing-live-gap, .journey-plan-total, .ing-tap-menu span) { font-size: 15px !important; }
+  .journey :is(.journey-activity-label, .nia-say > b, .nia-say b:first-child) { font-size: 12px !important; }
+  .journey small, .journey .journey-plan h2, .journey .ing-attach { font-size: 12px !important; }
+  .journey :is(.journey-reading-note, .nia-say, .ing-objective, .ing-flow article, .ing-card > span, .ing-chat-window,
+    .journey-quiz-option, .ing-swipe-card, .ing-doc, .ing-skills, .ing-nia-message, .ing-badge) { border-radius: 16px !important; }
+  .journey :is(.ing-connect-item, .ing-big-pick, .journey-step-back, .ing-pick) { border-radius: 12px !important; }
+  .journey :is(.journey-reading-note, .nia-say, .ing-flow article, .ing-skills, .ing-nia-message) { padding: 14px 16px !important; }
+  .journey .ing-msg, .journey .ing-msg :is(img, figure, .ing-frame) { max-width: 100%; min-width: 0; }
+  .journey .ing-chat-window { min-width: 0; }
+  .journey-opening .ing-level { white-space: nowrap; font-size: 15px; padding: 4px 12px; }
+  .journey-opening .ing-level b { white-space: nowrap; }
+}
+/* La instrucción «Toca cada tarjeta» no se repite si el texto ya la da */
+.journey-lesson.sin-pista-tarjetas .ing-cards-hint { display: none; }

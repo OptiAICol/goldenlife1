@@ -235,6 +235,20 @@
     document.body.append(s);
   }
 
+  // Orden visual: la entrada larga (más de 3 líneas) va a la izquierda, y la pista de las tarjetas
+  // no se repite si el texto ya dice «toca cada tarjeta».
+  function orden() {
+    document.querySelectorAll('.journey-lesson > .journey-reading-lead').forEach(p => {
+      if (innerWidth > 640) return p.classList.remove('is-largo');
+      const lineas = p.getBoundingClientRect().height / (parseFloat(getComputedStyle(p).lineHeight) || 30);
+      if (!p.classList.contains('is-largo') && lineas > 3.5) p.classList.add('is-largo');
+    });
+    document.querySelectorAll('.journey-lesson:has(.ing-cards-hint)').forEach(l => {
+      const texto = [...l.querySelectorAll(':scope > p, .journey-reading-note p')].map(p => p.textContent).join(' ');
+      l.classList.toggle('sin-pista-tarjetas', /toca cada tarjeta/i.test(texto));
+    });
+  }
+
   // Ayuda paso a paso («¡Vamos a resolverlo en equipo!»): Nia guía la ayuda.
   function ayuda() {
     document.querySelectorAll('.journey-practice-guide > header:not(:has(.nia-masc))').forEach(h => h.insertAdjacentHTML('afterbegin', img('guia', 'is-ayuda')));
@@ -246,6 +260,7 @@
     avatares(raiz);
     respuestas(raiz);
     ayuda();
+    orden();
     if (modo === 'b') { desafioB(raiz); cierreB(raiz); }
     if (modo === 'c') acompanante(raiz);
     if (comparar && document.querySelector('.journey')) selector();
