@@ -22,7 +22,7 @@
         "Como refinar respuestas y estructurar procesos repetitivos con mas claridad."
       ],
       "labels": {
-        "module": "Modulo",
+        "module": "Módulo",
         "keyPoints": "Puntos clave",
         "prompt": "Prompt de referencia",
         "practice": "Practica guiada",
@@ -48,7 +48,7 @@
         "Como refinar respuestas y estructurar procesos repetitivos con mas claridad."
       ],
       "labels": {
-        "module": "Modulo",
+        "module": "Módulo",
         "keyPoints": "Puntos clave",
         "prompt": "Prompt de referencia",
         "practice": "Practica guiada",
@@ -74,7 +74,7 @@
         "Como refinar respuestas y estructurar procesos repetitivos con mas claridad."
       ],
       "labels": {
-        "module": "Modulo",
+        "module": "Módulo",
         "keyPoints": "Puntos clave",
         "prompt": "Prompt de referencia",
         "practice": "Practica guiada",
@@ -137,7 +137,6 @@
               "level": "Descubrir",
               "objective": "Ponerte al día con lo que pasa hoy, con fuentes y separando hechos de rumores.",
               "nia": "Enterarse rápido es fácil. Enterarse bien es saber qué está confirmado y qué no.",
-              "badge": "Al día",
               "plan": [
                 "Elige cómo pedirlo.",
                 "Compara dos preguntas.",
@@ -240,7 +239,7 @@
                     "why": "Medio serio con fuente: hecho."
                   },
                   {
-                    "text": "Un vídeo sin fecha que, según dicen, «es de hoy»",
+                    "text": "Un video sin fecha que, según dicen, «es de hoy»",
                     "side": "right",
                     "ok": "No sabes de cuándo es.",
                     "why": "Sin fecha ni fuente: rumor."
@@ -257,7 +256,7 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te la cuela?",
+              "title": "¿Te quiere engañar?",
               "question": "Le preguntaste por qué no hay internet en tu barrio. Una frase no tiene de dónde agarrarse. Tócala.",
               "options": [
                 "La empresa confirmó una falla en la zona norte, en su cuenta oficial.",
@@ -473,8 +472,6 @@
                   "Pedir fuentes serias.",
                   "Separar hechos de rumores."
                 ],
-                "badge": "Al día",
-                "badgeText": "Reconocimiento por enterarte bien de lo que pasa con la IA.",
                 "message": "**Próxima misión:** verificarás antes de compartir.",
                 "button": "Continuar mi ruta"
               },
@@ -528,7 +525,6 @@
               "level": "Descubrir",
               "objective": "Ponerte al día con lo que pasa hoy, con fuentes y separando hechos de rumores.",
               "nia": "Enterarse rápido es fácil. Enterarse bien es saber qué está confirmado y qué no.",
-              "badge": "Al día",
               "plan": [
                 "Elige cómo pedirlo.",
                 "Compara dos preguntas.",
@@ -631,7 +627,7 @@
                     "why": "Medio serio con fuente: hecho."
                   },
                   {
-                    "text": "Un vídeo sin fecha que, según dicen, «es de hoy»",
+                    "text": "Un video sin fecha que, según dicen, «es de hoy»",
                     "side": "right",
                     "ok": "No sabes de cuándo es.",
                     "why": "Sin fecha ni fuente: rumor."
@@ -648,7 +644,7 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te la cuela?",
+              "title": "¿Te quiere engañar?",
               "question": "Le preguntaste por qué no hay internet en tu barrio. Una frase no tiene de dónde agarrarse. Tócala.",
               "options": [
                 "La empresa confirmó una falla en la zona norte, en su cuenta oficial.",
@@ -864,8 +860,6 @@
                   "Pedir fuentes serias.",
                   "Separar hechos de rumores."
                 ],
-                "badge": "Al día",
-                "badgeText": "Reconocimiento por enterarte bien de lo que pasa con la IA.",
                 "message": "**Próxima misión:** verificarás antes de compartir.",
                 "button": "Continuar mi ruta"
               },
@@ -919,7 +913,6 @@
               "level": "Descubrir",
               "objective": "Ponerte al día con lo que pasa hoy, con fuentes y separando hechos de rumores.",
               "nia": "Enterarse rápido es fácil. Enterarse bien es saber qué está confirmado y qué no.",
-              "badge": "Al día",
               "plan": [
                 "Elige cómo pedirlo.",
                 "Compara dos preguntas.",
@@ -1022,7 +1015,7 @@
                     "why": "Medio serio con fuente: hecho."
                   },
                   {
-                    "text": "Un vídeo sin fecha que, según dicen, «es de hoy»",
+                    "text": "Un video sin fecha que, según dicen, «es de hoy»",
                     "side": "right",
                     "ok": "No sabes de cuándo es.",
                     "why": "Sin fecha ni fuente: rumor."
@@ -1039,7 +1032,7 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te la cuela?",
+              "title": "¿Te quiere engañar?",
               "question": "Le preguntaste por qué no hay internet en tu barrio. Una frase no tiene de dónde agarrarse. Tócala.",
               "options": [
                 "La empresa confirmó una falla en la zona norte, en su cuenta oficial.",
@@ -1255,8 +1248,6 @@
                   "Pedir fuentes serias.",
                   "Separar hechos de rumores."
                 ],
-                "badge": "Al día",
-                "badgeText": "Reconocimiento por enterarte bien de lo que pasa con la IA.",
                 "message": "**Próxima misión:** verificarás antes de compartir.",
                 "button": "Continuar mi ruta"
               },
@@ -1317,7 +1308,6 @@
               "level": "Descubrir",
               "objective": "Verificar un mensaje o una noticia con fuentes antes de compartirla.",
               "nia": "Un rumor viaja más rápido que la verdad. Hoy aprendes a frenarlo en tu chat.",
-              "badge": "Filtro de rumores",
               "plan": [
                 "Elige cómo pedirlo.",
                 "Mira una verificación.",
@@ -1418,7 +1408,7 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te la cuela?",
+              "title": "¿Te quiere engañar?",
               "question": "Le pediste a Grok que verificara una noticia sobre un subsidio. Una frase de su respuesta no prueba nada. Tócala.",
               "options": [
                 "No aparece en la página oficial del Gobierno.",
@@ -1632,8 +1622,6 @@
                   "Revisar de cuándo es.",
                   "Pedir una confirmación oficial."
                 ],
-                "badge": "Filtro de rumores",
-                "badgeText": "Reconocimiento por verificar antes de compartir.",
                 "message": "**Próxima misión:** leerás con criterio lo que opina la gente.",
                 "button": "Continuar mi ruta"
               },
@@ -1687,7 +1675,6 @@
               "level": "Descubrir",
               "objective": "Verificar un mensaje o una noticia con fuentes antes de compartirla.",
               "nia": "Un rumor viaja más rápido que la verdad. Hoy aprendes a frenarlo en tu chat.",
-              "badge": "Filtro de rumores",
               "plan": [
                 "Elige cómo pedirlo.",
                 "Mira una verificación.",
@@ -1788,7 +1775,7 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te la cuela?",
+              "title": "¿Te quiere engañar?",
               "question": "Le pediste a Grok que verificara una noticia sobre un subsidio. Una frase de su respuesta no prueba nada. Tócala.",
               "options": [
                 "No aparece en la página oficial del Gobierno.",
@@ -2002,8 +1989,6 @@
                   "Revisar de cuándo es.",
                   "Pedir una confirmación oficial."
                 ],
-                "badge": "Filtro de rumores",
-                "badgeText": "Reconocimiento por verificar antes de compartir.",
                 "message": "**Próxima misión:** leerás con criterio lo que opina la gente.",
                 "button": "Continuar mi ruta"
               },
@@ -2057,7 +2042,6 @@
               "level": "Descubrir",
               "objective": "Verificar un mensaje o una noticia con fuentes antes de compartirla.",
               "nia": "Un rumor viaja más rápido que la verdad. Hoy aprendes a frenarlo en tu chat.",
-              "badge": "Filtro de rumores",
               "plan": [
                 "Elige cómo pedirlo.",
                 "Mira una verificación.",
@@ -2158,7 +2142,7 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te la cuela?",
+              "title": "¿Te quiere engañar?",
               "question": "Le pediste a Grok que verificara una noticia sobre un subsidio. Una frase de su respuesta no prueba nada. Tócala.",
               "options": [
                 "No aparece en la página oficial del Gobierno.",
@@ -2372,8 +2356,6 @@
                   "Revisar de cuándo es.",
                   "Pedir una confirmación oficial."
                 ],
-                "badge": "Filtro de rumores",
-                "badgeText": "Reconocimiento por verificar antes de compartir.",
                 "message": "**Próxima misión:** leerás con criterio lo que opina la gente.",
                 "button": "Continuar mi ruta"
               },
@@ -2434,7 +2416,6 @@
               "level": "Practicar",
               "objective": "Resumir opiniones con criterio: lo que se repite, a favor y en contra, y lo sospechoso.",
               "nia": "Mil opiniones no sirven de nada si no sabes leerlas. Hoy buscas patrones, no gritos.",
-              "badge": "Ojo crítico",
               "plan": [
                 "Elige cómo pedirlo.",
                 "Mira un buen resumen.",
@@ -2535,7 +2516,7 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te la cuela?",
+              "title": "¿Te quiere engañar?",
               "question": "Le pediste el resumen de opiniones de una crema. Una frase saca una conclusión de un solo caso. Tócala.",
               "options": [
                 "Muchas personas dicen que hidrata bien.",
@@ -2749,8 +2730,6 @@
                   "Ver las dos caras.",
                   "Sospechar de lo pagado."
                 ],
-                "badge": "Ojo crítico",
-                "badgeText": "Reconocimiento por leer opiniones con criterio.",
                 "message": "**Próxima misión:** ensayarás en voz alta una conversación difícil.",
                 "button": "Continuar mi ruta"
               },
@@ -2804,7 +2783,6 @@
               "level": "Practicar",
               "objective": "Resumir opiniones con criterio: lo que se repite, a favor y en contra, y lo sospechoso.",
               "nia": "Mil opiniones no sirven de nada si no sabes leerlas. Hoy buscas patrones, no gritos.",
-              "badge": "Ojo crítico",
               "plan": [
                 "Elige cómo pedirlo.",
                 "Mira un buen resumen.",
@@ -2905,7 +2883,7 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te la cuela?",
+              "title": "¿Te quiere engañar?",
               "question": "Le pediste el resumen de opiniones de una crema. Una frase saca una conclusión de un solo caso. Tócala.",
               "options": [
                 "Muchas personas dicen que hidrata bien.",
@@ -3119,8 +3097,6 @@
                   "Ver las dos caras.",
                   "Sospechar de lo pagado."
                 ],
-                "badge": "Ojo crítico",
-                "badgeText": "Reconocimiento por leer opiniones con criterio.",
                 "message": "**Próxima misión:** ensayarás en voz alta una conversación difícil.",
                 "button": "Continuar mi ruta"
               },
@@ -3174,7 +3150,6 @@
               "level": "Practicar",
               "objective": "Resumir opiniones con criterio: lo que se repite, a favor y en contra, y lo sospechoso.",
               "nia": "Mil opiniones no sirven de nada si no sabes leerlas. Hoy buscas patrones, no gritos.",
-              "badge": "Ojo crítico",
               "plan": [
                 "Elige cómo pedirlo.",
                 "Mira un buen resumen.",
@@ -3275,7 +3250,7 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te la cuela?",
+              "title": "¿Te quiere engañar?",
               "question": "Le pediste el resumen de opiniones de una crema. Una frase saca una conclusión de un solo caso. Tócala.",
               "options": [
                 "Muchas personas dicen que hidrata bien.",
@@ -3489,8 +3464,6 @@
                   "Ver las dos caras.",
                   "Sospechar de lo pagado."
                 ],
-                "badge": "Ojo crítico",
-                "badgeText": "Reconocimiento por leer opiniones con criterio.",
                 "message": "**Próxima misión:** ensayarás en voz alta una conversación difícil.",
                 "button": "Continuar mi ruta"
               },
@@ -3551,7 +3524,6 @@
               "level": "Practicar",
               "objective": "Ensayar en voz alta una conversación difícil: papel, situación y corrección.",
               "nia": "Los nervios bajan cuando ya lo dijiste antes. Hoy ensayas con alguien que no se cansa.",
-              "badge": "Voz segura",
               "plan": [
                 "Elige cómo pedirlo.",
                 "Mira un ensayo.",
@@ -3854,8 +3826,6 @@
                   "Contarle tu situación.",
                   "Pedir que te corrija."
                 ],
-                "badge": "Voz segura",
-                "badgeText": "Reconocimiento por ensayar conversaciones difíciles con la IA.",
                 "message": "**Próxima misión:** entenderás una publicación antes de opinar.",
                 "button": "Continuar mi ruta"
               },
@@ -3909,7 +3879,6 @@
               "level": "Practicar",
               "objective": "Ensayar en voz alta una conversación difícil: papel, situación y corrección.",
               "nia": "Los nervios bajan cuando ya lo dijiste antes. Hoy ensayas con alguien que no se cansa.",
-              "badge": "Voz segura",
               "plan": [
                 "Elige cómo pedirlo.",
                 "Mira un ensayo.",
@@ -4212,8 +4181,6 @@
                   "Contarle tu situación.",
                   "Pedir que te corrija."
                 ],
-                "badge": "Voz segura",
-                "badgeText": "Reconocimiento por ensayar conversaciones difíciles con la IA.",
                 "message": "**Próxima misión:** entenderás una publicación antes de opinar.",
                 "button": "Continuar mi ruta"
               },
@@ -4267,7 +4234,6 @@
               "level": "Practicar",
               "objective": "Ensayar en voz alta una conversación difícil: papel, situación y corrección.",
               "nia": "Los nervios bajan cuando ya lo dijiste antes. Hoy ensayas con alguien que no se cansa.",
-              "badge": "Voz segura",
               "plan": [
                 "Elige cómo pedirlo.",
                 "Mira un ensayo.",
@@ -4570,8 +4536,6 @@
                   "Contarle tu situación.",
                   "Pedir que te corrija."
                 ],
-                "badge": "Voz segura",
-                "badgeText": "Reconocimiento por ensayar conversaciones difíciles con la IA.",
                 "message": "**Próxima misión:** entenderás una publicación antes de opinar.",
                 "button": "Continuar mi ruta"
               },
@@ -4632,7 +4596,6 @@
               "level": "Dominar",
               "objective": "Pedir el contexto de una publicación, separar hechos de suposiciones y buscar la versión completa.",
               "nia": "La mitad de las peleas en internet son por un recorte. Hoy aprendes a ver la película completa.",
-              "badge": "Contexto claro",
               "plan": [
                 "Elige cómo pedirlo.",
                 "Mira una explicación.",
@@ -4649,12 +4612,12 @@
             {
               "type": "quiz",
               "title": "Una frase polémica",
-              "question": "Circula un vídeo de 10 segundos de una persona famosa diciendo algo muy polémico. ¿Qué le pides a Grok?",
+              "question": "Circula un video de 10 segundos de una persona famosa diciendo algo muy polémico. ¿Qué le pides a Grok?",
               "options": [
-                "«Resume lo que opina la gente en X de esta frase polémica del vídeo [enlace].»",
-                "«Busca el vídeo completo de esta frase [enlace] y dime qué dijo antes y después.»",
+                "«Resume lo que opina la gente en X de esta frase polémica del video [enlace].»",
+                "«Busca el video completo de esta frase [enlace] y dime qué dijo antes y después.»",
                 "«Escríbeme una respuesta indignada sobre esta frase [enlace] para publicarla hoy.»",
-                "«Explícame palabra por palabra la frase de este vídeo de 10 segundos [enlace].»"
+                "«Explícame palabra por palabra la frase de este video de 10 segundos [enlace].»"
               ],
               "correctIndex": 1,
               "explanation": "¡Exacto! Primero la versión completa; después, si quieres, opinas.",
@@ -4704,7 +4667,7 @@
                     "why": "No le falta nada."
                   },
                   {
-                    "text": "Un vídeo recortado de una discusión",
+                    "text": "Un video recortado de una discusión",
                     "side": "right",
                     "ok": "No sabes qué pasó antes.",
                     "why": "Recortado: pide contexto."
@@ -4733,7 +4696,7 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te la cuela?",
+              "title": "¿Te quiere engañar?",
               "question": "Le pediste a Grok que te explicara una publicación viral de una marca de jugos. Una frase supone sin pruebas. Tócala.",
               "options": [
                 "La marca anunció que cambia su receta.",
@@ -4762,7 +4725,7 @@
                 "done": "Ya buscas el contexto antes de opinar.",
                 "left": [
                   {
-                    "text": "Un vídeo muy corto y polémico",
+                    "text": "Un video muy corto y polémico",
                     "ok": "Dónde está la versión completa.",
                     "why": "Un recorte puede cambiar el sentido."
                   },
@@ -4841,13 +4804,13 @@
             {
               "type": "builder",
               "title": "Arma tu prompt",
-              "instruction": "Tu situación: ves un vídeo corto donde alguien de tu ciudad le grita a quien atiende en un restaurante, y la gente está furiosa.",
+              "instruction": "Tu situación: ves un video corto donde alguien de tu ciudad le grita a quien atiende en un restaurante, y la gente está furiosa.",
               "sentence": "___. ___. ___.",
               "groups": [
                 {
                   "label": "Primero",
                   "options": [
-                    "Busca el vídeo completo y lo que pasó antes",
+                    "Busca el video completo y lo que pasó antes",
                     "Escríbeme un comentario indignado",
                     "Dime cuántas personas lo compartieron"
                   ]
@@ -4870,12 +4833,12 @@
                 }
               ],
               "answers": [
-                "Busca el vídeo completo y lo que pasó antes",
+                "Busca el video completo y lo que pasó antes",
                 "Dime quién lo grabó y cuándo",
                 "Separa los hechos de las suposiciones"
               ],
               "explanation": "¡Así se entiende antes de opinar!",
-              "niaHint": "Recuerda: es un vídeo corto; quieres lo completo, su origen y los hechos.",
+              "niaHint": "Recuerda: es un video corto; quieres lo completo, su origen y los hechos.",
               "id": "grok-m5-s9"
             },
             {
@@ -4947,8 +4910,6 @@
                   "Saber quién lo dijo.",
                   "Separar hechos de suposiciones."
                 ],
-                "badge": "Contexto claro",
-                "badgeText": "Reconocimiento por entender antes de opinar.",
                 "message": "**Próxima misión:** usarás una tendencia sin perder tu estilo.",
                 "button": "Continuar mi ruta"
               },
@@ -5002,7 +4963,6 @@
               "level": "Dominar",
               "objective": "Pedir el contexto de una publicación, separar hechos de suposiciones y buscar la versión completa.",
               "nia": "La mitad de las peleas en internet son por un recorte. Hoy aprendes a ver la película completa.",
-              "badge": "Contexto claro",
               "plan": [
                 "Elige cómo pedirlo.",
                 "Mira una explicación.",
@@ -5019,12 +4979,12 @@
             {
               "type": "quiz",
               "title": "Una frase polémica",
-              "question": "Circula un vídeo de 10 segundos de una persona famosa diciendo algo muy polémico. ¿Qué le pides a Grok?",
+              "question": "Circula un video de 10 segundos de una persona famosa diciendo algo muy polémico. ¿Qué le pides a Grok?",
               "options": [
-                "«Resume lo que opina la gente en X de esta frase polémica del vídeo [enlace].»",
-                "«Busca el vídeo completo de esta frase [enlace] y dime qué dijo antes y después.»",
+                "«Resume lo que opina la gente en X de esta frase polémica del video [enlace].»",
+                "«Busca el video completo de esta frase [enlace] y dime qué dijo antes y después.»",
                 "«Escríbeme una respuesta indignada sobre esta frase [enlace] para publicarla hoy.»",
-                "«Explícame palabra por palabra la frase de este vídeo de 10 segundos [enlace].»"
+                "«Explícame palabra por palabra la frase de este video de 10 segundos [enlace].»"
               ],
               "correctIndex": 1,
               "explanation": "¡Exacto! Primero la versión completa; después, si quieres, opinas.",
@@ -5074,7 +5034,7 @@
                     "why": "No le falta nada."
                   },
                   {
-                    "text": "Un vídeo recortado de una discusión",
+                    "text": "Un video recortado de una discusión",
                     "side": "right",
                     "ok": "No sabes qué pasó antes.",
                     "why": "Recortado: pide contexto."
@@ -5103,7 +5063,7 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te la cuela?",
+              "title": "¿Te quiere engañar?",
               "question": "Le pediste a Grok que te explicara una publicación viral de una marca de jugos. Una frase supone sin pruebas. Tócala.",
               "options": [
                 "La marca anunció que cambia su receta.",
@@ -5132,7 +5092,7 @@
                 "done": "Ya buscas el contexto antes de opinar.",
                 "left": [
                   {
-                    "text": "Un vídeo muy corto y polémico",
+                    "text": "Un video muy corto y polémico",
                     "ok": "Dónde está la versión completa.",
                     "why": "Un recorte puede cambiar el sentido."
                   },
@@ -5211,13 +5171,13 @@
             {
               "type": "builder",
               "title": "Arma tu prompt",
-              "instruction": "Tu situación: ves un vídeo corto donde alguien de tu ciudad le grita a quien atiende en un restaurante, y la gente está furiosa.",
+              "instruction": "Tu situación: ves un video corto donde alguien de tu ciudad le grita a quien atiende en un restaurante, y la gente está furiosa.",
               "sentence": "___. ___. ___.",
               "groups": [
                 {
                   "label": "Primero",
                   "options": [
-                    "Busca el vídeo completo y lo que pasó antes",
+                    "Busca el video completo y lo que pasó antes",
                     "Escríbeme un comentario indignado",
                     "Dime cuántas personas lo compartieron"
                   ]
@@ -5240,12 +5200,12 @@
                 }
               ],
               "answers": [
-                "Busca el vídeo completo y lo que pasó antes",
+                "Busca el video completo y lo que pasó antes",
                 "Dime quién lo grabó y cuándo",
                 "Separa los hechos de las suposiciones"
               ],
               "explanation": "¡Así se entiende antes de opinar!",
-              "niaHint": "Recuerda: es un vídeo corto; quieres lo completo, su origen y los hechos.",
+              "niaHint": "Recuerda: es un video corto; quieres lo completo, su origen y los hechos.",
               "id": "grok-m5-s9"
             },
             {
@@ -5317,8 +5277,6 @@
                   "Saber quién lo dijo.",
                   "Separar hechos de suposiciones."
                 ],
-                "badge": "Contexto claro",
-                "badgeText": "Reconocimiento por entender antes de opinar.",
                 "message": "**Próxima misión:** usarás una tendencia sin perder tu estilo.",
                 "button": "Continuar mi ruta"
               },
@@ -5372,7 +5330,6 @@
               "level": "Dominar",
               "objective": "Pedir el contexto de una publicación, separar hechos de suposiciones y buscar la versión completa.",
               "nia": "La mitad de las peleas en internet son por un recorte. Hoy aprendes a ver la película completa.",
-              "badge": "Contexto claro",
               "plan": [
                 "Elige cómo pedirlo.",
                 "Mira una explicación.",
@@ -5389,12 +5346,12 @@
             {
               "type": "quiz",
               "title": "Una frase polémica",
-              "question": "Circula un vídeo de 10 segundos de una persona famosa diciendo algo muy polémico. ¿Qué le pides a Grok?",
+              "question": "Circula un video de 10 segundos de una persona famosa diciendo algo muy polémico. ¿Qué le pides a Grok?",
               "options": [
-                "«Resume lo que opina la gente en X de esta frase polémica del vídeo [enlace].»",
-                "«Busca el vídeo completo de esta frase [enlace] y dime qué dijo antes y después.»",
+                "«Resume lo que opina la gente en X de esta frase polémica del video [enlace].»",
+                "«Busca el video completo de esta frase [enlace] y dime qué dijo antes y después.»",
                 "«Escríbeme una respuesta indignada sobre esta frase [enlace] para publicarla hoy.»",
-                "«Explícame palabra por palabra la frase de este vídeo de 10 segundos [enlace].»"
+                "«Explícame palabra por palabra la frase de este video de 10 segundos [enlace].»"
               ],
               "correctIndex": 1,
               "explanation": "¡Exacto! Primero la versión completa; después, si quieres, opinas.",
@@ -5444,7 +5401,7 @@
                     "why": "No le falta nada."
                   },
                   {
-                    "text": "Un vídeo recortado de una discusión",
+                    "text": "Un video recortado de una discusión",
                     "side": "right",
                     "ok": "No sabes qué pasó antes.",
                     "why": "Recortado: pide contexto."
@@ -5473,7 +5430,7 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te la cuela?",
+              "title": "¿Te quiere engañar?",
               "question": "Le pediste a Grok que te explicara una publicación viral de una marca de jugos. Una frase supone sin pruebas. Tócala.",
               "options": [
                 "La marca anunció que cambia su receta.",
@@ -5502,7 +5459,7 @@
                 "done": "Ya buscas el contexto antes de opinar.",
                 "left": [
                   {
-                    "text": "Un vídeo muy corto y polémico",
+                    "text": "Un video muy corto y polémico",
                     "ok": "Dónde está la versión completa.",
                     "why": "Un recorte puede cambiar el sentido."
                   },
@@ -5581,13 +5538,13 @@
             {
               "type": "builder",
               "title": "Arma tu prompt",
-              "instruction": "Tu situación: ves un vídeo corto donde alguien de tu ciudad le grita a quien atiende en un restaurante, y la gente está furiosa.",
+              "instruction": "Tu situación: ves un video corto donde alguien de tu ciudad le grita a quien atiende en un restaurante, y la gente está furiosa.",
               "sentence": "___. ___. ___.",
               "groups": [
                 {
                   "label": "Primero",
                   "options": [
-                    "Busca el vídeo completo y lo que pasó antes",
+                    "Busca el video completo y lo que pasó antes",
                     "Escríbeme un comentario indignado",
                     "Dime cuántas personas lo compartieron"
                   ]
@@ -5610,12 +5567,12 @@
                 }
               ],
               "answers": [
-                "Busca el vídeo completo y lo que pasó antes",
+                "Busca el video completo y lo que pasó antes",
                 "Dime quién lo grabó y cuándo",
                 "Separa los hechos de las suposiciones"
               ],
               "explanation": "¡Así se entiende antes de opinar!",
-              "niaHint": "Recuerda: es un vídeo corto; quieres lo completo, su origen y los hechos.",
+              "niaHint": "Recuerda: es un video corto; quieres lo completo, su origen y los hechos.",
               "id": "grok-m5-s9"
             },
             {
@@ -5687,8 +5644,6 @@
                   "Saber quién lo dijo.",
                   "Separar hechos de suposiciones."
                 ],
-                "badge": "Contexto claro",
-                "badgeText": "Reconocimiento por entender antes de opinar.",
                 "message": "**Próxima misión:** usarás una tendencia sin perder tu estilo.",
                 "button": "Continuar mi ruta"
               },
@@ -5749,7 +5704,6 @@
               "level": "Dominar",
               "objective": "Usar una tendencia en tus publicaciones: entenderla, ver si encaja y adaptarla a tu voz.",
               "nia": "Una tendencia es una ola: la gracia no es copiar a quien la surfea, es subirte con tu tabla.",
-              "badge": "Pulso del momento",
               "plan": [
                 "Elige cómo pedirlo.",
                 "Mira ideas que encajan.",
@@ -5760,7 +5714,9 @@
                 "Arma tu prompt.",
                 "Supera el desafío con Nia."
               ],
-              "id": "grok-m6-s1"
+              "id": "grok-m6-s1",
+              "badge": "Grok",
+              "badgeImage": "ruta-grok"
             },
             {
               "type": "quiz",
@@ -5796,7 +5752,7 @@
                   },
                   {
                     "role": "ai",
-                    "text": "La tendencia es mostrar tu mañana en un vídeo corto. Encaja: tu pan sale temprano.\n1. Tu mañana en 10 segundos: masa, horno, pan listo.\n2. «Lo primero que huelo cada día»: el pan saliendo del horno.\n3. Tu primer cliente del día recogiendo su pedido."
+                    "text": "La tendencia es mostrar tu mañana en un video corto. Encaja: tu pan sale temprano.\n1. Tu mañana en 10 segundos: masa, horno, pan listo.\n2. «Lo primero que huelo cada día»: el pan saliendo del horno.\n3. Tu primer cliente del día recogiendo su pedido."
                   }
                 ]
               },
@@ -5814,7 +5770,7 @@
                 "done": "Usa las que tienen que ver contigo; nunca las tragedias ni las peleas ajenas.",
                 "cards": [
                   {
-                    "text": "«Muéstrame tu mañana» en un vídeo corto",
+                    "text": "«Muéstrame tu mañana» en un video corto",
                     "side": "left",
                     "ok": "Tu pan sale temprano: encaja.",
                     "why": "Muestra tu trabajo."
@@ -6028,7 +5984,7 @@
               "answer": {
                 "tool": "Grok",
                 "label": "Así podría responderte Grok",
-                "text": "La tendencia es mostrar un cambio en dos fotos o un vídeo corto. Encaja muy bien:\n1. Una prenda rota y la misma, arreglada.\n2. Una tela y la prenda terminada.\n3. Tu taller desordenado el lunes y listo el viernes."
+                "text": "La tendencia es mostrar un cambio en dos fotos o un video corto. Encaja muy bien:\n1. Una prenda rota y la misma, arreglada.\n2. Una tela y la prenda terminada.\n3. Tu taller desordenado el lunes y listo el viernes."
               },
               "id": "grok-m6-s9"
             },
@@ -6046,11 +6002,12 @@
                   "Ensayar conversaciones difíciles.",
                   "Entender antes de opinar y usar tendencias con tu voz."
                 ],
-                "badge": "Pulso del momento",
-                "badgeText": "Reconocimiento por completar la especialidad Grok de Ingenia.",
                 "message": "Aprendiste a moverte con criterio en lo que pasa ahora mismo. ¡Felicitaciones! Tu certificado te espera en el mapa.",
                 "button": "Ver mi certificado",
-                "album": true
+                "album": true,
+                "badge": "Grok",
+                "badgeImage": "ruta-grok",
+                "badgeText": "Terminaste la ruta de Grok."
               },
               "id": "grok-m6-s10"
             }
@@ -6102,7 +6059,6 @@
               "level": "Dominar",
               "objective": "Usar una tendencia en tus publicaciones: entenderla, ver si encaja y adaptarla a tu voz.",
               "nia": "Una tendencia es una ola: la gracia no es copiar a quien la surfea, es subirte con tu tabla.",
-              "badge": "Pulso del momento",
               "plan": [
                 "Elige cómo pedirlo.",
                 "Mira ideas que encajan.",
@@ -6113,7 +6069,9 @@
                 "Arma tu prompt.",
                 "Supera el desafío con Nia."
               ],
-              "id": "grok-m6-s1"
+              "id": "grok-m6-s1",
+              "badge": "Grok",
+              "badgeImage": "ruta-grok"
             },
             {
               "type": "quiz",
@@ -6149,7 +6107,7 @@
                   },
                   {
                     "role": "ai",
-                    "text": "La tendencia es mostrar tu mañana en un vídeo corto. Encaja: tu pan sale temprano.\n1. Tu mañana en 10 segundos: masa, horno, pan listo.\n2. «Lo primero que huelo cada día»: el pan saliendo del horno.\n3. Tu primer cliente del día recogiendo su pedido."
+                    "text": "La tendencia es mostrar tu mañana en un video corto. Encaja: tu pan sale temprano.\n1. Tu mañana en 10 segundos: masa, horno, pan listo.\n2. «Lo primero que huelo cada día»: el pan saliendo del horno.\n3. Tu primer cliente del día recogiendo su pedido."
                   }
                 ]
               },
@@ -6167,7 +6125,7 @@
                 "done": "Usa las que tienen que ver contigo; nunca las tragedias ni las peleas ajenas.",
                 "cards": [
                   {
-                    "text": "«Muéstrame tu mañana» en un vídeo corto",
+                    "text": "«Muéstrame tu mañana» en un video corto",
                     "side": "left",
                     "ok": "Tu pan sale temprano: encaja.",
                     "why": "Muestra tu trabajo."
@@ -6381,7 +6339,7 @@
               "answer": {
                 "tool": "Grok",
                 "label": "Así podría responderte Grok",
-                "text": "La tendencia es mostrar un cambio en dos fotos o un vídeo corto. Encaja muy bien:\n1. Una prenda rota y la misma, arreglada.\n2. Una tela y la prenda terminada.\n3. Tu taller desordenado el lunes y listo el viernes."
+                "text": "La tendencia es mostrar un cambio en dos fotos o un video corto. Encaja muy bien:\n1. Una prenda rota y la misma, arreglada.\n2. Una tela y la prenda terminada.\n3. Tu taller desordenado el lunes y listo el viernes."
               },
               "id": "grok-m6-s9"
             },
@@ -6399,11 +6357,12 @@
                   "Ensayar conversaciones difíciles.",
                   "Entender antes de opinar y usar tendencias con tu voz."
                 ],
-                "badge": "Pulso del momento",
-                "badgeText": "Reconocimiento por completar la especialidad Grok de Ingenia.",
                 "message": "Aprendiste a moverte con criterio en lo que pasa ahora mismo. ¡Felicitaciones! Tu certificado te espera en el mapa.",
                 "button": "Ver mi certificado",
-                "album": true
+                "album": true,
+                "badge": "Grok",
+                "badgeImage": "ruta-grok",
+                "badgeText": "Terminaste la ruta de Grok."
               },
               "id": "grok-m6-s10"
             }
@@ -6455,7 +6414,6 @@
               "level": "Dominar",
               "objective": "Usar una tendencia en tus publicaciones: entenderla, ver si encaja y adaptarla a tu voz.",
               "nia": "Una tendencia es una ola: la gracia no es copiar a quien la surfea, es subirte con tu tabla.",
-              "badge": "Pulso del momento",
               "plan": [
                 "Elige cómo pedirlo.",
                 "Mira ideas que encajan.",
@@ -6466,7 +6424,9 @@
                 "Arma tu prompt.",
                 "Supera el desafío con Nia."
               ],
-              "id": "grok-m6-s1"
+              "id": "grok-m6-s1",
+              "badge": "Grok",
+              "badgeImage": "ruta-grok"
             },
             {
               "type": "quiz",
@@ -6502,7 +6462,7 @@
                   },
                   {
                     "role": "ai",
-                    "text": "La tendencia es mostrar tu mañana en un vídeo corto. Encaja: tu pan sale temprano.\n1. Tu mañana en 10 segundos: masa, horno, pan listo.\n2. «Lo primero que huelo cada día»: el pan saliendo del horno.\n3. Tu primer cliente del día recogiendo su pedido."
+                    "text": "La tendencia es mostrar tu mañana en un video corto. Encaja: tu pan sale temprano.\n1. Tu mañana en 10 segundos: masa, horno, pan listo.\n2. «Lo primero que huelo cada día»: el pan saliendo del horno.\n3. Tu primer cliente del día recogiendo su pedido."
                   }
                 ]
               },
@@ -6520,7 +6480,7 @@
                 "done": "Usa las que tienen que ver contigo; nunca las tragedias ni las peleas ajenas.",
                 "cards": [
                   {
-                    "text": "«Muéstrame tu mañana» en un vídeo corto",
+                    "text": "«Muéstrame tu mañana» en un video corto",
                     "side": "left",
                     "ok": "Tu pan sale temprano: encaja.",
                     "why": "Muestra tu trabajo."
@@ -6734,7 +6694,7 @@
               "answer": {
                 "tool": "Grok",
                 "label": "Así podría responderte Grok",
-                "text": "La tendencia es mostrar un cambio en dos fotos o un vídeo corto. Encaja muy bien:\n1. Una prenda rota y la misma, arreglada.\n2. Una tela y la prenda terminada.\n3. Tu taller desordenado el lunes y listo el viernes."
+                "text": "La tendencia es mostrar un cambio en dos fotos o un video corto. Encaja muy bien:\n1. Una prenda rota y la misma, arreglada.\n2. Una tela y la prenda terminada.\n3. Tu taller desordenado el lunes y listo el viernes."
               },
               "id": "grok-m6-s9"
             },
@@ -6752,11 +6712,12 @@
                   "Ensayar conversaciones difíciles.",
                   "Entender antes de opinar y usar tendencias con tu voz."
                 ],
-                "badge": "Pulso del momento",
-                "badgeText": "Reconocimiento por completar la especialidad Grok de Ingenia.",
                 "message": "Aprendiste a moverte con criterio en lo que pasa ahora mismo. ¡Felicitaciones! Tu certificado te espera en el mapa.",
                 "button": "Ver mi certificado",
-                "album": true
+                "album": true,
+                "badge": "Grok",
+                "badgeImage": "ruta-grok",
+                "badgeText": "Terminaste la ruta de Grok."
               },
               "id": "grok-m6-s10"
             }

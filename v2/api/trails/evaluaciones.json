@@ -1,0 +1,497 @@
+{
+  "schemaVersion": 1,
+  "slug": "evaluaciones",
+  "kind": "program",
+  "status": "published",
+  "order": 999,
+  "accent": "#9ca3af",
+  "image": "journey-midjourney.svg",
+  "i18n": {
+    "es": {
+      "name": "Tipos de evaluación",
+      "category": "MUESTRA",
+      "signature": "Todos los ejercicios en un solo lugar.",
+      "statusBadge": "Ruta activa",
+      "heroEyebrow": "Ingenia",
+      "heroTitle": "Todos los tipos de evaluación, en un solo lugar.",
+      "heroDescription": "Prueba cada tipo de ejercicio. Las cartas vienen en dos versiones: la original y la propuesta por una alumna.",
+      "overviewTitle": "Lo que vas a dominar",
+      "overviewItems": [
+        "Usar MidJourney con claridad en lugar de adivinar con prompts aleatorios.",
+        "Controlar luz, formato, camara y atmosfera con intencion visual.",
+        "Crear imagenes pensadas para feed, anuncios, stories, campanas y assets de marca."
+      ],
+      "labels": {
+        "module": "Módulo",
+        "keyPoints": "Puntos clave",
+        "prompt": "Prompt de referencia",
+        "practice": "Practica guiada",
+        "terms": "Terminos",
+        "solution": "Respuesta esperada",
+        "quiz": "Checkpoint",
+        "correct": "Respuesta correcta",
+        "takeaway": "Lectura final"
+      }
+    }
+  },
+  "modules": [
+    {
+      "id": "evaluaciones-m1",
+      "number": 1,
+      "status": "published",
+      "i18n": {
+        "es": {
+          "title": "Tipos de evaluación",
+          "summary": "Todos los tipos de ejercicio de Ingenia en un solo lugar.",
+          "outcome": "Al terminar, habrás probado los nueve tipos de evaluación.",
+          "intro": "Prueba todos los tipos de evaluación, empezando por las cartas: la versión original y la propuesta por una alumna.",
+          "keyPoints": [],
+          "promptExample": "",
+          "practice": null,
+          "quiz": null,
+          "takeaway": "Cada tipo de ejercicio enseña algo distinto.",
+          "hintAfter": 1,
+          "tutor": false,
+          "steps": [
+            {
+              "type": "text",
+              "title": "Todos los tipos de evaluación",
+              "chip": "Muestra",
+              "content": "Aquí puedes probar, uno detrás de otro, todos los tipos de ejercicio de Ingenia.\n\nEmpezamos con el juego de cartas en su **versión original** y, justo después, la **versión propuesta por una alumna** (aún no elegida), con las mismas cartas para compararlas.\n\nAsí es el recorrido:",
+              "flow": [
+                {
+                  "tag": "01 · ORIGINAL",
+                  "title": "Cartas a dos lados",
+                  "text": "La versión de hoy."
+                },
+                {
+                  "tag": "02 · PROPUESTA",
+                  "title": "Cartas con botones grandes",
+                  "text": "Propuesta de una alumna, aún no elegida."
+                },
+                {
+                  "tag": "03 A 09",
+                  "title": "Los demás tipos",
+                  "text": "Selección, error, unir, completar, imagen, armar y desafío."
+                }
+              ],
+              "objective": "Ver y probar cada tipo de evaluación en un solo lugar.",
+              "level": "Muestra",
+              "nia": "¡Hola! Aquí te muestro todas las formas en que practicamos. Pruébalas y dime cuál te gusta más.",
+              "plan": [
+                "Probar las cartas en su versión original.",
+                "Probar la versión propuesta por una alumna.",
+                "Probar selección múltiple y encontrar el error.",
+                "Unir con líneas y completar la frase.",
+                "Imagen y palabras (solo MidJourney).",
+                "Armar tu prompt y el desafío con Nia."
+              ],
+              "id": "evaluaciones-m1-s1"
+            },
+            {
+              "type": "text",
+              "title": "Tipo 1 · Cartas a dos lados: versión original",
+              "content": "**Versión original.** Llevas cada carta a su lado: la arrastras o usas los botones. En el paso siguiente verás las mismas cartas en la versión propuesta por una alumna.",
+              "chip": "Tipo 1 de 9",
+              "swipe": {
+                "question": "¿Esto usa inteligencia artificial?",
+                "left": "Usa IA",
+                "right": "No usa IA",
+                "done": "Ya sabes reconocer la IA: aprende de ejemplos y no solo sigue una orden fija.",
+                "cards": [
+                  {
+                    "text": "Tu celular te sugiere la siguiente palabra mientras escribes",
+                    "side": "left",
+                    "ok": "Aprendió de cómo escribe la gente.",
+                    "why": "Nadie le dio una lista de frases: aprendió de muchísimos mensajes."
+                  },
+                  {
+                    "text": "Una calculadora suma 25 + 17",
+                    "side": "right",
+                    "ok": "Sigue una regla fija: siempre suma igual.",
+                    "why": "La calculadora no aprendió nada: aplica una regla que alguien le puso."
+                  },
+                  {
+                    "text": "Tu plataforma de series te recomienda una película parecida a la última que viste",
+                    "side": "left",
+                    "ok": "Aprende de tus gustos.",
+                    "why": "Mira lo que te gustó y lo compara con lo que les gustó a otras personas."
+                  },
+                  {
+                    "text": "Tu despertador suena a las 7:00 porque lo programaste",
+                    "side": "right",
+                    "ok": "Cumple una orden fija: tú le dijiste la hora.",
+                    "why": "El despertador hace exactamente lo que le dijiste, sin aprender nada."
+                  },
+                  {
+                    "text": "Tu galería encuentra todas las fotos en las que aparece tu mamá",
+                    "side": "left",
+                    "ok": "Reconoce caras: eso es IA.",
+                    "why": "Para reconocer una cara tuvo que aprender de muchas fotos."
+                  },
+                  {
+                    "text": "Un interruptor enciende la luz de la sala",
+                    "side": "right",
+                    "ok": "Solo cierra un circuito: no aprende.",
+                    "why": "Un interruptor siempre hace lo mismo cuando lo tocas."
+                  }
+                ]
+              },
+              "id": "evaluaciones-m1-s2"
+            },
+            {
+              "type": "text",
+              "title": "Tipo 2 · Cartas: versión propuesta por una alumna",
+              "content": "**Propuesta de una alumna, aún no elegida.** Las mismas cartas del paso anterior, pero una por pantalla, con dos botones grandes y un contador para saber cuántas faltan. No hay que deslizar: solo tocar.",
+              "chip": "Propuesta de una alumna · aún no elegida",
+              "swipe": {
+                "question": "¿Esto usa inteligencia artificial?",
+                "left": "Usa IA",
+                "right": "No usa IA",
+                "done": "Ya sabes reconocer la IA: aprende de ejemplos y no solo sigue una orden fija.",
+                "cards": [
+                  {
+                    "text": "Tu celular te sugiere la siguiente palabra mientras escribes",
+                    "side": "left",
+                    "ok": "Aprendió de cómo escribe la gente.",
+                    "why": "Nadie le dio una lista de frases: aprendió de muchísimos mensajes."
+                  },
+                  {
+                    "text": "Una calculadora suma 25 + 17",
+                    "side": "right",
+                    "ok": "Sigue una regla fija: siempre suma igual.",
+                    "why": "La calculadora no aprendió nada: aplica una regla que alguien le puso."
+                  },
+                  {
+                    "text": "Tu plataforma de series te recomienda una película parecida a la última que viste",
+                    "side": "left",
+                    "ok": "Aprende de tus gustos.",
+                    "why": "Mira lo que te gustó y lo compara con lo que les gustó a otras personas."
+                  },
+                  {
+                    "text": "Tu despertador suena a las 7:00 porque lo programaste",
+                    "side": "right",
+                    "ok": "Cumple una orden fija: tú le dijiste la hora.",
+                    "why": "El despertador hace exactamente lo que le dijiste, sin aprender nada."
+                  },
+                  {
+                    "text": "Tu galería encuentra todas las fotos en las que aparece tu mamá",
+                    "side": "left",
+                    "ok": "Reconoce caras: eso es IA.",
+                    "why": "Para reconocer una cara tuvo que aprender de muchas fotos."
+                  },
+                  {
+                    "text": "Un interruptor enciende la luz de la sala",
+                    "side": "right",
+                    "ok": "Solo cierra un circuito: no aprende.",
+                    "why": "Un interruptor siempre hace lo mismo cuando lo tocas."
+                  }
+                ],
+                "mode": "botones",
+                "leftEmoji": "🤖",
+                "rightEmoji": "✋"
+              },
+              "id": "evaluaciones-m1-s3"
+            },
+            {
+              "type": "quiz",
+              "title": "Tipo 3 · Selección múltiple",
+              "question": "¿Cuál de estas frases describe mejor a la inteligencia artificial?",
+              "options": [
+                "Un robot que piensa y siente como una persona.",
+                "Un programa que aprendió de muchos ejemplos para hacer tareas.",
+                "Un buscador que copia respuestas de internet.",
+                "Una persona escondida que responde por la computadora."
+              ],
+              "correctIndex": 1,
+              "explanation": "¡Lo conseguiste! La IA es un programa que aprendió de muchísimos ejemplos. No piensa ni siente: reconoce patrones y con ellos resuelve tareas.",
+              "niaHint": "¡Casi lo tienes! Recuerda cómo aprendiste a reconocer a un perro: viendo muchos ejemplos. ¡Inténtalo nuevamente!",
+              "id": "evaluaciones-m1-s4",
+              "chip": "Tipo 3 de 9",
+              "evalNote": "Una pregunta y varias opciones."
+            },
+            {
+              "type": "quiz",
+              "title": "Tipo 4 · Encontrar el error",
+              "question": "Le preguntaste si te conviene pagar el televisor a cuotas. Una frase tiene un error de cálculo. Tócala.",
+              "options": [
+                "De contado pagas $1.800.000.",
+                "A cuotas pagas 12 × $170.000 = $2.040.000.",
+                "La diferencia es de $140.000.",
+                "Si tienes el dinero, te conviene de contado."
+              ],
+              "correctIndex": 2,
+              "explanation": "¡Te diste cuenta! $2.040.000 − $1.800.000 son $240.000, no $140.000. Por eso siempre pides el cálculo: así puedes revisarlo.",
+              "niaHint": "¡Te doy una pista! Resta tú: 2.040.000 − 1.800.000.",
+              "spot": {
+                "tool": "ChatGPT",
+                "ask": "Televisor de contado: $1.800.000, o 12 cuotas de $170.000. ¿Qué me conviene?"
+              },
+              "id": "evaluaciones-m1-s5",
+              "chip": "Tipo 4 de 9",
+              "evalNote": "La IA responde y una frase tiene un error: hay que tocarla."
+            },
+            {
+              "type": "text",
+              "title": "Tipo 5 · Unir con líneas",
+              "content": "La IA está detrás de muchas tareas distintas. Toca una tarea y después la IA que la resuelve.",
+              "chip": "Tipo 5 de 9",
+              "connect": {
+                "question": "Une cada tarea con la IA que la resuelve.",
+                "leftLabel": "La tarea",
+                "rightLabel": "La IA",
+                "done": "Ya sabes que hay una IA distinta para cada tarea.",
+                "left": [
+                  {
+                    "text": "Escribir un mensaje de cumpleaños para tu abuela",
+                    "ok": "Un asistente de IA escribe textos a partir de lo que le pides.",
+                    "why": "Piensa en la IA con la que conversas por escrito."
+                  },
+                  {
+                    "text": "Crear la imagen de una cafetería que no existe",
+                    "ok": "Un asistente como ChatGPT o Gemini también crea imágenes nuevas a partir de tu descripción.",
+                    "why": "Aquí se crea algo que no existía: una imagen."
+                  },
+                  {
+                    "text": "Llegar al trabajo esquivando el tráfico",
+                    "ok": "La IA del mapa aprende cómo se mueve el tráfico.",
+                    "why": "¿Qué app usas para encontrar el camino?"
+                  },
+                  {
+                    "text": "Encontrar todas las fotos de tu perro",
+                    "ok": "La galería reconoce lo que aparece en cada foto.",
+                    "why": "Busca la IA que reconoce lo que hay en tus fotos."
+                  }
+                ],
+                "right": [
+                  {
+                    "text": "La IA de tu app de mapas"
+                  },
+                  {
+                    "text": "Un asistente de IA que escribe"
+                  },
+                  {
+                    "text": "La IA de tu galería de fotos"
+                  },
+                  {
+                    "text": "Un asistente de IA que crea imágenes"
+                  }
+                ],
+                "pairs": [
+                  1,
+                  3,
+                  0,
+                  2
+                ]
+              },
+              "id": "evaluaciones-m1-s6",
+              "evalNote": "Cada cosa con su pareja."
+            },
+            {
+              "type": "fill_blanks",
+              "title": "Tipo 6 · Completa la frase",
+              "instruction": "Repasa lo que aprendiste hoy. Selecciona las palabras correctas y completa la frase.",
+              "sentence": "La inteligencia artificial aprende de muchos ___ para reconocer ___ y hacer tareas. Puede equivocarse, por eso lo importante siempre lo ___ tú. Lo que le escribes para pedirle algo se llama ___.",
+              "answers": [
+                "ejemplos",
+                "patrones",
+                "compruebas",
+                "prompt"
+              ],
+              "options": [
+                "ejemplos",
+                "patrones",
+                "compruebas",
+                "prompt",
+                "sentimientos",
+                "adivinas",
+                "contraseña"
+              ],
+              "explanation": "¡Lo hiciste genial! Ya entiendes cómo aprende la IA, por qué hay que revisar lo que dice y cómo se llama lo que le escribes.",
+              "niaHint": "¡Casi lo tienes! Recuerda: la IA aprende de ejemplos, encuentra lo que se repite y tú tienes la última palabra. ¡Inténtalo nuevamente!",
+              "id": "evaluaciones-m1-s7",
+              "chip": "Tipo 6 de 9",
+              "evalNote": "Eliges las palabras que faltan."
+            },
+            {
+              "type": "image_match",
+              "title": "Tipo 7 · Imagen y palabras",
+              "instruction": "👀 Observa cada imagen y elige su estilo.",
+              "items": [
+                {
+                  "image": {
+                    "id": "mj-m1-faro-1",
+                    "label": "El faro en fotorrealista",
+                    "ratio": "4/3"
+                  },
+                  "text": "/imagine Un faro antiguo junto al mar, estilo"
+                },
+                {
+                  "image": {
+                    "id": "mj-m1-faro-2",
+                    "label": "El faro en pintura al óleo",
+                    "ratio": "4/3"
+                  },
+                  "text": "/imagine Un faro antiguo junto al mar, estilo"
+                },
+                {
+                  "image": {
+                    "id": "mj-m1-faro-3",
+                    "label": "El faro en arte conceptual",
+                    "ratio": "4/3"
+                  },
+                  "text": "/imagine Un faro antiguo junto al mar, estilo"
+                },
+                {
+                  "image": {
+                    "id": "mj-m1-faro-4",
+                    "label": "El faro en acuarela",
+                    "ratio": "4/3"
+                  },
+                  "text": "/imagine Un faro antiguo junto al mar, estilo"
+                }
+              ],
+              "answers": [
+                "fotorrealista",
+                "pintura al óleo",
+                "arte conceptual",
+                "acuarela"
+              ],
+              "options": [
+                "fotorrealista",
+                "pintura al óleo",
+                "arte conceptual",
+                "acuarela"
+              ],
+              "explanation": "¡Tu ojo creativo está despertando! Una misma idea, cuatro estilos.",
+              "niaHint": "¡Observa un poquito más! Fíjate en los colores, las texturas y los detalles. ¡Inténtalo de nuevo!",
+              "label": "Selecciona el estilo que corresponde a cada imagen.",
+              "id": "evaluaciones-m1-s8",
+              "chip": "Tipo 7 de 9",
+              "evalNote": "Solo en MidJourney: cada imagen con su estilo."
+            },
+            {
+              "type": "builder",
+              "title": "Tipo 8 · Arma tu prompt",
+              "instruction": "Ahora piensa en tu vida. Elige dónde y en qué te gustaría que la IA te ayudara. No hay respuestas incorrectas: lo usaremos en los próximos días.",
+              "sentence": "Me gustaría que la IA me ayudara ___ a ___.",
+              "groups": [
+                {
+                  "label": "Dónde",
+                  "options": [
+                    "en casa",
+                    "en mi trabajo",
+                    "en mis estudios",
+                    "en mi emprendimiento"
+                  ],
+                  "key": "donde"
+                },
+                {
+                  "label": "En qué",
+                  "options": [
+                    "escribir mensajes y textos",
+                    "organizar mi semana",
+                    "crear imágenes",
+                    "aprender algo nuevo"
+                  ],
+                  "key": "tarea"
+                }
+              ],
+              "answers": [
+                "en casa",
+                "escribir mensajes y textos"
+              ],
+              "explanation": "¡Muy buena elección! Guarda esta idea: en los próximos días aprenderás a pedírselo a la IA paso a paso.",
+              "niaHint": "Elige una opción en cada grupo.",
+              "free": true,
+              "id": "evaluaciones-m1-s9",
+              "chip": "Tipo 8 de 9",
+              "evalNote": "Eliges las piezas y se arma el prompt."
+            },
+            {
+              "type": "challenge",
+              "title": "Tipo 9 · Desafío con Nia",
+              "chip": "Tipo 9 de 9",
+              "niaIntro": "Piensa en un mensaje que tengas pendiente: para tu familia, tu trabajo o tus amistades. Escribe el prompt con las tres piezas: qué quieres, para quién es y cómo lo quieres.",
+              "checks": [
+                {
+                  "label": "Para quién",
+                  "lower": "para quién es",
+                  "pattern": "\\b(para|a|al) (mis?|tus?|el|la|los|las|un|una|nuestr\\w*)\\s+\\w+|\\b(clientes?|jef[ea]s?|companer\\w*|amig[oa]s?|familia\\w*|vecin\\w*|profesor\\w*|herman[oa]s?|hij[oa]s?|mama|papa|abuel[oa]s?|pareja|equipo)\\b"
+                },
+                {
+                  "label": "Cómo",
+                  "lower": "cómo lo quieres (corto, cariñoso, formal, en lista…)",
+                  "pattern": "\\b(lista|tabla|pasos|parrafos?|puntos|frases?|lineas|corto|corta|breve|maximo|tono|carin\\w*|cercan\\w*|formal|alegre|divertid\\w*|amable|sencill\\w*|\\d+\\s*(ideas|opciones|frases|puntos|pasos|lineas|palabras|dias))\\b"
+                }
+              ],
+              "suggestion": [
+                "Te propongo mejorarlo así: «Escribe un mensaje para mi hermana felicitándola por su nuevo trabajo. Cariñoso y corto, en tres líneas.»",
+                "¡Ahora inténtalo tú con algo de tu vida! Usa mi sugerencia como inspiración."
+              ],
+              "replies": {
+                "parts": [
+                  "Qué quieres"
+                ],
+                "partsLower": [
+                  "qué quieres que escriba"
+                ],
+                "complete": [
+                  "¡Lo hiciste increíble!",
+                  "Tu prompt es claro, completo y bien armado. Así el asistente entiende exactamente lo que necesitas.",
+                  "Mira abajo un ejemplo de lo que podrías recibir."
+                ],
+                "almost": [
+                  "¡Vamos por muy buen camino!",
+                  "Tu prompt ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
+                  "¡Dale tu toque y vuelve a intentarlo!"
+                ],
+                "start": [
+                  "¡Tenemos una buena idea para empezar!",
+                  "Ya dijiste qué quieres. Ahora sumemos algunos detalles para que el asistente acierte a la primera."
+                ],
+                "team": [
+                  "¡Vamos a construirlo en equipo!",
+                  "Ya diste el primer paso: tener una idea. Ahora vamos a ordenarla para que el asistente la entienda. Respóndete tres preguntas: ¿qué quieres?, ¿para quién es? y ¿cómo lo quieres?",
+                  "Responde esas preguntas en tu prompt y lo armamos juntos."
+                ]
+              },
+              "placeholder": "Escribe tu prompt aquí…",
+              "minWords": 4,
+              "answer": {
+                "tool": "ChatGPT",
+                "label": "Así podría responderte el asistente",
+                "text": "¡Felicidades, hermana! 🎉 Ese nuevo trabajo tiene mucha suerte de tenerte. Estoy muy orgullosa de ti. ¡A celebrarlo pronto!"
+              },
+              "id": "evaluaciones-m1-s10",
+              "evalNote": "Escribes tu propio prompt y Nia lo revisa."
+            },
+            {
+              "type": "text",
+              "title": "¡Probaste todos los tipos!",
+              "chip": "¡Muestra completa!",
+              "content": "Ya probaste los nueve tipos de evaluación.",
+              "closing": {
+                "lead": "Ya probaste los nueve tipos de evaluación, incluida la versión de las cartas propuesta por una alumna.",
+                "skills": [
+                  "Cartas a dos lados (original)",
+                  "Cartas con botones grandes (propuesta de una alumna)",
+                  "Selección múltiple",
+                  "Encontrar el error",
+                  "Unir con líneas",
+                  "Completa la frase",
+                  "Imagen y palabras",
+                  "Arma tu prompt",
+                  "Desafío con Nia"
+                ],
+                "message": "**¿Cuál te gustó más?** Cuéntanos qué cambiarías en cada uno.",
+                "button": "Volver al inicio"
+              },
+              "id": "evaluaciones-m1-s11"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

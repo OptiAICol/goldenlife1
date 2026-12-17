@@ -1,0 +1,27 @@
+/* ═══ Paleta Nia · panel de administración (2026-12-17). Se carga la última en admin.html. ═══ */
+:root{
+  --gold:#14B4B9;--bronze:#0E8A8E;--gold-light:#7FE0E2;--gold-ink:#0B6E72;
+  --gold-gradient:linear-gradient(110deg,#0E8A8E,#14B4B9,#7FE0E2);
+  --background:#F4F9FA;--surface:#ffffff;--subtle:#EEF6F7;--raised:#E3EFF1;
+  --text:#12242B;--text-2:#5A6E75;--muted:#5A6E75;--meta:#8FA2A8;--label:#3F555C;--ink-2:#2E434A;--line:#DCE9EC;--line-strong:#C6DADE;
+  --accent:#14B4B9;--accent-text:#08262A;--accent-ink:#0B6E72;
+  --chart-a:#14B4B9;--chart-b:#9C8BE0;
+  --amber-wash:#FFF3E0;--amber-text:#8A4B00;--amber-border:#F5C98A;
+  --focus:#0B6E72;
+  --tan:#0E8A8E;--warm-wash:#EEF8F8;--tan-ink:#0B6E72;
+}
+:root[data-theme="dark"]{
+  --gold:#2CC8CD;--bronze:#2CC8CD;--gold-light:#7FE0E2;--gold-ink:#7FE0E2;
+  --gold-gradient:linear-gradient(110deg,#14B4B9,#2CC8CD,#7FE0E2);
+  --background:#0E1D22;--surface:#16292F;--subtle:#1B3138;--raised:#22393F;
+  --text:#EAF6F7;--text-2:#A9BEC3;--muted:#A9BEC3;--meta:#8AA0A6;--label:#C9DADD;--ink-2:#DCEBED;--line:#2A4249;--line-strong:#36555D;
+  --accent:#2CC8CD;--accent-text:#062226;--accent-ink:#7FE0E2;
+  --chart-a:#2CC8CD;--chart-b:#9C8BE0;
+  --amber-wash:#2E2414;--amber-text:#FFB347;--amber-border:#6A4E22;
+  --focus:#2CC8CD;
+  --tan:#2CC8CD;--warm-wash:rgba(44,200,205,.07);--tan-ink:#7FE0E2;
+}
+/* Colores propios de algunas pantallas del panel */
+:root{--cat-hl:#0B6E72;--sh-gold:#0B6E72;--sh-gold-wash:#E8F6F7}
+:root[data-theme="dark"]{--cat-hl:#7FE0E2;--sh-gold:#7FE0E2;--sh-gold-wash:rgba(44,200,205,.1)}
+.cat-g-0{background:linear-gradient(135deg,#0E8A8E,#7FE0E2)}

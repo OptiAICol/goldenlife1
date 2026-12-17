@@ -137,7 +137,6 @@
               "level": "Descubrir",
               "objective": "Pedirle a la IA que piense paso a paso y revisar su razonamiento.",
               "nia": "Una respuesta segura no es una respuesta correcta. Hoy aprendes a mirar por dentro.",
-              "badge": "Lógica clara",
               "plan": [
                 "Elige cómo pedirlo.",
                 "Mira su razonamiento.",
@@ -227,7 +226,7 @@
                     "why": "Varios pasos: DeepThink."
                   },
                   {
-                    "text": "Cuánto paga cada quien del arriendo según su habitación",
+                    "text": "Cuánto paga cada quien del alquiler según su habitación",
                     "side": "right",
                     "ok": "Hay que repartir con proporciones.",
                     "why": "Varios pasos: DeepThink."
@@ -238,7 +237,7 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te la cuela?",
+              "title": "¿Te quiere engañar?",
               "question": "Le pediste comparar las dos ofertas. Un paso falla y arrastra a los demás. Toca el primero que falla.",
               "options": [
                 "1. Un mes tiene unas 4,3 semanas.",
@@ -452,8 +451,6 @@
                   "Leer su razonamiento.",
                   "Encontrar el paso que falla."
                 ],
-                "badge": "Lógica clara",
-                "badgeText": "Reconocimiento por revisar el razonamiento de la IA.",
                 "message": "**Próxima misión:** entenderás cómo se resuelve un problema.",
                 "button": "Continuar mi ruta"
               },
@@ -507,7 +504,6 @@
               "level": "Descubrir",
               "objective": "Pedirle a la IA que piense paso a paso y revisar su razonamiento.",
               "nia": "Una respuesta segura no es una respuesta correcta. Hoy aprendes a mirar por dentro.",
-              "badge": "Lógica clara",
               "plan": [
                 "Elige cómo pedirlo.",
                 "Mira su razonamiento.",
@@ -597,7 +593,7 @@
                     "why": "Varios pasos: DeepThink."
                   },
                   {
-                    "text": "Cuánto paga cada quien del arriendo según su habitación",
+                    "text": "Cuánto paga cada quien del alquiler según su habitación",
                     "side": "right",
                     "ok": "Hay que repartir con proporciones.",
                     "why": "Varios pasos: DeepThink."
@@ -608,7 +604,7 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te la cuela?",
+              "title": "¿Te quiere engañar?",
               "question": "Le pediste comparar las dos ofertas. Un paso falla y arrastra a los demás. Toca el primero que falla.",
               "options": [
                 "1. Un mes tiene unas 4,3 semanas.",
@@ -822,8 +818,6 @@
                   "Leer su razonamiento.",
                   "Encontrar el paso que falla."
                 ],
-                "badge": "Lógica clara",
-                "badgeText": "Reconocimiento por revisar el razonamiento de la IA.",
                 "message": "**Próxima misión:** entenderás cómo se resuelve un problema.",
                 "button": "Continuar mi ruta"
               },
@@ -877,7 +871,6 @@
               "level": "Descubrir",
               "objective": "Pedirle a la IA que piense paso a paso y revisar su razonamiento.",
               "nia": "Una respuesta segura no es una respuesta correcta. Hoy aprendes a mirar por dentro.",
-              "badge": "Lógica clara",
               "plan": [
                 "Elige cómo pedirlo.",
                 "Mira su razonamiento.",
@@ -967,7 +960,7 @@
                     "why": "Varios pasos: DeepThink."
                   },
                   {
-                    "text": "Cuánto paga cada quien del arriendo según su habitación",
+                    "text": "Cuánto paga cada quien del alquiler según su habitación",
                     "side": "right",
                     "ok": "Hay que repartir con proporciones.",
                     "why": "Varios pasos: DeepThink."
@@ -978,7 +971,7 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te la cuela?",
+              "title": "¿Te quiere engañar?",
               "question": "Le pediste comparar las dos ofertas. Un paso falla y arrastra a los demás. Toca el primero que falla.",
               "options": [
                 "1. Un mes tiene unas 4,3 semanas.",
@@ -1192,8 +1185,6 @@
                   "Leer su razonamiento.",
                   "Encontrar el paso que falla."
                 ],
-                "badge": "Lógica clara",
-                "badgeText": "Reconocimiento por revisar el razonamiento de la IA.",
                 "message": "**Próxima misión:** entenderás cómo se resuelve un problema.",
                 "button": "Continuar mi ruta"
               },
@@ -1254,7 +1245,6 @@
               "level": "Descubrir",
               "objective": "Pedir explicaciones sencillas, pistas y ejercicios para entender cómo se resuelve un problema.",
               "nia": "Que la IA te dé el resultado te sirve hoy. Que te enseñe a sacarlo te sirve siempre.",
-              "badge": "Paso firme",
               "plan": [
                 "Elige cómo pedirlo.",
                 "Mira una explicación.",
@@ -1355,7 +1345,7 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te la cuela?",
+              "title": "¿Te quiere engañar?",
               "question": "Le pediste que te explicara cuántos huevos usar para 10 personas si para 4 usas 3. Una frase tiene un error. Tócala.",
               "options": [
                 "Para una persona: 3 ÷ 4 = 0,75 huevos.",
@@ -1569,8 +1559,6 @@
                   "Pedir pistas en vez de respuestas.",
                   "Practicar con otro ejercicio."
                 ],
-                "badge": "Paso firme",
-                "badgeText": "Reconocimiento por aprender a resolver problemas con la IA.",
                 "message": "**Próxima misión:** convertirás un problema en reglas claras.",
                 "button": "Continuar mi ruta"
               },
@@ -1624,7 +1612,6 @@
               "level": "Descubrir",
               "objective": "Pedir explicaciones sencillas, pistas y ejercicios para entender cómo se resuelve un problema.",
               "nia": "Que la IA te dé el resultado te sirve hoy. Que te enseñe a sacarlo te sirve siempre.",
-              "badge": "Paso firme",
               "plan": [
                 "Elige cómo pedirlo.",
                 "Mira una explicación.",
@@ -1725,7 +1712,7 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te la cuela?",
+              "title": "¿Te quiere engañar?",
               "question": "Le pediste que te explicara cuántos huevos usar para 10 personas si para 4 usas 3. Una frase tiene un error. Tócala.",
               "options": [
                 "Para una persona: 3 ÷ 4 = 0,75 huevos.",
@@ -1939,8 +1926,6 @@
                   "Pedir pistas en vez de respuestas.",
                   "Practicar con otro ejercicio."
                 ],
-                "badge": "Paso firme",
-                "badgeText": "Reconocimiento por aprender a resolver problemas con la IA.",
                 "message": "**Próxima misión:** convertirás un problema en reglas claras.",
                 "button": "Continuar mi ruta"
               },
@@ -1994,7 +1979,6 @@
               "level": "Descubrir",
               "objective": "Pedir explicaciones sencillas, pistas y ejercicios para entender cómo se resuelve un problema.",
               "nia": "Que la IA te dé el resultado te sirve hoy. Que te enseñe a sacarlo te sirve siempre.",
-              "badge": "Paso firme",
               "plan": [
                 "Elige cómo pedirlo.",
                 "Mira una explicación.",
@@ -2095,7 +2079,7 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te la cuela?",
+              "title": "¿Te quiere engañar?",
               "question": "Le pediste que te explicara cuántos huevos usar para 10 personas si para 4 usas 3. Una frase tiene un error. Tócala.",
               "options": [
                 "Para una persona: 3 ÷ 4 = 0,75 huevos.",
@@ -2309,8 +2293,6 @@
                   "Pedir pistas en vez de respuestas.",
                   "Practicar con otro ejercicio."
                 ],
-                "badge": "Paso firme",
-                "badgeText": "Reconocimiento por aprender a resolver problemas con la IA.",
                 "message": "**Próxima misión:** convertirás un problema en reglas claras.",
                 "button": "Continuar mi ruta"
               },
@@ -2371,7 +2353,6 @@
               "level": "Practicar",
               "objective": "Escribir datos y reglas claras para que la IA arme repartos y horarios, y revisar cada regla.",
               "nia": "«Que sea justo» no es una regla. «Máximo dos tareas por persona», sí.",
-              "badge": "Orden lógico",
               "plan": [
                 "Elige cómo pedirlo.",
                 "Mira un reparto que cumple.",
@@ -2472,7 +2453,7 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te la cuela?",
+              "title": "¿Te quiere engañar?",
               "question": "Le pediste turnos para sacar al perro con una regla. Una línea la rompe. Tócala.",
               "options": [
                 "Lunes: A.",
@@ -2686,8 +2667,6 @@
                   "Escribir reglas claras.",
                   "Revisar regla por regla."
                 ],
-                "badge": "Orden lógico",
-                "badgeText": "Reconocimiento por resolver repartos con reglas claras.",
                 "message": "**Próxima misión:** trabajarás con documentos largos sin perderte nada.",
                 "button": "Continuar mi ruta"
               },
@@ -2741,7 +2720,6 @@
               "level": "Practicar",
               "objective": "Escribir datos y reglas claras para que la IA arme repartos y horarios, y revisar cada regla.",
               "nia": "«Que sea justo» no es una regla. «Máximo dos tareas por persona», sí.",
-              "badge": "Orden lógico",
               "plan": [
                 "Elige cómo pedirlo.",
                 "Mira un reparto que cumple.",
@@ -2842,7 +2820,7 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te la cuela?",
+              "title": "¿Te quiere engañar?",
               "question": "Le pediste turnos para sacar al perro con una regla. Una línea la rompe. Tócala.",
               "options": [
                 "Lunes: A.",
@@ -3056,8 +3034,6 @@
                   "Escribir reglas claras.",
                   "Revisar regla por regla."
                 ],
-                "badge": "Orden lógico",
-                "badgeText": "Reconocimiento por resolver repartos con reglas claras.",
                 "message": "**Próxima misión:** trabajarás con documentos largos sin perderte nada.",
                 "button": "Continuar mi ruta"
               },
@@ -3111,7 +3087,6 @@
               "level": "Practicar",
               "objective": "Escribir datos y reglas claras para que la IA arme repartos y horarios, y revisar cada regla.",
               "nia": "«Que sea justo» no es una regla. «Máximo dos tareas por persona», sí.",
-              "badge": "Orden lógico",
               "plan": [
                 "Elige cómo pedirlo.",
                 "Mira un reparto que cumple.",
@@ -3212,7 +3187,7 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te la cuela?",
+              "title": "¿Te quiere engañar?",
               "question": "Le pediste turnos para sacar al perro con una regla. Una línea la rompe. Tócala.",
               "options": [
                 "Lunes: A.",
@@ -3426,8 +3401,6 @@
                   "Escribir reglas claras.",
                   "Revisar regla por regla."
                 ],
-                "badge": "Orden lógico",
-                "badgeText": "Reconocimiento por resolver repartos con reglas claras.",
                 "message": "**Próxima misión:** trabajarás con documentos largos sin perderte nada.",
                 "button": "Continuar mi ruta"
               },
@@ -3488,12 +3461,11 @@
               "level": "Practicar",
               "objective": "Usar la IA con documentos largos: conocer sus límites, dividir por partes y comprobar qué leyó.",
               "nia": "Una IA que no leyó la mitad del documento te responde igual de segura. Hoy aprendes a darte cuenta.",
-              "badge": "Lectura completa",
               "plan": [
                 "Elige cómo pedirlo.",
                 "Mira una respuesta con páginas.",
                 "Decide si va entero o por partes.",
-                "Encuentra lo que te quiere colar.",
+                "Encuentra dónde te quiere engañar.",
                 "Une cada documento con su truco.",
                 "Completa tu regla.",
                 "Mira qué cambia en otras herramientas.",
@@ -3589,8 +3561,8 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te la cuela?",
-              "question": "Le pediste a una IA gratis lo que dice tu reglamento sobre el ruido. Una frase te la quiere colar. Tócala.",
+              "title": "¿Te quiere engañar?",
+              "question": "Le pediste a una IA gratis lo que dice tu reglamento sobre el ruido. Una frase te quiere engañar. Tócala.",
               "options": [
                 "Silencio desde las 10 p. m. (pág. 12).",
                 "Las fiestas se avisan con 3 días de anticipación (pág. 13).",
@@ -3803,8 +3775,6 @@
                   "Dividir por partes.",
                   "Comprobar qué páginas leyó."
                 ],
-                "badge": "Lectura completa",
-                "badgeText": "Reconocimiento por trabajar con documentos largos con la IA.",
                 "message": "**Próxima misión:** pedirás una segunda opinión.",
                 "button": "Continuar mi ruta"
               },
@@ -3858,12 +3828,11 @@
               "level": "Practicar",
               "objective": "Usar la IA con documentos largos: conocer sus límites, dividir por partes y comprobar qué leyó.",
               "nia": "Una IA que no leyó la mitad del documento te responde igual de segura. Hoy aprendes a darte cuenta.",
-              "badge": "Lectura completa",
               "plan": [
                 "Elige cómo pedirlo.",
                 "Mira una respuesta con páginas.",
                 "Decide si va entero o por partes.",
-                "Encuentra lo que te quiere colar.",
+                "Encuentra dónde te quiere engañar.",
                 "Une cada documento con su truco.",
                 "Completa tu regla.",
                 "Mira qué cambia en otras herramientas.",
@@ -3959,8 +3928,8 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te la cuela?",
-              "question": "Le pediste a una IA gratis lo que dice tu reglamento sobre el ruido. Una frase te la quiere colar. Tócala.",
+              "title": "¿Te quiere engañar?",
+              "question": "Le pediste a una IA gratis lo que dice tu reglamento sobre el ruido. Una frase te quiere engañar. Tócala.",
               "options": [
                 "Silencio desde las 10 p. m. (pág. 12).",
                 "Las fiestas se avisan con 3 días de anticipación (pág. 13).",
@@ -4173,8 +4142,6 @@
                   "Dividir por partes.",
                   "Comprobar qué páginas leyó."
                 ],
-                "badge": "Lectura completa",
-                "badgeText": "Reconocimiento por trabajar con documentos largos con la IA.",
                 "message": "**Próxima misión:** pedirás una segunda opinión.",
                 "button": "Continuar mi ruta"
               },
@@ -4228,12 +4195,11 @@
               "level": "Practicar",
               "objective": "Usar la IA con documentos largos: conocer sus límites, dividir por partes y comprobar qué leyó.",
               "nia": "Una IA que no leyó la mitad del documento te responde igual de segura. Hoy aprendes a darte cuenta.",
-              "badge": "Lectura completa",
               "plan": [
                 "Elige cómo pedirlo.",
                 "Mira una respuesta con páginas.",
                 "Decide si va entero o por partes.",
-                "Encuentra lo que te quiere colar.",
+                "Encuentra dónde te quiere engañar.",
                 "Une cada documento con su truco.",
                 "Completa tu regla.",
                 "Mira qué cambia en otras herramientas.",
@@ -4329,8 +4295,8 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te la cuela?",
-              "question": "Le pediste a una IA gratis lo que dice tu reglamento sobre el ruido. Una frase te la quiere colar. Tócala.",
+              "title": "¿Te quiere engañar?",
+              "question": "Le pediste a una IA gratis lo que dice tu reglamento sobre el ruido. Una frase te quiere engañar. Tócala.",
               "options": [
                 "Silencio desde las 10 p. m. (pág. 12).",
                 "Las fiestas se avisan con 3 días de anticipación (pág. 13).",
@@ -4543,8 +4509,6 @@
                   "Dividir por partes.",
                   "Comprobar qué páginas leyó."
                 ],
-                "badge": "Lectura completa",
-                "badgeText": "Reconocimiento por trabajar con documentos largos con la IA.",
                 "message": "**Próxima misión:** pedirás una segunda opinión.",
                 "button": "Continuar mi ruta"
               },
@@ -4605,7 +4569,6 @@
               "level": "Dominar",
               "objective": "Comparar las respuestas de dos IA y pedir que justifiquen cuando no coinciden.",
               "nia": "Para lo importante, dos opiniones valen más que una. Y tu comprobación, más que las dos.",
-              "badge": "Doble chequeo",
               "plan": [
                 "Elige cómo pedirlo.",
                 "Mira cómo se justifica.",
@@ -4706,7 +4669,7 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te la cuela?",
+              "title": "¿Te quiere engañar?",
               "question": "Comparas dos respuestas sobre qué crédito te conviene. Una frase de DeepSeek no justifica nada. Tócala.",
               "options": [
                 "El A cobra 1,5 % al mes y el B, 1,8 %.",
@@ -4920,8 +4883,6 @@
                   "Comparar sus razones.",
                   "Comprobarlo en la fuente oficial."
                 ],
-                "badge": "Doble chequeo",
-                "badgeText": "Reconocimiento por pedir segundas opiniones a la IA.",
                 "message": "**Próxima misión:** cuidarás tus datos al usar la IA gratis.",
                 "button": "Continuar mi ruta"
               },
@@ -4975,7 +4936,6 @@
               "level": "Dominar",
               "objective": "Comparar las respuestas de dos IA y pedir que justifiquen cuando no coinciden.",
               "nia": "Para lo importante, dos opiniones valen más que una. Y tu comprobación, más que las dos.",
-              "badge": "Doble chequeo",
               "plan": [
                 "Elige cómo pedirlo.",
                 "Mira cómo se justifica.",
@@ -5076,7 +5036,7 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te la cuela?",
+              "title": "¿Te quiere engañar?",
               "question": "Comparas dos respuestas sobre qué crédito te conviene. Una frase de DeepSeek no justifica nada. Tócala.",
               "options": [
                 "El A cobra 1,5 % al mes y el B, 1,8 %.",
@@ -5290,8 +5250,6 @@
                   "Comparar sus razones.",
                   "Comprobarlo en la fuente oficial."
                 ],
-                "badge": "Doble chequeo",
-                "badgeText": "Reconocimiento por pedir segundas opiniones a la IA.",
                 "message": "**Próxima misión:** cuidarás tus datos al usar la IA gratis.",
                 "button": "Continuar mi ruta"
               },
@@ -5345,7 +5303,6 @@
               "level": "Dominar",
               "objective": "Comparar las respuestas de dos IA y pedir que justifiquen cuando no coinciden.",
               "nia": "Para lo importante, dos opiniones valen más que una. Y tu comprobación, más que las dos.",
-              "badge": "Doble chequeo",
               "plan": [
                 "Elige cómo pedirlo.",
                 "Mira cómo se justifica.",
@@ -5446,7 +5403,7 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te la cuela?",
+              "title": "¿Te quiere engañar?",
               "question": "Comparas dos respuestas sobre qué crédito te conviene. Una frase de DeepSeek no justifica nada. Tócala.",
               "options": [
                 "El A cobra 1,5 % al mes y el B, 1,8 %.",
@@ -5660,8 +5617,6 @@
                   "Comparar sus razones.",
                   "Comprobarlo en la fuente oficial."
                 ],
-                "badge": "Doble chequeo",
-                "badgeText": "Reconocimiento por pedir segundas opiniones a la IA.",
                 "message": "**Próxima misión:** cuidarás tus datos al usar la IA gratis.",
                 "button": "Continuar mi ruta"
               },
@@ -5722,7 +5677,6 @@
               "level": "Dominar",
               "objective": "Usar la IA gratis sin compartir datos personales: quitar lo sensible y conocer la política de privacidad.",
               "nia": "La mejor forma de proteger un dato es no escribirlo. Y casi nunca hace falta.",
-              "badge": "Datos a salvo",
               "plan": [
                 "Elige cómo pedirlo.",
                 "Mira la misma ayuda sin tus datos.",
@@ -5734,12 +5688,14 @@
                 "Arma tu prompt.",
                 "Supera el desafío con Nia."
               ],
-              "id": "deepseek-m6-s1"
+              "id": "deepseek-m6-s1",
+              "badge": "DeepSeek",
+              "badgeImage": "ruta-deepseek"
             },
             {
               "type": "quiz",
               "title": "Tu contrato",
-              "question": "Quieres que DeepSeek revise tu contrato de arriendo, que tiene tu nombre, tu número de documento y tu dirección. ¿Qué haces?",
+              "question": "Quieres que DeepSeek revise tu contrato de alquiler, que tiene tu nombre, tu número de documento y tu dirección. ¿Qué haces?",
               "options": [
                 "Lo subes tal cual: como es gratis, no pasa nada con tus datos.",
                 "Lo subes tal cual, pero en un chat nuevo para que no se mezcle.",
@@ -5823,7 +5779,7 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te la cuela?",
+              "title": "¿Te quiere engañar?",
               "question": "La IA te escribió un reclamo para tu banco con los datos que le diste. Una frase tiene un dato que no hacía falta darle. Tócala.",
               "options": [
                 "Quiero reclamar un cobro de $85.000 del 3 de marzo.",
@@ -6039,11 +5995,12 @@
                   "Trabajar con documentos largos.",
                   "Pedir segundas opiniones y cuidar tus datos."
                 ],
-                "badge": "Razonamiento claro",
-                "badgeText": "Reconocimiento por completar la especialidad DeepSeek de Ingenia.",
                 "message": "Aprendiste a pensar con la IA, no solo a preguntarle. ¡Felicitaciones! Tu certificado te espera en el mapa.",
                 "button": "Ver mi certificado",
-                "album": true
+                "album": true,
+                "badge": "DeepSeek",
+                "badgeImage": "ruta-deepseek",
+                "badgeText": "Terminaste la ruta de DeepSeek."
               },
               "id": "deepseek-m6-s11"
             }
@@ -6095,7 +6052,6 @@
               "level": "Dominar",
               "objective": "Usar la IA gratis sin compartir datos personales: quitar lo sensible y conocer la política de privacidad.",
               "nia": "La mejor forma de proteger un dato es no escribirlo. Y casi nunca hace falta.",
-              "badge": "Datos a salvo",
               "plan": [
                 "Elige cómo pedirlo.",
                 "Mira la misma ayuda sin tus datos.",
@@ -6107,12 +6063,14 @@
                 "Arma tu prompt.",
                 "Supera el desafío con Nia."
               ],
-              "id": "deepseek-m6-s1"
+              "id": "deepseek-m6-s1",
+              "badge": "DeepSeek",
+              "badgeImage": "ruta-deepseek"
             },
             {
               "type": "quiz",
               "title": "Tu contrato",
-              "question": "Quieres que DeepSeek revise tu contrato de arriendo, que tiene tu nombre, tu número de documento y tu dirección. ¿Qué haces?",
+              "question": "Quieres que DeepSeek revise tu contrato de alquiler, que tiene tu nombre, tu número de documento y tu dirección. ¿Qué haces?",
               "options": [
                 "Lo subes tal cual: como es gratis, no pasa nada con tus datos.",
                 "Lo subes tal cual, pero en un chat nuevo para que no se mezcle.",
@@ -6196,7 +6154,7 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te la cuela?",
+              "title": "¿Te quiere engañar?",
               "question": "La IA te escribió un reclamo para tu banco con los datos que le diste. Una frase tiene un dato que no hacía falta darle. Tócala.",
               "options": [
                 "Quiero reclamar un cobro de $85.000 del 3 de marzo.",
@@ -6412,11 +6370,12 @@
                   "Trabajar con documentos largos.",
                   "Pedir segundas opiniones y cuidar tus datos."
                 ],
-                "badge": "Razonamiento claro",
-                "badgeText": "Reconocimiento por completar la especialidad DeepSeek de Ingenia.",
                 "message": "Aprendiste a pensar con la IA, no solo a preguntarle. ¡Felicitaciones! Tu certificado te espera en el mapa.",
                 "button": "Ver mi certificado",
-                "album": true
+                "album": true,
+                "badge": "DeepSeek",
+                "badgeImage": "ruta-deepseek",
+                "badgeText": "Terminaste la ruta de DeepSeek."
               },
               "id": "deepseek-m6-s11"
             }
@@ -6468,7 +6427,6 @@
               "level": "Dominar",
               "objective": "Usar la IA gratis sin compartir datos personales: quitar lo sensible y conocer la política de privacidad.",
               "nia": "La mejor forma de proteger un dato es no escribirlo. Y casi nunca hace falta.",
-              "badge": "Datos a salvo",
               "plan": [
                 "Elige cómo pedirlo.",
                 "Mira la misma ayuda sin tus datos.",
@@ -6480,12 +6438,14 @@
                 "Arma tu prompt.",
                 "Supera el desafío con Nia."
               ],
-              "id": "deepseek-m6-s1"
+              "id": "deepseek-m6-s1",
+              "badge": "DeepSeek",
+              "badgeImage": "ruta-deepseek"
             },
             {
               "type": "quiz",
               "title": "Tu contrato",
-              "question": "Quieres que DeepSeek revise tu contrato de arriendo, que tiene tu nombre, tu número de documento y tu dirección. ¿Qué haces?",
+              "question": "Quieres que DeepSeek revise tu contrato de alquiler, que tiene tu nombre, tu número de documento y tu dirección. ¿Qué haces?",
               "options": [
                 "Lo subes tal cual: como es gratis, no pasa nada con tus datos.",
                 "Lo subes tal cual, pero en un chat nuevo para que no se mezcle.",
@@ -6569,7 +6529,7 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te la cuela?",
+              "title": "¿Te quiere engañar?",
               "question": "La IA te escribió un reclamo para tu banco con los datos que le diste. Una frase tiene un dato que no hacía falta darle. Tócala.",
               "options": [
                 "Quiero reclamar un cobro de $85.000 del 3 de marzo.",
@@ -6785,11 +6745,12 @@
                   "Trabajar con documentos largos.",
                   "Pedir segundas opiniones y cuidar tus datos."
                 ],
-                "badge": "Razonamiento claro",
-                "badgeText": "Reconocimiento por completar la especialidad DeepSeek de Ingenia.",
                 "message": "Aprendiste a pensar con la IA, no solo a preguntarle. ¡Felicitaciones! Tu certificado te espera en el mapa.",
                 "button": "Ver mi certificado",
-                "album": true
+                "album": true,
+                "badge": "DeepSeek",
+                "badgeImage": "ruta-deepseek",
+                "badgeText": "Terminaste la ruta de DeepSeek."
               },
               "id": "deepseek-m6-s11"
             }

@@ -8,13 +8,13 @@
   "order": 998,
   "i18n": {
     "es": {
-      "name": "Ascensión IA · Módulo 3",
-      "category": "EL ASCENSO",
-      "signature": "Crea lo que usas de verdad.",
+      "name": "El vuelo de Nia · Nivel 3",
+      "category": "PRIMER ALETEO",
+      "signature": "Pruebas distintas instrucciones y mejoras las respuestas.",
       "statusBadge": "Ruta activa",
-      "heroEyebrow": "Ascensión IA",
-      "heroTitle": "El ascenso: crea entregables con IA.",
-      "heroDescription": "Siete días para crear con la IA lo que usas de verdad: textos, imágenes, documentos, hojas de cálculo y presentaciones.",
+      "heroEyebrow": "El vuelo de Nia",
+      "heroTitle": "Nivel 3: Primer aleteo",
+      "heroDescription": "Pruebas distintas instrucciones y mejoras las respuestas.",
       "overviewTitle": "Lo que vas a dominar",
       "overviewItems": [
         "Usar MidJourney con claridad en lugar de adivinar con prompts aleatorios.",
@@ -22,7 +22,7 @@
         "Crear imagenes pensadas para feed, anuncios, stories, campanas y assets de marca."
       ],
       "labels": {
-        "module": "Modulo",
+        "module": "Misión",
         "keyPoints": "Puntos clave",
         "prompt": "Prompt de referencia",
         "practice": "Practica guiada",
@@ -41,10 +41,10 @@
       "status": "published",
       "i18n": {
         "es": {
-          "title": "Día 15 · Escribe mejor",
+          "title": "Misión 1 · Escribe mejor",
           "summary": "Escribir y mejorar mensajes, correos y publicaciones con el tono adecuado.",
           "outcome": "Al terminar, escribirás mensajes con el tono justo.",
-          "intro": "Te damos la bienvenida al ascenso. Aquí creas con la IA lo que usas de verdad: textos, imágenes, documentos, tablas y presentaciones.",
+          "intro": "Te damos la bienvenida a Primer aleteo. Aquí creas con la IA lo que usas de verdad: textos, imágenes, documentos, tablas y presentaciones.",
           "keyPoints": [],
           "promptExample": "",
           "practice": null,
@@ -54,7 +54,7 @@
             {
               "type": "text",
               "title": "Escribe mejor",
-              "content": "Te damos la bienvenida al ascenso. Aquí creas con la IA lo que usas de verdad: textos, imágenes, documentos, tablas y presentaciones.\n\nUn mensaje difícil, un correo importante, una publicación para tus redes… Hoy la IA te ayuda a decirlo **con el tono justo**.",
+              "content": "Te damos la bienvenida a Primer aleteo. Aquí creas con la IA lo que usas de verdad: textos, imágenes, documentos, tablas y presentaciones.\n\nUn mensaje difícil, un correo importante, una publicación para tus redes… Hoy la IA te ayuda a decirlo **con el tono justo**.",
               "flow": [
                 {
                   "tag": "01 · ESCRIBE",
@@ -72,10 +72,9 @@
                   "text": "Que suene a ti antes de enviarlo."
                 }
               ],
-              "level": "El ascenso",
+              "level": "Primer aleteo",
               "objective": "Escribir y mejorar mensajes, correos y publicaciones con el tono adecuado.",
               "nia": "La IA escribe rápido. Tú le pones el alma. ¡Vamos!",
-              "badge": "Buena pluma",
               "plan": [
                 "Elige el tono para cada ocasión.",
                 "Mejora un texto tuyo.",
@@ -342,9 +341,7 @@
                   "Mejorar un borrador sin perder tu voz.",
                   "Reconocer el tono de un texto."
                 ],
-                "badge": "Buena pluma",
-                "badgeText": "Reconocimiento por escribir con IA en El ascenso de Ascensión IA.",
-                "message": "**Mañana:** vuelven las imágenes, con trucos de fotógrafo.",
+                "message": "**En la próxima misión:** vuelven las imágenes, con trucos de fotógrafo.",
                 "button": "Continuar mi ruta"
               },
               "id": "ascension-m3-d15-s9"
@@ -361,10 +358,10 @@
       "status": "published",
       "i18n": {
         "es": {
-          "title": "Día 16 · La luz, el ángulo y el estilo",
+          "title": "Misión 2 · La luz, el ángulo y el estilo",
           "summary": "Mejorar tus imágenes eligiendo la luz, el ángulo, el estilo y el formato.",
           "outcome": "Al terminar, elegirás luz, ángulo, estilo y formato para tus imágenes.",
-          "intro": "En el campamento base pediste tu primera imagen. Hoy aprenderás **tres trucos de fotógrafo** que cambian por completo el resultado en ChatGPT o Gemini.",
+          "intro": "En el Nivel 1 pediste tu primera imagen. Hoy aprenderás **tres trucos de fotógrafo** que cambian por completo el resultado en ChatGPT o Gemini.",
           "keyPoints": [],
           "promptExample": "",
           "practice": null,
@@ -374,7 +371,7 @@
             {
               "type": "text",
               "title": "La luz, el ángulo y el estilo",
-              "content": "En el campamento base pediste tu primera imagen. Hoy aprenderás **tres trucos de fotógrafo** que cambian por completo el resultado en ChatGPT o Gemini.",
+              "content": "En el Nivel 1 pediste tu primera imagen. Hoy aprenderás **tres trucos de fotógrafo** que cambian por completo el resultado en ChatGPT o Gemini.",
               "flow": [
                 {
                   "tag": "01 · LA LUZ",
@@ -392,10 +389,9 @@
                   "text": "Foto, acuarela o dibujo animado."
                 }
               ],
-              "level": "El ascenso",
+              "level": "Primer aleteo",
               "objective": "Mejorar tus imágenes eligiendo la luz, el ángulo, el estilo y el formato.",
               "nia": "Una misma taza de café puede contar historias muy distintas. ¡Mira!",
-              "badge": "Ojo de fotógrafo",
               "plan": [
                 "Mira cómo cambia la luz.",
                 "Descubre los ángulos.",
@@ -765,9 +761,7 @@
                   "Usar el ángulo adecuado.",
                   "Elegir estilo y formato."
                 ],
-                "badge": "Ojo de fotógrafo",
-                "badgeText": "Reconocimiento por dominar la luz, el ángulo y el estilo en El ascenso de Ascensión IA.",
-                "message": "**¿Te gustó?** En la especialidad MidJourney llevarás estos trucos mucho más lejos. **Mañana:** editarás tus propias fotos con IA.",
+                "message": "**¿Te gustó?** En la especialidad MidJourney llevarás estos trucos mucho más lejos. **En la próxima misión:** editarás tus propias fotos con IA.",
                 "button": "Continuar mi ruta"
               },
               "id": "ascension-m3-d16-s11"
@@ -784,7 +778,7 @@
       "status": "published",
       "i18n": {
         "es": {
-          "title": "Día 17 · Edita tus fotos y mantén un estilo",
+          "title": "Misión 3 · Edita tus fotos y mantén un estilo",
           "summary": "Editar fotos propias, mantener un personaje y añadir texto a una imagen.",
           "outcome": "Al terminar, editarás tus fotos y pondrás texto en tus imágenes.",
           "intro": "Ya creas imágenes desde cero. Hoy das el siguiente paso con ChatGPT o Gemini: **editar tus propias fotos**, mantener el mismo personaje y **poner texto** en la imagen.",
@@ -815,10 +809,9 @@
                   "text": "El mismo personaje en varias escenas."
                 }
               ],
-              "level": "El ascenso",
+              "level": "Primer aleteo",
               "objective": "Editar fotos propias, mantener un personaje y añadir texto a una imagen.",
               "nia": "Esa foto de tu producto que no quedó bien… hoy la convertimos en una foto profesional.",
-              "badge": "Toque mágico",
               "plan": [
                 "Elige cómo pedir un cambio.",
                 "Mira un antes y después.",
@@ -1134,9 +1127,7 @@
                   "Añadir texto a una imagen.",
                   "Editar con respeto, nunca para engañar."
                 ],
-                "badge": "Toque mágico",
-                "badgeText": "Reconocimiento por editar imágenes con IA en El ascenso de Ascensión IA.",
-                "message": "**¿Quieres más control?** La especialidad MidJourney te espera. **Mañana:** pondrás a la IA a trabajar con tus documentos.",
+                "message": "**¿Quieres más control?** La especialidad MidJourney te espera. **En la próxima misión:** pondrás a la IA a trabajar con tus documentos.",
                 "button": "Continuar mi ruta"
               },
               "id": "ascension-m3-d17-s11"
@@ -1153,10 +1144,10 @@
       "status": "published",
       "i18n": {
         "es": {
-          "title": "Día 18 · Trabaja con tus documentos",
+          "title": "Misión 4 · Trabaja con tus documentos",
           "summary": "Resumir, extraer datos y comparar documentos con la IA.",
           "outcome": "Al terminar, resumirás, sacarás datos y compararás documentos.",
-          "intro": "En el campamento base le enviaste tu primer documento. Hoy vas más lejos: **resumir, sacar datos y comparar**.",
+          "intro": "En el Nivel 1 le enviaste tu primer documento. Hoy vas más lejos: **resumir, sacar datos y comparar**.",
           "keyPoints": [],
           "promptExample": "",
           "practice": null,
@@ -1166,7 +1157,7 @@
             {
               "type": "text",
               "title": "Trabaja con tus documentos",
-              "content": "En el campamento base le enviaste tu primer documento. Hoy vas más lejos: **resumir, sacar datos y comparar**.",
+              "content": "En el Nivel 1 le enviaste tu primer documento. Hoy vas más lejos: **resumir, sacar datos y comparar**.",
               "flow": [
                 {
                   "tag": "01 · RESUME",
@@ -1184,10 +1175,9 @@
                   "text": "Dos presupuestos, dos contratos."
                 }
               ],
-              "level": "El ascenso",
+              "level": "Primer aleteo",
               "objective": "Resumir, extraer datos y comparar documentos con la IA.",
               "nia": "Esos PDF que nunca lees completos… hoy los lees en un minuto.",
-              "badge": "Lectura veloz",
               "plan": [
                 "Elige qué pedirle a un documento.",
                 "Mira cómo compara dos presupuestos.",
@@ -1446,9 +1436,7 @@
                   "Comparar dos documentos.",
                   "Tapar datos privados antes de enviar."
                 ],
-                "badge": "Lectura veloz",
-                "badgeText": "Reconocimiento por trabajar con documentos en El ascenso de Ascensión IA.",
-                "message": "**Mañana:** crearás una hoja de cálculo solo con palabras.",
+                "message": "**En la próxima misión:** crearás una hoja de cálculo solo con palabras.",
                 "button": "Continuar mi ruta"
               },
               "id": "ascension-m3-d18-s9"
@@ -1465,7 +1453,7 @@
       "status": "published",
       "i18n": {
         "es": {
-          "title": "Día 19 · Una hoja de cálculo con palabras",
+          "title": "Misión 5 · Una hoja de cálculo con palabras",
           "summary": "Crear una tabla o una hoja de cálculo describiéndola con palabras.",
           "outcome": "Al terminar, crearás tablas solo con palabras.",
           "intro": "¿Las hojas de cálculo te dan miedo? Hoy no tocarás ni una fórmula: **la describes y la IA la arma**.",
@@ -1496,10 +1484,9 @@
                   "text": "Descárgala o cópiala en tu hoja de cálculo."
                 }
               ],
-              "level": "El ascenso",
+              "level": "Primer aleteo",
               "objective": "Crear una tabla o una hoja de cálculo describiéndola con palabras.",
               "nia": "Si sabes lo que quieres controlar, ya sabes hacer una hoja de cálculo. ¡Te lo demuestro!",
-              "badge": "Cuentas claras",
               "plan": [
                 "Elige qué columnas necesitas.",
                 "Mira cómo nace una tabla.",
@@ -1766,9 +1753,7 @@
                   "Elegir las columnas.",
                   "Pedir totales y ejemplos."
                 ],
-                "badge": "Cuentas claras",
-                "badgeText": "Reconocimiento por crear tu tabla con IA en El ascenso de Ascensión IA.",
-                "message": "**Mañana:** la IA te entregará archivos listos: presentaciones, documentos y hojas de cálculo.",
+                "message": "**En la próxima misión:** la IA te entregará archivos listos: presentaciones, documentos y hojas de cálculo.",
                 "button": "Continuar mi ruta"
               },
               "id": "ascension-m3-d19-s9"
@@ -1785,7 +1770,7 @@
       "status": "published",
       "i18n": {
         "es": {
-          "title": "Día 20 · Archivos listos para usar",
+          "title": "Misión 6 · Archivos listos para usar",
           "summary": "Pedir a la IA presentaciones, documentos y hojas de cálculo listos para usar.",
           "outcome": "Al terminar, pedirás archivos listos para usar.",
           "intro": "La IA no solo escribe en el chat: también te entrega **archivos listos para usar**. Una presentación para tu reunión, un documento para imprimir o una hoja de cálculo para tus cuentas.",
@@ -1808,7 +1793,7 @@
                 {
                   "tag": "02 · DESCARGA",
                   "title": "O ábrelo",
-                  "text": "En tu computador o en Google."
+                  "text": "En tu computadora o en Google."
                 },
                 {
                   "tag": "03 · AJUSTA",
@@ -1816,10 +1801,9 @@
                   "text": "«Cambia el título de la 2»."
                 }
               ],
-              "level": "El ascenso",
+              "level": "Primer aleteo",
               "objective": "Pedir a la IA presentaciones, documentos y hojas de cálculo listos para usar.",
               "nia": "¿Una presentación en minutos? Sí. Hoy te enseño a pedir archivos de verdad.",
-              "badge": "Archivo listo",
               "plan": [
                 "Elige el archivo correcto.",
                 "Mira cómo nace una presentación.",
@@ -2099,9 +2083,7 @@
                   "Decir tipo, tamaño y público.",
                   "Ajustar el archivo conversando."
                 ],
-                "badge": "Archivo listo",
-                "badgeText": "Reconocimiento por crear archivos con IA en El ascenso de Ascensión IA.",
-                "message": "**Mañana:** tu proyecto del ascenso: el kit completo de un evento.",
+                "message": "**En la próxima misión:** el proyecto del nivel: el kit completo de un evento.",
                 "button": "Continuar mi ruta"
               },
               "id": "ascension-m3-d20-s9"
@@ -2118,10 +2100,10 @@
       "status": "published",
       "i18n": {
         "es": {
-          "title": "Día 21 · Proyecto: organiza un evento",
+          "title": "Misión 7 · Proyecto: organiza un evento",
           "summary": "Organizar un evento completo con la IA: plan, mensaje e imagen.",
           "outcome": "Al terminar, habrás preparado el kit completo de un evento.",
-          "intro": "Llegó el día de juntar todo lo del ascenso. Vas a organizar **un evento de principio a fin** con la IA: plan, mensaje e invitación.",
+          "intro": "Llegó la misión de juntar todo lo del nivel. Vas a organizar **un evento de principio a fin** con la IA: plan, mensaje e invitación.",
           "keyPoints": [],
           "promptExample": "",
           "practice": null,
@@ -2131,7 +2113,7 @@
             {
               "type": "text",
               "title": "Proyecto: organiza un evento",
-              "content": "Llegó el día de juntar todo lo del ascenso. Vas a organizar **un evento de principio a fin** con la IA: plan, mensaje e invitación.",
+              "content": "Llegó la misión de juntar todo lo del nivel. Vas a organizar **un evento de principio a fin** con la IA: plan, mensaje e invitación.",
               "flow": [
                 {
                   "tag": "01 · PLAN",
@@ -2149,19 +2131,20 @@
                   "text": "Con luz, ángulo y estilo."
                 }
               ],
-              "level": "El ascenso",
+              "level": "Primer aleteo",
               "objective": "Organizar un evento completo con la IA: plan, mensaje e imagen.",
               "nia": "Cumpleaños, reunión o almuerzo familiar: tú eliges. ¡Hoy lo organizamos todo!",
-              "badge": "Evento en marcha",
               "plan": [
                 "Elige qué pedir primero.",
                 "Mira un evento armado con IA.",
                 "Revisa antes de enviar.",
                 "Une cada parte con lo aprendido.",
                 "Arma tu prompt.",
-                "Supera el desafío final del ascenso."
+                "Supera el desafío final del nivel."
               ],
-              "id": "ascension-m3-d21-s1"
+              "id": "ascension-m3-d21-s1",
+              "badge": "Primer aleteo",
+              "badgeImage": "nivel-3"
             },
             {
               "type": "quiz",
@@ -2272,26 +2255,26 @@
                 "question": "¿Qué día te enseñó cada cosa?",
                 "leftLabel": "Parte del evento",
                 "rightLabel": "Lo aprendiste",
-                "done": "¡Usaste todo el ascenso en un solo proyecto!",
+                "done": "¡Usaste todo el nivel en un solo proyecto!",
                 "left": [
                   {
                     "text": "El plan de tareas",
-                    "ok": "Día 10: paso a paso.",
+                    "ok": "Misión 3 del nivel 2: paso a paso.",
                     "why": "Las tareas grandes, por partes."
                   },
                   {
                     "text": "El mensaje de invitación",
-                    "ok": "Día 15: escribe mejor.",
+                    "ok": "Misión 1: escribe mejor.",
                     "why": "El tono justo."
                   },
                   {
                     "text": "La tabla de gastos del evento",
-                    "ok": "Día 19: tablas con palabras.",
+                    "ok": "Misión 5: tablas con palabras.",
                     "why": "Columnas y totales."
                   },
                   {
                     "text": "La imagen de la invitación",
-                    "ok": "Día 16: luz, ángulo y estilo.",
+                    "ok": "Misión 2: luz, ángulo y estilo.",
                     "why": "Trucos de fotógrafo."
                   }
                 ],
@@ -2320,7 +2303,7 @@
             },
             {
               "type": "fill_blanks",
-              "title": "El ascenso, completo",
+              "title": "Primer aleteo, completo",
               "instruction": "Completa la frase.",
               "sentence": "Primero pides el ___, luego el ___ con el tono justo y después la ___. Antes de enviar, ___ fechas y nombres.",
               "answers": [
@@ -2393,7 +2376,7 @@
             },
             {
               "type": "challenge",
-              "title": "Desafío final del ascenso",
+              "title": "Desafío final del nivel",
               "chip": "Desafío",
               "niaIntro": "Piensa en un evento real que tengas cerca. Escribe el prompt para organizarlo: qué evento, para cuántas personas o cuándo, y qué necesitas (plan, mensaje o invitación).",
               "checks": [
@@ -2450,20 +2433,21 @@
             },
             {
               "type": "text",
-              "title": "¡Completaste El ascenso!",
-              "content": "Esta semana creaste con la IA lo que usas de verdad: textos, imágenes, documentos, tablas, presentaciones y un evento completo.",
+              "title": "¡Completaste Primer aleteo!",
+              "content": "En este nivel creaste con la IA lo que usas de verdad: textos, imágenes, documentos, tablas, presentaciones y un evento completo.",
               "chip": "¡Misión cumplida!",
               "closing": {
-                "lead": "Esta semana creaste con la IA lo que usas de verdad: textos, imágenes, documentos, tablas, presentaciones y un evento completo.",
+                "lead": "En este nivel creaste con la IA lo que usas de verdad: textos, imágenes, documentos, tablas, presentaciones y un evento completo.",
                 "skills": [
                   "Organizar un evento completo con IA.",
                   "Combinar texto, tablas e imágenes.",
                   "Revisar antes de compartir."
                 ],
-                "badge": "Evento en marcha",
-                "badgeText": "Reconocimiento por completar El ascenso de Ascensión IA.",
-                "message": "**Siguiente etapa: La cumbre.** Dirigirás tu propio proyecto con IA, de principio a fin.",
-                "button": "Continuar mi ruta"
+                "message": "**Siguiente nivel: Vuelo libre.** Dirigirás tu propio proyecto con IA, de principio a fin.",
+                "button": "Continuar mi ruta",
+                "badge": "Primer aleteo",
+                "badgeImage": "nivel-3",
+                "badgeText": "Terminaste el Nivel 3 de El vuelo de Nia."
               },
               "id": "ascension-m3-d21-s9"
             }
@@ -2473,5 +2457,27 @@
         }
       }
     }
-  ]
+  ],
+  "vuelo": {
+    "nivel": 3,
+    "nombre": "Primer aleteo",
+    "siguiente": "Vuelo libre",
+    "siguienteSlug": "ascension-m4",
+    "logro": "¡Tu primer aleteo!",
+    "etapas": [
+      {
+        "desde": 1,
+        "img": "nivel3-alas-abiertas"
+      },
+      {
+        "desde": 3,
+        "img": "nivel3-primer-salto"
+      },
+      {
+        "desde": 5,
+        "img": "nivel3-vuelo-bajito"
+      }
+    ],
+    "final": "nivel4-vuelo-libre"
+  }
 }

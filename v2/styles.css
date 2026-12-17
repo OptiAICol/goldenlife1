@@ -1431,3 +1431,4 @@ html:not([data-theme=light]) .medals-heading .intro-icon { background:var(--warm
 .layout :is(button,a,input,textarea,select):focus-visible, #overlay :is(button,a,input,textarea,select):focus-visible {
   outline:2px solid var(--focus-ring); outline-offset:3px;
 }
+

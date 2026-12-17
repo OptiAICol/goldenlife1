@@ -130,17 +130,16 @@
                 },
                 {
                   "tag": "03 · REVÍSALO",
-                  "title": "No te la cueles",
-                  "text": "Un número raro se pregunta."
+                  "title": "Que no te engañe",
+                  "text": "Si un número te parece raro, pregúntale."
                 }
               ],
               "level": "Descubrir",
               "objective": "Usar la IA para decidir con tus números: dar los datos, pedir el cálculo y revisarlo.",
-              "nia": "La IA es rapidísima con los números… y a veces se equivoca con total seguridad. Hoy aprendes a sacarle provecho sin que te la cuele.",
-              "badge": "Mente estratégica",
+              "nia": "La IA es rapidísima con los números… y a veces se equivoca con total seguridad. Hoy aprendes a sacarle provecho sin que te engañe.",
               "plan": [
-                "Elige cómo pedirlo.",
                 "Compara dos respuestas.",
+                "Elige cómo pedirlo.",
                 "Decide en tus casos.",
                 "Encuentra el error.",
                 "Une lo que ves con lo que haces.",
@@ -150,30 +149,9 @@
               "id": "chatgpt-m1-s1"
             },
             {
-              "type": "quiz",
-              "title": "Las cuentas del viaje",
-              "question": "Vuelves de un viaje con dos amistades. Tú pagaste el hotel, Sara la gasolina y Leo las comidas. ¿Qué prompt te deja saber, sin dudas, quién le debe a quién?",
-              "options": [
-                "«Hotel $600.000, gasolina $180.000 y comidas $270.000. Somos 3 en total. Divide el total entre todos y muéstrame la cuenta.»",
-                "«Somos 3 y en el viaje gastamos $1.050.000 en total. ¿Quién le debe a quién? Muestra el cálculo.»",
-                "«Hotel $600.000 (yo), gasolina $180.000 (Sara), comidas $270.000 (Leo). ¿Quién le debe a quién?»",
-                "«Hotel $600.000 (yo), gasolina $180.000 (Sara), comidas $270.000 (Leo). ¿Quién le debe a quién? Muestra el cálculo.»"
-              ],
-              "correctIndex": 3,
-              "explanation": "¡Exacto! Quién pagó qué, cuánto, y el cálculo a la vista. Resultado: Sara te debe $170.000 y Leo $80.000… y puedes comprobarlo.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "Falta quién pagó cada cosa: te dirá «$350.000 cada uno», pero no quién le paga a quién.",
-                "Con el total no basta: sin saber quién pagó cada cosa, no puede saber quién debe.",
-                "Tiene todos los datos, pero no pide el cálculo: si se equivoca, no podrás darte cuenta.",
-                null
-              ],
-              "id": "chatgpt-m1-s2"
-            },
-            {
               "type": "text",
               "title": "Tu factura, con y sin datos",
-              "content": "Te llega la factura del celular más cara que de costumbre. Mira la diferencia entre preguntar sin datos y pegar el detalle.",
+              "content": "Te llega la factura del celular más cara que de costumbre. Mira la diferencia entre preguntar sin datos y mandarle una foto de la factura: la IA lee los números por ti.",
               "chats": [
                 {
                   "tool": "ChatGPT",
@@ -195,18 +173,39 @@
                   "messages": [
                     {
                       "role": "user",
-                      "text": "Mi plan es de $70.000 y me cobraron $95.000. Detalle: plan $70.000 · servicio de contenidos $15.000 · llamadas fuera del plan $10.000. ¿Qué me cobraron de más?"
+                      "text": "[Foto de tu factura] Mi plan es de $70.000. ¿Qué me cobraron de más? Muéstrame el cálculo."
                     },
                     {
                       "role": "ai",
                       "text": "Te cobraron $25.000 más que tu plan:\n• $15.000 por un servicio de contenidos.\n• $10.000 por llamadas fuera del plan.\nSi no contrataste ese servicio, puedes pedir que lo cancelen y te devuelvan el cobro."
                     }
                   ],
-                  "label": "Con tus datos",
+                  "label": "Con la foto de tu factura",
                   "tone": "strong"
                 }
               ],
               "id": "chatgpt-m1-s3"
+            },
+            {
+              "type": "quiz",
+              "title": "Las cuentas del viaje",
+              "question": "Vuelves de un viaje con dos amistades. Tú pagaste el hotel, Sara la gasolina y Leo las comidas. ¿Qué prompt te deja saber, sin dudas, quién le debe a quién?",
+              "options": [
+                "«Hotel $600.000, gasolina $180.000 y comidas $270.000. Somos 3 en total. Divide el total entre todos y muéstrame la cuenta.»",
+                "«Somos 3 y en el viaje gastamos $1.050.000 en total. ¿Quién le debe a quién? Muestra el cálculo.»",
+                "«Hotel $600.000 (yo), gasolina $180.000 (Sara), comidas $270.000 (Leo). ¿Quién le debe a quién?»",
+                "«Hotel $600.000 (yo), gasolina $180.000 (Sara), comidas $270.000 (Leo). ¿Quién le debe a quién? Muestra el cálculo.»"
+              ],
+              "correctIndex": 3,
+              "explanation": "¡Exacto! Quién pagó qué, cuánto, y el cálculo a la vista. Resultado: Sara te debe $170.000 y Leo $80.000… y puedes comprobarlo.",
+              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
+              "optionHints": [
+                "Falta quién pagó cada cosa: te dirá «$350.000 cada uno», pero no quién le paga a quién.",
+                "Con el total no basta: sin saber quién pagó cada cosa, no puede saber quién debe.",
+                "Tiene todos los datos, pero no pide el cálculo: si se equivoca, no podrás darte cuenta.",
+                null
+              ],
+              "id": "chatgpt-m1-s2"
             },
             {
               "type": "text",
@@ -255,7 +254,7 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te la cuela?",
+              "title": "¿Te quiere engañar?",
               "question": "Le preguntaste si te conviene pagar el televisor a cuotas. Una frase tiene un error de cálculo. Tócala.",
               "options": [
                 "De contado pagas $1.800.000.",
@@ -335,7 +334,7 @@
                 "ideas",
                 "resuma"
               ],
-              "explanation": "¡Eso es! Con esta regla, la IA te ayuda a decidir sin colarte un error.",
+              "explanation": "¡Eso es! Con esta regla, la IA te ayuda a decidir sin que se te pase un error.",
               "niaHint": "Piensa en lo que le das, lo que le pides y lo que preguntas. ¡Inténtalo otra vez!",
               "id": "chatgpt-m1-s7"
             },
@@ -404,7 +403,7 @@
                 }
               ],
               "suggestion": [
-                "Te propongo: «Gano $2.500.000. Pago $900.000 de arriendo y unos $1.000.000 en gastos. Quiero ahorrar $300.000. ¿Me alcanza? Muéstrame el cálculo.»",
+                "Te propongo: «Gano $2.500.000. Pago $900.000 de alquiler y unos $1.000.000 en gastos. Quiero ahorrar $300.000. ¿Me alcanza? Muéstrame el cálculo.»",
                 "¡Ahora inténtalo tú con algo de tu vida! Usa mi sugerencia como inspiración."
               ],
               "replies": {
@@ -455,8 +454,6 @@
                   "Pedir que piense y muestre el cálculo.",
                   "Detectar un error antes de decidir."
                 ],
-                "badge": "Mente estratégica",
-                "badgeText": "Reconocimiento por decidir con números usando la IA.",
                 "message": "**Próxima misión:** investigarás con fuentes lo que necesitas saber.",
                 "button": "Continuar mi ruta"
               },
@@ -503,17 +500,16 @@
                 },
                 {
                   "tag": "03 · REVÍSALO",
-                  "title": "No te la cueles",
-                  "text": "Un número raro se pregunta."
+                  "title": "Que no te engañe",
+                  "text": "Si un número te parece raro, pregúntale."
                 }
               ],
               "level": "Descubrir",
               "objective": "Usar la IA para decidir con tus números: dar los datos, pedir el cálculo y revisarlo.",
-              "nia": "La IA es rapidísima con los números… y a veces se equivoca con total seguridad. Hoy aprendes a sacarle provecho sin que te la cuele.",
-              "badge": "Mente estratégica",
+              "nia": "La IA es rapidísima con los números… y a veces se equivoca con total seguridad. Hoy aprendes a sacarle provecho sin que te engañe.",
               "plan": [
-                "Elige cómo pedirlo.",
                 "Compara dos respuestas.",
+                "Elige cómo pedirlo.",
                 "Decide en tus casos.",
                 "Encuentra el error.",
                 "Une lo que ves con lo que haces.",
@@ -523,30 +519,9 @@
               "id": "chatgpt-m1-s1"
             },
             {
-              "type": "quiz",
-              "title": "Las cuentas del viaje",
-              "question": "Vuelves de un viaje con dos amistades. Tú pagaste el hotel, Sara la gasolina y Leo las comidas. ¿Qué prompt te deja saber, sin dudas, quién le debe a quién?",
-              "options": [
-                "«Hotel $600.000, gasolina $180.000 y comidas $270.000. Somos 3 en total. Divide el total entre todos y muéstrame la cuenta.»",
-                "«Somos 3 y en el viaje gastamos $1.050.000 en total. ¿Quién le debe a quién? Muestra el cálculo.»",
-                "«Hotel $600.000 (yo), gasolina $180.000 (Sara), comidas $270.000 (Leo). ¿Quién le debe a quién?»",
-                "«Hotel $600.000 (yo), gasolina $180.000 (Sara), comidas $270.000 (Leo). ¿Quién le debe a quién? Muestra el cálculo.»"
-              ],
-              "correctIndex": 3,
-              "explanation": "¡Exacto! Quién pagó qué, cuánto, y el cálculo a la vista. Resultado: Sara te debe $170.000 y Leo $80.000… y puedes comprobarlo.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "Falta quién pagó cada cosa: te dirá «$350.000 cada uno», pero no quién le paga a quién.",
-                "Con el total no basta: sin saber quién pagó cada cosa, no puede saber quién debe.",
-                "Tiene todos los datos, pero no pide el cálculo: si se equivoca, no podrás darte cuenta.",
-                null
-              ],
-              "id": "chatgpt-m1-s2"
-            },
-            {
               "type": "text",
               "title": "Tu factura, con y sin datos",
-              "content": "Te llega la factura del celular más cara que de costumbre. Mira la diferencia entre preguntar sin datos y pegar el detalle.",
+              "content": "Te llega la factura del celular más cara que de costumbre. Mira la diferencia entre preguntar sin datos y mandarle una foto de la factura: la IA lee los números por ti.",
               "chats": [
                 {
                   "tool": "ChatGPT",
@@ -568,18 +543,39 @@
                   "messages": [
                     {
                       "role": "user",
-                      "text": "Mi plan es de $70.000 y me cobraron $95.000. Detalle: plan $70.000 · servicio de contenidos $15.000 · llamadas fuera del plan $10.000. ¿Qué me cobraron de más?"
+                      "text": "[Foto de tu factura] Mi plan es de $70.000. ¿Qué me cobraron de más? Muéstrame el cálculo."
                     },
                     {
                       "role": "ai",
                       "text": "Te cobraron $25.000 más que tu plan:\n• $15.000 por un servicio de contenidos.\n• $10.000 por llamadas fuera del plan.\nSi no contrataste ese servicio, puedes pedir que lo cancelen y te devuelvan el cobro."
                     }
                   ],
-                  "label": "Con tus datos",
+                  "label": "Con la foto de tu factura",
                   "tone": "strong"
                 }
               ],
               "id": "chatgpt-m1-s3"
+            },
+            {
+              "type": "quiz",
+              "title": "Las cuentas del viaje",
+              "question": "Vuelves de un viaje con dos amistades. Tú pagaste el hotel, Sara la gasolina y Leo las comidas. ¿Qué prompt te deja saber, sin dudas, quién le debe a quién?",
+              "options": [
+                "«Hotel $600.000, gasolina $180.000 y comidas $270.000. Somos 3 en total. Divide el total entre todos y muéstrame la cuenta.»",
+                "«Somos 3 y en el viaje gastamos $1.050.000 en total. ¿Quién le debe a quién? Muestra el cálculo.»",
+                "«Hotel $600.000 (yo), gasolina $180.000 (Sara), comidas $270.000 (Leo). ¿Quién le debe a quién?»",
+                "«Hotel $600.000 (yo), gasolina $180.000 (Sara), comidas $270.000 (Leo). ¿Quién le debe a quién? Muestra el cálculo.»"
+              ],
+              "correctIndex": 3,
+              "explanation": "¡Exacto! Quién pagó qué, cuánto, y el cálculo a la vista. Resultado: Sara te debe $170.000 y Leo $80.000… y puedes comprobarlo.",
+              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
+              "optionHints": [
+                "Falta quién pagó cada cosa: te dirá «$350.000 cada uno», pero no quién le paga a quién.",
+                "Con el total no basta: sin saber quién pagó cada cosa, no puede saber quién debe.",
+                "Tiene todos los datos, pero no pide el cálculo: si se equivoca, no podrás darte cuenta.",
+                null
+              ],
+              "id": "chatgpt-m1-s2"
             },
             {
               "type": "text",
@@ -628,7 +624,7 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te la cuela?",
+              "title": "¿Te quiere engañar?",
               "question": "Le preguntaste si te conviene pagar el televisor a cuotas. Una frase tiene un error de cálculo. Tócala.",
               "options": [
                 "De contado pagas $1.800.000.",
@@ -708,7 +704,7 @@
                 "ideas",
                 "resuma"
               ],
-              "explanation": "¡Eso es! Con esta regla, la IA te ayuda a decidir sin colarte un error.",
+              "explanation": "¡Eso es! Con esta regla, la IA te ayuda a decidir sin que se te pase un error.",
               "niaHint": "Piensa en lo que le das, lo que le pides y lo que preguntas. ¡Inténtalo otra vez!",
               "id": "chatgpt-m1-s7"
             },
@@ -777,7 +773,7 @@
                 }
               ],
               "suggestion": [
-                "Te propongo: «Gano $2.500.000. Pago $900.000 de arriendo y unos $1.000.000 en gastos. Quiero ahorrar $300.000. ¿Me alcanza? Muéstrame el cálculo.»",
+                "Te propongo: «Gano $2.500.000. Pago $900.000 de alquiler y unos $1.000.000 en gastos. Quiero ahorrar $300.000. ¿Me alcanza? Muéstrame el cálculo.»",
                 "¡Ahora inténtalo tú con algo de tu vida! Usa mi sugerencia como inspiración."
               ],
               "replies": {
@@ -828,8 +824,6 @@
                   "Pedir que piense y muestre el cálculo.",
                   "Detectar un error antes de decidir."
                 ],
-                "badge": "Mente estratégica",
-                "badgeText": "Reconocimiento por decidir con números usando la IA.",
                 "message": "**Próxima misión:** investigarás con fuentes lo que necesitas saber.",
                 "button": "Continuar mi ruta"
               },
@@ -876,17 +870,16 @@
                 },
                 {
                   "tag": "03 · REVÍSALO",
-                  "title": "No te la cueles",
-                  "text": "Un número raro se pregunta."
+                  "title": "Que no te engañe",
+                  "text": "Si un número te parece raro, pregúntale."
                 }
               ],
               "level": "Descubrir",
               "objective": "Usar la IA para decidir con tus números: dar los datos, pedir el cálculo y revisarlo.",
-              "nia": "La IA es rapidísima con los números… y a veces se equivoca con total seguridad. Hoy aprendes a sacarle provecho sin que te la cuele.",
-              "badge": "Mente estratégica",
+              "nia": "La IA es rapidísima con los números… y a veces se equivoca con total seguridad. Hoy aprendes a sacarle provecho sin que te engañe.",
               "plan": [
-                "Elige cómo pedirlo.",
                 "Compara dos respuestas.",
+                "Elige cómo pedirlo.",
                 "Decide en tus casos.",
                 "Encuentra el error.",
                 "Une lo que ves con lo que haces.",
@@ -896,30 +889,9 @@
               "id": "chatgpt-m1-s1"
             },
             {
-              "type": "quiz",
-              "title": "Las cuentas del viaje",
-              "question": "Vuelves de un viaje con dos amistades. Tú pagaste el hotel, Sara la gasolina y Leo las comidas. ¿Qué prompt te deja saber, sin dudas, quién le debe a quién?",
-              "options": [
-                "«Hotel $600.000, gasolina $180.000 y comidas $270.000. Somos 3 en total. Divide el total entre todos y muéstrame la cuenta.»",
-                "«Somos 3 y en el viaje gastamos $1.050.000 en total. ¿Quién le debe a quién? Muestra el cálculo.»",
-                "«Hotel $600.000 (yo), gasolina $180.000 (Sara), comidas $270.000 (Leo). ¿Quién le debe a quién?»",
-                "«Hotel $600.000 (yo), gasolina $180.000 (Sara), comidas $270.000 (Leo). ¿Quién le debe a quién? Muestra el cálculo.»"
-              ],
-              "correctIndex": 3,
-              "explanation": "¡Exacto! Quién pagó qué, cuánto, y el cálculo a la vista. Resultado: Sara te debe $170.000 y Leo $80.000… y puedes comprobarlo.",
-              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
-              "optionHints": [
-                "Falta quién pagó cada cosa: te dirá «$350.000 cada uno», pero no quién le paga a quién.",
-                "Con el total no basta: sin saber quién pagó cada cosa, no puede saber quién debe.",
-                "Tiene todos los datos, pero no pide el cálculo: si se equivoca, no podrás darte cuenta.",
-                null
-              ],
-              "id": "chatgpt-m1-s2"
-            },
-            {
               "type": "text",
               "title": "Tu factura, con y sin datos",
-              "content": "Te llega la factura del celular más cara que de costumbre. Mira la diferencia entre preguntar sin datos y pegar el detalle.",
+              "content": "Te llega la factura del celular más cara que de costumbre. Mira la diferencia entre preguntar sin datos y mandarle una foto de la factura: la IA lee los números por ti.",
               "chats": [
                 {
                   "tool": "ChatGPT",
@@ -941,18 +913,39 @@
                   "messages": [
                     {
                       "role": "user",
-                      "text": "Mi plan es de $70.000 y me cobraron $95.000. Detalle: plan $70.000 · servicio de contenidos $15.000 · llamadas fuera del plan $10.000. ¿Qué me cobraron de más?"
+                      "text": "[Foto de tu factura] Mi plan es de $70.000. ¿Qué me cobraron de más? Muéstrame el cálculo."
                     },
                     {
                       "role": "ai",
                       "text": "Te cobraron $25.000 más que tu plan:\n• $15.000 por un servicio de contenidos.\n• $10.000 por llamadas fuera del plan.\nSi no contrataste ese servicio, puedes pedir que lo cancelen y te devuelvan el cobro."
                     }
                   ],
-                  "label": "Con tus datos",
+                  "label": "Con la foto de tu factura",
                   "tone": "strong"
                 }
               ],
               "id": "chatgpt-m1-s3"
+            },
+            {
+              "type": "quiz",
+              "title": "Las cuentas del viaje",
+              "question": "Vuelves de un viaje con dos amistades. Tú pagaste el hotel, Sara la gasolina y Leo las comidas. ¿Qué prompt te deja saber, sin dudas, quién le debe a quién?",
+              "options": [
+                "«Hotel $600.000, gasolina $180.000 y comidas $270.000. Somos 3 en total. Divide el total entre todos y muéstrame la cuenta.»",
+                "«Somos 3 y en el viaje gastamos $1.050.000 en total. ¿Quién le debe a quién? Muestra el cálculo.»",
+                "«Hotel $600.000 (yo), gasolina $180.000 (Sara), comidas $270.000 (Leo). ¿Quién le debe a quién?»",
+                "«Hotel $600.000 (yo), gasolina $180.000 (Sara), comidas $270.000 (Leo). ¿Quién le debe a quién? Muestra el cálculo.»"
+              ],
+              "correctIndex": 3,
+              "explanation": "¡Exacto! Quién pagó qué, cuánto, y el cálculo a la vista. Resultado: Sara te debe $170.000 y Leo $80.000… y puedes comprobarlo.",
+              "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
+              "optionHints": [
+                "Falta quién pagó cada cosa: te dirá «$350.000 cada uno», pero no quién le paga a quién.",
+                "Con el total no basta: sin saber quién pagó cada cosa, no puede saber quién debe.",
+                "Tiene todos los datos, pero no pide el cálculo: si se equivoca, no podrás darte cuenta.",
+                null
+              ],
+              "id": "chatgpt-m1-s2"
             },
             {
               "type": "text",
@@ -1001,7 +994,7 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te la cuela?",
+              "title": "¿Te quiere engañar?",
               "question": "Le preguntaste si te conviene pagar el televisor a cuotas. Una frase tiene un error de cálculo. Tócala.",
               "options": [
                 "De contado pagas $1.800.000.",
@@ -1081,7 +1074,7 @@
                 "ideas",
                 "resuma"
               ],
-              "explanation": "¡Eso es! Con esta regla, la IA te ayuda a decidir sin colarte un error.",
+              "explanation": "¡Eso es! Con esta regla, la IA te ayuda a decidir sin que se te pase un error.",
               "niaHint": "Piensa en lo que le das, lo que le pides y lo que preguntas. ¡Inténtalo otra vez!",
               "id": "chatgpt-m1-s7"
             },
@@ -1150,7 +1143,7 @@
                 }
               ],
               "suggestion": [
-                "Te propongo: «Gano $2.500.000. Pago $900.000 de arriendo y unos $1.000.000 en gastos. Quiero ahorrar $300.000. ¿Me alcanza? Muéstrame el cálculo.»",
+                "Te propongo: «Gano $2.500.000. Pago $900.000 de alquiler y unos $1.000.000 en gastos. Quiero ahorrar $300.000. ¿Me alcanza? Muéstrame el cálculo.»",
                 "¡Ahora inténtalo tú con algo de tu vida! Usa mi sugerencia como inspiración."
               ],
               "replies": {
@@ -1201,8 +1194,6 @@
                   "Pedir que piense y muestre el cálculo.",
                   "Detectar un error antes de decidir."
                 ],
-                "badge": "Mente estratégica",
-                "badgeText": "Reconocimiento por decidir con números usando la IA.",
                 "message": "**Próxima misión:** investigarás con fuentes lo que necesitas saber.",
                 "button": "Continuar mi ruta"
               },
@@ -1261,7 +1252,6 @@
               "level": "Descubrir",
               "objective": "Buscar información actual con fuentes y juzgar si una fuente es fiable.",
               "nia": "La IA puede leer cien páginas por ti. Lo que no puede hacer por ti es decidir en cuál confiar: eso lo aprendes hoy.",
-              "badge": "Detective digital",
               "plan": [
                 "Elige cómo pedirlo.",
                 "Compara dos búsquedas.",
@@ -1379,7 +1369,7 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te la cuela?",
+              "title": "¿Te quiere engañar?",
               "question": "Le pediste comparar dos celulares con fuentes. Una frase no tiene de dónde agarrarse. Tócala.",
               "options": [
                 "El modelo A tiene mejor batería, según la ficha técnica del fabricante.",
@@ -1581,8 +1571,6 @@
                   "Elegir entre buscar e investigar a fondo.",
                   "Juzgar si una fuente es fiable."
                 ],
-                "badge": "Detective digital",
-                "badgeText": "Reconocimiento por investigar con fuentes usando la IA.",
                 "message": "**Próxima misión:** la IA aprenderá quién eres para no tener que repetírselo.",
                 "button": "Continuar mi ruta"
               },
@@ -1635,7 +1623,6 @@
               "level": "Descubrir",
               "objective": "Buscar información actual con fuentes y juzgar si una fuente es fiable.",
               "nia": "La IA puede leer cien páginas por ti. Lo que no puede hacer por ti es decidir en cuál confiar: eso lo aprendes hoy.",
-              "badge": "Detective digital",
               "plan": [
                 "Elige cómo pedirlo.",
                 "Compara dos búsquedas.",
@@ -1753,7 +1740,7 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te la cuela?",
+              "title": "¿Te quiere engañar?",
               "question": "Le pediste comparar dos celulares con fuentes. Una frase no tiene de dónde agarrarse. Tócala.",
               "options": [
                 "El modelo A tiene mejor batería, según la ficha técnica del fabricante.",
@@ -1955,8 +1942,6 @@
                   "Elegir entre buscar e investigar a fondo.",
                   "Juzgar si una fuente es fiable."
                 ],
-                "badge": "Detective digital",
-                "badgeText": "Reconocimiento por investigar con fuentes usando la IA.",
                 "message": "**Próxima misión:** la IA aprenderá quién eres para no tener que repetírselo.",
                 "button": "Continuar mi ruta"
               },
@@ -2009,7 +1994,6 @@
               "level": "Descubrir",
               "objective": "Buscar información actual con fuentes y juzgar si una fuente es fiable.",
               "nia": "La IA puede leer cien páginas por ti. Lo que no puede hacer por ti es decidir en cuál confiar: eso lo aprendes hoy.",
-              "badge": "Detective digital",
               "plan": [
                 "Elige cómo pedirlo.",
                 "Compara dos búsquedas.",
@@ -2127,7 +2111,7 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te la cuela?",
+              "title": "¿Te quiere engañar?",
               "question": "Le pediste comparar dos celulares con fuentes. Una frase no tiene de dónde agarrarse. Tócala.",
               "options": [
                 "El modelo A tiene mejor batería, según la ficha técnica del fabricante.",
@@ -2329,8 +2313,6 @@
                   "Elegir entre buscar e investigar a fondo.",
                   "Juzgar si una fuente es fiable."
                 ],
-                "badge": "Detective digital",
-                "badgeText": "Reconocimiento por investigar con fuentes usando la IA.",
                 "message": "**Próxima misión:** la IA aprenderá quién eres para no tener que repetírselo.",
                 "button": "Continuar mi ruta"
               },
@@ -2390,7 +2372,6 @@
               "level": "Practicar",
               "objective": "Usar la memoria y los Proyectos para que la IA trabaje a tu manera.",
               "nia": "Imagina no tener que presentarte en cada conversación. Hoy lo consigues.",
-              "badge": "Me conoce",
               "plan": [
                 "Elige qué hacer.",
                 "Mira un Proyecto en acción.",
@@ -2544,16 +2525,16 @@
               "type": "fill_blanks",
               "title": "Que te conozca",
               "instruction": "Completa la frase.",
-              "sentence": "Lo que vale para todo, se lo pido a la ___. Lo de un mismo tema, lo reúno en un ___. Y si algo cambió, le pido que lo ___.",
+              "sentence": "Lo que vale para todo, le pido que lo guarde en su ___. Lo de un mismo tema, lo reúno en un ___. Y si algo cambió, le pido que lo ___.",
               "answers": [
                 "memoria",
                 "Proyecto",
-                "olvide"
+                "actualice"
               ],
               "options": [
                 "memoria",
                 "Proyecto",
-                "olvide",
+                "actualice",
                 "chat temporal",
                 "repita"
               ],
@@ -2677,8 +2658,6 @@
                   "Organizar Proyectos por tema.",
                   "Corregir lo que recuerda o no guardar nada."
                 ],
-                "badge": "Me conoce",
-                "badgeText": "Reconocimiento por usar la memoria y los Proyectos de la IA.",
                 "message": "**Próxima misión:** dejarás tus imágenes a tu medida.",
                 "button": "Continuar mi ruta"
               },
@@ -2731,7 +2710,6 @@
               "level": "Practicar",
               "objective": "Usar la memoria y los Proyectos para que la IA trabaje a tu manera.",
               "nia": "Imagina no tener que presentarte en cada conversación. Hoy lo consigues.",
-              "badge": "Me conoce",
               "plan": [
                 "Elige qué hacer.",
                 "Mira un Proyecto en acción.",
@@ -2885,16 +2863,16 @@
               "type": "fill_blanks",
               "title": "Que te conozca",
               "instruction": "Completa la frase.",
-              "sentence": "Lo que vale para todo, se lo pido a la ___. Lo de un mismo tema, lo reúno en un ___. Y si algo cambió, le pido que lo ___.",
+              "sentence": "Lo que vale para todo, le pido que lo guarde en su ___. Lo de un mismo tema, lo reúno en un ___. Y si algo cambió, le pido que lo ___.",
               "answers": [
                 "memoria",
                 "Proyecto",
-                "olvide"
+                "actualice"
               ],
               "options": [
                 "memoria",
                 "Proyecto",
-                "olvide",
+                "actualice",
                 "chat temporal",
                 "repita"
               ],
@@ -3018,8 +2996,6 @@
                   "Organizar Proyectos por tema.",
                   "Corregir lo que recuerda o no guardar nada."
                 ],
-                "badge": "Me conoce",
-                "badgeText": "Reconocimiento por usar la memoria y los Proyectos de la IA.",
                 "message": "**Próxima misión:** dejarás tus imágenes a tu medida.",
                 "button": "Continuar mi ruta"
               },
@@ -3072,7 +3048,6 @@
               "level": "Practicar",
               "objective": "Usar la memoria y los Proyectos para que la IA trabaje a tu manera.",
               "nia": "Imagina no tener que presentarte en cada conversación. Hoy lo consigues.",
-              "badge": "Me conoce",
               "plan": [
                 "Elige qué hacer.",
                 "Mira un Proyecto en acción.",
@@ -3226,16 +3201,16 @@
               "type": "fill_blanks",
               "title": "Que te conozca",
               "instruction": "Completa la frase.",
-              "sentence": "Lo que vale para todo, se lo pido a la ___. Lo de un mismo tema, lo reúno en un ___. Y si algo cambió, le pido que lo ___.",
+              "sentence": "Lo que vale para todo, le pido que lo guarde en su ___. Lo de un mismo tema, lo reúno en un ___. Y si algo cambió, le pido que lo ___.",
               "answers": [
                 "memoria",
                 "Proyecto",
-                "olvide"
+                "actualice"
               ],
               "options": [
                 "memoria",
                 "Proyecto",
-                "olvide",
+                "actualice",
                 "chat temporal",
                 "repita"
               ],
@@ -3359,8 +3334,6 @@
                   "Organizar Proyectos por tema.",
                   "Corregir lo que recuerda o no guardar nada."
                 ],
-                "badge": "Me conoce",
-                "badgeText": "Reconocimiento por usar la memoria y los Proyectos de la IA.",
                 "message": "**Próxima misión:** dejarás tus imágenes a tu medida.",
                 "button": "Continuar mi ruta"
               },
@@ -3420,7 +3393,6 @@
               "level": "Practicar",
               "objective": "Editar tus fotos, mantener un estilo y poner texto en imágenes con la IA.",
               "nia": "El truco de la edición es decir lo que cambia… y también lo que se queda igual.",
-              "badge": "Imagen a medida",
               "plan": [
                 "Elige cómo pedir el cambio.",
                 "Mira tu foto editada.",
@@ -3729,8 +3701,6 @@
                   "Mantener un estilo en varias imágenes.",
                   "Poner texto y revisarlo."
                 ],
-                "badge": "Imagen a medida",
-                "badgeText": "Reconocimiento por editar y crear imágenes a medida con la IA.",
                 "message": "**Próxima misión:** crearás contenido para tus redes que suene a ti.",
                 "button": "Continuar mi ruta"
               },
@@ -3783,7 +3753,6 @@
               "level": "Practicar",
               "objective": "Editar tus fotos, mantener un estilo y poner texto en imágenes con la IA.",
               "nia": "El truco de la edición es decir lo que cambia… y también lo que se queda igual.",
-              "badge": "Imagen a medida",
               "plan": [
                 "Elige cómo pedir el cambio.",
                 "Mira tu foto editada.",
@@ -4092,8 +4061,6 @@
                   "Mantener un estilo en varias imágenes.",
                   "Poner texto y revisarlo."
                 ],
-                "badge": "Imagen a medida",
-                "badgeText": "Reconocimiento por editar y crear imágenes a medida con la IA.",
                 "message": "**Próxima misión:** crearás contenido para tus redes que suene a ti.",
                 "button": "Continuar mi ruta"
               },
@@ -4146,7 +4113,6 @@
               "level": "Practicar",
               "objective": "Editar tus fotos, mantener un estilo y poner texto en imágenes con la IA.",
               "nia": "El truco de la edición es decir lo que cambia… y también lo que se queda igual.",
-              "badge": "Imagen a medida",
               "plan": [
                 "Elige cómo pedir el cambio.",
                 "Mira tu foto editada.",
@@ -4455,8 +4421,6 @@
                   "Mantener un estilo en varias imágenes.",
                   "Poner texto y revisarlo."
                 ],
-                "badge": "Imagen a medida",
-                "badgeText": "Reconocimiento por editar y crear imágenes a medida con la IA.",
                 "message": "**Próxima misión:** crearás contenido para tus redes que suene a ti.",
                 "button": "Continuar mi ruta"
               },
@@ -4510,13 +4474,12 @@
                 {
                   "tag": "03 · ADAPTA",
                   "title": "A cada formato",
-                  "text": "Vídeo, carrusel o historia."
+                  "text": "Video, carrusel o historia."
                 }
               ],
               "level": "Crear",
               "objective": "Planear y escribir contenido para tus redes con tu propia voz.",
               "nia": "La IA escribe muy bien… como cualquiera. Hoy le enseñas a escribir como tú.",
-              "badge": "Voz en redes",
               "plan": [
                 "Elige qué hacer.",
                 "Mira la diferencia.",
@@ -4643,9 +4606,9 @@
                 "done": "Ya pides cada pieza en su formato.",
                 "left": [
                   {
-                    "text": "Un vídeo corto",
+                    "text": "Un video corto",
                     "ok": "Un guion de 30 segundos con tiempos.",
-                    "why": "El vídeo necesita guion."
+                    "why": "El video necesita guion."
                   },
                   {
                     "text": "Un carrusel",
@@ -4681,7 +4644,7 @@
               "type": "fill_blanks",
               "title": "Tu semana de contenido",
               "instruction": "Completa la frase.",
-              "sentence": "Le doy mis ___ de ejemplo, le digo a quién le ___, le pido un calendario con día, tema y ___, y el ___ de los vídeos.",
+              "sentence": "Le doy mis ___ de ejemplo, le digo a quién le ___, le pido un calendario con día, tema y ___ (video, foto o texto), y el ___ de los videos.",
               "answers": [
                 "textos",
                 "hablo",
@@ -4693,7 +4656,7 @@
                 "hablo",
                 "formato",
                 "guion",
-                "fecha",
+                "precio",
                 "resumen"
               ],
               "explanation": "¡Muy bien! Así sale una semana que suena a ti.",
@@ -4725,7 +4688,7 @@
                   "options": [
                     "5 publicaciones para esta semana",
                     "un calendario de 2 semanas",
-                    "10 ideas de vídeos cortos"
+                    "10 ideas de videos cortos"
                   ]
                 },
                 {
@@ -4739,7 +4702,7 @@
                 {
                   "label": "Extra",
                   "options": [
-                    "el guion de un vídeo de 30 segundos",
+                    "el guion de un video de 30 segundos",
                     "una pregunta para historias",
                     "los textos listos para copiar"
                   ]
@@ -4749,7 +4712,7 @@
                 "un emprendimiento de velas",
                 "5 publicaciones para esta semana",
                 "mamás y papás que trabajan",
-                "el guion de un vídeo de 30 segundos"
+                "el guion de un video de 30 segundos"
               ],
               "explanation": "¡Tu semana está en marcha, con tu voz!",
               "niaHint": "Elige una opción en cada grupo.",
@@ -4774,7 +4737,7 @@
                 }
               ],
               "suggestion": [
-                "Te propongo: «Doy clases de yoga. Así escribo: “Respira. El lunes también pasa.” Hazme 5 publicaciones para esta semana con ese estilo cercano y el guion de un vídeo de 30 segundos.»",
+                "Te propongo: «Doy clases de yoga. Así escribo: “Respira. El lunes también pasa.” Hazme 5 publicaciones para esta semana con ese estilo cercano y el guion de un video de 30 segundos.»",
                 "¡Ahora inténtalo tú con algo de tu vida! Usa mi sugerencia como inspiración."
               ],
               "replies": {
@@ -4809,7 +4772,7 @@
               "answer": {
                 "tool": "ChatGPT",
                 "label": "Así podría responderte ChatGPT",
-                "text": "Lunes · Respira 1 minuto · Vídeo corto.\nMiércoles · 3 posturas para la espalda · Carrusel.\nViernes · Tu clase por dentro · Historia.\nGuion (30 s): 0-5 s saludo · 5-25 s ejercicio · 25-30 s invitación a la clase."
+                "text": "Lunes · Respira 1 minuto · Video corto.\nMiércoles · 3 posturas para la espalda · Carrusel.\nViernes · Tu clase por dentro · Historia.\nGuion (30 s): 0-5 s saludo · 5-25 s ejercicio · 25-30 s invitación a la clase."
               },
               "id": "chatgpt-m5-s9"
             },
@@ -4825,8 +4788,6 @@
                   "Planear un calendario.",
                   "Pedir cada pieza en su formato."
                 ],
-                "badge": "Voz en redes",
-                "badgeText": "Reconocimiento por crear contenido con tu voz usando la IA.",
                 "message": "**Próxima misión:** mejorarás tus propios textos sin que dejen de sonar a ti.",
                 "button": "Continuar mi ruta"
               },
@@ -4873,13 +4834,12 @@
                 {
                   "tag": "03 · ADAPTA",
                   "title": "A cada formato",
-                  "text": "Vídeo, carrusel o historia."
+                  "text": "Video, carrusel o historia."
                 }
               ],
               "level": "Crear",
               "objective": "Planear y escribir contenido para tus redes con tu propia voz.",
               "nia": "La IA escribe muy bien… como cualquiera. Hoy le enseñas a escribir como tú.",
-              "badge": "Voz en redes",
               "plan": [
                 "Elige qué hacer.",
                 "Mira la diferencia.",
@@ -5006,9 +4966,9 @@
                 "done": "Ya pides cada pieza en su formato.",
                 "left": [
                   {
-                    "text": "Un vídeo corto",
+                    "text": "Un video corto",
                     "ok": "Un guion de 30 segundos con tiempos.",
-                    "why": "El vídeo necesita guion."
+                    "why": "El video necesita guion."
                   },
                   {
                     "text": "Un carrusel",
@@ -5044,7 +5004,7 @@
               "type": "fill_blanks",
               "title": "Tu semana de contenido",
               "instruction": "Completa la frase.",
-              "sentence": "Le doy mis ___ de ejemplo, le digo a quién le ___, le pido un calendario con día, tema y ___, y el ___ de los vídeos.",
+              "sentence": "Le doy mis ___ de ejemplo, le digo a quién le ___, le pido un calendario con día, tema y ___ (video, foto o texto), y el ___ de los videos.",
               "answers": [
                 "textos",
                 "hablo",
@@ -5056,7 +5016,7 @@
                 "hablo",
                 "formato",
                 "guion",
-                "fecha",
+                "precio",
                 "resumen"
               ],
               "explanation": "¡Muy bien! Así sale una semana que suena a ti.",
@@ -5088,7 +5048,7 @@
                   "options": [
                     "5 publicaciones para esta semana",
                     "un calendario de 2 semanas",
-                    "10 ideas de vídeos cortos"
+                    "10 ideas de videos cortos"
                   ]
                 },
                 {
@@ -5102,7 +5062,7 @@
                 {
                   "label": "Extra",
                   "options": [
-                    "el guion de un vídeo de 30 segundos",
+                    "el guion de un video de 30 segundos",
                     "una pregunta para historias",
                     "los textos listos para copiar"
                   ]
@@ -5112,7 +5072,7 @@
                 "un emprendimiento de velas",
                 "5 publicaciones para esta semana",
                 "mamás y papás que trabajan",
-                "el guion de un vídeo de 30 segundos"
+                "el guion de un video de 30 segundos"
               ],
               "explanation": "¡Tu semana está en marcha, con tu voz!",
               "niaHint": "Elige una opción en cada grupo.",
@@ -5137,7 +5097,7 @@
                 }
               ],
               "suggestion": [
-                "Te propongo: «Doy clases de yoga. Así escribo: “Respira. El lunes también pasa.” Hazme 5 publicaciones para esta semana con ese estilo cercano y el guion de un vídeo de 30 segundos.»",
+                "Te propongo: «Doy clases de yoga. Así escribo: “Respira. El lunes también pasa.” Hazme 5 publicaciones para esta semana con ese estilo cercano y el guion de un video de 30 segundos.»",
                 "¡Ahora inténtalo tú con algo de tu vida! Usa mi sugerencia como inspiración."
               ],
               "replies": {
@@ -5172,7 +5132,7 @@
               "answer": {
                 "tool": "ChatGPT",
                 "label": "Así podría responderte ChatGPT",
-                "text": "Lunes · Respira 1 minuto · Vídeo corto.\nMiércoles · 3 posturas para la espalda · Carrusel.\nViernes · Tu clase por dentro · Historia.\nGuion (30 s): 0-5 s saludo · 5-25 s ejercicio · 25-30 s invitación a la clase."
+                "text": "Lunes · Respira 1 minuto · Video corto.\nMiércoles · 3 posturas para la espalda · Carrusel.\nViernes · Tu clase por dentro · Historia.\nGuion (30 s): 0-5 s saludo · 5-25 s ejercicio · 25-30 s invitación a la clase."
               },
               "id": "chatgpt-m5-s9"
             },
@@ -5188,8 +5148,6 @@
                   "Planear un calendario.",
                   "Pedir cada pieza en su formato."
                 ],
-                "badge": "Voz en redes",
-                "badgeText": "Reconocimiento por crear contenido con tu voz usando la IA.",
                 "message": "**Próxima misión:** mejorarás tus propios textos sin que dejen de sonar a ti.",
                 "button": "Continuar mi ruta"
               },
@@ -5236,13 +5194,12 @@
                 {
                   "tag": "03 · ADAPTA",
                   "title": "A cada formato",
-                  "text": "Vídeo, carrusel o historia."
+                  "text": "Video, carrusel o historia."
                 }
               ],
               "level": "Crear",
               "objective": "Planear y escribir contenido para tus redes con tu propia voz.",
               "nia": "La IA escribe muy bien… como cualquiera. Hoy le enseñas a escribir como tú.",
-              "badge": "Voz en redes",
               "plan": [
                 "Elige qué hacer.",
                 "Mira la diferencia.",
@@ -5369,9 +5326,9 @@
                 "done": "Ya pides cada pieza en su formato.",
                 "left": [
                   {
-                    "text": "Un vídeo corto",
+                    "text": "Un video corto",
                     "ok": "Un guion de 30 segundos con tiempos.",
-                    "why": "El vídeo necesita guion."
+                    "why": "El video necesita guion."
                   },
                   {
                     "text": "Un carrusel",
@@ -5407,7 +5364,7 @@
               "type": "fill_blanks",
               "title": "Tu semana de contenido",
               "instruction": "Completa la frase.",
-              "sentence": "Le doy mis ___ de ejemplo, le digo a quién le ___, le pido un calendario con día, tema y ___, y el ___ de los vídeos.",
+              "sentence": "Le doy mis ___ de ejemplo, le digo a quién le ___, le pido un calendario con día, tema y ___ (video, foto o texto), y el ___ de los videos.",
               "answers": [
                 "textos",
                 "hablo",
@@ -5419,7 +5376,7 @@
                 "hablo",
                 "formato",
                 "guion",
-                "fecha",
+                "precio",
                 "resumen"
               ],
               "explanation": "¡Muy bien! Así sale una semana que suena a ti.",
@@ -5451,7 +5408,7 @@
                   "options": [
                     "5 publicaciones para esta semana",
                     "un calendario de 2 semanas",
-                    "10 ideas de vídeos cortos"
+                    "10 ideas de videos cortos"
                   ]
                 },
                 {
@@ -5465,7 +5422,7 @@
                 {
                   "label": "Extra",
                   "options": [
-                    "el guion de un vídeo de 30 segundos",
+                    "el guion de un video de 30 segundos",
                     "una pregunta para historias",
                     "los textos listos para copiar"
                   ]
@@ -5475,7 +5432,7 @@
                 "un emprendimiento de velas",
                 "5 publicaciones para esta semana",
                 "mamás y papás que trabajan",
-                "el guion de un vídeo de 30 segundos"
+                "el guion de un video de 30 segundos"
               ],
               "explanation": "¡Tu semana está en marcha, con tu voz!",
               "niaHint": "Elige una opción en cada grupo.",
@@ -5500,7 +5457,7 @@
                 }
               ],
               "suggestion": [
-                "Te propongo: «Doy clases de yoga. Así escribo: “Respira. El lunes también pasa.” Hazme 5 publicaciones para esta semana con ese estilo cercano y el guion de un vídeo de 30 segundos.»",
+                "Te propongo: «Doy clases de yoga. Así escribo: “Respira. El lunes también pasa.” Hazme 5 publicaciones para esta semana con ese estilo cercano y el guion de un video de 30 segundos.»",
                 "¡Ahora inténtalo tú con algo de tu vida! Usa mi sugerencia como inspiración."
               ],
               "replies": {
@@ -5535,7 +5492,7 @@
               "answer": {
                 "tool": "ChatGPT",
                 "label": "Así podría responderte ChatGPT",
-                "text": "Lunes · Respira 1 minuto · Vídeo corto.\nMiércoles · 3 posturas para la espalda · Carrusel.\nViernes · Tu clase por dentro · Historia.\nGuion (30 s): 0-5 s saludo · 5-25 s ejercicio · 25-30 s invitación a la clase."
+                "text": "Lunes · Respira 1 minuto · Video corto.\nMiércoles · 3 posturas para la espalda · Carrusel.\nViernes · Tu clase por dentro · Historia.\nGuion (30 s): 0-5 s saludo · 5-25 s ejercicio · 25-30 s invitación a la clase."
               },
               "id": "chatgpt-m5-s9"
             },
@@ -5551,8 +5508,6 @@
                   "Planear un calendario.",
                   "Pedir cada pieza en su formato."
                 ],
-                "badge": "Voz en redes",
-                "badgeText": "Reconocimiento por crear contenido con tu voz usando la IA.",
                 "message": "**Próxima misión:** mejorarás tus propios textos sin que dejen de sonar a ti.",
                 "button": "Continuar mi ruta"
               },
@@ -5591,7 +5546,7 @@
             {
               "type": "text",
               "title": "Mejora tus textos sin perder tu voz",
-              "content": "Un correo importante, tu hoja de vida, un mensaje difícil… Hoy aprendes a **mejorar tus textos con ChatGPT sin que dejen de sonar a ti**: pedir un cambio concreto, decir qué no debe tocar y revisar lo que cambió.\n\nPegas tu texto en el chat y pides **una mejora a la vez**: más corto, más claro, otro tono. Todo esto funciona con la cuenta gratis.",
+              "content": "Un correo importante, tu hoja de vida, un mensaje difícil… Hoy aprendes a **mejorar tus textos con ChatGPT sin que dejen de sonar a ti**: pedir un cambio concreto, decir qué no debe tocar y revisar lo que cambió.\n\nPegas tu texto en el chat y pides **cambios concretos**: más corto, más claro, otro tono, y dices qué no debe tocar. Todo esto funciona con la cuenta gratis.",
               "flow": [
                 {
                   "tag": "01 · PEGA",
@@ -5600,7 +5555,7 @@
                 },
                 {
                   "tag": "02 · PIDE",
-                  "title": "Un cambio",
+                  "title": "Cambios concretos",
                   "text": "Qué mejorar y qué no tocar."
                 },
                 {
@@ -5612,7 +5567,6 @@
               "level": "Crear",
               "objective": "Mejorar un texto tuyo con ChatGPT pidiendo cambios concretos, cuidando que siga sonando a ti y revisando lo que cambió.",
               "nia": "Un texto mejorado que ya no suena a ti es un texto peor.",
-              "badge": "Buena pluma",
               "plan": [
                 "Elige cómo pedirlo.",
                 "Mira un texto antes y después.",
@@ -5711,7 +5665,7 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te la cuela?",
+              "title": "¿Te quiere engañar?",
               "question": "Le pediste a ChatGPT que mejorara tu mensaje sin cambiar los datos. Toca lo que cambió sin permiso.",
               "options": [
                 "Hola, ¿cómo estás?",
@@ -5911,8 +5865,6 @@
                   "Decir qué no debe tocar.",
                   "Revisar cifras, fechas y nombres."
                 ],
-                "badge": "Buena pluma",
-                "badgeText": "Reconocimiento por mejorar tus textos sin perder tu voz.",
                 "message": "**Próxima misión:** la IA analizará tus archivos y tus datos.",
                 "button": "Continuar mi ruta"
               },
@@ -5944,7 +5896,7 @@
             {
               "type": "text",
               "title": "Mejora tus textos sin perder tu voz",
-              "content": "Un correo importante, tu hoja de vida, un mensaje difícil… Hoy aprendes a **mejorar tus textos con ChatGPT sin que dejen de sonar a ti**: pedir un cambio concreto, decir qué no debe tocar y revisar lo que cambió.\n\nPegas tu texto en el chat y pides **una mejora a la vez**: más corto, más claro, otro tono. Todo esto funciona con la cuenta gratis.",
+              "content": "Un correo importante, tu hoja de vida, un mensaje difícil… Hoy aprendes a **mejorar tus textos con ChatGPT sin que dejen de sonar a ti**: pedir un cambio concreto, decir qué no debe tocar y revisar lo que cambió.\n\nPegas tu texto en el chat y pides **cambios concretos**: más corto, más claro, otro tono, y dices qué no debe tocar. Todo esto funciona con la cuenta gratis.",
               "flow": [
                 {
                   "tag": "01 · PEGA",
@@ -5953,7 +5905,7 @@
                 },
                 {
                   "tag": "02 · PIDE",
-                  "title": "Un cambio",
+                  "title": "Cambios concretos",
                   "text": "Qué mejorar y qué no tocar."
                 },
                 {
@@ -5965,7 +5917,6 @@
               "level": "Crear",
               "objective": "Mejorar un texto tuyo con ChatGPT pidiendo cambios concretos, cuidando que siga sonando a ti y revisando lo que cambió.",
               "nia": "Un texto mejorado que ya no suena a ti es un texto peor.",
-              "badge": "Buena pluma",
               "plan": [
                 "Elige cómo pedirlo.",
                 "Mira un texto antes y después.",
@@ -6064,7 +6015,7 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te la cuela?",
+              "title": "¿Te quiere engañar?",
               "question": "Le pediste a ChatGPT que mejorara tu mensaje sin cambiar los datos. Toca lo que cambió sin permiso.",
               "options": [
                 "Hola, ¿cómo estás?",
@@ -6264,8 +6215,6 @@
                   "Decir qué no debe tocar.",
                   "Revisar cifras, fechas y nombres."
                 ],
-                "badge": "Buena pluma",
-                "badgeText": "Reconocimiento por mejorar tus textos sin perder tu voz.",
                 "message": "**Próxima misión:** la IA analizará tus archivos y tus datos.",
                 "button": "Continuar mi ruta"
               },
@@ -6297,7 +6246,7 @@
             {
               "type": "text",
               "title": "Mejora tus textos sin perder tu voz",
-              "content": "Un correo importante, tu hoja de vida, un mensaje difícil… Hoy aprendes a **mejorar tus textos con ChatGPT sin que dejen de sonar a ti**: pedir un cambio concreto, decir qué no debe tocar y revisar lo que cambió.\n\nPegas tu texto en el chat y pides **una mejora a la vez**: más corto, más claro, otro tono. Todo esto funciona con la cuenta gratis.",
+              "content": "Un correo importante, tu hoja de vida, un mensaje difícil… Hoy aprendes a **mejorar tus textos con ChatGPT sin que dejen de sonar a ti**: pedir un cambio concreto, decir qué no debe tocar y revisar lo que cambió.\n\nPegas tu texto en el chat y pides **cambios concretos**: más corto, más claro, otro tono, y dices qué no debe tocar. Todo esto funciona con la cuenta gratis.",
               "flow": [
                 {
                   "tag": "01 · PEGA",
@@ -6306,7 +6255,7 @@
                 },
                 {
                   "tag": "02 · PIDE",
-                  "title": "Un cambio",
+                  "title": "Cambios concretos",
                   "text": "Qué mejorar y qué no tocar."
                 },
                 {
@@ -6318,7 +6267,6 @@
               "level": "Crear",
               "objective": "Mejorar un texto tuyo con ChatGPT pidiendo cambios concretos, cuidando que siga sonando a ti y revisando lo que cambió.",
               "nia": "Un texto mejorado que ya no suena a ti es un texto peor.",
-              "badge": "Buena pluma",
               "plan": [
                 "Elige cómo pedirlo.",
                 "Mira un texto antes y después.",
@@ -6417,7 +6365,7 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te la cuela?",
+              "title": "¿Te quiere engañar?",
               "question": "Le pediste a ChatGPT que mejorara tu mensaje sin cambiar los datos. Toca lo que cambió sin permiso.",
               "options": [
                 "Hola, ¿cómo estás?",
@@ -6617,8 +6565,6 @@
                   "Decir qué no debe tocar.",
                   "Revisar cifras, fechas y nombres."
                 ],
-                "badge": "Buena pluma",
-                "badgeText": "Reconocimiento por mejorar tus textos sin perder tu voz.",
                 "message": "**Próxima misión:** la IA analizará tus archivos y tus datos.",
                 "button": "Continuar mi ruta"
               },
@@ -6678,7 +6624,6 @@
               "level": "Dominar",
               "objective": "Analizar tus archivos con la IA: preguntas concretas, gráficos y revisión de los totales.",
               "nia": "Esa hoja llena de números tiene una historia. Hoy te la cuenta… y tú compruebas que no se invente nada.",
-              "badge": "Ojo de analista",
               "plan": [
                 "Elige la mejor pregunta.",
                 "Mira un análisis con gráfico.",
@@ -6771,7 +6716,7 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te la cuela?",
+              "title": "¿Te quiere engañar?",
               "question": "Le pediste el total de tus gastos del trimestre. Una frase tiene un error. Tócala.",
               "options": [
                 "Enero: $1.200.000.",
@@ -6973,8 +6918,6 @@
                   "Saber qué puede y qué no puede responder.",
                   "Revisar los totales antes de decidir."
                 ],
-                "badge": "Ojo de analista",
-                "badgeText": "Reconocimiento por analizar datos y documentos con la IA.",
                 "message": "**Próxima misión:** la IA será tu profesor para aprender lo que quieras.",
                 "button": "Continuar mi ruta"
               },
@@ -7027,7 +6970,6 @@
               "level": "Dominar",
               "objective": "Analizar tus archivos con la IA: preguntas concretas, gráficos y revisión de los totales.",
               "nia": "Esa hoja llena de números tiene una historia. Hoy te la cuenta… y tú compruebas que no se invente nada.",
-              "badge": "Ojo de analista",
               "plan": [
                 "Elige la mejor pregunta.",
                 "Mira un análisis con gráfico.",
@@ -7120,7 +7062,7 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te la cuela?",
+              "title": "¿Te quiere engañar?",
               "question": "Le pediste el total de tus gastos del trimestre. Una frase tiene un error. Tócala.",
               "options": [
                 "Enero: $1.200.000.",
@@ -7322,8 +7264,6 @@
                   "Saber qué puede y qué no puede responder.",
                   "Revisar los totales antes de decidir."
                 ],
-                "badge": "Ojo de analista",
-                "badgeText": "Reconocimiento por analizar datos y documentos con la IA.",
                 "message": "**Próxima misión:** la IA será tu profesor para aprender lo que quieras.",
                 "button": "Continuar mi ruta"
               },
@@ -7376,7 +7316,6 @@
               "level": "Dominar",
               "objective": "Analizar tus archivos con la IA: preguntas concretas, gráficos y revisión de los totales.",
               "nia": "Esa hoja llena de números tiene una historia. Hoy te la cuenta… y tú compruebas que no se invente nada.",
-              "badge": "Ojo de analista",
               "plan": [
                 "Elige la mejor pregunta.",
                 "Mira un análisis con gráfico.",
@@ -7469,7 +7408,7 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te la cuela?",
+              "title": "¿Te quiere engañar?",
               "question": "Le pediste el total de tus gastos del trimestre. Una frase tiene un error. Tócala.",
               "options": [
                 "Enero: $1.200.000.",
@@ -7671,8 +7610,6 @@
                   "Saber qué puede y qué no puede responder.",
                   "Revisar los totales antes de decidir."
                 ],
-                "badge": "Ojo de analista",
-                "badgeText": "Reconocimiento por analizar datos y documentos con la IA.",
                 "message": "**Próxima misión:** la IA será tu profesor para aprender lo que quieras.",
                 "button": "Continuar mi ruta"
               },
@@ -7732,7 +7669,6 @@
               "level": "Dominar",
               "objective": "Aprender lo que quieras con la IA como profesor: tu nivel, tu tiempo y práctica.",
               "nia": "Copiar la respuesta se olvida mañana. Encontrarla con ayuda se queda contigo.",
-              "badge": "Mente curiosa",
               "plan": [
                 "Elige cómo pedirlo.",
                 "Vive una clase guiada.",
@@ -7741,7 +7677,9 @@
                 "Arma tu plan.",
                 "Supera el desafío final."
               ],
-              "id": "chatgpt-m8-s1"
+              "id": "chatgpt-m8-s1",
+              "badge": "ChatGPT",
+              "badgeImage": "ruta-chatgpt"
             },
             {
               "type": "quiz",
@@ -8024,11 +7962,12 @@
                   "Crear imágenes y contenido con tu voz.",
                   "Analizar datos y aprender lo que quieras."
                 ],
-                "badge": "Mente curiosa",
-                "badgeText": "Reconocimiento por completar la especialidad ChatGPT de Ingenia.",
                 "message": "Aprendiste a sacarle todo el partido a la IA. ¡Felicitaciones! Tu certificado te espera en el mapa.",
                 "button": "Ver mi certificado",
-                "album": true
+                "album": true,
+                "badge": "ChatGPT",
+                "badgeImage": "ruta-chatgpt",
+                "badgeText": "Terminaste la ruta de ChatGPT."
               },
               "id": "chatgpt-m8-s10"
             }
@@ -8079,7 +8018,6 @@
               "level": "Dominar",
               "objective": "Aprender lo que quieras con la IA como profesor: tu nivel, tu tiempo y práctica.",
               "nia": "Copiar la respuesta se olvida mañana. Encontrarla con ayuda se queda contigo.",
-              "badge": "Mente curiosa",
               "plan": [
                 "Elige cómo pedirlo.",
                 "Vive una clase guiada.",
@@ -8088,7 +8026,9 @@
                 "Arma tu plan.",
                 "Supera el desafío final."
               ],
-              "id": "chatgpt-m8-s1"
+              "id": "chatgpt-m8-s1",
+              "badge": "ChatGPT",
+              "badgeImage": "ruta-chatgpt"
             },
             {
               "type": "quiz",
@@ -8371,11 +8311,12 @@
                   "Crear imágenes y contenido con tu voz.",
                   "Analizar datos y aprender lo que quieras."
                 ],
-                "badge": "Mente curiosa",
-                "badgeText": "Reconocimiento por completar la especialidad ChatGPT de Ingenia.",
                 "message": "Aprendiste a sacarle todo el partido a la IA. ¡Felicitaciones! Tu certificado te espera en el mapa.",
                 "button": "Ver mi certificado",
-                "album": true
+                "album": true,
+                "badge": "ChatGPT",
+                "badgeImage": "ruta-chatgpt",
+                "badgeText": "Terminaste la ruta de ChatGPT."
               },
               "id": "chatgpt-m8-s10"
             }
@@ -8426,7 +8367,6 @@
               "level": "Dominar",
               "objective": "Aprender lo que quieras con la IA como profesor: tu nivel, tu tiempo y práctica.",
               "nia": "Copiar la respuesta se olvida mañana. Encontrarla con ayuda se queda contigo.",
-              "badge": "Mente curiosa",
               "plan": [
                 "Elige cómo pedirlo.",
                 "Vive una clase guiada.",
@@ -8435,7 +8375,9 @@
                 "Arma tu plan.",
                 "Supera el desafío final."
               ],
-              "id": "chatgpt-m8-s1"
+              "id": "chatgpt-m8-s1",
+              "badge": "ChatGPT",
+              "badgeImage": "ruta-chatgpt"
             },
             {
               "type": "quiz",
@@ -8718,11 +8660,12 @@
                   "Crear imágenes y contenido con tu voz.",
                   "Analizar datos y aprender lo que quieras."
                 ],
-                "badge": "Mente curiosa",
-                "badgeText": "Reconocimiento por completar la especialidad ChatGPT de Ingenia.",
                 "message": "Aprendiste a sacarle todo el partido a la IA. ¡Felicitaciones! Tu certificado te espera en el mapa.",
                 "button": "Ver mi certificado",
-                "album": true
+                "album": true,
+                "badge": "ChatGPT",
+                "badgeImage": "ruta-chatgpt",
+                "badgeText": "Terminaste la ruta de ChatGPT."
               },
               "id": "chatgpt-m8-s10"
             }

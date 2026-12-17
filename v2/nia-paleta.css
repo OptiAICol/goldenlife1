@@ -1,0 +1,63 @@
+/* ═══ Paleta Nia · toda la V2 (votada por Golden Life; aplicada a toda la plataforma el 2026-12-17) ═══
+   Se carga la última: redefine las variables de color de styles.css, journey.css, premium.css y login.css.
+   Turquesa = marca y acciones · blanco = fondo · naranja = acento cálido · lila = Nia.
+   Los colores de cada pantalla salen de estas variables: no se pintan colores sueltos. */
+
+/* ── Oscuro (por defecto) ── */
+:root {
+  --gold:#2CC8CD; --bronze:#2CC8CD; --gold-light:#7FE0E2; --gold-ink:#7FE0E2; --gold-wash:#183238; --gold-rgb:44 200 205;
+  --focus-ring:#2CC8CD;
+  --map-road:#24393F; --map-road-light:#2E4A51;
+  --gold-gradient:linear-gradient(110deg,#14B4B9,#2CC8CD,#7FE0E2);
+  --gold-foreground-gradient:linear-gradient(90deg,#2CC8CD,#7FE0E2,#2CC8CD);
+  --background:#0E1D22; --surface:#16292F; --subtle:#1B3138;
+  --text:#EAF6F7; --muted:#A9BEC3; --line:#2A4249;
+  --orange:#FFB347; --accent:#2CC8CD; --accent-text:#062226;
+  --warm-ink:#7FE0E2; --warm-wash:#183238;
+  --blue-wash:#1E2A4A; --blue-text:#C9D3F5; --ink-button:#0B6E72; --deep-surface:#0B3A40;
+  --danger-wash:#3A2027; --danger-text:#FFC4CB;
+  --dot:#2CC8CD14; --dot-soft:#2CC8CD0a; --glow:#14B4B930; --glow-end:#B9A6F212;
+  --medal-blue-start:#183238; --medal-blue-end:#1E3F46;
+  --nia-lila:#B9A6F2; --nia-naranja:#FFB347;
+}
+
+/* ── Claro ── */
+:root[data-theme="light"] {
+  --gold:#14B4B9; --bronze:#0E8A8E; --gold-light:#7FE0E2; --gold-ink:#0B6E72; --gold-wash:#E3F6F6; --gold-rgb:20 180 185;
+  --focus-ring:#0B6E72;
+  --map-road:#CDEDEE; --map-road-light:#E3F6F6;
+  --gold-gradient:linear-gradient(110deg,#0E8A8E,#14B4B9,#7FE0E2);
+  --gold-foreground-gradient:linear-gradient(90deg,#0B6E72,#14B4B9,#0B6E72);
+  --background:#F4F9FA; --surface:#FFFFFF; --subtle:#EAF6F7;
+  --text:#12242B; --muted:#4F646B; --line:#D6E6E9;
+  --orange:#E8890C; --accent:#14B4B9; --accent-text:#08262A;
+  --warm-ink:#0B6E72; --warm-wash:#E8F6F7;
+  --blue-wash:#ECEBFB; --blue-text:#3B2F7A; --ink-button:#0B6E72;
+  --dot:#14B4B91f; --dot-soft:#14B4B90f; --glow:#14B4B926; --glow-end:#B9A6F226;
+  --medal-blue-start:#E3F6F6; --medal-blue-end:#CDEDEE;
+  --shadow:0 4px 14px #0f3d4414;
+  --nia-lila:#7C5CE0; --nia-naranja:#E8890C;
+}
+
+/* Cartas a dos lados: fondo propio (antes crema dorado) */
+.ing-swipe-card { background:#FFFFFF; }
+html:not([data-theme=light]) .ing-swipe-card { background:#1B3138; }
+
+/* Inicio: la tarjeta de El vuelo de Nia (antes la montaña de Ascensión IA) */
+html body .feature-art::after { display:none; }
+.feature-nia { position:absolute; inset:6px 0; margin:auto; height:calc(100% - 12px); width:auto; max-width:100%; object-fit:contain; filter:drop-shadow(0 10px 16px #0f3d4433); }
+
+/* ═══ Insignias (2026-12-17): 20 medallas con imagen propia, en «Mis Medallas» ═══ */
+html body .medal-grid { grid-template-columns: repeat(auto-fill, minmax(100px, 1fr)); gap: 14px 8px; }
+html body .medal-token.medal-img { width: 88px; height: 88px; padding: 0; border: 0; background: transparent; overflow: visible; }
+html body .medal-token.medal-img img { width: 100%; height: 100%; object-fit: contain; filter: grayscale(1) opacity(.45); transition: filter .25s ease; }
+html body .medal-earned .medal-token.medal-img img, html body .medal-detail .medal-earned img { filter: none; }
+html body .medal-item > span:last-child { width: 100%; white-space: normal; overflow: visible; text-align: center; line-height: 1.25; font-size: .8rem; }
+html body .medal-group-2 { border-color: var(--line); background: linear-gradient(145deg, var(--medal-blue-start), var(--medal-blue-end)); }
+html body .medal-group-2 .square { background: var(--warm-wash); color: var(--warm-ink); }
+html body .medal-detail { justify-items: center; text-align: center; }
+html body .medal-detail .medal-token.medal-img { width: 140px; height: 140px; }
+@media (max-width: 640px) {
+  html body .medal-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px 6px; }
+  html body .medal-token.medal-img { width: 76px; height: 76px; }
+}

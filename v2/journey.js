@@ -3,7 +3,8 @@ import { sound } from './sound.js';
 const asset = (file) => `/assets/${file}`;
 const sail = (css = '') => `<img class="${css}" src="${asset('journey-sail.svg')}" alt="">`;
 const artwork = {
-  fire: 'r3-journey-fire.webp', agriculture: 'r3-journey-agriculture.webp', steam: 'r3-journey-steam.webp', future: 'r3-journey-future.webp',
+  // El vuelo de Nia (2026-12-17): las 4 etapas de Nia en lugar de las eras de la demo.
+  fire: 'vuelo-nivel1.png', agriculture: 'vuelo-nivel2.png', steam: 'vuelo-nivel3.png', future: 'vuelo-nivel4.png',
 };
 const eraOrder = ['fire', 'agriculture', 'steam', 'future'];
 // Keep the public-player reservation aligned with server.mjs, including
@@ -51,7 +52,7 @@ const extraIcons = {
   star: '<path d="m12 2 3 6.1 6.8 1-4.9 4.8 1.2 6.8-6.1-3.2-6.1 3.2 1.2-6.8-4.9-4.8 6.8-1z"/>',
   volume: '<path d="M3 9h4l5-4v14l-5-4H3zM15 9a4 4 0 0 1 0 6m3-9a8 8 0 0 1 0 12"/>',
 };
-const brand = `<span class="journey-brand-mark" role="img" aria-label="Golden Life Academy"></span>`;
+const brand = `<span class="journey-brand-mark" role="img" aria-label="Ingenia"></span>`;
 const promptFeatures = [
   /(?:^|\s)\/imagine\b/,
   /\b(?:estilo|style|aquarela|acuarela|watercolou?r|fotorrealist[ao]|photorealistic|pintura|painting|arte digital|digital art|anime)\b/,
@@ -190,7 +191,8 @@ export function createJourney({ app, dict, state, save, icon, escapeHTML, format
   const isEra = (id) => Object.hasOwn(eraTrail, id);
   const eraMapUrl = (id) => url('/paths', { view: 'map', trail: eraTrail[id] });
   const era1LessonUrl = (day = 1) => url('/practice', { course: 'fire', day });
-  const era1Completed = () => fit(state.progress.fire ?? 0, 0, 7);
+  const era1Completed = () => fit(state.progress['ascension-m1'] ?? 0, 0, 7);
+  const eraDone = id => fit(state.progress[eraTrail[id]] ?? 0, 0, 7);
   const era1Copy = () => dict().era1;
   const libraryUrl = () => url('/paths', { view: 'library' });
   const playerUrl = (module = 1, step) => url('/practice', step === undefined ? { trail: slug(), module } : { trail: slug(), module, step });
@@ -264,8 +266,7 @@ export function createJourney({ app, dict, state, save, icon, escapeHTML, format
     const d = copy();
     const { soon, spec } = catalogEntry(id);
     if(spec) return `<span class="journey-tag journey-tag-special">${glyph('layers')} ${dict().reference.specialization}</span>`;
-    if(id === 'fire') return `<span class="journey-tag journey-tag-current">${dict().reference.inProgress}</span>`;
-    if(isEra(id)) return `<span class="journey-tag journey-tag-current">${dict().reference.certificateAvailable ?? 'Disponible'}</span>`;
+    if(isEra(id)) { const n = eraDone(id); return `<span class="journey-tag journey-tag-current">${n >= 7 ? '✓ Completado' : n > 0 ? dict().reference.inProgress : (dict().reference.certificateAvailable ?? 'Disponible')}</span>`; }
     return `<span class="journey-tag">${glyph('lock')} ${soon ? d.soon : d.locked}</span>`;
   }
 
@@ -278,6 +279,7 @@ export function createJourney({ app, dict, state, save, icon, escapeHTML, format
 
   const catalogLock = (label) => `<span class="journey-card-lock"><i>${glyph('lock')}</i>${label}</span>`;
 
+  const heroGo = id => (isEra(id) ? eraDone(id) : completed(id)) > 0 ? copy().continue : 'Empezar';
   function catalogHero(id) {
     const d = copy();
     const item = catalogEntry(id);
@@ -290,10 +292,10 @@ export function createJourney({ app, dict, state, save, icon, escapeHTML, format
       <div class="journey-hero-text">${catalogTag(id, true)}
         <h2 id="journey-feature-title">${item.title}</h2><p class="journey-category">${item.category}</p>
         ${item.detail ? `<p class="journey-hero-description">${item.detail}</p>` : ''}
-        ${isAvailable || item.spec ? `<div class="journey-hero-meta">${isEra(id)?`<span>${glyph('clock')} 8 min</span><span>${glyph('compass')} ${dict().reference.quick}</span><span>${glyph('bolt')} +${earlyXP[id]} XP</span>`:`<span>${glyph('layers')} ${format(d.modules, { count: item.goal ?? 7 })}</span><span>${glyph('compass')} ${dict().reference.pace}</span>`}</div>
-          <div class="journey-hero-progress">${meter(item.spec?completed(id):(state.progress[id]??0), item.goal??7)} <b>${item.spec?completed(id):(state.progress[id]??0)}/${item.goal??7}</b></div>` : ''}
+        ${isAvailable || item.spec ? `<div class="journey-hero-meta">${isEra(id)?`<span>${glyph('layers')} 7 misiones</span><span>${glyph('compass')} ${dict().reference.pace ?? 'A tu ritmo'}</span>`:`<span>${glyph('layers')} ${format(d.modules, { count: item.goal ?? 7 })}</span><span>${glyph('compass')} ${dict().reference.pace}</span>`}</div>
+          <div class="journey-hero-progress">${meter(item.spec?completed(id):eraDone(id), item.goal??7)} <b>${item.spec?completed(id):eraDone(id)}/${item.goal??7}</b></div>` : ''}
       </div>
-      ${isAvailable ? `${id===featured?sail('journey-hero-watermark'):id==='fire'?picture('r6-module-flag.webp','journey-module-flag'):''}${routeLink(d.continue, isEra(id)?eraMapUrl(id):mapUrl(id), 'journey-3d journey-feature-continue', `${d.continue} ${glyph('right')}<i class="ai-pixel" aria-hidden="true"></i><i class="ai-pixel" aria-hidden="true"></i><i class="ai-pixel" aria-hidden="true"></i><i class="ai-pixel" aria-hidden="true"></i>`)}` : `<button type="button" class="journey-feature-locked" data-journey-action="blocked-course" aria-disabled="true">${glyph('lock')} ${d.soon}</button>`}
+      ${isAvailable ? `${id===featured?sail('journey-hero-watermark'):''}${routeLink(heroGo(id), isEra(id)?eraMapUrl(id):mapUrl(id), 'journey-3d journey-feature-continue', `${heroGo(id)} ${glyph('right')}<i class="ai-pixel" aria-hidden="true"></i><i class="ai-pixel" aria-hidden="true"></i><i class="ai-pixel" aria-hidden="true"></i><i class="ai-pixel" aria-hidden="true"></i>`)}` : `<button type="button" class="journey-feature-locked" data-journey-action="blocked-course" aria-disabled="true">${glyph('lock')} ${d.soon}</button>`}
     </section>`;
   }
 
@@ -310,11 +312,20 @@ export function createJourney({ app, dict, state, save, icon, escapeHTML, format
         <span class="journey-card-copy"><span class="journey-category journey-category-${escapeHTML(id)}">${item.category}</span>
           <strong>${item.title}</strong>${item.detail ? `<span class="journey-card-detail">${item.detail}</span>` : ''}
           <span class="journey-card-meta">${catalogTag(id, specialization)}
-            ${item.spec ? `<span>${glyph('layers')} ${item.spec?completed(id):(state.progress[id]??0)}/${item.goal}</span>` : Object.hasOwn(earlyXP, id) ? `<span>${glyph('bolt')} +${earlyXP[id]} XP</span>` : ''}
+            ${item.spec ? `<span>${glyph('layers')} ${completed(id)}/${item.goal}</span>` : isEra(id) ? `<span>${glyph('layers')} ${eraDone(id)}/7</span>` : ''}
           </span>
         </span>
       </button>
     </li>`;
+  }
+
+  // «Continúa donde lo dejaste»: el primer nivel sin terminar, con su imagen de Nia y su avance real.
+  function resumeCard() {
+    const h = dict().reference.hero, eras = dict().reference.eras;
+    const i = Math.max(0, eraOrder.findIndex(e => eraDone(e) < 7)), id = eraOrder[i < 0 ? 3 : i], n = eraDone(id);
+    const level = (eras[eraOrder.indexOf(id)]?.[0] ?? '').split('·');
+    const text = n === 0 ? (i === 0 ? 'Empieza por la primera misión. Son pocos minutos y a tu ritmo.' : '¡Ya terminaste el nivel anterior! Te espera el siguiente.') : n >= 7 ? '¡Completaste los cuatro niveles!' : `Llevas ${n} de 7 misiones. ¡Sigue así!`;
+    return `<article class="ascension-resume"><header><span>${glyph('spark')} ${h.resumeLabel}</span><span>${escapeHTML((level[0] ?? '').trim())}</span></header>${picture(artwork[id])}<div class="ascension-resume-body"><h2>${escapeHTML((level[1] ?? '').trim().toLowerCase().replace(/^./, c => c.toUpperCase()))} <small>${n}<span>/7</span></small></h2><span>${h.progress}</span><div class="ascension-segments" role="progressbar" aria-label="${h.progress}" aria-valuemin="0" aria-valuemax="7" aria-valuenow="${n}">${Array.from({length:7},(_,k)=>`<i class="${k<n?'done':k===n?'current':''}"></i>`).join('')}</div><p>${text}</p>${routeLink(n ? h.resume : 'EMPEZAR', eraMapUrl(id),'ascension-resume-button',`${glyph(n ? 'refresh' : 'right')} ${n ? h.resume : 'EMPEZAR'}`)}</div></article>`;
   }
 
   function catalog(id) {
@@ -322,8 +333,8 @@ export function createJourney({ app, dict, state, save, icon, escapeHTML, format
     const r = dict().reference, h=r.hero;
     return `<div class="ascensao-navbar-wrap"><div class="ascensao-navbar-inner">${header('catalog')}</div></div>
       <main id="main" class="journey-wrap journey-catalog" tabindex="-1">
-        <section class="ascension-hero"><div class="ascension-copy"><span class="ascension-kicker">● ${h.eyebrow}</span><h1>${h.title}</h1><div class="ascension-accent"></div><p>${h.description}</p><div class="ascension-stats">${h.stats.map(([value,label],i)=>`<div>${glyph(['calendar','layers','compass'][i])}<span><b>${value}</b><small>${label}</small></span></div>`).join('')}</div>${routeLink(h.continue,era1MapUrl(),'journey-3d ascension-cta',`${glyph('spark')} ${h.continue} →<i class="ai-pixel" aria-hidden="true"></i><i class="ai-pixel" aria-hidden="true"></i><i class="ai-pixel" aria-hidden="true"></i><i class="ai-pixel" aria-hidden="true"></i>`)}</div><div class="ascension-resume-stack"><article class="ascension-resume"><header><span>${glyph('spark')} ${h.resumeLabel}</span><span>${h.module}</span></header>${picture('r3-journey-fire.webp')}<div class="ascension-resume-body"><h2>${h.resumeTitle} <small>${state.progress.fire??0}<span>/7</span></small></h2><span>${h.progress}</span><div class="ascension-segments" role="progressbar" aria-label="${h.progress}" aria-valuemin="0" aria-valuemax="7" aria-valuenow="${state.progress.fire??0}">${Array.from({length:7},(_,i)=>`<i class="${i<(state.progress.fire??0)?'done':i===(state.progress.fire??0)?'current':''}"></i>`).join('')}</div><p>${h.resumeDescription}</p>${routeLink(h.resume,era1MapUrl(),'ascension-resume-button',`${glyph('refresh')} ${h.resume}`)}</div></article></div></section>
-        <div class="journey-divider ascension-divider" aria-hidden="true"><span>${glyph('mountain')}</span></div>
+        <section class="ascension-hero"><div class="ascension-copy"><span class="ascension-kicker">● ${h.eyebrow}</span><h1>${h.title}</h1><div class="ascension-accent"></div><p>${h.description}</p><div class="ascension-stats">${h.stats.map(([value,label],i)=>`<div>${glyph(['calendar','layers','compass'][i])}<span><b>${value}</b><small>${label}</small></span></div>`).join('')}</div>${routeLink(h.continue,eraMapUrl(eraOrder.find(e => eraDone(e) < 7) ?? 'future'),'journey-3d ascension-cta',`${glyph('spark')} ${h.continue} →<i class="ai-pixel" aria-hidden="true"></i><i class="ai-pixel" aria-hidden="true"></i><i class="ai-pixel" aria-hidden="true"></i><i class="ai-pixel" aria-hidden="true"></i>`)}</div><div class="ascension-resume-stack">${resumeCard()}</div></section>
+        <div class="journey-divider ascension-divider" aria-hidden="true"><span>🪶</span></div>
         <div class="journey-heading"><span aria-hidden="true">🗺️</span><div><p>${r.heading}</p><h1>${r.modules}</h1></div></div>
         <div id="journey-feature">${catalogHero(id)}</div>
         <section class="journey-carousel" aria-label="${d.title}">
@@ -528,8 +539,73 @@ export function createJourney({ app, dict, state, save, icon, escapeHTML, format
     </aside>`;
   }
 
+  // Mapa de «El vuelo de Nia» (2026-12-17): camino curvo vertical, Nia crece con tu avance.
+  // Se activa con trail.vuelo = { nivel, nombre, siguiente, etapas:[{desde, img}], final }.
+  // Las especialidades usan el mismo mapa: Nia las acompaña y la meta es su insignia.
+  const RUTA_INSIGNIA = { chatgpt: 1, gemini: 1, grok: 1, claude: 1, deepseek: 1, midjourney: 1, gamma: 1, lovable: 1 };
+  function vueloConfig() {
+    if (trail.vuelo) return { ...trail.vuelo, medalla: `/insignias/nivel-${trail.vuelo.nivel}.png`, meta: `Insignia «${['Saliendo del cascarón', 'Nido completo', 'Primer aleteo', 'Alas propias'][trail.vuelo.nivel - 1] ?? ''}»` };
+    const n = trail.modules.length, name = trailLocale().name;
+    return { especialidad: true, nombre: name, categoria: trailLocale().category,
+      etapas: [{ desde: 1, img: '/mascota/bienvenida.png' }, { desde: Math.max(2, Math.ceil(n / 2)), img: '/mascota/estudiando.png' }, { desde: n, img: '/mascota/senala.png' }].filter((e, i, all) => all.findIndex(x => x.desde === e.desde) === i),
+      final: '/mascota/celebra.png', logro: `¡Terminaste ${name}!`,
+      medalla: RUTA_INSIGNIA[trail.slug] ? `/insignias/ruta-${trail.slug}.png` : null, meta: `Insignia de ${name}` };
+  }
+
+  function vueloMap() {
+    const v = vueloConfig(), d = copy(), done = completed(), total = trail.modules.length;
+    const img = name => name.startsWith('/') ? name : `/mascota/vuelo/${name}.png`;
+    const ROW = 132, W = 360, xs = i => (i % 2 ? 238 : 122), ys = i => 70 + i * ROW;
+    const pts = trail.modules.map((_, i) => [xs(i), ys(i)]);
+    const curve = pts.map(([x, y], i) => i ? `C ${pts[i-1][0]} ${pts[i-1][1] + ROW * .55}, ${x} ${y - ROW * .55}, ${x} ${y}` : `M ${x} ${y}`).join(' ');
+    const H = ys(total - 1) + 70, prog = total > 1 ? Math.min(1, done / (total - 1)) : 0;
+    const etapa = [...(v.etapas ?? [])].reverse().find(e => done + 1 >= e.desde) ?? v.etapas?.[0];
+    const titleOf = m => m.i18n[state.lang]?.title?.replace(/^(Misión|Módulo) \d+\s*[·:]\s*/, '') ?? '';
+    const nodes = trail.modules.map((m, i) => {
+      const t = titleOf(m);
+      const isDone = i < done, cur = i === done, locked = i > done;
+      const st = isDone ? 'is-done' : cur ? 'is-current' : 'is-locked';
+      const disc = `<span class="vuelo-disc">${isDone ? glyph('check') : m.number}</span>`;
+      const link = locked ? `<span class="vuelo-node-btn" aria-disabled="true">${disc}</span>`
+        : `<a class="vuelo-node-btn" href="${playerUrl(m.number)}" data-route aria-label="${escapeHTML(`${d.milestone ? format(d.milestone, { number: m.number }) : m.number} · ${t}`)}">${disc}</a>`;
+      const stageHere = (v.etapas ?? []).find(e => e.desde === i + 1);
+      const stage = stageHere ? `<img class="vuelo-stage ${stageHere === etapa ? 'is-now' : (stageHere.desde < (etapa?.desde ?? 1) ? 'is-past' : 'is-future')}" src="${img(stageHere.img)}" alt="">` : '';
+      return `<li class="vuelo-node ${st} ${i % 2 ? 'is-right' : 'is-left'}" style="--y:${ys(i)}px">
+        <span class="vuelo-egg">${stage}</span>${link}<div class="vuelo-node-text"><b>${escapeHTML(t)}</b>${cur ? `<a class="vuelo-start" href="${playerUrl(m.number)}" data-route>${d.start} ›</a>` : isDone ? '<small>✓ Completada</small>' : ''}</div></li>`;
+    }).join('');
+    const finished = done >= total, next = trail.modules[done];
+    const certificate = finished && v.especialidad ? control(hasTrailCertificate(slug()) ? d.viewCertificate : d.generateCertificate, 'trail-certificate', '', 'vuelo-start', `${hasTrailCertificate(slug()) ? d.viewCertificate : d.generateCertificate} ›`) : '';
+    const unit = v.especialidad ? 'módulos' : 'misiones';
+    const nia = finished ? '¡Lo lograste! Estoy muy orgullosa de ti.' : done === 0 ? '¡Hola! Empieza por la primera: son pocos minutos.' : `¡Vas muy bien! Te ${total - done === 1 ? 'falta solo una' : `faltan ${total - done}`} para la meta.`;
+    return `${header('map')}<main class="journey-wrap vuelo-map" id="main" tabindex="-1">
+      <div class="vuelo-layout">
+      <aside class="vuelo-side vuelo-side-left" aria-hidden="true">
+        <div class="vuelo-card vuelo-nia-card"><img src="${img(finished ? v.final : (etapa?.img ?? v.final))}" alt=""><p>${nia}</p></div>
+      </aside>
+      <div class="vuelo-col">
+      <img class="vuelo-deco" src="/mascota/vuelo/decoracion-mapa.png" alt="" aria-hidden="true">
+      <header class="vuelo-head"><p class="vuelo-brand">${v.especialidad ? 'Especialidad' : 'El vuelo de Nia'}</p><p class="vuelo-level">${v.especialidad ? escapeHTML(v.categoria ?? '') : `Nivel ${v.nivel}`}</p><h1>${escapeHTML(v.nombre)}</h1>
+        <div class="vuelo-progress"><i style="width:${Math.round(done / total * 100)}%"></i><span>${done} de ${total} ${unit}</span></div></header>
+      <div class="vuelo-board" style="--h:${H}px">
+        <svg class="vuelo-road" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" aria-hidden="true">
+          <path d="${curve}" class="vuelo-road-base"/><path d="${curve}" class="vuelo-road-done" pathLength="1" stroke-dasharray="${prog} 1"/></svg>
+        <ol class="vuelo-nodes">${nodes}</ol>
+      </div>
+      <footer class="vuelo-foot ${finished ? 'is-finished' : ''}"><img src="${v.medalla && !v.siguiente ? v.medalla : img(v.final)}" alt="">
+        <div>${finished ? `<p class="vuelo-level">${v.especialidad ? '¡Ruta completada!' : '¡Nivel completado!'}</p><h2>${escapeHTML(v.logro ?? '¡Lo lograste!')}</h2>` : `<p class="vuelo-level">${v.siguiente ? 'Próximo nivel' : 'Tu meta'}</p><h2>${escapeHTML(v.siguiente ?? v.meta ?? '')}</h2>`}
+        ${finished && v.siguienteSlug ? `<a class="vuelo-start" href="${mapUrl(v.siguienteSlug)}" data-route>Ir a ${escapeHTML(v.siguiente)} ›</a>` : certificate}</div></footer>
+      </div>
+      <aside class="vuelo-side vuelo-side-right">
+        ${next ? `<div class="vuelo-card vuelo-next"><p class="vuelo-level">Tu siguiente ${v.especialidad ? 'módulo' : 'misión'}</p><span class="vuelo-next-num">${next.number}</span><h2>${escapeHTML(titleOf(next))}</h2><a class="vuelo-start" href="${playerUrl(next.number)}" data-route>${done ? 'Continuar' : 'Empezar'} ›</a></div>` : ''}
+        ${v.medalla ? `<div class="vuelo-card vuelo-goal ${finished ? 'is-won' : ''}"><p class="vuelo-level">${finished ? 'Insignia ganada' : 'Tu meta'}</p><img src="${v.medalla}" alt=""><h2>${escapeHTML(v.meta)}</h2><small>${finished ? '¡Ya es tuya! Mírala en Mis Medallas.' : `Termina ${total === 1 ? 'la misión' : `las ${total} ${unit}`} para ganarla.`}</small></div>` : ''}
+      </aside>
+      </div>
+    </main>`;
+  }
+
   function map() {
     const d = copy();
+    if (trail) return vueloMap();
     return `${header('map')}<main class="journey-wrap journey-map" id="main" tabindex="-1">
       <h1 class="sr-only">${escapeHTML(trailLocale().name)}</h1>
       <div class="journey-map-grid">
@@ -586,14 +662,11 @@ export function createJourney({ app, dict, state, save, icon, escapeHTML, format
       const minutes = plan.reduce((sum,item)=>sum+item.time,0);
       plan.splice(0, plan.length, ...first.plan.map((title, index, list) => ({ title, time: Math.max(1, Math.round(minutes * (index + 1) / list.length) - Math.round(minutes * index / list.length)) })));
     }
-    if (plan.length > 6) {
-      const rest = plan.splice(5);
-      plan.push({title: format(d.planMore,{count:rest.length}),time:rest.reduce((sum,item)=>sum+item.time,0)});
-    }
+    // Se muestran todas las partes de la misión (sin «+N pasos») y el total real de pasos.
     return `<section class="journey-opening">
       <div class="dintro-particles" aria-hidden="true">${Array.from({length:6},()=>'<i class="dintro-particle"></i>').join('')}</div>
       <div class="journey-opening-copy">
-        <div class="journey-module-banner"><span>${trailArt(trail)}</span><div><b>${escapeHTML(trailLocale().name)}</b><small><i class="dintro-daymark-label-dot" aria-hidden="true"></i>${escapeHTML(trailLocale().category)}</small><i class="dintro-daymark-rule" aria-hidden="true"></i></div>
+        <div class="journey-module-banner"><span>${trail.vuelo ? `<img src="/assets/vuelo-nivel${trail.vuelo.nivel}.png" alt="">` : trailArt(trail)}</span><div><b>${escapeHTML(trailLocale().name)}</b><small><i class="dintro-daymark-label-dot" aria-hidden="true"></i>${escapeHTML(trailLocale().category)}</small><i class="dintro-daymark-rule" aria-hidden="true"></i></div>
           ${slug() === featured ? `<svg class="dintro-flame" viewBox="0 0 48 64" aria-hidden="true"><ellipse class="dintro-flame-glow" cx="24" cy="40" rx="20" ry="22" fill="rgb(var(--gold-rgb) / 0.333)"/>
           <ellipse class="dintro-flame-base" cx="24" cy="57" rx="12" ry="4" fill="rgb(var(--gold-rgb) / 0.400)"/>
           <path class="dintro-flame-outer" d="M24 4c-3 19-16 24-16 38a16 16 0 0 0 32 0c0-11-8-17-10-29-2 8-4 10-6 11 2-7 2-14 0-20z" fill="var(--bronze)"/>
@@ -605,7 +678,7 @@ export function createJourney({ app, dict, state, save, icon, escapeHTML, format
       </div>
       <section class="journey-plan"><h2>${d.plan}</h2>
         <ol>${plan.map(({title,time}, index) => `<li style="--motion-delay:${1450+index*130}ms"><span>${pad(index + 1)}</span><div><strong>${escapeHTML(title)}</strong><small>${glyph('clock')} ~ ${time} ${d.min}</small></div></li>`).join('')}</ol>
-        <div class="journey-plan-total"><span>${d.totalTime}</span><b>~ ${plan.reduce((sum,item)=>sum+item.time,0)} ${d.min}</b></div>
+        <div class="journey-plan-total"><span>${d.totalTime}</span><b>${steps.length} ${d.stepsWord ?? 'pasos'} · ~ ${plan.reduce((sum,item)=>sum+item.time,0)} ${d.min}</b></div>
       </section>
     </section>`;
   }
@@ -664,7 +737,7 @@ export function createJourney({ app, dict, state, save, icon, escapeHTML, format
     const active = attempt.active ?? Array.from({length:count},(_,i)=>i).find(i=>selected[i]==null);
     const solved = result === 'correct';
     const sentence = fragments.map((fragment, index) => {
-      if (index % 2 === 0) return escapeHTML(fragment);
+      if (index % 2 === 0) return attachChips(escapeHTML(fragment));
       const slot = (index - 1) / 2;
       const word = bank[selected[slot]];
       const label = format(d.gap, { number: slot + 1 });
@@ -694,8 +767,8 @@ export function createJourney({ app, dict, state, save, icon, escapeHTML, format
       <h2 class="journey-activity-label">${d.question}</h2>
       <p id="journey-question">${lessonText(question)}</p><p id="journey-choose">${d.choose}</p>
       <div class="journey-quiz-options" role="group" aria-labelledby="journey-question" aria-describedby="journey-choose">${options.map((option, index) =>
-        `<button type="button" class="journey-quiz-option ${!approvedMJ() && result ? index===steps[step-1].correctIndex?'is-correct':selected[0]===index?'is-wrong':'' : ''}" data-journey-action="choose-option" data-value="${index}"
-          aria-pressed="${selected[0] === index}" ${result ? 'disabled' : ''}><span>${index<26?String.fromCharCode(65+index):index+1}</span>${lessonText(option)}${!approvedMJ() && result && (index===steps[step-1].correctIndex || selected[0]===index)?`<i class="journey-quiz-result" aria-hidden="true">${index===steps[step-1].correctIndex?glyph('check'):'×'}</i>` : ''}</button>`).join('')}</div>
+        `<button type="button" class="journey-quiz-option ${!approvedMJ() && result && selected[0]===index ? result==='correct'?'is-correct':'is-wrong' : ''}" data-journey-action="choose-option" data-value="${index}"
+          aria-pressed="${selected[0] === index}" ${result ? 'disabled' : ''}><span>${index<26?String.fromCharCode(65+index):index+1}</span>${lessonText(option)}${!approvedMJ() && result && selected[0]===index?`<i class="journey-quiz-result" aria-hidden="true">${result==='correct'?glyph('check'):'×'}</i>` : ''}</button>`).join('')}</div>
     </div>
     ${result === 'correct' ? feedback(d.feedbackCorrect[(step-1)%4], explanation, result) : result === 'incorrect' ? feedback(d.feedbackWrong[(step-1)%4], d.quizError, result, hintFor(step,d.quizHint)) : ''}`;
   }
@@ -810,7 +883,7 @@ export function createJourney({ app, dict, state, save, icon, escapeHTML, format
     const parts = (item.sentence ?? '').split(/(_{3,})/);
     let slotIndex = 0;
     const live = parts.map((part, index) => {
-      if (index % 2 === 0) return escapeHTML(part);
+      if (index % 2 === 0) return attachChips(escapeHTML(part));
       const slot = slotIndex++, word = item.options[selected[slot]];
       const status = result && !item.free ? answerMatches(word, item.answers[slot]) ? 'is-correct' : 'is-wrong' : '';
       return `<mark class="ing-live-gap ${word ? 'is-filled' : ''} ${status}">${escapeHTML(word ?? '______')}</mark>`;
@@ -884,15 +957,15 @@ export function createJourney({ app, dict, state, save, icon, escapeHTML, format
     const list = { checklist: checks.map(c => [c.label, c.ok ? r.included : r.pending]), review: r.review };
     const feeling = emotion != null ? item.emotions[emotion] : null;
     if (!missing.length && feeling && !new RegExp(feeling.pattern, 'i').test(text)) return { paragraphs: feeling.mismatch, ...list, suggestion: [feeling.example] };
-    if (!missing.length) return { paragraphs: r.complete, answer: item.answer };
+    if (!missing.length) return { paragraphs: r.complete, answer: item.answer, ok: true };
     if (!subject) return { paragraphs: r.team };
     if (missing.length <= 2) return { paragraphs: r.almost.map(p => format(p, { parts: new Intl.ListFormat(state.lang).format(missing.map(c => c.lower)) })), ...list };
     return { paragraphs: r.start, ...list, suggestion: item.suggestion ?? r.suggestion };
   }
   function challengeReply(item, prompt, emotion) {
-    const { paragraphs, checklist, review, suggestion, answer } = challengeReview(item, prompt, emotion);
+    const { paragraphs, checklist, review, suggestion, answer, ok } = challengeReview(item, prompt, emotion);
     const ps = list => list.map(p => `<p>${escapeHTML(p)}</p>`).join('');
-    return `<div class="journey-tutor-bubble is-nia"><b>${copy().tutor.coach}</b>${ps(paragraphs.slice(0, 1)).replace('<p>', '<p><strong>').replace('</p>', '</strong></p>')}${ps(paragraphs.slice(1))}
+    return `<div class="journey-tutor-bubble is-nia${ok ? ' is-complete' : ''}"><b>${copy().tutor.coach}</b>${ps(paragraphs.slice(0, 1)).replace('<p>', '<p><strong>').replace('</p>', '</strong></p>')}${ps(paragraphs.slice(1))}
       ${checklist ? `<p>${escapeHTML(review)}</p><ul class="journey-tutor-checklist">${checklist.map(([part, status]) => `<li><span>${escapeHTML(part)}</span> · <b>${escapeHTML(status)}</b></li>`).join('')}</ul>` : ''}
       ${suggestion ? ps(suggestion) : ''}</div>${answer ? ingChat({ tool: answer.tool, label: answer.label, tone: 'strong', messages: [{ role: 'ai', text: answer.text, image: answer.image }] }) : ''}`;
   }
@@ -903,7 +976,7 @@ export function createJourney({ app, dict, state, save, icon, escapeHTML, format
     return `<div class="ing-challenge">
       <div class="ing-nia">${ingImage({ id: 'nia', label: ing().nia, ratio: '1/1' }, 'ing-avatar')}<div><b>Nia</b><p>${lessonMarkup(item.niaIntro ?? '')}</p>
         ${feeling ? `<p class="ing-emotion">${escapeHTML(ing().yourEmotion)} <strong>${escapeHTML(feeling.name)}</strong></p>` : ''}</div></div>
-      <div class="ing-remember"><small>${escapeHTML(ing().remember)}</small><ul>${[{ ...copy().tutor.challenge, ...(item.replies ?? {}) }.parts[0], ...item.checks.map(c => c.label)].map(p => `<li>${escapeHTML(p)}</li>`).join('')}</ul></div>
+      <div class="ing-remember"><small>${escapeHTML(ing().remember)}</small><ul>${[{ ...copy().tutor.challenge, ...(item.replies ?? {}) }.parts[0], ...item.checks.map(c => c.label)].filter((p, i, all) => all.indexOf(p) === i).map(p => `<li>${escapeHTML(p)}</li>`).join('')}</ul></div>
       <div class="journey-tutor-messages ing-challenge-log" role="log" aria-label="${d.coach}">${log}</div>
       <form class="journey-tutor-form ing-challenge-form"><label class="sr-only" for="ing-challenge-prompt">${d.placeholder}</label>
         <textarea id="ing-challenge-prompt" name="prompt" rows="3" maxlength="2000" placeholder="${escapeHTML(item.placeholder ?? d.placeholder)}" required></textarea>
@@ -957,12 +1030,38 @@ export function createJourney({ app, dict, state, save, icon, escapeHTML, format
       app.querySelector('.journey-player-action').innerHTML = playerAction(step);
     }
   }
+  // Una línea «[Gráfico de barras]» o «[Video de 8 segundos]» en la respuesta de la IA se dibuja.
+  function ingChatVisual(line, raw) {
+    const m = line.match(/^<span class="ing-attach"><i aria-hidden="true">[^<]*<\/i>([^<]+)<\/span>$/);
+    if (!m) return null;
+    const label = m[1];
+    if (/gr[aá]fico de barras/i.test(label)) {
+      const data = [...raw.matchAll(/([A-ZÁÉÍÓÚÑ][\p{L} ]{1,24}):\s*\$\s?([\d.]+)/gu)].map(x => [x[1].trim(), Number(x[2].replace(/\./g, ''))]);
+      if (!data.length) return null;
+      const max = Math.max(...data.map(d => d[1]));
+      return `<span class="ing-chart is-bars" role="img" aria-label="${label}">${data.map(([k, v]) =>
+        `<span><b style="--h:${Math.round(v / max * 100)}%"></b><small>${escapeHTML(k)}</small></span>`).join('')}</span>`;
+    }
+    if (/gr[aá]fico de l[ií]neas/i.test(label)) {
+      const months = ['Ene','Feb','Mar','Abr','May','Jun','Jul','Ago','Sep','Oct','Nov','Dic'];
+      const ys = [62, 66, 58, 64, 60, 57, 63, 59, 61, 56, 48, 14];
+      const pts = ys.map((y, i) => `${10 + i * 25},${y}`).join(' ');
+      return `<span class="ing-chart is-line" role="img" aria-label="${label}"><svg viewBox="0 0 295 80" preserveAspectRatio="none"><polyline points="${pts}"/><circle cx="285" cy="14" r="4"/></svg>
+        <span>${months.map(mo => `<small>${mo}</small>`).join('')}</span></span>`;
+    }
+    if (/v[ií]deo/i.test(label)) return `<span class="ing-video" role="img" aria-label="${label}"><i aria-hidden="true">▶</i><small>${label}</small></span>`;
+    return null;
+  }
   function ingChat(c) {
     const tool = c.tool ?? 'ChatGPT';
-    const text = t => lessonMarkup(t).replace(/\n/g, '<br>');
+    const text = (t, m = {}) => {
+      // Si el mensaje ya muestra la foto, sobra el «[Foto de tu sala]» del principio.
+      if (m.image) t = t.replace(/^\s*\[[^\]]{2,48}\]\s*/, '');
+      return lessonMarkup(t).split('\n').map(line => ingChatVisual(line, t) ?? line).join('<br>');
+    };
     return `<figure class="ing-chat ${c.tone ? `is-${c.tone}` : ''}">${c.label ? `<figcaption>${escapeHTML(c.label)}</figcaption>` : ''}
       <div class="ing-chat-window"><header><i></i><i></i><i></i><b>${escapeHTML(tool)}</b></header>
-      ${c.messages.map(m => `<div class="ing-msg is-${m.role === 'user' ? 'user' : 'ai'}"><small>${escapeHTML(m.role === 'user' ? ing().you : tool)}</small><div>${text(m.text ?? '')}${m.image ? ingImage(m.image) : ''}</div></div>`).join('')}
+      ${c.messages.map(m => `<div class="ing-msg is-${m.role === 'user' ? 'user' : 'ai'}"><small>${escapeHTML(m.role === 'user' ? ing().you : tool)}</small><div>${text(m.text ?? '', m)}${m.image ? ingImage(m.image) : ''}</div></div>`).join('')}
       </div></figure>`;
   }
   function ingBlocks(item, step) {
@@ -993,6 +1092,9 @@ export function createJourney({ app, dict, state, save, icon, escapeHTML, format
     }
     return html;
   }
+  // Insignias en estilo medalla (elegido el 2026-12-17). Cada misión puede traer la suya («badgeImage» en el
+  // primer paso o en el cierre: nombre del archivo en /insignias/); si no, una de las 3 medallas de muestra.
+  const badgeImg = (n = moduleNumber(), css = 'ing-badge-img', propia = '') => `<img class="${css}" src="/insignias/${propia || `medalla-${(Number(n) - 1) % 3 + 1}`}.png" alt="" aria-hidden="true">`;
   // I · Cierre con insignia (pasos 20 y 25 de Mayra) y, en la última misión, el Álbum de tu ruta.
   function closing(item) {
     const c = item.closing, t = ing();
@@ -1005,7 +1107,7 @@ export function createJourney({ app, dict, state, save, icon, escapeHTML, format
     }).join('')}</ol></section>` : '';
     return `<div class="ing-closing">${ingImage({ id: 'nia-celebra', label: t.niaCelebrates, ratio: '1/1' }, 'ing-avatar is-big')}
       <p class="ing-closing-lead">${lessonMarkup(c.lead)}</p>
-      ${c.badge ? `<section class="ing-badge"><span>${glyph('award')}</span><div><small>${escapeHTML(t.badgeUnlocked)}</small><b>${escapeHTML(c.badge)}</b>${c.badgeText ? `<p>${lessonMarkup(c.badgeText)}</p>` : ''}</div></section>` : ''}
+      ${c.badge ? `<section class="ing-badge">${badgeImg(moduleNumber(), 'ing-badge-img', c.badgeImage)}<div><small>${escapeHTML(t.badgeUnlocked)}</small><b>${escapeHTML(c.badge)}</b>${c.badgeText ? `<p>${lessonMarkup(c.badgeText)}</p>` : ''}</div></section>` : ''}
       <section class="ing-skills"><h2>${escapeHTML(t.skills)}</h2><ul>${c.skills.map(s => `<li>${glyph('check')} ${lessonMarkup(s)}</li>`).join('')}</ul></section>
       ${album}
       <section class="ing-nia-message"><small>${escapeHTML(t.niaMessage)}</small>${c.message.split(/\n{2,}/).map(p => `<p>${lessonMarkup(p)}</p>`).join('')}</section></div>`;
@@ -1015,7 +1117,7 @@ export function createJourney({ app, dict, state, save, icon, escapeHTML, format
     const t = ing();
     return `${first.level ? `<p class="ing-level">${glyph('sparkles')} ${escapeHTML(t.level)}: <b>${escapeHTML(first.level)}</b></p>` : ''}${first.objective ? `<div class="ing-objective"><small>${glyph('target')} ${escapeHTML(t.objective)}</small><p>${lessonMarkup(first.objective)}</p></div>` : ''}
       ${first.nia ? `<div class="ing-nia is-intro">${ingImage({ id: 'nia', label: t.nia, ratio: '1/1' }, 'ing-avatar')}<div><b>Nia</b><p>${lessonMarkup(first.nia)}</p></div></div>` : ''}
-      ${first.badge ? `<p class="ing-badge-preview">${glyph('award')} ${escapeHTML(t.badgeOnFinish)} <b>${escapeHTML(first.badge)}</b></p>` : ''}`;
+      ${first.badge ? `<p class="ing-badge-preview">${badgeImg(moduleNumber(), 'ing-badge-mini', first.badgeImage)} ${escapeHTML(t.badgeOnFinish)} <b>${escapeHTML(first.badge)}</b></p>` : ''}`;
   }
   // ─── INGENIA V2 · bloques por especialidad (2026-12-11) ─────────────────────
   // Cada bloque se describe con datos en el paso; ninguno depende de una ruta concreta.
@@ -1159,13 +1261,23 @@ export function createJourney({ app, dict, state, save, icon, escapeHTML, format
     const s = item.swipe, e = swipeEntry(item), total = s.cards.length, sorted = total - e.queue.length;
     const side = (k) => `<div class="ing-swipe-pile is-${k}"><b>${escapeHTML(s[k])}</b><small>${glyph(k === 'left' ? 'left' : 'right')}</small></div>`;
     const last = e.last ? `<div class="ing-swipe-toast ${e.last.ok ? 'is-ok' : 'is-wrong'}" role="status">${e.last.ok ? `${glyph('check')} <b>${escapeHTML(s.correct ?? '¡Correcto!')}</b>` : `<b>Nia:</b>`} ${lessonMarkup(e.last.why ?? '')}</div>` : '';
+    const slot = last || '<div class="ing-swipe-toast is-empty" aria-hidden="true"></div>';
     if (!e.queue.length) {
       const first = e.firstTry.length;
-      return `<div class="ing-swipe is-done">${last}<div class="ing-lab-result">${glyph('award')}<div><b>${escapeHTML(s.doneTitle ?? '¡Mazo completo!')}</b><p>${first} de ${total} a la primera. ${lessonMarkup(s.done ?? '')}</p></div></div></div>`;
+      return `<div class="ing-swipe is-done">${last}<div class="ing-lab-result">${glyph('award')}<div><b>${escapeHTML(s.doneTitle ?? '¡Desafío completo!')}</b><p>${first} de ${total} a la primera. ${lessonMarkup(s.done ?? '')}</p></div></div></div>`;
     }
     const card = s.cards[e.queue[0]];
+    if (s.mode === 'botones') {
+      // Propuesta (2026-12-17): una carta por pantalla, dos botones grandes, sin deslizar y con contador.
+      const btn = (k) => control(s[k], 'swipe', k, `ing-pick ing-big-pick is-${k}`, `${s[k + 'Emoji'] ? `<i aria-hidden="true">${s[k + 'Emoji']}</i>` : ''}${escapeHTML(s[k])}`);
+      return `<div class="ing-swipe is-buttons">
+        <p class="ing-swipe-count">${sorted + 1} de ${total}</p>
+        <p class="ing-swipe-question">${lessonMarkup(s.question)}</p>
+        <article class="ing-swipe-card ${card.image ? 'has-image' : ''}" aria-label="${escapeHTML(card.text ?? s.question)}">${card.image ? ingImage({ ...card.image, label: card.image.label ?? '' }) : ''}${card.text ? `<p>${lessonMarkup(card.text)}</p>` : ''}</article>
+        <div class="ing-big-picks">${btn('left')}${btn('right')}</div>${last}</div>`;
+    }
     return `<div class="ing-swipe" data-left="${escapeHTML(s.left)}" data-right="${escapeHTML(s.right)}">
-      <p class="ing-swipe-question">${lessonMarkup(s.question)}</p>${last}
+      <p class="ing-swipe-question">${lessonMarkup(s.question)}</p>${slot}
       <div class="ing-swipe-table">${side('left')}
         <div class="ing-swipe-stack"><i></i><i></i>
           <article class="ing-swipe-card ${card.image ? 'has-image' : ''}" tabindex="0" aria-label="${escapeHTML(card.text ?? s.question)}">${card.image ? ingImage({ ...card.image, label: card.image.label ?? '' }) : ''}${card.text ? `<p>${lessonMarkup(card.text)}</p>` : ''}</article></div>
@@ -1197,7 +1309,7 @@ export function createJourney({ app, dict, state, save, icon, escapeHTML, format
   let swipeBusy = false, swipeDrag = null;
   app.addEventListener('pointerdown', (event) => {
     const card = event.target.closest('.ing-swipe-card');
-    if (!card || swipeBusy) return;
+    if (!card || swipeBusy || card.closest('.is-buttons')) return;
     swipeDrag = { card, x: event.clientX };
     card.setPointerCapture(event.pointerId);
   });
@@ -1319,7 +1431,8 @@ export function createJourney({ app, dict, state, save, icon, escapeHTML, format
   function spotQuiz(step) {
     const d = copy(), item = steps[step - 1], { selected, result } = activity(step), s = item.spot;
     const parts = item.options.map((option, index) => {
-      const state_ = result && (index === item.correctIndex ? 'is-correct' : selected[0] === index ? 'is-wrong' : '');
+      // Al fallar solo se marca la elegida: la correcta no se revela hasta acertar.
+      const state_ = result && selected[0] === index ? (result === 'correct' ? 'is-correct' : 'is-wrong') : '';
       return `<button type="button" class="ing-spot-part ${state_ || ''}" data-journey-action="choose-option" data-value="${index}" aria-pressed="${selected[0] === index}" ${result ? 'disabled' : ''}>${lessonMarkup(option)}</button>`;
     }).join(s.joiner ?? ' ');
     const ask = s.ask ? `<div class="ing-msg is-user"><small>${escapeHTML(ing().you)}</small><div>${lessonMarkup(s.ask)}</div></div>` : '';
@@ -1333,7 +1446,16 @@ export function createJourney({ app, dict, state, save, icon, escapeHTML, format
   }
   // ─── fin INGENIA V2 ─────────────────────────────────────────────────────────
 
-  const lessonMarkup = text => escapeHTML(text).replace(/\*\*([^*]+)\*\*/g,'<strong>$1</strong>');
+  // INGENIA V2 (2026-12-17): «[Foto de tu sala]», «[enlace]», «[gastos-2026.xlsx]»… se ven como un
+  // adjunto (icono + nombre), no como texto que haya que escribir. Quedan igual las plantillas en
+  // minúscula («[nombre]»), los datos tapados en mayúsculas («[NOMBRE]») y las citas («[pág. 14]»).
+  const attachIcon = l => /foto|c[aá]mara|imagen/i.test(l) ? '📷' : /v[ií]deo/i.test(l) ? '🎬' : /enlace/i.test(l) ? '🔗'
+    : /gr[aá]fico|xlsx|hoja/i.test(l) ? '📊' : /modo/i.test(l) ? '📘' : /publicaci|texto/i.test(l) ? '💬' : '📄';
+  const isAttach = l => /^(enlace|texto|foto)$/.test(l) || /\.\w{3,4}$/.test(l)
+    || (/^[A-ZÁÉÍÓÚÑ]/.test(l) && !/^(pág\.|DeepThink$)/.test(l) && l !== l.toUpperCase());
+  const attachChips = html => html.replace(/\[([^\[\]<>]{2,48})\]/g, (m, l) => isAttach(l)
+    ? `<span class="ing-attach"><i aria-hidden="true">${attachIcon(l)}</i>${l}</span>` : m);
+  const lessonMarkup = text => attachChips(escapeHTML(text).replace(/\*\*([^*]+)\*\*/g,'<strong>$1</strong>'));
   const lessonText = text => lessonMarkup(text).replace(/\n/g,'<br>');
 
   function lesson(step) {
@@ -1366,7 +1488,7 @@ export function createJourney({ app, dict, state, save, icon, escapeHTML, format
     }
     if (item.closing) reading = closing(item);
     else if (type === 'text') reading += ingBlocks(item, step);
-    return `<section class="journey-lesson ${item.closing ? 'is-closing' : ''}"><span class="journey-lesson-chip">${glyph(item.closing ? 'award' : 'book')} ${item.chip ?? label}</span><h1>${highlightedTitle}</h1>
+    return `<section class="journey-lesson ${item.closing ? 'is-closing' : ''}"><span class="journey-lesson-chip"><i aria-hidden="true">${item.closing ? '🎉' : /desaf/i.test(item.chip ?? '') ? '🏆' : /pr[aá]ctic|prueba/i.test(item.chip ?? '') ? '✏️' : type === 'text' ? '⭐' : type === 'challenge' ? '🏆' : isBlanks(item) || type === 'builder' ? '🧩' : '✏️'}</i> ${item.chip ?? label}</span><h1>${highlightedTitle}</h1>
       ${reading}
       ${item.promptBox ? `<div class="journey-terminal"><div class="journey-terminal-head"><span class="journey-terminal-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="journey-terminal-tag">${glyph('code')} ${escapeHTML(trailLocale().labels?.prompt ?? d.prompt)}</span>${control(d.copyPrompt,'copy-prompt','','journey-terminal-copy',`${glyph('copy')} ${d.copyPrompt}`)}</div><pre class="journey-prompt-box">${escapeHTML(item.promptBox)}</pre><p class="journey-terminal-copy-status" role="status" aria-live="polite" hidden></p></div>` : ''}
       ${isBlanks(item) ? `<p>${lessonText(item.instruction ?? '')}</p>` : ''}
@@ -2054,7 +2176,7 @@ export function createJourney({ app, dict, state, save, icon, escapeHTML, format
           }
         }
       }
-      const id = courseOrder().includes(course) ? course : 'fire';
+      const id = courseOrder().includes(course) ? course : (eraOrder.find(e => eraDone(e) < 7) ?? 'fire');
       const showTutor = view === 'player' && params.get('step') === 'complete' && moduleCompleted() && moduleData().tutor !== false && !moduleData().steps.some(item => item.type === 'challenge');
       const step = view === 'player' ? stage() : 0;
       const identity = view === 'player' ? slug() + ':' + moduleNumber() : '';

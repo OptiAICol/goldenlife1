@@ -8,13 +8,13 @@
   "order": 999,
   "i18n": {
     "es": {
-      "name": "Ascensión IA · Módulo 4",
-      "category": "LA CUMBRE",
-      "signature": "Mira hasta dónde llegaste.",
+      "name": "El vuelo de Nia · Nivel 4",
+      "category": "VUELO LIBRE",
+      "signature": "Usas la IA para crear contenido y desarrollar tu propio proyecto.",
       "statusBadge": "Ruta activa",
-      "heroEyebrow": "Ascensión IA",
-      "heroTitle": "La cumbre: tu propio proyecto con IA.",
-      "heroDescription": "Siete días para dirigir tu propio proyecto con la IA como equipo: definirlo, planificarlo, darle marca, contenido y automatización.",
+      "heroEyebrow": "El vuelo de Nia",
+      "heroTitle": "Nivel 4: Vuelo libre",
+      "heroDescription": "Usas la IA para crear contenido y desarrollar tu propio proyecto.",
       "overviewTitle": "Lo que vas a dominar",
       "overviewItems": [
         "Usar MidJourney con claridad en lugar de adivinar con prompts aleatorios.",
@@ -22,7 +22,7 @@
         "Crear imagenes pensadas para feed, anuncios, stories, campanas y assets de marca."
       ],
       "labels": {
-        "module": "Modulo",
+        "module": "Misión",
         "keyPoints": "Puntos clave",
         "prompt": "Prompt de referencia",
         "practice": "Practica guiada",
@@ -41,10 +41,10 @@
       "status": "published",
       "i18n": {
         "es": {
-          "title": "Día 22 · Elige tu proyecto",
+          "title": "Misión 1 · Elige tu proyecto",
           "summary": "Elegir tu proyecto y definirlo en una frase con ayuda de la IA.",
           "outcome": "Al terminar, tendrás tu proyecto definido.",
-          "intro": "Te damos la bienvenida a la cumbre. Esta semana dejas de practicar con ejemplos: vas a **dirigir tu propio proyecto** con la IA como equipo.",
+          "intro": "Te damos la bienvenida a Vuelo libre. En este nivel dejas de practicar con ejemplos: vas a **dirigir tu propio proyecto** con la IA como equipo.",
           "keyPoints": [],
           "promptExample": "",
           "practice": null,
@@ -54,7 +54,7 @@
             {
               "type": "text",
               "title": "Elige tu proyecto",
-              "content": "Te damos la bienvenida a la cumbre. Esta semana dejas de practicar con ejemplos: vas a **dirigir tu propio proyecto** con la IA como equipo.",
+              "content": "Te damos la bienvenida a Vuelo libre. En este nivel dejas de practicar con ejemplos: vas a **dirigir tu propio proyecto** con la IA como equipo.",
               "flow": [
                 {
                   "tag": "01 · TU IDEA",
@@ -72,10 +72,9 @@
                   "text": "Qué haces, para quién y por qué."
                 }
               ],
-              "level": "La cumbre",
+              "level": "Vuelo libre",
               "objective": "Elegir tu proyecto y definirlo en una frase con ayuda de la IA.",
-              "nia": "Llegaste a la cumbre. Desde aquí se ve todo lo que puedes construir. ¿Qué proyecto te sueñas?",
-              "badge": "Primera bandera",
+              "nia": "Ya vuelas por tu cuenta. Desde aquí se ve todo lo que puedes construir. ¿Qué proyecto te sueñas?",
               "plan": [
                 "Reconoce una idea bien definida.",
                 "Mira cómo la IA te entrevista.",
@@ -354,9 +353,7 @@
                   "Usar la IA como mentora con preguntas.",
                   "Reconocer una idea clara."
                 ],
-                "badge": "Primera bandera",
-                "badgeText": "Reconocimiento por definir tu proyecto en La cumbre de Ascensión IA.",
-                "message": "**Mañana:** convertirás tu idea en un plan.",
+                "message": "**En la próxima misión:** convertirás tu idea en un plan.",
                 "button": "Continuar mi ruta"
               },
               "id": "ascension-m4-d22-s9"
@@ -373,7 +370,7 @@
       "status": "published",
       "i18n": {
         "es": {
-          "title": "Día 23 · Planifícalo",
+          "title": "Misión 2 · Planifícalo",
           "summary": "Convertir tu proyecto en un plan con pasos, fechas y presupuesto.",
           "outcome": "Al terminar, tendrás un plan para tu proyecto.",
           "intro": "Una idea sin plan se queda en idea. Hoy la IA te ayuda a convertirla en **pasos, fechas y presupuesto**.",
@@ -404,10 +401,9 @@
                   "text": "Un presupuesto sencillo."
                 }
               ],
-              "level": "La cumbre",
+              "level": "Vuelo libre",
               "objective": "Convertir tu proyecto en un plan con pasos, fechas y presupuesto.",
               "nia": "Los grandes proyectos se hacen con pasos pequeños. ¡Vamos a dibujar los tuyos!",
-              "badge": "Mapa de ruta",
               "plan": [
                 "Elige qué pedir.",
                 "Mira un plan en 4 semanas.",
@@ -668,9 +664,7 @@
                   "Ajustar el plan a tu tiempo y tu dinero.",
                   "Dividir pasos grandes."
                 ],
-                "badge": "Mapa de ruta",
-                "badgeText": "Reconocimiento por planificar tu proyecto en La cumbre de Ascensión IA.",
-                "message": "**Mañana:** le darás una imagen a tu proyecto: tu marca y tu avatar.",
+                "message": "**En la próxima misión:** le darás una imagen a tu proyecto: tu marca y tu avatar.",
                 "button": "Continuar mi ruta"
               },
               "id": "ascension-m4-d23-s9"
@@ -687,7 +681,7 @@
       "status": "published",
       "i18n": {
         "es": {
-          "title": "Día 24 · Tu imagen de marca y tu avatar",
+          "title": "Misión 3 · Tu imagen de marca y tu avatar",
           "summary": "Crear el avatar, un logo sencillo y un estilo visual coherente para tu proyecto.",
           "outcome": "Al terminar, tu proyecto tendrá marca, logo y avatar.",
           "intro": "Tu proyecto ya tiene frase y plan. Hoy le das **una cara**: avatar, logo sencillo y un estilo para todas tus imágenes, en ChatGPT o Gemini.",
@@ -718,10 +712,9 @@
                   "text": "Mismos colores y estilo en todo."
                 }
               ],
-              "level": "La cumbre",
+              "level": "Vuelo libre",
               "objective": "Crear el avatar, un logo sencillo y un estilo visual coherente para tu proyecto.",
               "nia": "La gente recuerda lo que ve. Hoy tu proyecto se vuelve reconocible.",
-              "badge": "Marca propia",
               "plan": [
                 "Reconoce un estilo coherente.",
                 "Mira una marca nacer.",
@@ -750,7 +743,7 @@
             {
               "type": "text",
               "title": "Una marca nace",
-              "content": "Mira las piezas de «Verde en Casa», el proyecto de plantas. Todas usan los mismos colores (verde suave y beige) y el mismo estilo ilustrado.\n\n**¡Nia te cuenta un secreto!** Escribe tu estilo una vez («ilustración plana, verde suave y beige») y añádelo al final de cada prompt. Mejor aún: guárdalo en tus instrucciones (día 11).",
+              "content": "Mira las piezas de «Verde en Casa», el proyecto de plantas. Todas usan los mismos colores (verde suave y beige) y el mismo estilo ilustrado.\n\n**¡Nia te cuenta un secreto!** Escribe tu estilo una vez («ilustración plana, verde suave y beige») y añádelo al final de cada prompt. Mejor aún: guárdalo en tus instrucciones (misión 4 del nivel 2).",
               "gallery": [
                 {
                   "id": "asc-d24-avatar",
@@ -1001,9 +994,7 @@
                   "Mantener un estilo coherente.",
                   "Guardar tu estilo para reutilizarlo."
                 ],
-                "badge": "Marca propia",
-                "badgeText": "Reconocimiento por crear tu imagen de marca en La cumbre de Ascensión IA.",
-                "message": "**¿Quieres crear avatares e imágenes con más detalle?** Las especialidades te esperan. **Mañana:** tu contenido de una semana.",
+                "message": "**¿Quieres crear avatares e imágenes con más detalle?** Las especialidades te esperan. **En la próxima misión:** tu contenido de una semana.",
                 "button": "Continuar mi ruta"
               },
               "id": "ascension-m4-d24-s9"
@@ -1020,10 +1011,10 @@
       "status": "published",
       "i18n": {
         "es": {
-          "title": "Día 25 · Tu contenido de una semana",
-          "summary": "Planificar una semana de contenido y escribir el guion de un vídeo corto.",
+          "title": "Misión 4 · Tu contenido de una semana",
+          "summary": "Planificar una semana de contenido y escribir el guion de un video corto.",
           "outcome": "Al terminar, tendrás el contenido de tu semana.",
-          "intro": "Tu proyecto ya tiene marca. Ahora hay que **contarlo**: hoy preparas una semana de publicaciones y el guion de un vídeo corto.",
+          "intro": "Tu proyecto ya tiene marca. Ahora hay que **contarlo**: hoy preparas una semana de publicaciones y el guion de un video corto.",
           "keyPoints": [],
           "promptExample": "",
           "practice": null,
@@ -1033,7 +1024,7 @@
             {
               "type": "text",
               "title": "Tu contenido de una semana",
-              "content": "Tu proyecto ya tiene marca. Ahora hay que **contarlo**: hoy preparas una semana de publicaciones y el guion de un vídeo corto.",
+              "content": "Tu proyecto ya tiene marca. Ahora hay que **contarlo**: hoy preparas una semana de publicaciones y el guion de un video corto.",
               "flow": [
                 {
                   "tag": "01 · CALENDARIO",
@@ -1051,10 +1042,9 @@
                   "text": "Gancho, idea y cierre."
                 }
               ],
-              "level": "La cumbre",
-              "objective": "Planificar una semana de contenido y escribir el guion de un vídeo corto.",
+              "level": "Vuelo libre",
+              "objective": "Planificar una semana de contenido y escribir el guion de un video corto.",
               "nia": "Una semana de contenido en una tarde. ¿Te lo crees? ¡Vamos a demostrarlo!",
-              "badge": "Voz propia",
               "plan": [
                 "Reconoce un buen gancho.",
                 "Mira un calendario de contenido.",
@@ -1068,7 +1058,7 @@
             {
               "type": "quiz",
               "title": "El gancho",
-              "question": "¿Qué frase engancha mejor al inicio de un vídeo corto sobre plantas?",
+              "question": "¿Qué frase engancha mejor al inicio de un video corto sobre plantas?",
               "options": [
                 "«Hola, hoy voy a hablar de plantas.»",
                 "«¿Tu planta tiene hojas amarillas? Esto es lo que pasa.»",
@@ -1083,7 +1073,7 @@
             {
               "type": "text",
               "title": "Una semana en una tarde",
-              "content": "Mira cómo nace un calendario de contenido y un guion.\n\n**Un consejo de Nia:** para los vídeos, pide el guion **con tiempos**: así sabes cuánto dura cada parte.",
+              "content": "Mira cómo nace un calendario de contenido y un guion.\n\n**Un consejo de Nia:** para los videos, pide el guion **con tiempos**: así sabes cuánto dura cada parte.",
               "chat": {
                 "tool": "ChatGPT",
                 "messages": [
@@ -1093,15 +1083,15 @@
                   },
                   {
                     "role": "ai",
-                    "text": "Lunes: 3 plantas que sobreviven con poca luz (carrusel).\nMartes: error n.º 1 al regar (vídeo corto).\nMiércoles: antes y después de mi balcón (imagen).\nJueves: pregunta a tus seguidores (historia).\nViernes: truco del día (vídeo corto)."
+                    "text": "Lunes: 3 plantas que sobreviven con poca luz (carrusel).\nMartes: error n.º 1 al regar (video corto).\nMiércoles: antes y después de mi balcón (imagen).\nJueves: pregunta a tus seguidores (historia).\nViernes: truco del día (video corto)."
                   },
                   {
                     "role": "user",
-                    "text": "Escribe el guion del vídeo del martes, de 30 segundos, con tiempos."
+                    "text": "Escribe el guion del video del martes, de 30 segundos, con tiempos."
                   },
                   {
                     "role": "ai",
-                    "text": "0-3 s: «¿Tu planta tiene hojas amarillas?»\n3-20 s: «Casi siempre es por regar de más. Toca la tierra: si está húmeda, no riegues.»\n20-30 s: «Guarda este vídeo y sígueme para más trucos.»"
+                    "text": "0-3 s: «¿Tu planta tiene hojas amarillas?»\n3-20 s: «Casi siempre es por regar de más. Toca la tierra: si está húmeda, no riegues.»\n20-30 s: «Guarda este video y sígueme para más trucos.»"
                   }
                 ]
               },
@@ -1165,7 +1155,7 @@
                   {
                     "text": "Idea (3-20 s)",
                     "ok": "Dar el consejo o la información.",
-                    "why": "El centro del vídeo."
+                    "why": "El centro del video."
                   },
                   {
                     "text": "Cierre (20-30 s)",
@@ -1196,7 +1186,7 @@
               "type": "fill_blanks",
               "title": "Tu contenido",
               "instruction": "Completa la frase.",
-              "sentence": "Pide un ___ con un tema para cada día. Un vídeo corto tiene ___, idea y cierre. Pide el guion con ___.",
+              "sentence": "Pide un ___ con un tema para cada día. Un video corto tiene ___, idea y cierre. Pide el guion con ___.",
               "answers": [
                 "calendario",
                 "gancho",
@@ -1224,21 +1214,21 @@
                   "options": [
                     "5 publicaciones para esta semana",
                     "un calendario de 2 semanas",
-                    "10 ideas de vídeos cortos"
+                    "10 ideas de videos cortos"
                   ]
                 },
                 {
                   "label": "Extra",
                   "options": [
-                    "el guion de un vídeo de 30 segundos con tiempos",
+                    "el guion de un video de 30 segundos con tiempos",
                     "los textos de cada publicación",
-                    "3 ganchos para el primer vídeo"
+                    "3 ganchos para el primer video"
                   ]
                 }
               ],
               "answers": [
                 "5 publicaciones para esta semana",
-                "el guion de un vídeo de 30 segundos con tiempos"
+                "el guion de un video de 30 segundos con tiempos"
               ],
               "explanation": "¡Tu semana de contenido está en camino!",
               "niaHint": "Elige una opción en cada grupo.",
@@ -1249,11 +1239,11 @@
               "type": "challenge",
               "title": "Desafío: tu semana de contenido",
               "chip": "Desafío",
-              "niaIntro": "Escribe el prompt para tu contenido: tu proyecto, cuántas publicaciones o vídeos, y si quieres un guion.",
+              "niaIntro": "Escribe el prompt para tu contenido: tu proyecto, cuántas publicaciones o videos, y si quieres un guion.",
               "checks": [
                 {
                   "label": "Contenido",
-                  "lower": "qué contenido (publicaciones, vídeos, guion…)",
+                  "lower": "qué contenido (publicaciones, videos, guion…)",
                   "pattern": "\\b(publicacion\\w*|posts?|historias|reels?|videos?|guion|calendario|semana|lunes|martes|miercoles|jueves|viernes|\\d+\\s*(publicaciones|ideas|dias))\\b"
                 },
                 {
@@ -1263,7 +1253,7 @@
                 }
               ],
               "suggestion": [
-                "Te propongo: «Proyecto: vendo postres sin azúcar. Hazme 5 publicaciones para esta semana y el guion de un vídeo de 30 segundos con tiempos.»",
+                "Te propongo: «Proyecto: vendo postres sin azúcar. Hazme 5 publicaciones para esta semana y el guion de un video de 30 segundos con tiempos.»",
                 "¡Ahora inténtalo tú con algo de tu vida! Usa mi sugerencia como inspiración."
               ],
               "replies": {
@@ -1298,25 +1288,23 @@
               "answer": {
                 "tool": "ChatGPT",
                 "label": "Así podría responderte el asistente",
-                "text": "Lunes: el postre de la semana (imagen).\nMartes: por qué sin azúcar (vídeo).\nMiércoles: detrás de cámaras (historia).\nJueves: opinión de una clienta (imagen).\nViernes: pedidos del fin de semana (vídeo).\nGuion martes: 0-3 s «¿Postre sin culpa?»…"
+                "text": "Lunes: el postre de la semana (imagen).\nMartes: por qué sin azúcar (video).\nMiércoles: detrás de cámaras (historia).\nJueves: opinión de una clienta (imagen).\nViernes: pedidos del fin de semana (video).\nGuion martes: 0-3 s «¿Postre sin culpa?»…"
               },
               "id": "ascension-m4-d25-s8"
             },
             {
               "type": "text",
               "title": "¡Tu proyecto tiene voz!",
-              "content": "Hoy preparaste una semana de contenido y el guion de un vídeo, en una tarde.",
+              "content": "Hoy preparaste una semana de contenido y el guion de un video, en una tarde.",
               "chip": "¡Misión cumplida!",
               "closing": {
-                "lead": "Hoy preparaste una semana de contenido y el guion de un vídeo, en una tarde.",
+                "lead": "Hoy preparaste una semana de contenido y el guion de un video, en una tarde.",
                 "skills": [
                   "Crear un calendario de contenido.",
                   "Escribir un guion corto con gancho.",
                   "Publicar lo que ayuda a tu público."
                 ],
-                "badge": "Voz propia",
-                "badgeText": "Reconocimiento por crear tu contenido en La cumbre de Ascensión IA.",
-                "message": "**Mañana:** conectarás la IA a tu correo y tu calendario.",
+                "message": "**En la próxima misión:** conectarás la IA a tu correo y tu calendario.",
                 "button": "Continuar mi ruta"
               },
               "id": "ascension-m4-d25-s9"
@@ -1333,7 +1321,7 @@
       "status": "published",
       "i18n": {
         "es": {
-          "title": "Día 26 · Conecta la IA a tu día",
+          "title": "Misión 5 · Conecta la IA a tu día",
           "summary": "Entender qué son los conectores y usarlos con cuidado.",
           "outcome": "Al terminar, la IA trabajará con tus apps.",
           "intro": "Hasta ahora copiabas y pegabas. Con los **conectores**, la IA puede consultar tu correo, tu calendario y tus documentos, **si tú le das permiso**.",
@@ -1364,10 +1352,9 @@
                   "text": "Puedes quitar el permiso cuando quieras."
                 }
               ],
-              "level": "La cumbre",
+              "level": "Vuelo libre",
               "objective": "Entender qué son los conectores y usarlos con cuidado.",
               "nia": "Imagina preguntar «¿qué tengo pendiente?» y que la IA mire tu correo por ti. Eso es hoy.",
-              "badge": "Todo conectado",
               "plan": [
                 "Descubre qué son los conectores.",
                 "Mira la IA leer tu agenda.",
@@ -1619,9 +1606,7 @@
                   "Pedir cosas que usan tus apps.",
                   "Controlar los permisos."
                 ],
-                "badge": "Todo conectado",
-                "badgeText": "Reconocimiento por conectar la IA a tu día en La cumbre de Ascensión IA.",
-                "message": "**Mañana:** la IA hará tareas sola, cuando tú lo digas.",
+                "message": "**En la próxima misión:** la IA hará tareas sola, cuando tú lo digas.",
                 "button": "Continuar mi ruta"
               },
               "id": "ascension-m4-d26-s9"
@@ -1638,7 +1623,7 @@
       "status": "published",
       "i18n": {
         "es": {
-          "title": "Día 27 · Tareas que la IA hace sola",
+          "title": "Misión 6 · Tareas que la IA hace sola",
           "summary": "Programar tareas para que la IA las haga sola en el momento que elijas.",
           "outcome": "Al terminar, tendrás tareas que corren solas.",
           "intro": "¿Y si la IA te enviara cada lunes ideas para tu proyecto sin que se lo pidas? Eso son las **tareas programadas**: le dices qué hacer y cuándo, y ella lo hace sola.",
@@ -1669,10 +1654,9 @@
                   "text": "Te avisa cuando está listo."
                 }
               ],
-              "level": "La cumbre",
+              "level": "Vuelo libre",
               "objective": "Programar tareas para que la IA las haga sola en el momento que elijas.",
               "nia": "Tu primer «equipo» que trabaja mientras duermes. ¡Vamos a darle trabajo!",
-              "badge": "Piloto automático",
               "plan": [
                 "Descubre qué es una tarea programada.",
                 "Mira cómo se programa.",
@@ -1701,7 +1685,7 @@
             {
               "type": "text",
               "title": "Así se programa",
-              "content": "En ChatGPT se llaman **tareas** y en Gemini **acciones programadas**. Por ahora están en algunos planes de pago.\n\n**¡Nia te cuenta un secreto!** Si tu plan no las tiene, guarda la tarea como plantilla (día 09) y ponte una alarma: el resultado es casi el mismo.",
+              "content": "En ChatGPT se llaman **tareas** y en Gemini **acciones programadas**. Por ahora están en algunos planes de pago.\n\n**¡Nia te cuenta un secreto!** Si tu plan no las tiene, guarda la tarea como plantilla (misión 2 del nivel 2) y ponte una alarma: el resultado es casi el mismo.",
               "chat": {
                 "tool": "ChatGPT",
                 "messages": [
@@ -1926,9 +1910,7 @@
                   "Elegir qué automatizar.",
                   "Programar qué y cuándo."
                 ],
-                "badge": "Piloto automático",
-                "badgeText": "Reconocimiento por automatizar tareas en La cumbre de Ascensión IA.",
-                "message": "**Mañana:** el último día. Llegas a la cumbre.",
+                "message": "**En la próxima misión:** el último día. Llegas a tu vuelo libre.",
                 "button": "Continuar mi ruta"
               },
               "id": "ascension-m4-d27-s9"
@@ -1945,20 +1927,20 @@
       "status": "published",
       "i18n": {
         "es": {
-          "title": "Día 28 · La cumbre",
+          "title": "Misión 7 · Vuelo libre",
           "summary": "Presentar tu proyecto en un minuto y elegir tu especialidad.",
           "outcome": "Al terminar, habrás presentado tu proyecto y elegido especialidad.",
-          "intro": "28 días. Empezaste sin saber qué era la IA y hoy diriges tu propio proyecto con ella. Último reto: **presentarlo en un minuto** y elegir tu siguiente aventura.",
+          "intro": "28 misiones. Empezaste sin saber qué era la IA y hoy diriges tu propio proyecto con ella. Último reto: **presentarlo en un minuto** y elegir tu siguiente aventura.",
           "keyPoints": [],
           "promptExample": "",
           "practice": null,
           "quiz": null,
-          "takeaway": "La cumbre es solo el comienzo.",
+          "takeaway": "Este vuelo es solo el comienzo.",
           "steps": [
             {
               "type": "text",
-              "title": "La cumbre",
-              "content": "28 días. Empezaste sin saber qué era la IA y hoy diriges tu propio proyecto con ella. Último reto: **presentarlo en un minuto** y elegir tu siguiente aventura.",
+              "title": "Vuelo libre",
+              "content": "28 misiones. Empezaste sin saber qué era la IA y hoy diriges tu propio proyecto con ella. Último reto: **presentarlo en un minuto** y elegir tu siguiente aventura.",
               "flow": [
                 {
                   "tag": "01 · TU HISTORIA",
@@ -1976,10 +1958,9 @@
                   "text": "MidJourney, ChatGPT, Claude…"
                 }
               ],
-              "level": "La cumbre",
+              "level": "Vuelo libre",
               "objective": "Presentar tu proyecto en un minuto y elegir tu especialidad.",
               "nia": "Mira hacia abajo: todo ese camino lo hiciste tú. ¡Vamos a celebrarlo!",
-              "badge": "Cumbre alcanzada",
               "plan": [
                 "Reconoce una buena presentación.",
                 "Mira cómo practicar con la IA.",
@@ -1988,7 +1969,9 @@
                 "Arma tu presentación.",
                 "Supera el último desafío."
               ],
-              "id": "ascension-m4-d28-s1"
+              "id": "ascension-m4-d28-s1",
+              "badge": "Alas propias",
+              "badgeImage": "nivel-4"
             },
             {
               "type": "quiz",
@@ -2027,7 +2010,7 @@
             {
               "type": "text",
               "title": "Tu camino hasta aquí",
-              "content": "Esto es lo que lograste en 28 días:\n\n**1.** **Campamento base:** entendiste la IA, qué puede crear y cómo hablarle con claridad.\n**2.** **El sendero:** aprendiste a pedir con rol, formato, plantillas y pasos, y a cuidar tus datos.\n**3.** **El ascenso:** creaste textos, imágenes, documentos, hojas de cálculo y presentaciones.\n**4.** **La cumbre:** definiste, planificaste, diste marca, contenido y automatización a tu proyecto.",
+              "content": "Esto es lo que lograste en 28 misiones:\n\n**1.** **Saliendo del cascarón:** entendiste la IA, qué puede crear y cómo hablarle con claridad.\n**2.** **El nido:** aprendiste a pedir con rol, formato, plantillas y pasos, y a cuidar tus datos.\n**3.** **Primer aleteo:** creaste textos, imágenes, documentos, hojas de cálculo y presentaciones.\n**4.** **Vuelo libre:** definiste, planificaste, diste marca, contenido y automatización a tu proyecto.",
               "id": "ascension-m4-d28-s4"
             },
             {
@@ -2044,26 +2027,26 @@
                   {
                     "text": "Escribir un prompt con qué, para quién y cómo",
                     "side": "left",
-                    "ok": "Lo aprendiste el día 03.",
-                    "why": "¡Claro que sí! Día 03."
+                    "ok": "Lo aprendiste en la misión 3 del nivel 1.",
+                    "why": "¡Claro que sí! Misión 3 del nivel 1."
                   },
                   {
                     "text": "Crear una imagen eligiendo luz, ángulo y estilo",
                     "side": "left",
-                    "ok": "Lo aprendiste el día 16.",
-                    "why": "¡Claro que sí! Día 16."
+                    "ok": "Lo aprendiste en la misión 2 del nivel 3.",
+                    "why": "¡Claro que sí! Misión 2 del nivel 3."
                   },
                   {
                     "text": "Guardar instrucciones para que la IA te conozca",
                     "side": "left",
-                    "ok": "Lo aprendiste el día 11.",
-                    "why": "¡Claro que sí! Día 11."
+                    "ok": "Lo aprendiste en la misión 4 del nivel 2.",
+                    "why": "¡Claro que sí! Misión 4 del nivel 2."
                   },
                   {
                     "text": "Programar una tarea para que la IA la haga sola",
                     "side": "left",
-                    "ok": "Lo aprendiste el día 27.",
-                    "why": "¡Claro que sí! Día 27."
+                    "ok": "Lo aprendiste en la misión 6.",
+                    "why": "¡Claro que sí! Misión 6."
                   }
                 ]
               },
@@ -2078,7 +2061,7 @@
                 "question": "¿Qué te enseña cada especialidad?",
                 "leftLabel": "Especialidad",
                 "rightLabel": "Te enseña",
-                "done": "Elige la que más te llame: la cumbre es solo el comienzo.",
+                "done": "Elige la que más te llame: este vuelo es solo el comienzo.",
                 "left": [
                   {
                     "text": "MidJourney",
@@ -2126,7 +2109,7 @@
             },
             {
               "type": "fill_blanks",
-              "title": "La cumbre",
+              "title": "Vuelo libre",
               "instruction": "Completa la frase.",
               "sentence": "Una presentación de un minuto dice ___ haces, para quién, por qué es ___ y qué ___. Practícala pidiéndole a la IA ___ difíciles.",
               "answers": [
@@ -2261,20 +2244,21 @@
             },
             {
               "type": "text",
-              "title": "¡Llegaste a la cumbre!",
-              "content": "28 días, 4 etapas y un proyecto propio. Ya no eres principiante en IA: sabes pedir, crear, organizar y dirigir con ella.",
+              "title": "¡Ya vuelas por tu cuenta!",
+              "content": "28 misiones, 4 niveles y un proyecto propio. Ya no eres principiante en IA: sabes pedir, crear, organizar y dirigir con ella.",
               "chip": "¡Misión cumplida!",
               "closing": {
-                "lead": "28 días, 4 etapas y un proyecto propio. Ya no eres principiante en IA: sabes pedir, crear, organizar y dirigir con ella.",
+                "lead": "28 misiones, 4 niveles y un proyecto propio. Ya no eres principiante en IA: sabes pedir, crear, organizar y dirigir con ella.",
                 "skills": [
                   "Presentar tu proyecto en un minuto.",
                   "Practicar con preguntas difíciles.",
                   "Elegir tu especialidad."
                 ],
-                "badge": "Cumbre alcanzada",
-                "badgeText": "Reconocimiento por completar los 28 días de Ascensión IA.",
-                "message": "**La cumbre es solo el comienzo.** Elige tu especialidad y sigue escalando: MidJourney, ChatGPT, Claude, Gamma y más te esperan.",
-                "button": "Ver especialidades"
+                "message": "**Este vuelo es solo el comienzo.** Elige tu especialidad y sigue escalando: MidJourney, ChatGPT, Claude, Gamma y más te esperan.",
+                "button": "Ver especialidades",
+                "badge": "Alas propias",
+                "badgeImage": "nivel-4",
+                "badgeText": "Terminaste El vuelo de Nia: ya vuelas sin ayuda."
               },
               "id": "ascension-m4-d28-s10"
             }
@@ -2284,5 +2268,23 @@
         }
       }
     }
-  ]
+  ],
+  "vuelo": {
+    "nivel": 4,
+    "nombre": "Vuelo libre",
+    "siguiente": null,
+    "siguienteSlug": null,
+    "logro": "¡Vuelas por tu cuenta!",
+    "etapas": [
+      {
+        "desde": 1,
+        "img": "nivel4-entre-nubes"
+      },
+      {
+        "desde": 4,
+        "img": "nivel4-vuelo-alto"
+      }
+    ],
+    "final": "nivel4-la-meta"
+  }
 }

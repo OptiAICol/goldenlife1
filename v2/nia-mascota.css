@@ -51,7 +51,7 @@ html[data-nia=b] .journey-feedback.nia-fb { display:none !important; }
 .nia-pop-card .nia-masc { animation:nm-hop .9s ease .2s; }
 .nia-pop-card > b { display:block; margin-bottom:8px; color:var(--nm-ink); font-size:20px; }
 .nia-pop-card p { margin:0 0 8px; font-size:16px; line-height:1.5; }
-.nia-pop-btn { margin-top:10px; width:100%; padding:13px 18px; border:0; border-radius:14px; font:700 16px inherit; color:#1E1607; background:linear-gradient(180deg,#F3D58E,#D9AE57); cursor:pointer; }
+.nia-pop-btn { margin-top:10px; width:100%; padding:13px 18px; border:0; border-radius:14px; font:700 16px inherit; color:#062226; background:linear-gradient(135deg,#7FE0E2,#2CC8CD); cursor:pointer; }
 .nia-pop-close { position:absolute; top:10px; right:12px; width:32px; height:32px; border:0; border-radius:50%; font-size:22px; color:var(--nm-ink); background:transparent; cursor:pointer; }
 
 /* C · Nia acompañante */
@@ -89,3 +89,4 @@ html[data-nia=c] .ing-nia-message { display:block; }
 .nia-pop-body .ing-combo .ing-frame { max-height:240px; }
 .nia-pop-body .ing-combo small { color:var(--nm-ink); font-size:13px; text-align:center; }
 .nia-pop-btn.is-alt { margin-bottom:8px; background:transparent; border:1px solid var(--nm-line); color:var(--nm-ink); }
+.nia-pop-body .nia-pop-badge img { display:block; width:96px; height:96px; margin:0 auto 6px; object-fit:contain; filter:drop-shadow(0 8px 14px rgba(124,92,214,.25)); }

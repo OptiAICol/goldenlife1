@@ -392,9 +392,10 @@ async function panel(req, res) {
   );
   // El HTML del panel trae escrito el correo de quien lo descargó: se cambia por el de la cuenta.
   const version = versionDe(req);
-  const otras = [...PUBLICAS].filter((v) => v !== version).map((v) => `<a href="/admin?version=${v}" style="color:#f2d387">${NOMBRES[v]}</a>`).join(" · ");
-  const aviso = `<div style="position:fixed;right:16px;bottom:16px;z-index:9999;background:#1a1a1a;border:1px solid #f2d38766;color:#eee;font:13px system-ui;padding:8px 12px;border-radius:10px">Editando: <strong>${NOMBRES[version]}</strong>${otras ? ` · Cambiar a ${otras}` : ""}</div>`;
-  const html = (await readFile(join(dirV1, "admin.html"), "utf8")).replaceAll("__ADMIN_EMAIL__", escapar(u.email)).replaceAll("__ADMIN_INICIAL__", escapar(u.email[0].toUpperCase())).replace("</body>", `${aviso}</body>`);
+  const otras = [...PUBLICAS].filter((v) => v !== version).map((v) => `<a href="/admin?version=${v}" style="color:#7FE0E2">${NOMBRES[v]}</a>`).join(" · ");
+  const aviso = `<div style="position:fixed;right:16px;bottom:16px;z-index:9999;background:#0E1D22;border:1px solid #2CC8CD66;color:#EAF6F7;font:13px system-ui;padding:8px 12px;border-radius:10px">Editando: <strong>${NOMBRES[version]}</strong>${otras ? ` · Cambiar a ${otras}` : ""}</div>`;
+  // Cada versión tiene su admin.html (la V2 añade la paleta Nia); los estilos ya se sirven de la versión elegida.
+  const html = (await readFile(join(VERSIONES[version], "admin.html"), "utf8")).replaceAll("__ADMIN_EMAIL__", escapar(u.email)).replaceAll("__ADMIN_INICIAL__", escapar(u.email[0].toUpperCase())).replace("</body>", `${aviso}</body>`);
   res.writeHead(200, { "content-type": "text/html; charset=utf-8", "cache-control": "no-store" }).end(html);
 }
 

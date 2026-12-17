@@ -22,7 +22,7 @@
         "Organizar y pasar a la acción con proyectos, artefactos y encargos."
       ],
       "labels": {
-        "module": "Modulo",
+        "module": "Módulo",
         "keyPoints": "Puntos clave",
         "prompt": "Prompt de referencia",
         "practice": "Practica guiada",
@@ -48,7 +48,7 @@
         "Organizar y pasar a la acción con proyectos, artefactos y encargos."
       ],
       "labels": {
-        "module": "Modulo",
+        "module": "Módulo",
         "keyPoints": "Puntos clave",
         "prompt": "Prompt de referencia",
         "practice": "Practica guiada",
@@ -74,7 +74,7 @@
         "Organizar y pasar a la acción con proyectos, artefactos y encargos."
       ],
       "labels": {
-        "module": "Modulo",
+        "module": "Módulo",
         "keyPoints": "Puntos clave",
         "prompt": "Prompt de referencia",
         "practice": "Practica guiada",
@@ -142,7 +142,6 @@
               "level": "Descubrir",
               "objective": "Plantear una decisión con tu situación, lo que te importa y tus límites, y pedir que te pregunte antes de responder.",
               "nia": "Un problema bien planteado ya está medio resuelto. Lo que no le cuentas, no lo puede tener en cuenta.",
-              "badge": "Buena pregunta",
               "plan": [
                 "Elige cómo plantearlo.",
                 "Mira la diferencia entre dos planteamientos.",
@@ -350,15 +349,15 @@
             {
               "type": "builder",
               "title": "Arma tu prompt",
-              "instruction": "Tu situación: piensas comprar un carro usado, tomas dos buses para ir al trabajo y tienes algo ahorrado.",
+              "instruction": "Tu situación: piensas comprar un auto usado, tomas dos autobuses para ir al trabajo y tienes algo ahorrado.",
               "sentence": "___. ___. ___.",
               "groups": [
                 {
                   "label": "Situación",
                   "options": [
-                    "Quiero un carro",
-                    "Tomo dos buses al día y tengo algo ahorrado",
-                    "Me gustan los carros"
+                    "Quiero un auto",
+                    "Tomo dos autobuses al día y tengo algo ahorrado",
+                    "Me gustan los autos"
                   ]
                 },
                 {
@@ -372,14 +371,14 @@
                 {
                   "label": "Pedido",
                   "options": [
-                    "Dime qué carro comprar",
+                    "Dime qué auto comprar",
                     "Respóndeme en una palabra",
                     "Antes de opinar, hazme preguntas"
                   ]
                 }
               ],
               "answers": [
-                "Tomo dos buses al día y tengo algo ahorrado",
+                "Tomo dos autobuses al día y tengo algo ahorrado",
                 "Me importa ganar tiempo sin quedarme sin ahorros",
                 "Antes de opinar, hazme preguntas"
               ],
@@ -461,8 +460,6 @@
                   "Pedir que te pregunte antes de opinar.",
                   "Usar sus preguntas para aclarar lo que quieres."
                 ],
-                "badge": "Buena pregunta",
-                "badgeText": "Reconocimiento por plantear tu decisión con claridad.",
                 "message": "**Próxima misión:** mirarás tu decisión desde todos los ángulos.",
                 "button": "Continuar mi ruta"
               },
@@ -521,7 +518,6 @@
               "level": "Descubrir",
               "objective": "Plantear una decisión con tu situación, lo que te importa y tus límites, y pedir que te pregunte antes de responder.",
               "nia": "Un problema bien planteado ya está medio resuelto. Lo que no le cuentas, no lo puede tener en cuenta.",
-              "badge": "Buena pregunta",
               "plan": [
                 "Elige cómo plantearlo.",
                 "Mira la diferencia entre dos planteamientos.",
@@ -729,15 +725,15 @@
             {
               "type": "builder",
               "title": "Arma tu prompt",
-              "instruction": "Tu situación: piensas comprar un carro usado, tomas dos buses para ir al trabajo y tienes algo ahorrado.",
+              "instruction": "Tu situación: piensas comprar un auto usado, tomas dos autobuses para ir al trabajo y tienes algo ahorrado.",
               "sentence": "___. ___. ___.",
               "groups": [
                 {
                   "label": "Situación",
                   "options": [
-                    "Quiero un carro",
-                    "Tomo dos buses al día y tengo algo ahorrado",
-                    "Me gustan los carros"
+                    "Quiero un auto",
+                    "Tomo dos autobuses al día y tengo algo ahorrado",
+                    "Me gustan los autos"
                   ]
                 },
                 {
@@ -751,14 +747,14 @@
                 {
                   "label": "Pedido",
                   "options": [
-                    "Dime qué carro comprar",
+                    "Dime qué auto comprar",
                     "Respóndeme en una palabra",
                     "Antes de opinar, hazme preguntas"
                   ]
                 }
               ],
               "answers": [
-                "Tomo dos buses al día y tengo algo ahorrado",
+                "Tomo dos autobuses al día y tengo algo ahorrado",
                 "Me importa ganar tiempo sin quedarme sin ahorros",
                 "Antes de opinar, hazme preguntas"
               ],
@@ -840,8 +836,6 @@
                   "Pedir que te pregunte antes de opinar.",
                   "Usar sus preguntas para aclarar lo que quieres."
                 ],
-                "badge": "Buena pregunta",
-                "badgeText": "Reconocimiento por plantear tu decisión con claridad.",
                 "message": "**Próxima misión:** mirarás tu decisión desde todos los ángulos.",
                 "button": "Continuar mi ruta"
               },
@@ -900,7 +894,6 @@
               "level": "Descubrir",
               "objective": "Plantear una decisión con tu situación, lo que te importa y tus límites, y pedir que te pregunte antes de responder.",
               "nia": "Un problema bien planteado ya está medio resuelto. Lo que no le cuentas, no lo puede tener en cuenta.",
-              "badge": "Buena pregunta",
               "plan": [
                 "Elige cómo plantearlo.",
                 "Mira la diferencia entre dos planteamientos.",
@@ -1108,15 +1101,15 @@
             {
               "type": "builder",
               "title": "Arma tu prompt",
-              "instruction": "Tu situación: piensas comprar un carro usado, tomas dos buses para ir al trabajo y tienes algo ahorrado.",
+              "instruction": "Tu situación: piensas comprar un auto usado, tomas dos autobuses para ir al trabajo y tienes algo ahorrado.",
               "sentence": "___. ___. ___.",
               "groups": [
                 {
                   "label": "Situación",
                   "options": [
-                    "Quiero un carro",
-                    "Tomo dos buses al día y tengo algo ahorrado",
-                    "Me gustan los carros"
+                    "Quiero un auto",
+                    "Tomo dos autobuses al día y tengo algo ahorrado",
+                    "Me gustan los autos"
                   ]
                 },
                 {
@@ -1130,14 +1123,14 @@
                 {
                   "label": "Pedido",
                   "options": [
-                    "Dime qué carro comprar",
+                    "Dime qué auto comprar",
                     "Respóndeme en una palabra",
                     "Antes de opinar, hazme preguntas"
                   ]
                 }
               ],
               "answers": [
-                "Tomo dos buses al día y tengo algo ahorrado",
+                "Tomo dos autobuses al día y tengo algo ahorrado",
                 "Me importa ganar tiempo sin quedarme sin ahorros",
                 "Antes de opinar, hazme preguntas"
               ],
@@ -1219,8 +1212,6 @@
                   "Pedir que te pregunte antes de opinar.",
                   "Usar sus preguntas para aclarar lo que quieres."
                 ],
-                "badge": "Buena pregunta",
-                "badgeText": "Reconocimiento por plantear tu decisión con claridad.",
                 "message": "**Próxima misión:** mirarás tu decisión desde todos los ángulos.",
                 "button": "Continuar mi ruta"
               },
@@ -1286,7 +1277,6 @@
               "level": "Descubrir",
               "objective": "Mirar una decisión desde varios ángulos: a favor y en contra, escenarios, la opción contraria y a quién afecta.",
               "nia": "Lo que más pesa en una decisión casi nunca es lo primero que se te ocurre.",
-              "badge": "Mirada amplia",
               "plan": [
                 "Elige cómo plantearlo.",
                 "Mira una respuesta con varios ángulos.",
@@ -1351,7 +1341,7 @@
                 "done": "Un argumento habla de tu situación; el ruido, de lo que dice o hace la gente.",
                 "cards": [
                   {
-                    "text": "«Allí el arriendo cuesta menos que aquí»",
+                    "text": "«Allí el alquiler cuesta menos que aquí»",
                     "side": "left",
                     "ok": "Es un dato de tu caso.",
                     "why": "Es un argumento."
@@ -1586,8 +1576,6 @@
                   "Imaginar escenarios.",
                   "Pedir que te lleven la contraria."
                 ],
-                "badge": "Mirada amplia",
-                "badgeText": "Reconocimiento por mirar tu decisión desde todos los ángulos.",
                 "message": "**Próxima misión:** aprenderás a encontrar los fallos de lo que responde la IA.",
                 "button": "Continuar mi ruta"
               },
@@ -1646,7 +1634,6 @@
               "level": "Descubrir",
               "objective": "Mirar una decisión desde varios ángulos: a favor y en contra, escenarios, la opción contraria y a quién afecta.",
               "nia": "Lo que más pesa en una decisión casi nunca es lo primero que se te ocurre.",
-              "badge": "Mirada amplia",
               "plan": [
                 "Elige cómo plantearlo.",
                 "Mira una respuesta con varios ángulos.",
@@ -1711,7 +1698,7 @@
                 "done": "Un argumento habla de tu situación; el ruido, de lo que dice o hace la gente.",
                 "cards": [
                   {
-                    "text": "«Allí el arriendo cuesta menos que aquí»",
+                    "text": "«Allí el alquiler cuesta menos que aquí»",
                     "side": "left",
                     "ok": "Es un dato de tu caso.",
                     "why": "Es un argumento."
@@ -1946,8 +1933,6 @@
                   "Imaginar escenarios.",
                   "Pedir que te lleven la contraria."
                 ],
-                "badge": "Mirada amplia",
-                "badgeText": "Reconocimiento por mirar tu decisión desde todos los ángulos.",
                 "message": "**Próxima misión:** aprenderás a encontrar los fallos de lo que responde la IA.",
                 "button": "Continuar mi ruta"
               },
@@ -2006,7 +1991,6 @@
               "level": "Descubrir",
               "objective": "Mirar una decisión desde varios ángulos: a favor y en contra, escenarios, la opción contraria y a quién afecta.",
               "nia": "Lo que más pesa en una decisión casi nunca es lo primero que se te ocurre.",
-              "badge": "Mirada amplia",
               "plan": [
                 "Elige cómo plantearlo.",
                 "Mira una respuesta con varios ángulos.",
@@ -2071,7 +2055,7 @@
                 "done": "Un argumento habla de tu situación; el ruido, de lo que dice o hace la gente.",
                 "cards": [
                   {
-                    "text": "«Allí el arriendo cuesta menos que aquí»",
+                    "text": "«Allí el alquiler cuesta menos que aquí»",
                     "side": "left",
                     "ok": "Es un dato de tu caso.",
                     "why": "Es un argumento."
@@ -2306,8 +2290,6 @@
                   "Imaginar escenarios.",
                   "Pedir que te lleven la contraria."
                 ],
-                "badge": "Mirada amplia",
-                "badgeText": "Reconocimiento por mirar tu decisión desde todos los ángulos.",
                 "message": "**Próxima misión:** aprenderás a encontrar los fallos de lo que responde la IA.",
                 "button": "Continuar mi ruta"
               },
@@ -2373,7 +2355,6 @@
               "level": "Practicar",
               "objective": "Detectar datos inventados, suposiciones y saltos en una respuesta, y pedir que diga qué tan seguro está.",
               "nia": "Una respuesta que suena muy segura no siempre es una respuesta correcta.",
-              "badge": "Ojo crítico",
               "plan": [
                 "Elige cómo plantearlo.",
                 "Encuentra un dato inventado.",
@@ -2391,7 +2372,7 @@
             {
               "type": "quiz",
               "title": "Un dato que decide",
-              "question": "Claude te da un dato que inclina tu decisión de vender tu carro. ¿Qué es lo más prudente?",
+              "question": "Claude te da un dato que inclina tu decisión de vender tu auto. ¿Qué es lo más prudente?",
               "options": [
                 "Lo aceptas: si lo dice con tanta seguridad, es porque seguro es cierto.",
                 "Le pides el mismo dato diez veces, hasta que lo repita igual.",
@@ -2411,11 +2392,11 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te la cuela?",
-              "question": "Le preguntaste si te conviene vender tu carro y moverte en bici. Una frase da un dato que nadie puede comprobar. Tócala.",
+              "title": "¿Te quiere engañar?",
+              "question": "Le preguntaste si te conviene vender tu auto y moverte en bici. Una frase da un dato que nadie puede comprobar. Tócala.",
               "options": [
-                "Ahorrarías el seguro, la gasolina y el parqueadero.",
-                "El 87 % de quienes venden su carro nunca se arrepienten.",
+                "Ahorrarías el seguro, la gasolina y el estacionamiento.",
+                "El 87 % de quienes venden su auto nunca se arrepienten.",
                 "Necesitarás otra forma de moverte cuando llueva.",
                 "Puedes probar un mes sin usarlo antes de venderlo."
               ],
@@ -2424,7 +2405,7 @@
               "niaHint": "¡Te doy una pista! Busca el número que nadie podría comprobar.",
               "spot": {
                 "tool": "Claude",
-                "ask": "¿Me conviene vender mi carro y moverme en bici?"
+                "ask": "¿Me conviene vender mi auto y moverme en bici?"
               },
               "id": "claude-m3-s3"
             },
@@ -2441,7 +2422,7 @@
                   },
                   {
                     "role": "ai",
-                    "text": "Tienes razón en preguntar: no tengo una fuente para ese 87 % y no debí darlo como cierto.\n• **Bastante seguro:** ahorrarías el seguro y la gasolina.\n• **Suposición:** que la bici te sirve para todos tus trayectos.\n• **Sin base:** la cifra del 87 %.\nPara decidir, te conviene sumar cuánto gastas hoy en el carro al mes."
+                    "text": "Tienes razón en preguntar: no tengo una fuente para ese 87 % y no debí darlo como cierto.\n• **Bastante seguro:** ahorrarías el seguro y la gasolina.\n• **Suposición:** que la bici te sirve para todos tus trayectos.\n• **Sin base:** la cifra del 87 %.\nPara decidir, te conviene sumar cuánto gastas hoy en el auto al mes."
                   }
                 ]
               },
@@ -2465,9 +2446,9 @@
                     "why": "Lo sabe."
                   },
                   {
-                    "text": "«Como tienes carro, puedes ir rápido…»",
+                    "text": "«Como tienes auto, puedes ir rápido…»",
                     "side": "right",
-                    "ok": "Nunca le hablaste de un carro.",
+                    "ok": "Nunca le hablaste de un auto.",
                     "why": "Lo supone."
                   },
                   {
@@ -2494,7 +2475,7 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te la cuela?",
+              "title": "¿Te quiere engañar?",
               "question": "Le pediste un resumen de su recomendación sobre estudiar por las noches. Una frase salta a una conclusión que no se sigue. Tócala.",
               "options": [
                 "Tienes libres las noches de lunes a jueves.",
@@ -2713,8 +2694,6 @@
                   "Separar lo que sabe de lo que supone.",
                   "Encontrar los saltos y pedir que se revise."
                 ],
-                "badge": "Ojo crítico",
-                "badgeText": "Reconocimiento por revisar críticamente las respuestas de la IA.",
                 "message": "**Próxima misión:** reunirás todo lo de tu decisión en un solo lugar.",
                 "button": "Continuar mi ruta"
               },
@@ -2773,7 +2752,6 @@
               "level": "Practicar",
               "objective": "Detectar datos inventados, suposiciones y saltos en una respuesta, y pedir que diga qué tan seguro está.",
               "nia": "Una respuesta que suena muy segura no siempre es una respuesta correcta.",
-              "badge": "Ojo crítico",
               "plan": [
                 "Elige cómo plantearlo.",
                 "Encuentra un dato inventado.",
@@ -2791,7 +2769,7 @@
             {
               "type": "quiz",
               "title": "Un dato que decide",
-              "question": "Claude te da un dato que inclina tu decisión de vender tu carro. ¿Qué es lo más prudente?",
+              "question": "Claude te da un dato que inclina tu decisión de vender tu auto. ¿Qué es lo más prudente?",
               "options": [
                 "Lo aceptas: si lo dice con tanta seguridad, es porque seguro es cierto.",
                 "Le pides el mismo dato diez veces, hasta que lo repita igual.",
@@ -2811,11 +2789,11 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te la cuela?",
-              "question": "Le preguntaste si te conviene vender tu carro y moverte en bici. Una frase da un dato que nadie puede comprobar. Tócala.",
+              "title": "¿Te quiere engañar?",
+              "question": "Le preguntaste si te conviene vender tu auto y moverte en bici. Una frase da un dato que nadie puede comprobar. Tócala.",
               "options": [
-                "Ahorrarías el seguro, la gasolina y el parqueadero.",
-                "El 87 % de quienes venden su carro nunca se arrepienten.",
+                "Ahorrarías el seguro, la gasolina y el estacionamiento.",
+                "El 87 % de quienes venden su auto nunca se arrepienten.",
                 "Necesitarás otra forma de moverte cuando llueva.",
                 "Puedes probar un mes sin usarlo antes de venderlo."
               ],
@@ -2824,7 +2802,7 @@
               "niaHint": "¡Te doy una pista! Busca el número que nadie podría comprobar.",
               "spot": {
                 "tool": "Claude",
-                "ask": "¿Me conviene vender mi carro y moverme en bici?"
+                "ask": "¿Me conviene vender mi auto y moverme en bici?"
               },
               "id": "claude-m3-s3"
             },
@@ -2841,7 +2819,7 @@
                   },
                   {
                     "role": "ai",
-                    "text": "Tienes razón en preguntar: no tengo una fuente para ese 87 % y no debí darlo como cierto.\n• **Bastante seguro:** ahorrarías el seguro y la gasolina.\n• **Suposición:** que la bici te sirve para todos tus trayectos.\n• **Sin base:** la cifra del 87 %.\nPara decidir, te conviene sumar cuánto gastas hoy en el carro al mes."
+                    "text": "Tienes razón en preguntar: no tengo una fuente para ese 87 % y no debí darlo como cierto.\n• **Bastante seguro:** ahorrarías el seguro y la gasolina.\n• **Suposición:** que la bici te sirve para todos tus trayectos.\n• **Sin base:** la cifra del 87 %.\nPara decidir, te conviene sumar cuánto gastas hoy en el auto al mes."
                   }
                 ]
               },
@@ -2865,9 +2843,9 @@
                     "why": "Lo sabe."
                   },
                   {
-                    "text": "«Como tienes carro, puedes ir rápido…»",
+                    "text": "«Como tienes auto, puedes ir rápido…»",
                     "side": "right",
-                    "ok": "Nunca le hablaste de un carro.",
+                    "ok": "Nunca le hablaste de un auto.",
                     "why": "Lo supone."
                   },
                   {
@@ -2894,7 +2872,7 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te la cuela?",
+              "title": "¿Te quiere engañar?",
               "question": "Le pediste un resumen de su recomendación sobre estudiar por las noches. Una frase salta a una conclusión que no se sigue. Tócala.",
               "options": [
                 "Tienes libres las noches de lunes a jueves.",
@@ -3113,8 +3091,6 @@
                   "Separar lo que sabe de lo que supone.",
                   "Encontrar los saltos y pedir que se revise."
                 ],
-                "badge": "Ojo crítico",
-                "badgeText": "Reconocimiento por revisar críticamente las respuestas de la IA.",
                 "message": "**Próxima misión:** reunirás todo lo de tu decisión en un solo lugar.",
                 "button": "Continuar mi ruta"
               },
@@ -3173,7 +3149,6 @@
               "level": "Practicar",
               "objective": "Detectar datos inventados, suposiciones y saltos en una respuesta, y pedir que diga qué tan seguro está.",
               "nia": "Una respuesta que suena muy segura no siempre es una respuesta correcta.",
-              "badge": "Ojo crítico",
               "plan": [
                 "Elige cómo plantearlo.",
                 "Encuentra un dato inventado.",
@@ -3191,7 +3166,7 @@
             {
               "type": "quiz",
               "title": "Un dato que decide",
-              "question": "Claude te da un dato que inclina tu decisión de vender tu carro. ¿Qué es lo más prudente?",
+              "question": "Claude te da un dato que inclina tu decisión de vender tu auto. ¿Qué es lo más prudente?",
               "options": [
                 "Lo aceptas: si lo dice con tanta seguridad, es porque seguro es cierto.",
                 "Le pides el mismo dato diez veces, hasta que lo repita igual.",
@@ -3211,11 +3186,11 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te la cuela?",
-              "question": "Le preguntaste si te conviene vender tu carro y moverte en bici. Una frase da un dato que nadie puede comprobar. Tócala.",
+              "title": "¿Te quiere engañar?",
+              "question": "Le preguntaste si te conviene vender tu auto y moverte en bici. Una frase da un dato que nadie puede comprobar. Tócala.",
               "options": [
-                "Ahorrarías el seguro, la gasolina y el parqueadero.",
-                "El 87 % de quienes venden su carro nunca se arrepienten.",
+                "Ahorrarías el seguro, la gasolina y el estacionamiento.",
+                "El 87 % de quienes venden su auto nunca se arrepienten.",
                 "Necesitarás otra forma de moverte cuando llueva.",
                 "Puedes probar un mes sin usarlo antes de venderlo."
               ],
@@ -3224,7 +3199,7 @@
               "niaHint": "¡Te doy una pista! Busca el número que nadie podría comprobar.",
               "spot": {
                 "tool": "Claude",
-                "ask": "¿Me conviene vender mi carro y moverme en bici?"
+                "ask": "¿Me conviene vender mi auto y moverme en bici?"
               },
               "id": "claude-m3-s3"
             },
@@ -3241,7 +3216,7 @@
                   },
                   {
                     "role": "ai",
-                    "text": "Tienes razón en preguntar: no tengo una fuente para ese 87 % y no debí darlo como cierto.\n• **Bastante seguro:** ahorrarías el seguro y la gasolina.\n• **Suposición:** que la bici te sirve para todos tus trayectos.\n• **Sin base:** la cifra del 87 %.\nPara decidir, te conviene sumar cuánto gastas hoy en el carro al mes."
+                    "text": "Tienes razón en preguntar: no tengo una fuente para ese 87 % y no debí darlo como cierto.\n• **Bastante seguro:** ahorrarías el seguro y la gasolina.\n• **Suposición:** que la bici te sirve para todos tus trayectos.\n• **Sin base:** la cifra del 87 %.\nPara decidir, te conviene sumar cuánto gastas hoy en el auto al mes."
                   }
                 ]
               },
@@ -3265,9 +3240,9 @@
                     "why": "Lo sabe."
                   },
                   {
-                    "text": "«Como tienes carro, puedes ir rápido…»",
+                    "text": "«Como tienes auto, puedes ir rápido…»",
                     "side": "right",
-                    "ok": "Nunca le hablaste de un carro.",
+                    "ok": "Nunca le hablaste de un auto.",
                     "why": "Lo supone."
                   },
                   {
@@ -3294,7 +3269,7 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te la cuela?",
+              "title": "¿Te quiere engañar?",
               "question": "Le pediste un resumen de su recomendación sobre estudiar por las noches. Una frase salta a una conclusión que no se sigue. Tócala.",
               "options": [
                 "Tienes libres las noches de lunes a jueves.",
@@ -3513,8 +3488,6 @@
                   "Separar lo que sabe de lo que supone.",
                   "Encontrar los saltos y pedir que se revise."
                 ],
-                "badge": "Ojo crítico",
-                "badgeText": "Reconocimiento por revisar críticamente las respuestas de la IA.",
                 "message": "**Próxima misión:** reunirás todo lo de tu decisión en un solo lugar.",
                 "button": "Continuar mi ruta"
               },
@@ -3558,7 +3531,6 @@
               "level": "Practicar",
               "objective": "Crear un proyecto para tu decisión: instrucciones claras, los archivos útiles y nada que no debas compartir.",
               "nia": "Con un proyecto, cada conversación empieza sabiendo de qué hablan.",
-              "badge": "Todo en su lugar",
               "plan": [
                 "Elige cómo plantearlo.",
                 "Mira un proyecto por dentro.",
@@ -3743,14 +3715,14 @@
             {
               "type": "builder",
               "title": "Arma tu prompt",
-              "instruction": "Tu situación: estás decidiendo si comprar vivienda o seguir en arriendo, y vas a crear un proyecto para eso.",
+              "instruction": "Tu situación: estás decidiendo si comprar vivienda o seguir alquilando, y vas a crear un proyecto para eso.",
               "sentence": "Estoy decidiendo ___. ___. ___.",
               "groups": [
                 {
                   "label": "Qué decides",
                   "options": [
                     "cosas",
-                    "si comprar vivienda o seguir en arriendo",
+                    "si comprar vivienda o seguir alquilando",
                     "todo lo de mi vida"
                   ]
                 },
@@ -3772,7 +3744,7 @@
                 }
               ],
               "answers": [
-                "si comprar vivienda o seguir en arriendo",
+                "si comprar vivienda o seguir alquilando",
                 "Antes de responder, hazme preguntas",
                 "Dame siempre pros, contras y riesgos"
               ],
@@ -3854,8 +3826,6 @@
                   "Elegir qué archivos subir.",
                   "Cuidar tus datos y los de otras personas."
                 ],
-                "badge": "Todo en su lugar",
-                "badgeText": "Reconocimiento por organizar tu decisión en un proyecto.",
                 "message": "**Próxima misión:** convertirás lo que piensas en algo que puedes usar.",
                 "button": "Continuar mi ruta"
               },
@@ -3892,7 +3862,6 @@
               "level": "Practicar",
               "objective": "Crear un proyecto para tu decisión: instrucciones claras, los archivos útiles y nada que no debas compartir.",
               "nia": "Con un proyecto, cada conversación empieza sabiendo de qué hablan.",
-              "badge": "Todo en su lugar",
               "plan": [
                 "Elige cómo plantearlo.",
                 "Mira un proyecto por dentro.",
@@ -4077,14 +4046,14 @@
             {
               "type": "builder",
               "title": "Arma tu prompt",
-              "instruction": "Tu situación: estás decidiendo si comprar vivienda o seguir en arriendo, y vas a crear un proyecto para eso.",
+              "instruction": "Tu situación: estás decidiendo si comprar vivienda o seguir alquilando, y vas a crear un proyecto para eso.",
               "sentence": "Estoy decidiendo ___. ___. ___.",
               "groups": [
                 {
                   "label": "Qué decides",
                   "options": [
                     "cosas",
-                    "si comprar vivienda o seguir en arriendo",
+                    "si comprar vivienda o seguir alquilando",
                     "todo lo de mi vida"
                   ]
                 },
@@ -4106,7 +4075,7 @@
                 }
               ],
               "answers": [
-                "si comprar vivienda o seguir en arriendo",
+                "si comprar vivienda o seguir alquilando",
                 "Antes de responder, hazme preguntas",
                 "Dame siempre pros, contras y riesgos"
               ],
@@ -4188,8 +4157,6 @@
                   "Elegir qué archivos subir.",
                   "Cuidar tus datos y los de otras personas."
                 ],
-                "badge": "Todo en su lugar",
-                "badgeText": "Reconocimiento por organizar tu decisión en un proyecto.",
                 "message": "**Próxima misión:** convertirás lo que piensas en algo que puedes usar.",
                 "button": "Continuar mi ruta"
               },
@@ -4226,7 +4193,6 @@
               "level": "Practicar",
               "objective": "Crear un proyecto para tu decisión: instrucciones claras, los archivos útiles y nada que no debas compartir.",
               "nia": "Con un proyecto, cada conversación empieza sabiendo de qué hablan.",
-              "badge": "Todo en su lugar",
               "plan": [
                 "Elige cómo plantearlo.",
                 "Mira un proyecto por dentro.",
@@ -4411,14 +4377,14 @@
             {
               "type": "builder",
               "title": "Arma tu prompt",
-              "instruction": "Tu situación: estás decidiendo si comprar vivienda o seguir en arriendo, y vas a crear un proyecto para eso.",
+              "instruction": "Tu situación: estás decidiendo si comprar vivienda o seguir alquilando, y vas a crear un proyecto para eso.",
               "sentence": "Estoy decidiendo ___. ___. ___.",
               "groups": [
                 {
                   "label": "Qué decides",
                   "options": [
                     "cosas",
-                    "si comprar vivienda o seguir en arriendo",
+                    "si comprar vivienda o seguir alquilando",
                     "todo lo de mi vida"
                   ]
                 },
@@ -4440,7 +4406,7 @@
                 }
               ],
               "answers": [
-                "si comprar vivienda o seguir en arriendo",
+                "si comprar vivienda o seguir alquilando",
                 "Antes de responder, hazme preguntas",
                 "Dame siempre pros, contras y riesgos"
               ],
@@ -4522,8 +4488,6 @@
                   "Elegir qué archivos subir.",
                   "Cuidar tus datos y los de otras personas."
                 ],
-                "badge": "Todo en su lugar",
-                "badgeText": "Reconocimiento por organizar tu decisión en un proyecto.",
                 "message": "**Próxima misión:** convertirás lo que piensas en algo que puedes usar.",
                 "button": "Continuar mi ruta"
               },
@@ -4589,7 +4553,6 @@
               "level": "Practicar",
               "objective": "Pedir el artefacto adecuado para tu decisión y crear una tabla con tus opciones y tus criterios, sin dejar que decida por ti.",
               "nia": "Una tabla de decisión no decide por ti: te muestra con claridad qué estás valorando.",
-              "badge": "Herramienta propia",
               "plan": [
                 "Elige cómo plantearlo.",
                 "Mueve los pesos de una tabla.",
@@ -4927,8 +4890,6 @@
                   "Crear una tabla con tus opciones y criterios.",
                   "Leer una tabla sin dejar que decida por ti."
                 ],
-                "badge": "Herramienta propia",
-                "badgeText": "Reconocimiento por convertir tu análisis en una herramienta útil.",
                 "message": "**Próxima misión:** aprenderás a encargar un trabajo y supervisarlo.",
                 "button": "Continuar mi ruta"
               },
@@ -4987,7 +4948,6 @@
               "level": "Practicar",
               "objective": "Pedir el artefacto adecuado para tu decisión y crear una tabla con tus opciones y tus criterios, sin dejar que decida por ti.",
               "nia": "Una tabla de decisión no decide por ti: te muestra con claridad qué estás valorando.",
-              "badge": "Herramienta propia",
               "plan": [
                 "Elige cómo plantearlo.",
                 "Mueve los pesos de una tabla.",
@@ -5325,8 +5285,6 @@
                   "Crear una tabla con tus opciones y criterios.",
                   "Leer una tabla sin dejar que decida por ti."
                 ],
-                "badge": "Herramienta propia",
-                "badgeText": "Reconocimiento por convertir tu análisis en una herramienta útil.",
                 "message": "**Próxima misión:** aprenderás a encargar un trabajo y supervisarlo.",
                 "button": "Continuar mi ruta"
               },
@@ -5385,7 +5343,6 @@
               "level": "Practicar",
               "objective": "Pedir el artefacto adecuado para tu decisión y crear una tabla con tus opciones y tus criterios, sin dejar que decida por ti.",
               "nia": "Una tabla de decisión no decide por ti: te muestra con claridad qué estás valorando.",
-              "badge": "Herramienta propia",
               "plan": [
                 "Elige cómo plantearlo.",
                 "Mueve los pesos de una tabla.",
@@ -5723,8 +5680,6 @@
                   "Crear una tabla con tus opciones y criterios.",
                   "Leer una tabla sin dejar que decida por ti."
                 ],
-                "badge": "Herramienta propia",
-                "badgeText": "Reconocimiento por convertir tu análisis en una herramienta útil.",
                 "message": "**Próxima misión:** aprenderás a encargar un trabajo y supervisarlo.",
                 "button": "Continuar mi ruta"
               },
@@ -5764,7 +5719,7 @@
             {
               "type": "text",
               "title": "Delega y supervisa",
-              "content": "Pedirle a alguien «ordena eso» casi nunca sale bien. Decirle qué quieres, con qué y qué no tocar, sí. Hoy aprendes a **encargar un trabajo de varios pasos y supervisarlo**: el resultado, con qué trabajar, los límites y la revisión.\n\nEn Claude se llama **Cowork**: trabaja con los archivos de una carpeta, te propone un plan y te pide permiso antes de borrar. **Cowork es de pago**; aquí lo practicas en una simulación.",
+              "content": "Pedirle a alguien «ordena eso» casi nunca sale bien. Decirle qué quieres, con qué y qué no tocar, sí. Hoy aprendes a **encargar un trabajo de varios pasos y supervisarlo**: el resultado, con qué trabajar, los límites y la revisión.\n\nEn la aplicación de Claude para computadora puedes **darle acceso a una carpeta**: trabaja con sus archivos, te propone un plan y te pide permiso antes de borrar. **Es una función de pago**, un extra para quien quiere ir más allá; aquí la practicas en una simulación.",
               "flow": [
                 {
                   "tag": "01 · EL RESULTADO",
@@ -5790,7 +5745,6 @@
               "level": "Dominar",
               "objective": "Encargar una tarea de varios pasos con un resultado claro, una carpeta y límites, y supervisar el plan, los permisos y el resultado.",
               "nia": "Delegar no es desentenderse: un buen encargo y una buena revisión valen tanto como el trabajo.",
-              "badge": "Buen encargo",
               "plan": [
                 "Elige cómo plantearlo.",
                 "Supervisa un encargo, paso a paso.",
@@ -5812,7 +5766,7 @@
                 "«En mi carpeta “Facturas”, ordénalas por mes y crea una hoja con el total. No borres sin preguntarme.»",
                 "«Ordena todos mis archivos como te parezca mejor; confío en ti, así que haz todo lo que creas conveniente.»",
                 "«En mi carpeta “Facturas”, ordénalas por mes y crea una hoja con el total de lo que pagué cada mes.»",
-                "«Revisa todos los archivos de mi computador y borra lo que no sirva, para liberar espacio.»"
+                "«Revisa todos los archivos de mi computadora y borra lo que no sirva, para liberar espacio.»"
               ],
               "correctIndex": 0,
               "explanation": "¡Exacto! El resultado, la carpeta y el límite.",
@@ -5821,7 +5775,7 @@
                 null,
                 "Sin resultado, sin carpeta y sin límites: no sabes qué hará.",
                 "Falta el límite: podría borrar o cambiar algo sin preguntarte.",
-                "Todo el computador y borrar sin preguntar: demasiado riesgo."
+                "Toda la computadora y borrar sin preguntar: demasiado riesgo."
               ],
               "id": "claude-m6-s2"
             },
@@ -5831,7 +5785,7 @@
               "content": "Le encargaste a Claude ordenar tu carpeta de la mudanza. Tú supervisas: aprueba el plan, sigue cada paso y decide si das permiso para borrar.",
               "chip": "Ejemplo simulado",
               "cowork": {
-                "tool": "Claude · Cowork",
+                "tool": "Claude",
                 "folder": "Mudanza",
                 "task": "En mi carpeta «Mudanza», ordena los archivos por tema y crea una hoja con lo que cobra cada empresa de mudanzas según las cotizaciones. No borres nada sin preguntarme.",
                 "files": [
@@ -5840,7 +5794,7 @@
                   "captura precio C.png",
                   "lista de cosas.docx",
                   "lista de cosas (copia).docx",
-                  "contrato arriendo.pdf"
+                  "contrato alquiler.pdf"
                 ],
                 "stages": [
                   {
@@ -5859,7 +5813,7 @@
                       "Casa nueva/",
                       "  lista de cosas.docx",
                       "  lista de cosas (copia).docx",
-                      "  contrato arriendo.pdf"
+                      "  contrato alquiler.pdf"
                     ]
                   },
                   {
@@ -5874,7 +5828,7 @@
                       "Casa nueva/",
                       "  lista de cosas.docx",
                       "  lista de cosas (copia).docx",
-                      "  contrato arriendo.pdf"
+                      "  contrato alquiler.pdf"
                     ]
                   },
                   {
@@ -5894,7 +5848,7 @@
                       "Casa nueva/",
                       "  lista de cosas.docx",
                       "  lista de cosas (copia).docx",
-                      "  contrato arriendo.pdf"
+                      "  contrato alquiler.pdf"
                     ]
                   }
                 ]
@@ -5948,7 +5902,7 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te la cuela?",
+              "title": "¿Te quiere engañar?",
               "question": "Este es el plan que te propone. Le dijiste «no borres nada sin preguntarme». Un paso no respeta ese límite. Tócalo.",
               "options": [
                 "1. Crear las carpetas «Cotizaciones» y «Casa nueva».",
@@ -5960,7 +5914,7 @@
               "explanation": "¡Bien visto! Borrar sin preguntarte rompe tu límite. Antes de aprobar un plan, léelo paso a paso.",
               "niaHint": "¡Te doy una pista! Busca el paso que borra algo.",
               "spot": {
-                "tool": "Claude · Cowork",
+                "tool": "Claude",
                 "ask": "En mi carpeta «Mudanza», ordena los archivos y crea una hoja con los precios. No borres nada sin preguntarme."
               },
               "id": "claude-m6-s5"
@@ -6062,7 +6016,7 @@
                 {
                   "label": "Carpeta",
                   "options": [
-                    "de todo el computador",
+                    "de toda la computadora",
                     "«Cursos»",
                     "cualquiera"
                   ]
@@ -6149,7 +6103,7 @@
               "placeholder": "Escribe tu encargo aquí…",
               "minWords": 14,
               "answer": {
-                "tool": "Claude · Cowork",
+                "tool": "Claude",
                 "label": "Así podría responderte Claude",
                 "text": "Este es mi plan:\n1. Leer los cuatro folletos de «Cursos de diseño».\n2. Crear «Comparación de cursos.xlsx» con nombre, precio, horario y certificado.\n3. Marcar lo que no encuentre como «por confirmar».\nNo borraré ni moveré nada. ¿Lo apruebas?"
               },
@@ -6167,8 +6121,6 @@
                   "Decidir qué aprobar y qué revisar antes.",
                   "Usar los permisos como protección."
                 ],
-                "badge": "Buen encargo",
-                "badgeText": "Reconocimiento por delegar y supervisar un trabajo con la IA.",
                 "message": "**Próxima misión:** llevarás tu decisión de principio a fin.",
                 "button": "Continuar mi ruta"
               },
@@ -6201,7 +6153,7 @@
             {
               "type": "text",
               "title": "Delega y supervisa",
-              "content": "Pedirle a alguien «ordena eso» casi nunca sale bien. Decirle qué quieres, con qué y qué no tocar, sí. Hoy aprendes a **encargar un trabajo de varios pasos y supervisarlo**: el resultado, con qué trabajar, los límites y la revisión.\n\nEn Claude se llama **Cowork**: trabaja con los archivos de una carpeta, te propone un plan y te pide permiso antes de borrar. **Cowork es de pago**; aquí lo practicas en una simulación.",
+              "content": "Pedirle a alguien «ordena eso» casi nunca sale bien. Decirle qué quieres, con qué y qué no tocar, sí. Hoy aprendes a **encargar un trabajo de varios pasos y supervisarlo**: el resultado, con qué trabajar, los límites y la revisión.\n\nEn la aplicación de Claude para computadora puedes **darle acceso a una carpeta**: trabaja con sus archivos, te propone un plan y te pide permiso antes de borrar. **Es una función de pago**, un extra para quien quiere ir más allá; aquí la practicas en una simulación.",
               "flow": [
                 {
                   "tag": "01 · EL RESULTADO",
@@ -6227,7 +6179,6 @@
               "level": "Dominar",
               "objective": "Encargar una tarea de varios pasos con un resultado claro, una carpeta y límites, y supervisar el plan, los permisos y el resultado.",
               "nia": "Delegar no es desentenderse: un buen encargo y una buena revisión valen tanto como el trabajo.",
-              "badge": "Buen encargo",
               "plan": [
                 "Elige cómo plantearlo.",
                 "Supervisa un encargo, paso a paso.",
@@ -6249,7 +6200,7 @@
                 "«En mi carpeta “Facturas”, ordénalas por mes y crea una hoja con el total. No borres sin preguntarme.»",
                 "«Ordena todos mis archivos como te parezca mejor; confío en ti, así que haz todo lo que creas conveniente.»",
                 "«En mi carpeta “Facturas”, ordénalas por mes y crea una hoja con el total de lo que pagué cada mes.»",
-                "«Revisa todos los archivos de mi computador y borra lo que no sirva, para liberar espacio.»"
+                "«Revisa todos los archivos de mi computadora y borra lo que no sirva, para liberar espacio.»"
               ],
               "correctIndex": 0,
               "explanation": "¡Exacto! El resultado, la carpeta y el límite.",
@@ -6258,7 +6209,7 @@
                 null,
                 "Sin resultado, sin carpeta y sin límites: no sabes qué hará.",
                 "Falta el límite: podría borrar o cambiar algo sin preguntarte.",
-                "Todo el computador y borrar sin preguntar: demasiado riesgo."
+                "Toda la computadora y borrar sin preguntar: demasiado riesgo."
               ],
               "id": "claude-m6-s2"
             },
@@ -6268,7 +6219,7 @@
               "content": "Le encargaste a Claude ordenar tu carpeta de la mudanza. Tú supervisas: aprueba el plan, sigue cada paso y decide si das permiso para borrar.",
               "chip": "Ejemplo simulado",
               "cowork": {
-                "tool": "Claude · Cowork",
+                "tool": "Claude",
                 "folder": "Mudanza",
                 "task": "En mi carpeta «Mudanza», ordena los archivos por tema y crea una hoja con lo que cobra cada empresa de mudanzas según las cotizaciones. No borres nada sin preguntarme.",
                 "files": [
@@ -6277,7 +6228,7 @@
                   "captura precio C.png",
                   "lista de cosas.docx",
                   "lista de cosas (copia).docx",
-                  "contrato arriendo.pdf"
+                  "contrato alquiler.pdf"
                 ],
                 "stages": [
                   {
@@ -6296,7 +6247,7 @@
                       "Casa nueva/",
                       "  lista de cosas.docx",
                       "  lista de cosas (copia).docx",
-                      "  contrato arriendo.pdf"
+                      "  contrato alquiler.pdf"
                     ]
                   },
                   {
@@ -6311,7 +6262,7 @@
                       "Casa nueva/",
                       "  lista de cosas.docx",
                       "  lista de cosas (copia).docx",
-                      "  contrato arriendo.pdf"
+                      "  contrato alquiler.pdf"
                     ]
                   },
                   {
@@ -6331,7 +6282,7 @@
                       "Casa nueva/",
                       "  lista de cosas.docx",
                       "  lista de cosas (copia).docx",
-                      "  contrato arriendo.pdf"
+                      "  contrato alquiler.pdf"
                     ]
                   }
                 ]
@@ -6385,7 +6336,7 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te la cuela?",
+              "title": "¿Te quiere engañar?",
               "question": "Este es el plan que te propone. Le dijiste «no borres nada sin preguntarme». Un paso no respeta ese límite. Tócalo.",
               "options": [
                 "1. Crear las carpetas «Cotizaciones» y «Casa nueva».",
@@ -6397,7 +6348,7 @@
               "explanation": "¡Bien visto! Borrar sin preguntarte rompe tu límite. Antes de aprobar un plan, léelo paso a paso.",
               "niaHint": "¡Te doy una pista! Busca el paso que borra algo.",
               "spot": {
-                "tool": "Claude · Cowork",
+                "tool": "Claude",
                 "ask": "En mi carpeta «Mudanza», ordena los archivos y crea una hoja con los precios. No borres nada sin preguntarme."
               },
               "id": "claude-m6-s5"
@@ -6499,7 +6450,7 @@
                 {
                   "label": "Carpeta",
                   "options": [
-                    "de todo el computador",
+                    "de toda la computadora",
                     "«Cursos»",
                     "cualquiera"
                   ]
@@ -6586,7 +6537,7 @@
               "placeholder": "Escribe tu encargo aquí…",
               "minWords": 14,
               "answer": {
-                "tool": "Claude · Cowork",
+                "tool": "Claude",
                 "label": "Así podría responderte Claude",
                 "text": "Este es mi plan:\n1. Leer los cuatro folletos de «Cursos de diseño».\n2. Crear «Comparación de cursos.xlsx» con nombre, precio, horario y certificado.\n3. Marcar lo que no encuentre como «por confirmar».\nNo borraré ni moveré nada. ¿Lo apruebas?"
               },
@@ -6604,8 +6555,6 @@
                   "Decidir qué aprobar y qué revisar antes.",
                   "Usar los permisos como protección."
                 ],
-                "badge": "Buen encargo",
-                "badgeText": "Reconocimiento por delegar y supervisar un trabajo con la IA.",
                 "message": "**Próxima misión:** llevarás tu decisión de principio a fin.",
                 "button": "Continuar mi ruta"
               },
@@ -6638,7 +6587,7 @@
             {
               "type": "text",
               "title": "Delega y supervisa",
-              "content": "Pedirle a alguien «ordena eso» casi nunca sale bien. Decirle qué quieres, con qué y qué no tocar, sí. Hoy aprendes a **encargar un trabajo de varios pasos y supervisarlo**: el resultado, con qué trabajar, los límites y la revisión.\n\nEn Claude se llama **Cowork**: trabaja con los archivos de una carpeta, te propone un plan y te pide permiso antes de borrar. **Cowork es de pago**; aquí lo practicas en una simulación.",
+              "content": "Pedirle a alguien «ordena eso» casi nunca sale bien. Decirle qué quieres, con qué y qué no tocar, sí. Hoy aprendes a **encargar un trabajo de varios pasos y supervisarlo**: el resultado, con qué trabajar, los límites y la revisión.\n\nEn la aplicación de Claude para computadora puedes **darle acceso a una carpeta**: trabaja con sus archivos, te propone un plan y te pide permiso antes de borrar. **Es una función de pago**, un extra para quien quiere ir más allá; aquí la practicas en una simulación.",
               "flow": [
                 {
                   "tag": "01 · EL RESULTADO",
@@ -6664,7 +6613,6 @@
               "level": "Dominar",
               "objective": "Encargar una tarea de varios pasos con un resultado claro, una carpeta y límites, y supervisar el plan, los permisos y el resultado.",
               "nia": "Delegar no es desentenderse: un buen encargo y una buena revisión valen tanto como el trabajo.",
-              "badge": "Buen encargo",
               "plan": [
                 "Elige cómo plantearlo.",
                 "Supervisa un encargo, paso a paso.",
@@ -6686,7 +6634,7 @@
                 "«En mi carpeta “Facturas”, ordénalas por mes y crea una hoja con el total. No borres sin preguntarme.»",
                 "«Ordena todos mis archivos como te parezca mejor; confío en ti, así que haz todo lo que creas conveniente.»",
                 "«En mi carpeta “Facturas”, ordénalas por mes y crea una hoja con el total de lo que pagué cada mes.»",
-                "«Revisa todos los archivos de mi computador y borra lo que no sirva, para liberar espacio.»"
+                "«Revisa todos los archivos de mi computadora y borra lo que no sirva, para liberar espacio.»"
               ],
               "correctIndex": 0,
               "explanation": "¡Exacto! El resultado, la carpeta y el límite.",
@@ -6695,7 +6643,7 @@
                 null,
                 "Sin resultado, sin carpeta y sin límites: no sabes qué hará.",
                 "Falta el límite: podría borrar o cambiar algo sin preguntarte.",
-                "Todo el computador y borrar sin preguntar: demasiado riesgo."
+                "Toda la computadora y borrar sin preguntar: demasiado riesgo."
               ],
               "id": "claude-m6-s2"
             },
@@ -6705,7 +6653,7 @@
               "content": "Le encargaste a Claude ordenar tu carpeta de la mudanza. Tú supervisas: aprueba el plan, sigue cada paso y decide si das permiso para borrar.",
               "chip": "Ejemplo simulado",
               "cowork": {
-                "tool": "Claude · Cowork",
+                "tool": "Claude",
                 "folder": "Mudanza",
                 "task": "En mi carpeta «Mudanza», ordena los archivos por tema y crea una hoja con lo que cobra cada empresa de mudanzas según las cotizaciones. No borres nada sin preguntarme.",
                 "files": [
@@ -6714,7 +6662,7 @@
                   "captura precio C.png",
                   "lista de cosas.docx",
                   "lista de cosas (copia).docx",
-                  "contrato arriendo.pdf"
+                  "contrato alquiler.pdf"
                 ],
                 "stages": [
                   {
@@ -6733,7 +6681,7 @@
                       "Casa nueva/",
                       "  lista de cosas.docx",
                       "  lista de cosas (copia).docx",
-                      "  contrato arriendo.pdf"
+                      "  contrato alquiler.pdf"
                     ]
                   },
                   {
@@ -6748,7 +6696,7 @@
                       "Casa nueva/",
                       "  lista de cosas.docx",
                       "  lista de cosas (copia).docx",
-                      "  contrato arriendo.pdf"
+                      "  contrato alquiler.pdf"
                     ]
                   },
                   {
@@ -6768,7 +6716,7 @@
                       "Casa nueva/",
                       "  lista de cosas.docx",
                       "  lista de cosas (copia).docx",
-                      "  contrato arriendo.pdf"
+                      "  contrato alquiler.pdf"
                     ]
                   }
                 ]
@@ -6822,7 +6770,7 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te la cuela?",
+              "title": "¿Te quiere engañar?",
               "question": "Este es el plan que te propone. Le dijiste «no borres nada sin preguntarme». Un paso no respeta ese límite. Tócalo.",
               "options": [
                 "1. Crear las carpetas «Cotizaciones» y «Casa nueva».",
@@ -6834,7 +6782,7 @@
               "explanation": "¡Bien visto! Borrar sin preguntarte rompe tu límite. Antes de aprobar un plan, léelo paso a paso.",
               "niaHint": "¡Te doy una pista! Busca el paso que borra algo.",
               "spot": {
-                "tool": "Claude · Cowork",
+                "tool": "Claude",
                 "ask": "En mi carpeta «Mudanza», ordena los archivos y crea una hoja con los precios. No borres nada sin preguntarme."
               },
               "id": "claude-m6-s5"
@@ -6936,7 +6884,7 @@
                 {
                   "label": "Carpeta",
                   "options": [
-                    "de todo el computador",
+                    "de toda la computadora",
                     "«Cursos»",
                     "cualquiera"
                   ]
@@ -7023,7 +6971,7 @@
               "placeholder": "Escribe tu encargo aquí…",
               "minWords": 14,
               "answer": {
-                "tool": "Claude · Cowork",
+                "tool": "Claude",
                 "label": "Así podría responderte Claude",
                 "text": "Este es mi plan:\n1. Leer los cuatro folletos de «Cursos de diseño».\n2. Crear «Comparación de cursos.xlsx» con nombre, precio, horario y certificado.\n3. Marcar lo que no encuentre como «por confirmar».\nNo borraré ni moveré nada. ¿Lo apruebas?"
               },
@@ -7041,8 +6989,6 @@
                   "Decidir qué aprobar y qué revisar antes.",
                   "Usar los permisos como protección."
                 ],
-                "badge": "Buen encargo",
-                "badgeText": "Reconocimiento por delegar y supervisar un trabajo con la IA.",
                 "message": "**Próxima misión:** llevarás tu decisión de principio a fin.",
                 "button": "Continuar mi ruta"
               },
@@ -7113,7 +7059,6 @@
               "level": "Dominar",
               "objective": "Llevar una decisión completa con la IA, de la primera pregunta a los próximos pasos, sin dejar que decida por ti.",
               "nia": "Has entrenado cada parte del camino. Hoy lo recorres entero, con tu propia decisión.",
-              "badge": "Decisión tomada",
               "plan": [
                 "Elige cómo plantearlo.",
                 "Decide qué hace la IA y qué haces tú.",
@@ -7124,7 +7069,9 @@
                 "Arma tu prompt.",
                 "Supera el desafío final con Nia."
               ],
-              "id": "claude-m7-s1"
+              "id": "claude-m7-s1",
+              "badge": "Claude",
+              "badgeImage": "ruta-claude"
             },
             {
               "type": "quiz",
@@ -7425,11 +7372,12 @@
                   "Organizar con proyectos y artefactos.",
                   "Delegar, supervisar y decidir tú."
                 ],
-                "badge": "Decisión tomada",
-                "badgeText": "Reconocimiento por completar la especialidad Claude de Ingenia.",
                 "message": "No aprendiste solo a usar una herramienta: aprendiste a pensar mejor con ella, sin dejar de ser quien decide. ¡Felicitaciones! Tu certificado te espera en el mapa.",
                 "button": "Ver mi certificado",
-                "album": true
+                "album": true,
+                "badge": "Claude",
+                "badgeImage": "ruta-claude",
+                "badgeText": "Terminaste la ruta de Claude."
               },
               "id": "claude-m7-s10"
             }
@@ -7491,7 +7439,6 @@
               "level": "Dominar",
               "objective": "Llevar una decisión completa con la IA, de la primera pregunta a los próximos pasos, sin dejar que decida por ti.",
               "nia": "Has entrenado cada parte del camino. Hoy lo recorres entero, con tu propia decisión.",
-              "badge": "Decisión tomada",
               "plan": [
                 "Elige cómo plantearlo.",
                 "Decide qué hace la IA y qué haces tú.",
@@ -7502,7 +7449,9 @@
                 "Arma tu prompt.",
                 "Supera el desafío final con Nia."
               ],
-              "id": "claude-m7-s1"
+              "id": "claude-m7-s1",
+              "badge": "Claude",
+              "badgeImage": "ruta-claude"
             },
             {
               "type": "quiz",
@@ -7803,11 +7752,12 @@
                   "Organizar con proyectos y artefactos.",
                   "Delegar, supervisar y decidir tú."
                 ],
-                "badge": "Decisión tomada",
-                "badgeText": "Reconocimiento por completar la especialidad Claude de Ingenia.",
                 "message": "No aprendiste solo a usar una herramienta: aprendiste a pensar mejor con ella, sin dejar de ser quien decide. ¡Felicitaciones! Tu certificado te espera en el mapa.",
                 "button": "Ver mi certificado",
-                "album": true
+                "album": true,
+                "badge": "Claude",
+                "badgeImage": "ruta-claude",
+                "badgeText": "Terminaste la ruta de Claude."
               },
               "id": "claude-m7-s10"
             }
@@ -7869,7 +7819,6 @@
               "level": "Dominar",
               "objective": "Llevar una decisión completa con la IA, de la primera pregunta a los próximos pasos, sin dejar que decida por ti.",
               "nia": "Has entrenado cada parte del camino. Hoy lo recorres entero, con tu propia decisión.",
-              "badge": "Decisión tomada",
               "plan": [
                 "Elige cómo plantearlo.",
                 "Decide qué hace la IA y qué haces tú.",
@@ -7880,7 +7829,9 @@
                 "Arma tu prompt.",
                 "Supera el desafío final con Nia."
               ],
-              "id": "claude-m7-s1"
+              "id": "claude-m7-s1",
+              "badge": "Claude",
+              "badgeImage": "ruta-claude"
             },
             {
               "type": "quiz",
@@ -8181,11 +8132,12 @@
                   "Organizar con proyectos y artefactos.",
                   "Delegar, supervisar y decidir tú."
                 ],
-                "badge": "Decisión tomada",
-                "badgeText": "Reconocimiento por completar la especialidad Claude de Ingenia.",
                 "message": "No aprendiste solo a usar una herramienta: aprendiste a pensar mejor con ella, sin dejar de ser quien decide. ¡Felicitaciones! Tu certificado te espera en el mapa.",
                 "button": "Ver mi certificado",
-                "album": true
+                "album": true,
+                "badge": "Claude",
+                "badgeImage": "ruta-claude",
+                "badgeText": "Terminaste la ruta de Claude."
               },
               "id": "claude-m7-s10"
             }

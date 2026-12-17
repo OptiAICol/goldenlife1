@@ -28,9 +28,11 @@
     const t = (texto || '').toLowerCase();
     if (tipo === 'correct' || tipo === 'closing') return 'celebra';
     if (tipo === 'incorrect') return /equipo|paso a paso|ayuda/.test(t) ? 'guia' : /casi|poquito|fíjate|fijate/.test(t) ? 'pensativa' : 'confundida';
+    // Datos privados: Nia hace «shhh» (pose nueva, 2026-12-17).
+    if (tipo !== 'correct' && /contraseña|datos privados|datos personales|tus datos|privad|no compartas|no compartir|protege/.test(t)) return 'secreto';
     if (tipo === 'intro') return 'bienvenida';
     if (tipo === 'challenge') return 'senala';
-    if (tipo === 'secreto') return 'sorprendida';
+    if (tipo === 'secreto') return 'secreto';
     if (/formato|historia|redes|celular|instagram|vertical/.test(t)) return 'celular';
     if (/observa|fíjate|fijate|encuentra|busca/.test(t)) return 'buscando';
     if (tipo === 'consejo') return 'bombillo';
@@ -47,7 +49,8 @@
       const tipo = SECRETO.test(texto) ? 'secreto' : CONSEJO.test(texto) ? 'consejo' : null;
       if (!tipo) return;
       const titulo = tipo === 'secreto' ? 'Nia te cuenta un secreto' : 'Un consejo de Nia';
-      const html = p.innerHTML.replace(tipo === 'secreto' ? /^\s*¡?\s*Nia te cuenta un secreto\s*!?\s*/i : /^\s*(Un|El)\s+consejo de Nia\s*[:.!]?\s*/i, '');
+      // El título ya lo dice: se quita del texto aunque venga en negrita («**¡Nia te cuenta un secreto!**»).
+      const html = p.innerHTML.replace(tipo === 'secreto' ? /^\s*(<strong>)?\s*¡?\s*Nia te cuenta un secreto\s*!?\s*(<\/strong>)?\s*/i : /^\s*(<strong>)?\s*(Un|El)\s+consejo de Nia\s*[:.!]?\s*(<\/strong>)?\s*/i, '');
       const caja = document.createElement('div');
       caja.className = `nia-say is-${tipo}`;
       caja.dataset.pose = pose(texto, tipo);
@@ -148,7 +151,8 @@
     vistas.set(clave, burbujas.length);
     if (antes == null || burbujas.length <= antes) return;
     const b = burbujas[burbujas.length - 1];
-    const falta = /por definir/i.test(b.textContent) || !!b.querySelector('.journey-tutor-checklist');
+    // Solo es «superado» si Nia aprobó el prompt (clase is-complete); «Vamos a construirlo en equipo» no lo es.
+    const falta = !b.classList.contains('is-complete');
     const copia = b.cloneNode(true);
     copia.querySelectorAll('.nia-masc').forEach(x => x.remove());
     copia.querySelector(':scope > b')?.remove();
@@ -172,10 +176,11 @@
     if (celebradas.has(clave)) return;
     celebradas.add(clave);
     const insignia = c.querySelector('.ing-badge b')?.textContent;
+    const insigniaImg = c.querySelector('.ing-badge-img')?.getAttribute('src');
     const lead = c.querySelector('.ing-closing-lead')?.innerHTML ?? '';
     ventana({
       tipo: 'correct', pose: 'celebra', titulo: '¡Misión cumplida!',
-      html: `<p>${lead}</p>${insignia ? `<p class="nia-pop-badge">🏅 Insignia desbloqueada<br><strong>${insignia}</strong></p>` : ''}`,
+      html: `<p>${lead}</p>${insignia ? `<p class="nia-pop-badge">${insigniaImg ? `<img src="${insigniaImg}" alt="">` : '🏅 '}Insignia desbloqueada<br><strong>${insignia}</strong></p>` : ''}`,
       etiqueta: 'Ver mi resumen',
     });
   }

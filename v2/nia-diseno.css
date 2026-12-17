@@ -1,0 +1,131 @@
+/* Rediseño visual Ingenia (2026-12-17): pedidos de Mayra (letra grande, emojis, centrado, Nia en todas partes)
+   y diseño de Camila (una idea por pantalla, un botón grande). Los colores salen de la paleta Nia (nia-paleta.css). */
+
+/* ─── Fondo de la portada y de los mapas: sin las rocas ni el desierto de la demo ─── */
+.journey-view-catalog::before, .journey-view-map::before {
+  width: 100% !important; height: 760px !important; opacity: 1 !important; filter: none !important; mask-image: none !important;
+  background:
+    radial-gradient(420px 260px at 8% 18%, rgba(127,224,226,.28), transparent 70%),
+    radial-gradient(380px 240px at 92% 10%, rgba(185,160,240,.20), transparent 70%),
+    radial-gradient(460px 260px at 18% 88%, rgba(255,196,160,.20), transparent 70%) !important;
+}
+
+/* ─── Tarjeta «Continúa donde lo dejaste» ─── */
+.ascension-resume > img { height: 230px; object-fit: contain; padding: 10px 0 0; background: linear-gradient(#E6F7F7, #F4FBFB); }
+.ascension-resume h2 { font-size: 23px; line-height: 1.15; }
+.ascension-resume h2 small { font-size: 16px; }
+.ascension-resume-body p { font-size: 15px; line-height: 1.45; }
+.ascension-divider span { font-size: 22px; line-height: 1; }
+
+/* Logos de las especialidades: centrados y a un tamaño que no se pixela */
+.journey-hero[data-course]:not([data-course=fire]):not([data-course=agriculture]):not([data-course=steam]):not([data-course=future]) .journey-hero-media > img { padding: 14%; }
+.journey-card-art img { padding: 18px 0; }
+
+/* ─── Mapa de Nia (niveles y especialidades) ─── */
+.vuelo-map > * { max-width: none; }
+.vuelo-layout { display: block; }
+.vuelo-col { position: relative; max-width: 360px; margin-inline: auto; }
+.vuelo-side { display: none; }
+.vuelo-card { background: #fff; border: 1px solid #D3EDEE; border-radius: 24px; box-shadow: 0 14px 34px rgba(15,61,68,.08); padding: 22px; text-align: center; }
+.vuelo-card h2 { font: 800 21px/1.2 Gotham, system-ui, sans-serif; color: #0F3D44; margin: 6px 0 14px; }
+.vuelo-card small { display: block; font: 600 15px/1.4 Gotham, system-ui, sans-serif; color: #4F7479; }
+.vuelo-nia-card img { width: 190px; height: 190px; object-fit: contain; margin: -6px auto 6px; display: block; filter: drop-shadow(0 12px 16px rgba(15,61,68,.16)); }
+.vuelo-nia-card p { position: relative; margin: 0; padding: 14px 16px; border-radius: 18px; background: #F1ECFD; color: #4B3A86 !important; font: 700 17px/1.4 Gotham, system-ui, sans-serif; }
+.vuelo-nia-card p::before { content: ""; position: absolute; top: -9px; left: 50%; translate: -50% 0; border: 10px solid transparent; border-top: 0; border-bottom-color: #F1ECFD; }
+.vuelo-next-num { display: inline-grid; place-items: center; width: 58px; height: 58px; margin-top: 8px; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #7FE0E2, #14B4B9); color: #fff; font: 800 28px Bomstad, Gotham, system-ui, sans-serif; box-shadow: 0 6px 0 #0E8A8E; }
+.vuelo-next .vuelo-start { font-size: 17px; padding: 11px 26px; }
+.vuelo-goal img { width: 118px; height: 118px; object-fit: contain; filter: grayscale(1) opacity(.5); margin: 6px auto 0; display: block; }
+.vuelo-goal.is-won img { filter: none; }
+.vuelo-goal h2 { margin-bottom: 6px; }
+.vuelo-foot { gap: 16px; }
+.vuelo-foot .vuelo-start, .vuelo-foot button.vuelo-start { border: 0; cursor: pointer; }
+@media (min-width: 1080px) {
+  .vuelo-map { padding-top: 26px; }
+  .vuelo-layout { display: grid; grid-template-columns: minmax(0, 1fr) 420px minmax(0, 1fr); gap: 36px; align-items: start; max-width: 1180px; margin: 0 auto; }
+  .vuelo-col { max-width: 360px; zoom: 1.12; }
+  .vuelo-side { display: grid; gap: 22px; position: sticky; top: 120px; max-width: 300px; }
+  .vuelo-side-left { justify-self: end; width: 100%; }
+  .vuelo-side-right { justify-self: start; width: 100%; }
+}
+
+/* Modo oscuro del mapa: el camino conserva su fondo claro (es una ilustración), las tarjetas también */
+.vuelo-progress span { text-shadow: 0 0 6px #fff, 0 0 2px #fff; }
+@media (max-width: 559px) {
+  .vuelo-deco { width: 84px; top: 46px; right: -22px; opacity: .8; }
+  .vuelo-level { font-size: 12px; }
+}
+
+/* ─── Pantallas de la misión (Mayra + Camila) ─── */
+/* Etiqueta del paso: emoji y palabra amable, sin mayúsculas sostenidas */
+.journey .journey-lesson-chip { font: 700 15px/1 Gotham, system-ui, sans-serif; letter-spacing: 0; text-transform: none; min-height: 36px; padding: 0 16px; gap: 7px; }
+.journey .journey-lesson-chip i { font-style: normal; font-size: 17px; }
+.journey .journey-lesson { text-align: left; }
+.journey .journey-lesson > .journey-lesson-chip { display: flex; width: max-content; margin-inline: auto; }
+/* Título grande y centrado */
+.journey .journey-lesson > h1 { text-align: center; font-size: clamp(30px, 4.4vw, 38px); line-height: 1.15; margin: 14px auto 18px; font-weight: 800; }
+/* Texto de lectura más grande; la primera frase, centrada */
+.journey .journey-lesson > p, .journey .journey-reading-note p, .journey .journey-reading-cards article p { font-size: 18px; line-height: 1.6; }
+.journey .journey-lesson > .journey-reading-lead { font-size: 19.5px; line-height: 1.55; text-align: center; margin-inline: auto; }
+.journey .ing-objective p, .journey .nia-say p { font-size: 18px; }
+/* Tarjetas de lectura del mismo tamaño */
+.journey .journey-reading-cards { grid-auto-rows: 1fr; }
+.journey .journey-reading-cards article { align-items: center; }
+/* Preguntas y opciones grandes, fáciles de tocar */
+.journey .journey-quiz-panel #journey-question { font-size: 21px; line-height: 1.4; text-align: center; }
+.journey .journey-quiz-option { font-size: 18px; line-height: 1.4; min-height: 60px; }
+.journey .ing-cards-hint { font-size: 17px; text-align: center; }
+.journey .ing-card-back p { font-size: 17px; }
+.journey .journey-feedback p, .nia-pop-card p { font-size: 17.5px; }
+.journey .journey-practice-panel .journey-activity-label { font-size: 16px; font-weight: 700; letter-spacing: 0; }
+/* Un botón grande para avanzar; «Volver» discreto */
+.journey .journey-player-footer .journey-step-next { min-height: 56px; padding-inline: 28px; font-size: 18px; border-radius: 18px; }
+.journey .journey-player-footer .journey-step-back { font-size: 15px; }
+@media (max-width: 640px) {
+  .journey .journey-lesson > h1 { font-size: 29px; }
+  .journey .journey-player-footer .journey-step-next { flex: 1; justify-content: center; }
+  .journey .journey-player-action { flex: 1; display: flex; }
+}
+/* Pantalla de entrada de la misión: texto legible */
+.journey .journey-opening-copy > p { font-size: 17.5px; line-height: 1.6; letter-spacing: 0; }
+.journey .journey-opening-copy > h1 { font-size: clamp(30px, 4.2vw, 40px); }
+.journey .journey-plan li strong { font-size: 16px; }
+/* Unir con líneas en el celular: columnas que dejan leer la frase entera */
+.ing-connect-item { font-size: 16px; line-height: 1.35; }
+@media (max-width: 650px) {
+  .ing-connect-board { grid-template-columns: 1.3fr 1fr; gap: 18px; }
+  .ing-connect-item { padding: 10px 10px; gap: 8px; font-size: 15px; overflow-wrap: normal; word-break: normal; hyphens: auto; }
+  .journey .journey-lesson:has(.ing-connect) { margin-inline: -6px; }
+}
+/* En escritorio, todo el contenido del paso en una columna centrada */
+@media (min-width: 900px) {
+  .journey .journey-lesson > :not(h1):not(.journey-lesson-chip) { margin-inline: auto; max-width: 900px; }
+  .journey .journey-lesson > .journey-reading-lead { max-width: 760px; }
+}
+.journey .ing-swipe-question { text-align: center; font-size: 19px; }
+
+/* Mapa de Nia en modo oscuro */
+html[data-theme=dark] .vuelo-map { color-scheme: dark; background: radial-gradient(90% 40% at 50% 0%, #123A40 0%, transparent 70%), linear-gradient(#0D1F24, #0B1A1E); color: #E6F6F6; }
+html[data-theme=dark] .vuelo-map .vuelo-head h1, html[data-theme=dark] .vuelo-map .vuelo-foot h2, html[data-theme=dark] .vuelo-card h2, html[data-theme=dark] .vuelo-node-text b { color: #EAF8F8; }
+html[data-theme=dark] .vuelo-map .vuelo-brand, html[data-theme=dark] .vuelo-map .vuelo-level { color: #6FDCDF; }
+html[data-theme=dark] .vuelo-node.is-locked .vuelo-node-text b, html[data-theme=dark] .vuelo-card small { color: #9DBFC2; }
+html[data-theme=dark] .vuelo-road-base { stroke: #1E474D; }
+html[data-theme=dark] .vuelo-progress { background: #1E474D; }
+html[data-theme=dark] .vuelo-progress span { color: #EAF8F8; text-shadow: 0 0 4px #0B1A1E; }
+html[data-theme=dark] .vuelo-card, html[data-theme=dark] .vuelo-foot { background: #12292E; border-color: #21474D; box-shadow: none; }
+html[data-theme=dark] .vuelo-nia-card p { background: #2A2448; color: #DCD2FF !important; }
+html[data-theme=dark] .vuelo-nia-card p::before { border-bottom-color: #2A2448; }
+html[data-theme=dark] .vuelo-node.is-locked .vuelo-disc { background: radial-gradient(circle at 35% 30%, #2A5359, #17363B); color: #8FC5C8; box-shadow: 0 7px 0 #0F2A2E; }
+@media (max-width: 440px) { .vuelo-deco { display: none; } }
+
+/* ─── Marca Ingenia en el panel (antes el logo de Golden Life Academy) ─── */
+.academy-logo { --academy-logo: none; width: auto !important; height: 40px; display: inline-flex !important; align-items: center; gap: 8px; background: none !important; }
+.academy-logo::before { content: ""; width: 38px; height: 38px; flex: none; background: url('/mascota/bienvenida.png') center / contain no-repeat; }
+.academy-logo b { font: 800 24px/1 Bomstad, Gotham, system-ui, sans-serif; letter-spacing: -.02em; background: linear-gradient(120deg, #0E8A8E, #14B4B9 60%, #7C5CD6); -webkit-background-clip: text; background-clip: text; color: transparent; }
+html[data-theme=dark] .academy-logo b { background-image: linear-gradient(120deg, #7FE0E2, #5ED3D6 60%, #B9A0F0); }
+.mobile-scroll-profile .academy-logo { height: 32px; }
+.mobile-scroll-profile .academy-logo::before { width: 30px; height: 30px; }
+.mobile-scroll-profile .academy-logo b { font-size: 18px; }
+.sidebar-gi { object-fit: contain; }
+
+/* Solo español (decisión 2026-12-15): sin selector de idioma */
+.language-select, .mobile-lang, .login-language-wrap { display: none !important; }

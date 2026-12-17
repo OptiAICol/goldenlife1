@@ -420,7 +420,37 @@ const progress = ref => Math.min(state.progress[courseSlug(ref)] ?? 0, courseGoa
 const eligibleCertificate = ref => courseGoal(ref) > 0 && progress(ref) >= courseGoal(ref);
 const earnedCourses = () => listedCourses().filter(ref=>specialization(ref)?generatedTrail(ref):eligibleCertificate(ref));
 const courseTitle = (ref, fallback) => escapeHTML(certificateRecord(ref)?.name ?? publishedCourse(ref)?.i18n?.[state.lang]?.name ?? fallback ?? dict().learning.titles[legacyCourseIndex(ref)] ?? courseSlug(ref) ?? '');
-const earnedMedals = () => thresholds.reduce((total, group, index) => total + group.filter((minimum) => progress(index === 0 ? 1 : 0) >= minimum).length, 0);
+// Insignias de Ingenia (2026-12-17): 12 de hito (terminar un nivel o una ruta) y 8 de constancia.
+// En esta maqueta el avance se lee del navegador; las de constancia sin datos aquí quedan como ejemplo (las lleva el dev).
+const ruta = (slug, total) => () => (state.progress[slug] ?? 0) >= total;
+const diasActivos = () => Object.values(state.dayLog ?? {}).filter(day => day?.activity).length;
+const INSIGNIAS = [
+  ['El vuelo de Nia', 'Una al terminar cada nivel. El color avanza del nido al cielo.', 'rocket', [
+    ['nivel-1', 'Saliendo del cascarón', 'Termina el Nivel 1 de El vuelo de Nia.', ruta('ascension-m1', 7)],
+    ['nivel-2', 'Nido completo', 'Termina el Nivel 2 de El vuelo de Nia.', ruta('ascension-m2', 7)],
+    ['nivel-3', 'Primer aleteo', 'Termina el Nivel 3 de El vuelo de Nia.', ruta('ascension-m3', 7)],
+    ['nivel-4', 'Alas propias', 'Termina el Nivel 4 de El vuelo de Nia.', ruta('ascension-m4', 7)]]],
+  ['Especialidades', 'Una al terminar cada ruta. Turquesa: conversar e informarse · Lila: pensar y razonar · Naranja: crear.', 'layers', [
+    ['ruta-chatgpt', 'ChatGPT', 'Termina la ruta de ChatGPT.', ruta('chatgpt', 8)],
+    ['ruta-gemini', 'Gemini', 'Termina la ruta de Gemini.', ruta('gemini', 7)],
+    ['ruta-grok', 'Grok', 'Termina la ruta de Grok.', ruta('grok', 6)],
+    ['ruta-claude', 'Claude', 'Termina la ruta de Claude.', ruta('claude', 7)],
+    ['ruta-deepseek', 'DeepSeek', 'Termina la ruta de DeepSeek.', ruta('deepseek', 6)],
+    ['ruta-midjourney', 'MidJourney', 'Termina la ruta de MidJourney.', ruta('midjourney', 6)],
+    ['ruta-gamma', 'Gamma', 'Termina la ruta de Gamma.', ruta('gamma', 5)],
+    ['ruta-lovable', 'Lovable', 'Termina la ruta de Lovable.', ruta('lovable', 6)]]],
+  ['Constancia', 'Premian el hábito: practicar, volver y no rendirse.', 'calendar', [
+    ['logro-primer-vuelo', 'Primer vuelo', 'Termina tu primera misión.', () => Object.values(state.progress ?? {}).some(n => n > 0)],
+    ['logro-tres-dias', 'Tres días seguidos', 'Practica 3 días seguidos.', () => streak() >= 3],
+    ['logro-primera-semana', 'Primera semana', 'Practica 7 días seguidos.', () => streak() >= 7],
+    ['logro-un-mes', 'Un mes contigo', 'Practica 30 días en total, aunque no sean seguidos.', () => diasActivos() >= 30],
+    ['logro-de-vuelta', 'De vuelta', 'Vuelve a practicar después de 7 días o más sin entrar.', () => false],
+    ['logro-sin-rendirte', 'Sin rendirte', 'Acierta un ejercicio después de 2 errores.', () => false],
+    ['logro-diez-de-diez', 'Diez de diez', 'Acierta 10 respuestas seguidas.', () => false],
+    ['logro-primer-desafio', 'Primer desafío', 'Supera tu primer desafío con Nia.', () => false]]],
+];
+const TOTAL_INSIGNIAS = INSIGNIAS.reduce((n, [, , , items]) => n + items.length, 0);
+const earnedMedals = () => INSIGNIAS.reduce((n, [, , , items]) => n + items.filter(([, , , gana]) => gana()).length, 0);
 const level = () => 1 + Math.floor(state.xp / 80);
 const dateKey = (date = new Date()) => [date.getFullYear(), date.getMonth() + 1, date.getDate()]
   .map((part) => String(part).padStart(2, '0')).join('-');
@@ -482,7 +512,7 @@ function renderShellContent() {
   document.documentElement.lang = locale();
   document.documentElement.dataset.theme = state.theme;
   document.getElementById('skip-link').textContent = d.skip;
-  document.title = 'Golden Life Academy — Curso de Inteligência Artificial Online | ChatGPT, Claude e IA na Prática';
+  document.title = 'Ingenia — Aprende IA con Nia';
   document.body.classList.toggle('journey-page', showJourney);
   document.body.classList.toggle('premium-page', !state.signedOut && ['/assistentes','/freelancer','/freelancer/1'].includes(route));
   document.body.dataset.shellRoute = route;
@@ -490,7 +520,7 @@ function renderShellContent() {
   document.body.classList.toggle('not-found-page', route === '/404');
   if (route === '/404') {
     login.leave();
-    document.title = '404 · Golden Life Academy';
+    document.title = '404 · Ingenia';
     document.getElementById('mobile-shell').innerHTML = '';
     app.className = 'not-found';
     app.innerHTML = `<main id="main" tabindex="-1"><h1>404</h1><p>${d.notFound[0]}</p><a data-route href="/${query().has('lang') ? '?lang=' + state.lang : ''}">${d.notFound[1]}</a></main>`;
@@ -523,14 +553,14 @@ function renderShellContent() {
   app.className = `layout${collapsed ? ' is-collapsed' : ''}${mobileOpen ? ' nav-open' : ''}`;
   app.dataset.page = route.slice(1) || 'dashboard';
   if (state.signedOut) {
-    app.innerHTML = `<main id="main" class="session-screen" tabindex="-1"><section class="card session-card"><h1>Golden Life Academy</h1><p>${d.session.signedOut}</p>${press(d.session.resume, 'resume-session', 'primary')}</section></main>`;
+    app.innerHTML = `<main id="main" class="session-screen" tabindex="-1"><section class="card session-card"><h1>Ingenia</h1><p>${d.session.signedOut}</p>${press(d.session.resume, 'resume-session', 'primary')}</section></main>`;
     return;
   }
   app.innerHTML = `
     <aside id="sidebar" class="sidebar">
-      <div class="sidebar-head"><span>Menu</span><img class="sidebar-gi" src="/assets/brand/logo/gi-isotype-gold.png" alt="Golden Life Academy"><button type="button" class="icon-button sidebar-toggle" data-action="collapse" aria-label="${collapsed ? d.expand : d.collapse}" aria-controls="side-navigation" aria-expanded="${!collapsed}">${icon('collapse')}</button></div>
+      <div class="sidebar-head"><span>Menu</span><img class="sidebar-gi" src="/mascota/bienvenida.png" alt="Ingenia"><button type="button" class="icon-button sidebar-toggle" data-action="collapse" aria-label="${collapsed ? d.expand : d.collapse}" aria-controls="side-navigation" aria-expanded="${!collapsed}">${icon('collapse')}</button></div>
       <nav id="side-navigation" class="navigation" aria-label="${d.menu}">
-        ${routes.map((path, i) => `<a class="nav-item" data-route href="${path === '/paths' ? '/paths?course=visual' : path}" ${path === route ? 'aria-current="page"' : ''} title="${d.nav[i]}">${icon(navIcons[i], i === 1 ? 'nav-shop' : '')}<span>${d.nav[i]}</span>${i === 3 ? chip(catalogCount, 'nav-count') : ''}</a>`).join('')}
+        ${routes.map((path, i) => `<a class="nav-item" data-route href="${path}" ${path === route ? 'aria-current="page"' : ''} title="${d.nav[i]}">${icon(navIcons[i], i === 1 ? 'nav-shop' : '')}<span>${d.nav[i]}</span>${i === 3 ? chip(catalogCount, 'nav-count') : ''}</a>`).join('')}
         <button class="nav-item" data-action="missions" title="${d.nav[6]}">${icon('target')}<span>${d.nav[6]}</span></button>
         <div class="nav-extras">
           ${[['/assistentes','AI Pack','brain'],['/freelancer','Premium Freelancer','luggage'],['/meus-desafios',d.reference.challenge,'clapperboard']].map(([href,label,symbol],i) => `<a class="nav-item" data-route href="${href}" title="${label}" ${route===href?'aria-current="page"':''}>${icon(symbol, 'nav-extra-'+(i+1))}<span>${label}</span></a>`).join('')}
@@ -539,7 +569,7 @@ function renderShellContent() {
     </aside>
     <div class="workspace">
       <header class="topbar">
-        <div class="top-start"><span class="academy-logo" role="img" aria-label="Golden Life Academy"></span><button type="button" class="icon-button mobile-toggle" data-action="menu" aria-label="${d.menu}" aria-controls="sidebar" aria-expanded="${mobileOpen}">${icon(mobileOpen ? 'close' : 'menu')}</button>
+        <div class="top-start"><span class="academy-logo" role="img" aria-label="Ingenia"><b>Ingenia</b></span><button type="button" class="icon-button mobile-toggle" data-action="menu" aria-label="${d.menu}" aria-controls="sidebar" aria-expanded="${mobileOpen}">${icon(mobileOpen ? 'close' : 'menu')}</button>
           ${route === '/' ? '' : `<a class="icon-button top-back" data-route href="/" aria-label="${d.back}">${icon('left')}</a>`}
           <button type="button" class="button chat-button" data-action="chat" aria-label="${d.chat.open}">${icon('chat')}<span>${d.chat.open}</span><i aria-hidden="true"></i></button>
         </div>
@@ -590,7 +620,7 @@ function mobileShell(route) {
   if (immersiveProductRoute(route)) return '';
   const d = dict(), labels = mobileCopy();
   const items = [['/',labels[0],'home'],['/paths',labels[1],'book'],['/certificates',d.nav[4],'award'],['/profile',d.nav[2],'user']];
-  return `${route==='/freelancer'?'':`<a class="mobile-scroll-profile" data-route href="/profile"><span class="avatar">${avatarPhoto()}</span><div><b>${name()}</b><small>${d.level} ${level()} <span>${state.xp % 160}/160 XP</span></small>${meter(state.xp % 160,160,'XP')}</div><span class="academy-logo" role="img" aria-label="Golden Life Academy"></span></a>`}<nav class="mobile-bottom" aria-label="${d.menu}">${items.map(([url,label,symbol])=>`<a data-route href="${url}" ${route===url?'aria-current="page"':''}>${route===url?'<i class="mobile-active-pill" aria-hidden="true"></i>':''}${icon(symbol)}<span>${label}</span></a>`).join('')}<button data-action="more" aria-haspopup="dialog" ${items.every(([url])=>route!==url)?'aria-current="page"':''}>${items.every(([url])=>route!==url)?'<i class="mobile-active-pill" aria-hidden="true"></i>':''}${icon('more')}<span>${labels[2]}</span></button></nav>`;
+  return `${route==='/freelancer'?'':`<a class="mobile-scroll-profile" data-route href="/profile"><span class="avatar">${avatarPhoto()}</span><div><b>${name()}</b><small>${d.level} ${level()} <span>${state.xp % 160}/160 XP</span></small>${meter(state.xp % 160,160,'XP')}</div><span class="academy-logo" role="img" aria-label="Ingenia"><b>Ingenia</b></span></a>`}<nav class="mobile-bottom" aria-label="${d.menu}">${items.map(([url,label,symbol])=>`<a data-route href="${url}" ${route===url?'aria-current="page"':''}>${route===url?'<i class="mobile-active-pill" aria-hidden="true"></i>':''}${icon(symbol)}<span>${label}</span></a>`).join('')}<button data-action="more" aria-haspopup="dialog" ${items.every(([url])=>route!==url)?'aria-current="page"':''}>${items.every(([url])=>route!==url)?'<i class="mobile-active-pill" aria-hidden="true"></i>':''}${icon('more')}<span>${labels[2]}</span></button></nav>`;
 }
 function moreBody() {
   const d=dict(), labels=mobileCopy();
@@ -603,7 +633,9 @@ function moreBody() {
 function renderNotificationPrompt() {
   const copy = dict().notificationPrompt;
   const existing = document.querySelector('.notification-prompt');
-  const eligible = copy?.length && !state.notificationDismissed && routes.includes(currentRoute()) && !state.signedOut && 'Notification' in window && Notification.permission === 'default';
+  // Se pide después de terminar la primera misión, cuando ya se vio para qué sirve la app.
+  const firstMission = Object.values(state.progress ?? {}).some(v => v > 0);
+  const eligible = copy?.length && firstMission && !state.notificationDismissed && routes.includes(currentRoute()) && !state.signedOut && 'Notification' in window && Notification.permission === 'default';
   if (!eligible) { if(existing){existing.classList.add('notification-suppressed');existing.inert=true;} return; }
   if (existing && existing.dataset.locale===state.lang) { existing.classList.remove('notification-suppressed');existing.inert=false; return; }
   const alreadyShown = Boolean(existing && performance.now() >= 6500);
@@ -689,7 +721,7 @@ function animateWeek(card) {
 function dashboard() {
   const d = dict();
   const page = d.dashboard;
-  const done = progress(0);
+  const done = ['ascension-m1','ascension-m2','ascension-m3','ascension-m4'].reduce((n, s) => n + Math.min(state.progress[s] ?? 0, 7), 0);
   const streakDays = streak();
   const weekly = week();
   const hour = new Date().getHours();
@@ -697,7 +729,7 @@ function dashboard() {
   return `
     <section class="card dashboard-head enter">
       <div class="welcome">
-        <h1>${format(greeting, { name: name() })}</h1><p>${format(page.subtitle, { brand: '<strong>Golden Life Academy</strong>' })}</p>
+        <h1>${format(greeting, { name: name() })}</h1><p>${format(page.subtitle, { brand: '<strong>Ingenia</strong>' })}</p>
         <span class="welcome-mark" aria-hidden="true"><span class="hero-orb">${icon('spark')}</span></span>
       </div>
       <div class="streak-card"><span class="streak-icon">${icon('fire')}</span><div><strong>${streakDays}</strong><span>${page.dayUnits[streakDays === 1 ? 0 : 1]}</span></div><p>${page.streak}</p></div>
@@ -734,11 +766,11 @@ function dashboard() {
           <path fill="#101f34" d="M0 187l33-17 32-45 34-31-5 46 7-10 12 36 17-10 22 30-10-35 43 33 40 19H0z"/>
           <path fill="#0c1b2e" d="m0 187 32-17 36-41-23 46-6 17-13 11H0zM79 203l22-65 12 28 17-10 11 30 4 17z"/>
         </svg>
-        <img class="feature-foreground" src="/assets/r3-ascent-person.webp" alt=""><span class="feature-flag">Golden Life Academy</span>
+        <img class="feature-nia" src="/mascota/vuelo/nivel4-vuelo-libre.png" alt="">
       </div>
       <div class="feature-copy">
         <h2>${page.title}</h2><p>${page.description}</p>
-        ${chip(`<i></i>${done}/28 ${page.dayProgress}`, 'warm-chip')}
+        ${chip(`<i></i>${done}/28 misiones`, 'warm-chip')}
       </div>
       <div class="feature-progress">${ring(done, 28)}${link(page.action+'<span class="feature-cta-chevron" aria-hidden="true">›</span>', '/paths', 'primary')}</div>
     </section>
@@ -915,13 +947,13 @@ function sectionHeading(title, hint, count, symbol) {
 
 function medalsPage() {
   const page = dict().medalsPage;
-  return `<div class="medals-heading">${pageHead(page.title, format(page.count, { earned: earnedMedals() }), 'medal')}</div>
-    <div class="medal-groups">${page.groups.map(([title, description], group) => `
+  return `<div class="medals-heading">${pageHead(page.title, `${earnedMedals()} de ${TOTAL_INSIGNIAS} conseguidas`, 'medal')}</div>
+    <div class="medal-groups">${INSIGNIAS.map(([title, description, simbolo, items], group) => `
       <section class="card medal-group medal-group-${group} enter delay-${group === 0 ? 'one' : 'two'}">
-        <div class="group-title"><span class="square">${icon(group === 0 ? 'rocket' : 'calendar')}</span><div><h2>${title}</h2><p>${description}</p></div></div>
-        <ul class="medal-grid">${page.names[group].map((label, i) => {
-          const won = progress(group === 0 ? 1 : 0) >= thresholds[group][i];
-          return `<li><button type="button" class="medal-item ${won ? 'medal-earned' : ''}" ${won ? `data-action="medal" data-value="${group}:${i}"` : 'aria-disabled="true"'} aria-label="${escapeHTML(label)}"><span class="medal-hover-tip" aria-hidden="true">${escapeHTML(label)}</span><span class="medal-token">${icon(won ? 'medal' : 'lock')}</span><span>${label}</span></button></li>`;
+        <div class="group-title"><span class="square">${icon(simbolo)}</span><div><h2>${title}</h2><p>${description}</p></div></div>
+        <ul class="medal-grid">${items.map(([img, label, , gana], i) => {
+          const won = gana();
+          return `<li><button type="button" class="medal-item ${won ? 'medal-earned' : ''}" data-action="medal" data-value="${group}:${i}" aria-label="${escapeHTML(label)}"><span class="medal-token medal-img"><img src="/insignias/${img}.png" alt="" loading="lazy"></span><span>${escapeHTML(label)}</span></button></li>`;
         }).join('')}</ul>
       </section>`).join('')}</div>`;
 }
@@ -976,8 +1008,8 @@ function missionCards() {
 function chatBody() {
   const page = dict().chat;
   return `<div class="dialog-body chat-body">
-      <div class="messages" role="log" aria-label="${page.title}"><article class="message"><b>EDI</b><p>${page.hello}</p></article>
-      ${state.chat.map((reply) => `<article class="message ${reply.type === 'user' ? 'message-user' : ''}"><b>${reply.type === 'user' ? page.you : 'EDI'}</b><p>${reply.type === 'user' ? escapeHTML(reply.text) : page.replies[reply.index]}</p></article>`).join('')}</div>
+      <div class="messages" role="log" aria-label="${page.title}"><article class="message"><b>Nia</b><p>${page.hello}</p></article>
+      ${state.chat.map((reply) => `<article class="message ${reply.type === 'user' ? 'message-user' : ''}"><b>${reply.type === 'user' ? page.you : 'Nia'}</b><p>${reply.type === 'user' ? escapeHTML(reply.text) : page.replies[reply.index]}</p></article>`).join('')}</div>
       <form id="chat-form" class="form-row"><input id="message" name="message" required maxlength="500" aria-label="${page.placeholder}" placeholder="${page.placeholder}" autocomplete="off"><button class="button primary">${page.send}</button></form>
     </div>`;
 }
@@ -1011,16 +1043,16 @@ function updateDialog() {
     content = chatBody();
   } else if (type === 'medal') {
     const [group, i] = value;
-    const needed = thresholds[group][i];
-    const won = progress(group === 0 ? 1 : 0) >= needed;
-    title = d.medalsPage.names[group][i];
-    description = d.medalsPage.groups[group][0];
-    content = `<div class="dialog-body medal-detail"><span class="medal-token">${icon(won ? 'medal' : 'lock')}</span><p>${won ? d.medalsPage.earned : format(d.medalsPage.hint, { count: needed })}</p></div>`;
+    const [img, label, como, gana] = INSIGNIAS[group][3][i];
+    const won = gana();
+    title = label;
+    description = INSIGNIAS[group][0];
+    content = `<div class="dialog-body medal-detail"><span class="medal-token medal-img ${won ? 'medal-earned' : ''}"><img src="/insignias/${img}.png" alt=""></span><p>${won ? `<b>${d.medalsPage.earned}</b>` : 'Cómo ganarla:'} ${escapeHTML(como)}</p></div>`;
   } else if (type === 'certificate') {
     title = d.certificates.download;
     const ref = typeof value==='object' && value!==null ? value.ref : value;
     const issuedDate = certificateDate(ref);
-    content = `<div class="dialog-body printable"><div class="diploma"><span class="intro-icon">${icon('award')}</span><p class="eyebrow">Golden Life Academy</p>
+    content = `<div class="dialog-body printable"><div class="diploma"><span class="intro-icon">${icon('award')}</span><p class="eyebrow">Ingenia · Golden Life</p>
       <h2>${d.certificates.demo}</h2><p>${d.certificates.statement}</p><strong>${typeof value==='object' && value!==null ? courseTitle(ref,value.name) : courseTitle(ref)}</strong><p class="diploma-name">${name()}</p>${issuedDate ? `<p class="small diploma-completion-date" style="justify-self:end;text-align:right">${d.certificates.completionDate} ${escapeHTML(issuedDate)}</p>` : ''}</div>${press(d.certificates.print, 'print', 'primary')}</div>`;
   }
 

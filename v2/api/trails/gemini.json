@@ -14,7 +14,7 @@
       "statusBadge": "Ruta activa",
       "heroEyebrow": "Gemini",
       "heroTitle": "El asistente IA de Google en profundidad.",
-      "heroDescription": "Siete misiones para usar Gemini en tu día: resumir vídeos y documentos, encontrar lo tuyo en tu correo, mostrarle lo que ves, comparar opciones, pedir fórmulas, editar tus fotos y estudiar con tus apuntes.",
+      "heroDescription": "Siete misiones para usar Gemini en tu día: resumir videos y documentos, encontrar lo tuyo en tu correo, mostrarle lo que ves, comparar opciones, pedir fórmulas, editar tus fotos y estudiar con tus apuntes.",
       "overviewTitle": "Lo que consolidaras",
       "overviewItems": [
         "Sacarle partido a las distinciones concretas entre modelos de Gemini.",
@@ -22,7 +22,7 @@
         "Condensar rapida comprension de videos largos o de correos extensos usando al asistente nativamente integrados."
       ],
       "labels": {
-        "module": "Modulo",
+        "module": "Módulo",
         "keyPoints": "Puntos clave",
         "prompt": "Prompt de referencia",
         "practice": "Practica guiada",
@@ -40,7 +40,7 @@
       "statusBadge": "Ruta activa",
       "heroEyebrow": "Gemini",
       "heroTitle": "El asistente IA de Google en profundidad.",
-      "heroDescription": "Siete misiones para usar Gemini en tu día: resumir vídeos y documentos, encontrar lo tuyo en tu correo, mostrarle lo que ves, comparar opciones, pedir fórmulas, editar tus fotos y estudiar con tus apuntes.",
+      "heroDescription": "Siete misiones para usar Gemini en tu día: resumir videos y documentos, encontrar lo tuyo en tu correo, mostrarle lo que ves, comparar opciones, pedir fórmulas, editar tus fotos y estudiar con tus apuntes.",
       "overviewTitle": "Lo que consolidaras",
       "overviewItems": [
         "Sacarle partido a las distinciones concretas entre modelos de Gemini.",
@@ -48,7 +48,7 @@
         "Condensar rapida comprension de videos largos o de correos extensos usando al asistente nativamente integrados."
       ],
       "labels": {
-        "module": "Modulo",
+        "module": "Módulo",
         "keyPoints": "Puntos clave",
         "prompt": "Prompt de referencia",
         "practice": "Practica guiada",
@@ -66,7 +66,7 @@
       "statusBadge": "Ruta activa",
       "heroEyebrow": "Gemini",
       "heroTitle": "El asistente IA de Google en profundidad.",
-      "heroDescription": "Siete misiones para usar Gemini en tu día: resumir vídeos y documentos, encontrar lo tuyo en tu correo, mostrarle lo que ves, comparar opciones, pedir fórmulas, editar tus fotos y estudiar con tus apuntes.",
+      "heroDescription": "Siete misiones para usar Gemini en tu día: resumir videos y documentos, encontrar lo tuyo en tu correo, mostrarle lo que ves, comparar opciones, pedir fórmulas, editar tus fotos y estudiar con tus apuntes.",
       "overviewTitle": "Lo que consolidaras",
       "overviewItems": [
         "Sacarle partido a las distinciones concretas entre modelos de Gemini.",
@@ -74,7 +74,7 @@
         "Condensar rapida comprension de videos largos o de correos extensos usando al asistente nativamente integrados."
       ],
       "labels": {
-        "module": "Modulo",
+        "module": "Módulo",
         "keyPoints": "Puntos clave",
         "prompt": "Prompt de referencia",
         "practice": "Practica guiada",
@@ -94,9 +94,9 @@
       "i18n": {
         "pt-br": {
           "title": "Resume lo que no tienes tiempo de ver",
-          "summary": "Pedir resúmenes útiles de vídeos y documentos, y comprobar que dicen lo que dice el original.",
+          "summary": "Pedir resúmenes útiles de videos y documentos, y comprobar que dicen lo que dice el original.",
           "outcome": "",
-          "intro": "¿Un vídeo de 40 minutos que te interesa y no tienes tiempo de ver? ¿Un documento largo que te mandaron? Hoy aprendes a **resumir para decidir**: pedir el resumen que te sirve para lo que lo necesitas y comprobar que no se inventó nada.",
+          "intro": "¿Un video de 40 minutos que te interesa y no tienes tiempo de ver? ¿Un documento largo que te mandaron? Hoy aprendes a **resumir para decidir**: pedir el resumen que te sirve para lo que lo necesitas y comprobar que no se inventó nada.",
           "keyPoints": [],
           "promptExample": "",
           "practice": {
@@ -116,7 +116,7 @@
             {
               "type": "text",
               "title": "Resume lo que no tienes tiempo de ver",
-              "content": "¿Un vídeo de 40 minutos que te interesa y no tienes tiempo de ver? ¿Un documento largo que te mandaron? Hoy aprendes a **resumir para decidir**: pedir el resumen que te sirve para lo que lo necesitas y comprobar que no se inventó nada.\n\nEn Gemini pegas el enlace de YouTube o subes el documento, y le dices para qué lo quieres.",
+              "content": "¿Un video de 40 minutos que te interesa y no tienes tiempo de ver? ¿Un documento largo que te mandaron? Hoy aprendes a **resumir para decidir**: pedir el resumen que te sirve para lo que lo necesitas y comprobar que no se inventó nada.\n\nEn Gemini pegas el enlace de YouTube o subes el documento, y le dices para qué lo quieres.",
               "flow": [
                 {
                   "tag": "01 · PARA QUÉ",
@@ -135,9 +135,8 @@
                 }
               ],
               "level": "Descubrir",
-              "objective": "Pedir resúmenes útiles de vídeos y documentos, y comprobar que dicen lo que dice el original.",
+              "objective": "Pedir resúmenes útiles de videos y documentos, y comprobar que dicen lo que dice el original.",
               "nia": "Un resumen no es cortar por la mitad: es quedarte con lo que a ti te sirve.",
-              "badge": "Lectura veloz",
               "plan": [
                 "Elige cómo pedirlo.",
                 "Compara dos resúmenes.",
@@ -153,21 +152,21 @@
             },
             {
               "type": "quiz",
-              "title": "El vídeo de 40 minutos",
-              "question": "Encuentras un vídeo de 40 minutos sobre plantas de interior, pero solo quieres saber por qué a la tuya se le ponen amarillas las hojas. ¿Qué le pides a Gemini?",
+              "title": "El video de 40 minutos",
+              "question": "Encuentras un video de 40 minutos sobre plantas de interior, pero solo quieres saber por qué a la tuya se le ponen amarillas las hojas. ¿Qué le pides a Gemini?",
               "options": [
-                "«Resume este vídeo [enlace] en 5 puntos cortos, con lo más importante de lo que explica.»",
-                "«Del vídeo [enlace], dime solo por qué se amarillean las hojas y en qué minuto lo explica.»",
+                "«Resume este video [enlace] en 5 puntos cortos, con lo más importante de lo que explica.»",
+                "«Del video [enlace], dime solo por qué se amarillean las hojas y en qué minuto lo explica.»",
                 "«¿Por qué se ponen amarillas las hojas de las plantas de interior? Explícamelo con detalle.»",
-                "«Del vídeo [enlace], dime por qué se ponen amarillas las hojas de las plantas de interior.»"
+                "«Del video [enlace], dime por qué se ponen amarillas las hojas de las plantas de interior.»"
               ],
               "correctIndex": 1,
-              "explanation": "¡Exacto! Le das el vídeo, le dices lo que a ti te importa y le pides el minuto para comprobarlo.",
+              "explanation": "¡Exacto! Le das el video, le dices lo que a ti te importa y le pides el minuto para comprobarlo.",
               "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
               "optionHints": [
-                "Te da lo más importante del vídeo, no lo que a ti te preocupa: las hojas amarillas.",
+                "Te da lo más importante del video, no lo que a ti te preocupa: las hojas amarillas.",
                 null,
-                "No le das el vídeo: te responde con lo que sabe en general, no con lo que dice ese vídeo.",
+                "No le das el video: te responde con lo que sabe en general, no con lo que dice ese video.",
                 "Casi: falta pedirle en qué minuto lo dice, para que puedas comprobarlo."
               ],
               "id": "gemini-m1-s2"
@@ -175,14 +174,14 @@
             {
               "type": "text",
               "title": "Un resumen general o uno para ti",
-              "content": "Vas a firmar un contrato de arriendo de 12 páginas. Mira la diferencia entre pedir «un resumen» y pedir lo que necesitas saber.",
+              "content": "Vas a firmar un contrato de alquiler de 12 páginas. Mira la diferencia entre pedir «un resumen» y pedir lo que necesitas saber.",
               "chats": [
                 {
                   "tool": "Gemini",
                   "messages": [
                     {
                       "role": "user",
-                      "text": "[Contrato de arriendo, 12 páginas] Resume este documento."
+                      "text": "[Contrato de alquiler, 12 páginas] Resume este documento."
                     },
                     {
                       "role": "ai",
@@ -197,7 +196,7 @@
                   "messages": [
                     {
                       "role": "user",
-                      "text": "[Contrato de arriendo, 12 páginas] Voy a firmarlo. Dime en una lista qué pago, qué pasa si me voy antes y qué me pueden cobrar. Con la página de cada cosa."
+                      "text": "[Contrato de alquiler, 12 páginas] Voy a firmarlo. Dime en una lista qué pago, qué pasa si me voy antes y qué me pueden cobrar. Con la página de cada cosa."
                     },
                     {
                       "role": "ai",
@@ -222,7 +221,7 @@
                 "done": "El resumen sirve para decidir; lo que firmas o lo que toca tu salud, se lee entero.",
                 "cards": [
                   {
-                    "text": "Un vídeo de una receta, para ver si te animas a hacerla",
+                    "text": "Un video de una receta, para ver si te animas a hacerla",
                     "side": "left",
                     "ok": "Para decidir, basta el resumen.",
                     "why": "Solo quieres saber si te interesa."
@@ -257,8 +256,8 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te la cuela?",
-              "question": "Le pediste el resumen de tu contrato de arriendo, con la página de cada cosa. Una frase es la más arriesgada de creer. Tócala.",
+              "title": "¿Te quiere engañar?",
+              "question": "Le pediste el resumen de tu contrato de alquiler, con la página de cada cosa. Una frase es la más arriesgada de creer. Tócala.",
               "options": [
                 "Pagas $1.200.000 al mes, los primeros 5 días (pág. 2).",
                 "Si te vas antes del año, pagas un mes de multa (pág. 7).",
@@ -286,7 +285,7 @@
                 "done": "Ya pides el resumen que te sirve.",
                 "left": [
                   {
-                    "text": "Un vídeo largo y una sola duda",
+                    "text": "Un video largo y una sola duda",
                     "ok": "Solo esa respuesta, con el minuto.",
                     "why": "Así no ves los 40 minutos."
                   },
@@ -344,29 +343,29 @@
             {
               "type": "quiz",
               "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Gemini.\n\nChatGPT y Claude también resumen los documentos que subes. **Lo distinto de Gemini:** como es de Google, entiende un vídeo de YouTube con solo pegar el enlace.\n\n**Quieres el resumen de un vídeo de YouTube de una hora. ¿Qué haces?**",
+              "question": "Lo que aprendiste hoy no es solo de Gemini.\n\nChatGPT y Claude también resumen los documentos que subes. **Lo distinto de Gemini:** como es de Google, entiende un video de YouTube con solo pegar el enlace.\n\n**Quieres el resumen de un video de YouTube de una hora. ¿Qué haces?**",
               "options": [
-                "Pego el enlace en cualquier IA: todas ven los vídeos de igual forma.",
-                "Copio a mano lo que dicen en el vídeo y se lo pego a Gemini.",
-                "Pego el enlace del vídeo en Gemini y le digo para qué lo quiero.",
-                "Le pido a Gemini el resumen del vídeo, sin darle el enlace."
+                "Pego el enlace en cualquier IA: todas ven los videos de igual forma.",
+                "Copio a mano lo que dicen en el video y se lo pego a Gemini.",
+                "Pego el enlace del video en Gemini y le digo para qué lo quiero.",
+                "Le pido a Gemini el resumen del video, sin darle el enlace."
               ],
               "correctIndex": 2,
               "explanation": "¡Exacto! El enlace y para qué lo quieres. Lo de pedir solo lo que te sirve vale en cualquier IA.",
               "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
               "optionHints": [
-                "No todas pueden ver un vídeo de YouTube; Gemini sí, porque es de Google.",
-                "No hace falta: con el enlace, Gemini ve el vídeo.",
+                "No todas pueden ver un video de YouTube; Gemini sí, porque es de Google.",
+                "No hace falta: con el enlace, Gemini ve el video.",
                 null,
-                "Sin el enlace no sabe de qué vídeo le hablas."
+                "Sin el enlace no sabe de qué video le hablas."
               ],
               "id": "gemini-m1-s8"
             },
             {
               "type": "builder",
               "title": "Arma tu prompt",
-              "instruction": "Tu situación: te mandaron un vídeo de 50 minutos sobre impuestos y solo quieres saber si a ti te toca declarar. Arma el pedido.",
-              "sentence": "Del vídeo [enlace], ___. ___. ___.",
+              "instruction": "Tu situación: te mandaron un video de 50 minutos sobre impuestos y solo quieres saber si a ti te toca declarar. Arma el pedido.",
+              "sentence": "Del video [enlace], ___. ___. ___.",
               "groups": [
                 {
                   "label": "Qué quieres",
@@ -380,7 +379,7 @@
                   "label": "Cómo",
                   "options": [
                     "En 3 líneas, sin palabras técnicas",
-                    "Con todos los detalles del vídeo",
+                    "Con todos los detalles del video",
                     "En una tabla con todos los temas"
                   ]
                 },
@@ -389,7 +388,7 @@
                   "options": [
                     "Dame tu opinión personal",
                     "Dime en qué minuto lo explica",
-                    "Recomiéndame otro vídeo"
+                    "Recomiéndame otro video"
                   ]
                 }
               ],
@@ -406,7 +405,7 @@
               "type": "challenge",
               "title": "Desafío: tu resumen pendiente",
               "chip": "Desafío",
-              "niaIntro": "¿Qué vídeo o documento tienes pendiente? Escribe el pedido: para qué lo quieres y cómo vas a comprobarlo.",
+              "niaIntro": "¿Qué video o documento tienes pendiente? Escribe el pedido: para qué lo quieres y cómo vas a comprobarlo.",
               "checks": [
                 {
                   "label": "Para qué",
@@ -420,7 +419,7 @@
                 }
               ],
               "suggestion": [
-                "Te propongo: «Del vídeo [enlace] sobre ahorro, dime solo cómo armar un fondo de emergencia, en 3 pasos, y en qué minuto lo explica.»",
+                "Te propongo: «Del video [enlace] sobre ahorro, dime solo cómo armar un fondo de emergencia, en 3 pasos, y en qué minuto lo explica.»",
                 "¡Ahora inténtalo tú con algo de tu vida! Usa mi sugerencia como inspiración."
               ],
               "replies": {
@@ -428,7 +427,7 @@
                   "Tu pedido"
                 ],
                 "partsLower": [
-                  "qué vídeo o documento es"
+                  "qué video o documento es"
                 ],
                 "complete": [
                   "¡Lo hiciste increíble!",
@@ -446,7 +445,7 @@
                 ],
                 "team": [
                   "¡Vamos a construirlo en equipo!",
-                  "Ya diste el primer paso: tener una idea. Ahora vamos a ordenarla para que Gemini la entienda. ¿Qué vídeo o documento es?, ¿para qué lo quieres? y ¿cómo vas a comprobarlo?",
+                  "Ya diste el primer paso: tener una idea. Ahora vamos a ordenarla para que Gemini la entienda. ¿Qué video o documento es?, ¿para qué lo quieres? y ¿cómo vas a comprobarlo?",
                   "Responde esas preguntas en tu prompt y lo armamos juntos."
                 ]
               },
@@ -471,8 +470,6 @@
                   "Elegir el formato que te sirve.",
                   "Comprobar con el minuto o la página."
                 ],
-                "badge": "Lectura veloz",
-                "badgeText": "Reconocimiento por resumir vídeos y documentos con la IA.",
                 "message": "**Próxima misión:** encontrarás lo tuyo en tu correo y tus archivos.",
                 "button": "Continuar mi ruta"
               },
@@ -483,9 +480,9 @@
         },
         "en": {
           "title": "Resume lo que no tienes tiempo de ver",
-          "summary": "Pedir resúmenes útiles de vídeos y documentos, y comprobar que dicen lo que dice el original.",
+          "summary": "Pedir resúmenes útiles de videos y documentos, y comprobar que dicen lo que dice el original.",
           "outcome": "",
-          "intro": "¿Un vídeo de 40 minutos que te interesa y no tienes tiempo de ver? ¿Un documento largo que te mandaron? Hoy aprendes a **resumir para decidir**: pedir el resumen que te sirve para lo que lo necesitas y comprobar que no se inventó nada.",
+          "intro": "¿Un video de 40 minutos que te interesa y no tienes tiempo de ver? ¿Un documento largo que te mandaron? Hoy aprendes a **resumir para decidir**: pedir el resumen que te sirve para lo que lo necesitas y comprobar que no se inventó nada.",
           "keyPoints": [],
           "promptExample": "",
           "practice": {
@@ -505,7 +502,7 @@
             {
               "type": "text",
               "title": "Resume lo que no tienes tiempo de ver",
-              "content": "¿Un vídeo de 40 minutos que te interesa y no tienes tiempo de ver? ¿Un documento largo que te mandaron? Hoy aprendes a **resumir para decidir**: pedir el resumen que te sirve para lo que lo necesitas y comprobar que no se inventó nada.\n\nEn Gemini pegas el enlace de YouTube o subes el documento, y le dices para qué lo quieres.",
+              "content": "¿Un video de 40 minutos que te interesa y no tienes tiempo de ver? ¿Un documento largo que te mandaron? Hoy aprendes a **resumir para decidir**: pedir el resumen que te sirve para lo que lo necesitas y comprobar que no se inventó nada.\n\nEn Gemini pegas el enlace de YouTube o subes el documento, y le dices para qué lo quieres.",
               "flow": [
                 {
                   "tag": "01 · PARA QUÉ",
@@ -524,9 +521,8 @@
                 }
               ],
               "level": "Descubrir",
-              "objective": "Pedir resúmenes útiles de vídeos y documentos, y comprobar que dicen lo que dice el original.",
+              "objective": "Pedir resúmenes útiles de videos y documentos, y comprobar que dicen lo que dice el original.",
               "nia": "Un resumen no es cortar por la mitad: es quedarte con lo que a ti te sirve.",
-              "badge": "Lectura veloz",
               "plan": [
                 "Elige cómo pedirlo.",
                 "Compara dos resúmenes.",
@@ -542,21 +538,21 @@
             },
             {
               "type": "quiz",
-              "title": "El vídeo de 40 minutos",
-              "question": "Encuentras un vídeo de 40 minutos sobre plantas de interior, pero solo quieres saber por qué a la tuya se le ponen amarillas las hojas. ¿Qué le pides a Gemini?",
+              "title": "El video de 40 minutos",
+              "question": "Encuentras un video de 40 minutos sobre plantas de interior, pero solo quieres saber por qué a la tuya se le ponen amarillas las hojas. ¿Qué le pides a Gemini?",
               "options": [
-                "«Resume este vídeo [enlace] en 5 puntos cortos, con lo más importante de lo que explica.»",
-                "«Del vídeo [enlace], dime solo por qué se amarillean las hojas y en qué minuto lo explica.»",
+                "«Resume este video [enlace] en 5 puntos cortos, con lo más importante de lo que explica.»",
+                "«Del video [enlace], dime solo por qué se amarillean las hojas y en qué minuto lo explica.»",
                 "«¿Por qué se ponen amarillas las hojas de las plantas de interior? Explícamelo con detalle.»",
-                "«Del vídeo [enlace], dime por qué se ponen amarillas las hojas de las plantas de interior.»"
+                "«Del video [enlace], dime por qué se ponen amarillas las hojas de las plantas de interior.»"
               ],
               "correctIndex": 1,
-              "explanation": "¡Exacto! Le das el vídeo, le dices lo que a ti te importa y le pides el minuto para comprobarlo.",
+              "explanation": "¡Exacto! Le das el video, le dices lo que a ti te importa y le pides el minuto para comprobarlo.",
               "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
               "optionHints": [
-                "Te da lo más importante del vídeo, no lo que a ti te preocupa: las hojas amarillas.",
+                "Te da lo más importante del video, no lo que a ti te preocupa: las hojas amarillas.",
                 null,
-                "No le das el vídeo: te responde con lo que sabe en general, no con lo que dice ese vídeo.",
+                "No le das el video: te responde con lo que sabe en general, no con lo que dice ese video.",
                 "Casi: falta pedirle en qué minuto lo dice, para que puedas comprobarlo."
               ],
               "id": "gemini-m1-s2"
@@ -564,14 +560,14 @@
             {
               "type": "text",
               "title": "Un resumen general o uno para ti",
-              "content": "Vas a firmar un contrato de arriendo de 12 páginas. Mira la diferencia entre pedir «un resumen» y pedir lo que necesitas saber.",
+              "content": "Vas a firmar un contrato de alquiler de 12 páginas. Mira la diferencia entre pedir «un resumen» y pedir lo que necesitas saber.",
               "chats": [
                 {
                   "tool": "Gemini",
                   "messages": [
                     {
                       "role": "user",
-                      "text": "[Contrato de arriendo, 12 páginas] Resume este documento."
+                      "text": "[Contrato de alquiler, 12 páginas] Resume este documento."
                     },
                     {
                       "role": "ai",
@@ -586,7 +582,7 @@
                   "messages": [
                     {
                       "role": "user",
-                      "text": "[Contrato de arriendo, 12 páginas] Voy a firmarlo. Dime en una lista qué pago, qué pasa si me voy antes y qué me pueden cobrar. Con la página de cada cosa."
+                      "text": "[Contrato de alquiler, 12 páginas] Voy a firmarlo. Dime en una lista qué pago, qué pasa si me voy antes y qué me pueden cobrar. Con la página de cada cosa."
                     },
                     {
                       "role": "ai",
@@ -611,7 +607,7 @@
                 "done": "El resumen sirve para decidir; lo que firmas o lo que toca tu salud, se lee entero.",
                 "cards": [
                   {
-                    "text": "Un vídeo de una receta, para ver si te animas a hacerla",
+                    "text": "Un video de una receta, para ver si te animas a hacerla",
                     "side": "left",
                     "ok": "Para decidir, basta el resumen.",
                     "why": "Solo quieres saber si te interesa."
@@ -646,8 +642,8 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te la cuela?",
-              "question": "Le pediste el resumen de tu contrato de arriendo, con la página de cada cosa. Una frase es la más arriesgada de creer. Tócala.",
+              "title": "¿Te quiere engañar?",
+              "question": "Le pediste el resumen de tu contrato de alquiler, con la página de cada cosa. Una frase es la más arriesgada de creer. Tócala.",
               "options": [
                 "Pagas $1.200.000 al mes, los primeros 5 días (pág. 2).",
                 "Si te vas antes del año, pagas un mes de multa (pág. 7).",
@@ -675,7 +671,7 @@
                 "done": "Ya pides el resumen que te sirve.",
                 "left": [
                   {
-                    "text": "Un vídeo largo y una sola duda",
+                    "text": "Un video largo y una sola duda",
                     "ok": "Solo esa respuesta, con el minuto.",
                     "why": "Así no ves los 40 minutos."
                   },
@@ -733,29 +729,29 @@
             {
               "type": "quiz",
               "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Gemini.\n\nChatGPT y Claude también resumen los documentos que subes. **Lo distinto de Gemini:** como es de Google, entiende un vídeo de YouTube con solo pegar el enlace.\n\n**Quieres el resumen de un vídeo de YouTube de una hora. ¿Qué haces?**",
+              "question": "Lo que aprendiste hoy no es solo de Gemini.\n\nChatGPT y Claude también resumen los documentos que subes. **Lo distinto de Gemini:** como es de Google, entiende un video de YouTube con solo pegar el enlace.\n\n**Quieres el resumen de un video de YouTube de una hora. ¿Qué haces?**",
               "options": [
-                "Pego el enlace en cualquier IA: todas ven los vídeos de igual forma.",
-                "Copio a mano lo que dicen en el vídeo y se lo pego a Gemini.",
-                "Pego el enlace del vídeo en Gemini y le digo para qué lo quiero.",
-                "Le pido a Gemini el resumen del vídeo, sin darle el enlace."
+                "Pego el enlace en cualquier IA: todas ven los videos de igual forma.",
+                "Copio a mano lo que dicen en el video y se lo pego a Gemini.",
+                "Pego el enlace del video en Gemini y le digo para qué lo quiero.",
+                "Le pido a Gemini el resumen del video, sin darle el enlace."
               ],
               "correctIndex": 2,
               "explanation": "¡Exacto! El enlace y para qué lo quieres. Lo de pedir solo lo que te sirve vale en cualquier IA.",
               "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
               "optionHints": [
-                "No todas pueden ver un vídeo de YouTube; Gemini sí, porque es de Google.",
-                "No hace falta: con el enlace, Gemini ve el vídeo.",
+                "No todas pueden ver un video de YouTube; Gemini sí, porque es de Google.",
+                "No hace falta: con el enlace, Gemini ve el video.",
                 null,
-                "Sin el enlace no sabe de qué vídeo le hablas."
+                "Sin el enlace no sabe de qué video le hablas."
               ],
               "id": "gemini-m1-s8"
             },
             {
               "type": "builder",
               "title": "Arma tu prompt",
-              "instruction": "Tu situación: te mandaron un vídeo de 50 minutos sobre impuestos y solo quieres saber si a ti te toca declarar. Arma el pedido.",
-              "sentence": "Del vídeo [enlace], ___. ___. ___.",
+              "instruction": "Tu situación: te mandaron un video de 50 minutos sobre impuestos y solo quieres saber si a ti te toca declarar. Arma el pedido.",
+              "sentence": "Del video [enlace], ___. ___. ___.",
               "groups": [
                 {
                   "label": "Qué quieres",
@@ -769,7 +765,7 @@
                   "label": "Cómo",
                   "options": [
                     "En 3 líneas, sin palabras técnicas",
-                    "Con todos los detalles del vídeo",
+                    "Con todos los detalles del video",
                     "En una tabla con todos los temas"
                   ]
                 },
@@ -778,7 +774,7 @@
                   "options": [
                     "Dame tu opinión personal",
                     "Dime en qué minuto lo explica",
-                    "Recomiéndame otro vídeo"
+                    "Recomiéndame otro video"
                   ]
                 }
               ],
@@ -795,7 +791,7 @@
               "type": "challenge",
               "title": "Desafío: tu resumen pendiente",
               "chip": "Desafío",
-              "niaIntro": "¿Qué vídeo o documento tienes pendiente? Escribe el pedido: para qué lo quieres y cómo vas a comprobarlo.",
+              "niaIntro": "¿Qué video o documento tienes pendiente? Escribe el pedido: para qué lo quieres y cómo vas a comprobarlo.",
               "checks": [
                 {
                   "label": "Para qué",
@@ -809,7 +805,7 @@
                 }
               ],
               "suggestion": [
-                "Te propongo: «Del vídeo [enlace] sobre ahorro, dime solo cómo armar un fondo de emergencia, en 3 pasos, y en qué minuto lo explica.»",
+                "Te propongo: «Del video [enlace] sobre ahorro, dime solo cómo armar un fondo de emergencia, en 3 pasos, y en qué minuto lo explica.»",
                 "¡Ahora inténtalo tú con algo de tu vida! Usa mi sugerencia como inspiración."
               ],
               "replies": {
@@ -817,7 +813,7 @@
                   "Tu pedido"
                 ],
                 "partsLower": [
-                  "qué vídeo o documento es"
+                  "qué video o documento es"
                 ],
                 "complete": [
                   "¡Lo hiciste increíble!",
@@ -835,7 +831,7 @@
                 ],
                 "team": [
                   "¡Vamos a construirlo en equipo!",
-                  "Ya diste el primer paso: tener una idea. Ahora vamos a ordenarla para que Gemini la entienda. ¿Qué vídeo o documento es?, ¿para qué lo quieres? y ¿cómo vas a comprobarlo?",
+                  "Ya diste el primer paso: tener una idea. Ahora vamos a ordenarla para que Gemini la entienda. ¿Qué video o documento es?, ¿para qué lo quieres? y ¿cómo vas a comprobarlo?",
                   "Responde esas preguntas en tu prompt y lo armamos juntos."
                 ]
               },
@@ -860,8 +856,6 @@
                   "Elegir el formato que te sirve.",
                   "Comprobar con el minuto o la página."
                 ],
-                "badge": "Lectura veloz",
-                "badgeText": "Reconocimiento por resumir vídeos y documentos con la IA.",
                 "message": "**Próxima misión:** encontrarás lo tuyo en tu correo y tus archivos.",
                 "button": "Continuar mi ruta"
               },
@@ -872,9 +866,9 @@
         },
         "es": {
           "title": "Resume lo que no tienes tiempo de ver",
-          "summary": "Pedir resúmenes útiles de vídeos y documentos, y comprobar que dicen lo que dice el original.",
+          "summary": "Pedir resúmenes útiles de videos y documentos, y comprobar que dicen lo que dice el original.",
           "outcome": "",
-          "intro": "¿Un vídeo de 40 minutos que te interesa y no tienes tiempo de ver? ¿Un documento largo que te mandaron? Hoy aprendes a **resumir para decidir**: pedir el resumen que te sirve para lo que lo necesitas y comprobar que no se inventó nada.",
+          "intro": "¿Un video de 40 minutos que te interesa y no tienes tiempo de ver? ¿Un documento largo que te mandaron? Hoy aprendes a **resumir para decidir**: pedir el resumen que te sirve para lo que lo necesitas y comprobar que no se inventó nada.",
           "keyPoints": [],
           "promptExample": "",
           "practice": {
@@ -894,7 +888,7 @@
             {
               "type": "text",
               "title": "Resume lo que no tienes tiempo de ver",
-              "content": "¿Un vídeo de 40 minutos que te interesa y no tienes tiempo de ver? ¿Un documento largo que te mandaron? Hoy aprendes a **resumir para decidir**: pedir el resumen que te sirve para lo que lo necesitas y comprobar que no se inventó nada.\n\nEn Gemini pegas el enlace de YouTube o subes el documento, y le dices para qué lo quieres.",
+              "content": "¿Un video de 40 minutos que te interesa y no tienes tiempo de ver? ¿Un documento largo que te mandaron? Hoy aprendes a **resumir para decidir**: pedir el resumen que te sirve para lo que lo necesitas y comprobar que no se inventó nada.\n\nEn Gemini pegas el enlace de YouTube o subes el documento, y le dices para qué lo quieres.",
               "flow": [
                 {
                   "tag": "01 · PARA QUÉ",
@@ -913,9 +907,8 @@
                 }
               ],
               "level": "Descubrir",
-              "objective": "Pedir resúmenes útiles de vídeos y documentos, y comprobar que dicen lo que dice el original.",
+              "objective": "Pedir resúmenes útiles de videos y documentos, y comprobar que dicen lo que dice el original.",
               "nia": "Un resumen no es cortar por la mitad: es quedarte con lo que a ti te sirve.",
-              "badge": "Lectura veloz",
               "plan": [
                 "Elige cómo pedirlo.",
                 "Compara dos resúmenes.",
@@ -931,21 +924,21 @@
             },
             {
               "type": "quiz",
-              "title": "El vídeo de 40 minutos",
-              "question": "Encuentras un vídeo de 40 minutos sobre plantas de interior, pero solo quieres saber por qué a la tuya se le ponen amarillas las hojas. ¿Qué le pides a Gemini?",
+              "title": "El video de 40 minutos",
+              "question": "Encuentras un video de 40 minutos sobre plantas de interior, pero solo quieres saber por qué a la tuya se le ponen amarillas las hojas. ¿Qué le pides a Gemini?",
               "options": [
-                "«Resume este vídeo [enlace] en 5 puntos cortos, con lo más importante de lo que explica.»",
-                "«Del vídeo [enlace], dime solo por qué se amarillean las hojas y en qué minuto lo explica.»",
+                "«Resume este video [enlace] en 5 puntos cortos, con lo más importante de lo que explica.»",
+                "«Del video [enlace], dime solo por qué se amarillean las hojas y en qué minuto lo explica.»",
                 "«¿Por qué se ponen amarillas las hojas de las plantas de interior? Explícamelo con detalle.»",
-                "«Del vídeo [enlace], dime por qué se ponen amarillas las hojas de las plantas de interior.»"
+                "«Del video [enlace], dime por qué se ponen amarillas las hojas de las plantas de interior.»"
               ],
               "correctIndex": 1,
-              "explanation": "¡Exacto! Le das el vídeo, le dices lo que a ti te importa y le pides el minuto para comprobarlo.",
+              "explanation": "¡Exacto! Le das el video, le dices lo que a ti te importa y le pides el minuto para comprobarlo.",
               "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
               "optionHints": [
-                "Te da lo más importante del vídeo, no lo que a ti te preocupa: las hojas amarillas.",
+                "Te da lo más importante del video, no lo que a ti te preocupa: las hojas amarillas.",
                 null,
-                "No le das el vídeo: te responde con lo que sabe en general, no con lo que dice ese vídeo.",
+                "No le das el video: te responde con lo que sabe en general, no con lo que dice ese video.",
                 "Casi: falta pedirle en qué minuto lo dice, para que puedas comprobarlo."
               ],
               "id": "gemini-m1-s2"
@@ -953,14 +946,14 @@
             {
               "type": "text",
               "title": "Un resumen general o uno para ti",
-              "content": "Vas a firmar un contrato de arriendo de 12 páginas. Mira la diferencia entre pedir «un resumen» y pedir lo que necesitas saber.",
+              "content": "Vas a firmar un contrato de alquiler de 12 páginas. Mira la diferencia entre pedir «un resumen» y pedir lo que necesitas saber.",
               "chats": [
                 {
                   "tool": "Gemini",
                   "messages": [
                     {
                       "role": "user",
-                      "text": "[Contrato de arriendo, 12 páginas] Resume este documento."
+                      "text": "[Contrato de alquiler, 12 páginas] Resume este documento."
                     },
                     {
                       "role": "ai",
@@ -975,7 +968,7 @@
                   "messages": [
                     {
                       "role": "user",
-                      "text": "[Contrato de arriendo, 12 páginas] Voy a firmarlo. Dime en una lista qué pago, qué pasa si me voy antes y qué me pueden cobrar. Con la página de cada cosa."
+                      "text": "[Contrato de alquiler, 12 páginas] Voy a firmarlo. Dime en una lista qué pago, qué pasa si me voy antes y qué me pueden cobrar. Con la página de cada cosa."
                     },
                     {
                       "role": "ai",
@@ -1000,7 +993,7 @@
                 "done": "El resumen sirve para decidir; lo que firmas o lo que toca tu salud, se lee entero.",
                 "cards": [
                   {
-                    "text": "Un vídeo de una receta, para ver si te animas a hacerla",
+                    "text": "Un video de una receta, para ver si te animas a hacerla",
                     "side": "left",
                     "ok": "Para decidir, basta el resumen.",
                     "why": "Solo quieres saber si te interesa."
@@ -1035,8 +1028,8 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te la cuela?",
-              "question": "Le pediste el resumen de tu contrato de arriendo, con la página de cada cosa. Una frase es la más arriesgada de creer. Tócala.",
+              "title": "¿Te quiere engañar?",
+              "question": "Le pediste el resumen de tu contrato de alquiler, con la página de cada cosa. Una frase es la más arriesgada de creer. Tócala.",
               "options": [
                 "Pagas $1.200.000 al mes, los primeros 5 días (pág. 2).",
                 "Si te vas antes del año, pagas un mes de multa (pág. 7).",
@@ -1064,7 +1057,7 @@
                 "done": "Ya pides el resumen que te sirve.",
                 "left": [
                   {
-                    "text": "Un vídeo largo y una sola duda",
+                    "text": "Un video largo y una sola duda",
                     "ok": "Solo esa respuesta, con el minuto.",
                     "why": "Así no ves los 40 minutos."
                   },
@@ -1122,29 +1115,29 @@
             {
               "type": "quiz",
               "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Gemini.\n\nChatGPT y Claude también resumen los documentos que subes. **Lo distinto de Gemini:** como es de Google, entiende un vídeo de YouTube con solo pegar el enlace.\n\n**Quieres el resumen de un vídeo de YouTube de una hora. ¿Qué haces?**",
+              "question": "Lo que aprendiste hoy no es solo de Gemini.\n\nChatGPT y Claude también resumen los documentos que subes. **Lo distinto de Gemini:** como es de Google, entiende un video de YouTube con solo pegar el enlace.\n\n**Quieres el resumen de un video de YouTube de una hora. ¿Qué haces?**",
               "options": [
-                "Pego el enlace en cualquier IA: todas ven los vídeos de igual forma.",
-                "Copio a mano lo que dicen en el vídeo y se lo pego a Gemini.",
-                "Pego el enlace del vídeo en Gemini y le digo para qué lo quiero.",
-                "Le pido a Gemini el resumen del vídeo, sin darle el enlace."
+                "Pego el enlace en cualquier IA: todas ven los videos de igual forma.",
+                "Copio a mano lo que dicen en el video y se lo pego a Gemini.",
+                "Pego el enlace del video en Gemini y le digo para qué lo quiero.",
+                "Le pido a Gemini el resumen del video, sin darle el enlace."
               ],
               "correctIndex": 2,
               "explanation": "¡Exacto! El enlace y para qué lo quieres. Lo de pedir solo lo que te sirve vale en cualquier IA.",
               "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
               "optionHints": [
-                "No todas pueden ver un vídeo de YouTube; Gemini sí, porque es de Google.",
-                "No hace falta: con el enlace, Gemini ve el vídeo.",
+                "No todas pueden ver un video de YouTube; Gemini sí, porque es de Google.",
+                "No hace falta: con el enlace, Gemini ve el video.",
                 null,
-                "Sin el enlace no sabe de qué vídeo le hablas."
+                "Sin el enlace no sabe de qué video le hablas."
               ],
               "id": "gemini-m1-s8"
             },
             {
               "type": "builder",
               "title": "Arma tu prompt",
-              "instruction": "Tu situación: te mandaron un vídeo de 50 minutos sobre impuestos y solo quieres saber si a ti te toca declarar. Arma el pedido.",
-              "sentence": "Del vídeo [enlace], ___. ___. ___.",
+              "instruction": "Tu situación: te mandaron un video de 50 minutos sobre impuestos y solo quieres saber si a ti te toca declarar. Arma el pedido.",
+              "sentence": "Del video [enlace], ___. ___. ___.",
               "groups": [
                 {
                   "label": "Qué quieres",
@@ -1158,7 +1151,7 @@
                   "label": "Cómo",
                   "options": [
                     "En 3 líneas, sin palabras técnicas",
-                    "Con todos los detalles del vídeo",
+                    "Con todos los detalles del video",
                     "En una tabla con todos los temas"
                   ]
                 },
@@ -1167,7 +1160,7 @@
                   "options": [
                     "Dame tu opinión personal",
                     "Dime en qué minuto lo explica",
-                    "Recomiéndame otro vídeo"
+                    "Recomiéndame otro video"
                   ]
                 }
               ],
@@ -1184,7 +1177,7 @@
               "type": "challenge",
               "title": "Desafío: tu resumen pendiente",
               "chip": "Desafío",
-              "niaIntro": "¿Qué vídeo o documento tienes pendiente? Escribe el pedido: para qué lo quieres y cómo vas a comprobarlo.",
+              "niaIntro": "¿Qué video o documento tienes pendiente? Escribe el pedido: para qué lo quieres y cómo vas a comprobarlo.",
               "checks": [
                 {
                   "label": "Para qué",
@@ -1198,7 +1191,7 @@
                 }
               ],
               "suggestion": [
-                "Te propongo: «Del vídeo [enlace] sobre ahorro, dime solo cómo armar un fondo de emergencia, en 3 pasos, y en qué minuto lo explica.»",
+                "Te propongo: «Del video [enlace] sobre ahorro, dime solo cómo armar un fondo de emergencia, en 3 pasos, y en qué minuto lo explica.»",
                 "¡Ahora inténtalo tú con algo de tu vida! Usa mi sugerencia como inspiración."
               ],
               "replies": {
@@ -1206,7 +1199,7 @@
                   "Tu pedido"
                 ],
                 "partsLower": [
-                  "qué vídeo o documento es"
+                  "qué video o documento es"
                 ],
                 "complete": [
                   "¡Lo hiciste increíble!",
@@ -1224,7 +1217,7 @@
                 ],
                 "team": [
                   "¡Vamos a construirlo en equipo!",
-                  "Ya diste el primer paso: tener una idea. Ahora vamos a ordenarla para que Gemini la entienda. ¿Qué vídeo o documento es?, ¿para qué lo quieres? y ¿cómo vas a comprobarlo?",
+                  "Ya diste el primer paso: tener una idea. Ahora vamos a ordenarla para que Gemini la entienda. ¿Qué video o documento es?, ¿para qué lo quieres? y ¿cómo vas a comprobarlo?",
                   "Responde esas preguntas en tu prompt y lo armamos juntos."
                 ]
               },
@@ -1249,8 +1242,6 @@
                   "Elegir el formato que te sirve.",
                   "Comprobar con el minuto o la página."
                 ],
-                "badge": "Lectura veloz",
-                "badgeText": "Reconocimiento por resumir vídeos y documentos con la IA.",
                 "message": "**Próxima misión:** encontrarás lo tuyo en tu correo y tus archivos.",
                 "button": "Continuar mi ruta"
               },
@@ -1267,7 +1258,7 @@
       "status": "published",
       "i18n": {
         "pt-br": {
-          "title": "Encuentra lo tuyo en tu correo y tus archivos",
+          "title": "Encuentra un dato en tu correo y tus archivos",
           "intro": "¿Cuándo vence tu seguro? ¿Dónde quedó el correo de la reserva? Hoy aprendes a **encontrar lo tuyo**: buscar en tu correo, tus archivos y tu agenda diciendo qué buscas, dónde y de cuándo.",
           "keyPoints": [],
           "promptExample": "",
@@ -1287,7 +1278,7 @@
           "steps": [
             {
               "type": "text",
-              "title": "Encuentra lo tuyo en tu correo y tus archivos",
+              "title": "Encuentra un dato en tu correo y tus archivos",
               "content": "¿Cuándo vence tu seguro? ¿Dónde quedó el correo de la reserva? Hoy aprendes a **encontrar lo tuyo**: buscar en tu correo, tus archivos y tu agenda diciendo qué buscas, dónde y de cuándo.\n\nGemini, si le das permiso en sus ajustes, busca en tu Gmail y tu Drive y anota citas en tu Calendar. El permiso lo puedes quitar cuando quieras.",
               "flow": [
                 {
@@ -1309,7 +1300,6 @@
               "level": "Descubrir",
               "objective": "Encontrar datos en tu correo, tus archivos y tu agenda, y revisar lo que la IA anota por ti.",
               "nia": "Tu correo guarda media vida. Hoy aprendes a encontrar en segundos lo que antes te tomaba media hora.",
-              "badge": "Orden total",
               "plan": [
                 "Elige cómo pedirlo.",
                 "Mira una cita anotada.",
@@ -1429,7 +1419,7 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te la cuela?",
+              "title": "¿Te quiere engañar?",
               "question": "Le pediste que anotara en tu agenda la cita del correo. Compara el correo con lo que hizo: una frase no coincide. Tócala.",
               "options": [
                 "Encontré tu cita en el correo.",
@@ -1645,8 +1635,6 @@
                   "Anotar citas en tu agenda.",
                   "Revisar fecha y hora antes de confiar."
                 ],
-                "badge": "Orden total",
-                "badgeText": "Reconocimiento por encontrar lo tuyo con la IA.",
                 "message": "**Próxima misión:** le mostrarás a la IA lo que ves con la cámara.",
                 "button": "Continuar mi ruta"
               },
@@ -1657,7 +1645,7 @@
           "summary": "Encontrar datos en tu correo, tus archivos y tu agenda, y revisar lo que la IA anota por ti."
         },
         "en": {
-          "title": "Encuentra lo tuyo en tu correo y tus archivos",
+          "title": "Encuentra un dato en tu correo y tus archivos",
           "intro": "¿Cuándo vence tu seguro? ¿Dónde quedó el correo de la reserva? Hoy aprendes a **encontrar lo tuyo**: buscar en tu correo, tus archivos y tu agenda diciendo qué buscas, dónde y de cuándo.",
           "keyPoints": [],
           "promptExample": "",
@@ -1677,7 +1665,7 @@
           "steps": [
             {
               "type": "text",
-              "title": "Encuentra lo tuyo en tu correo y tus archivos",
+              "title": "Encuentra un dato en tu correo y tus archivos",
               "content": "¿Cuándo vence tu seguro? ¿Dónde quedó el correo de la reserva? Hoy aprendes a **encontrar lo tuyo**: buscar en tu correo, tus archivos y tu agenda diciendo qué buscas, dónde y de cuándo.\n\nGemini, si le das permiso en sus ajustes, busca en tu Gmail y tu Drive y anota citas en tu Calendar. El permiso lo puedes quitar cuando quieras.",
               "flow": [
                 {
@@ -1699,7 +1687,6 @@
               "level": "Descubrir",
               "objective": "Encontrar datos en tu correo, tus archivos y tu agenda, y revisar lo que la IA anota por ti.",
               "nia": "Tu correo guarda media vida. Hoy aprendes a encontrar en segundos lo que antes te tomaba media hora.",
-              "badge": "Orden total",
               "plan": [
                 "Elige cómo pedirlo.",
                 "Mira una cita anotada.",
@@ -1819,7 +1806,7 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te la cuela?",
+              "title": "¿Te quiere engañar?",
               "question": "Le pediste que anotara en tu agenda la cita del correo. Compara el correo con lo que hizo: una frase no coincide. Tócala.",
               "options": [
                 "Encontré tu cita en el correo.",
@@ -2035,8 +2022,6 @@
                   "Anotar citas en tu agenda.",
                   "Revisar fecha y hora antes de confiar."
                 ],
-                "badge": "Orden total",
-                "badgeText": "Reconocimiento por encontrar lo tuyo con la IA.",
                 "message": "**Próxima misión:** le mostrarás a la IA lo que ves con la cámara.",
                 "button": "Continuar mi ruta"
               },
@@ -2047,7 +2032,7 @@
           "summary": "Encontrar datos en tu correo, tus archivos y tu agenda, y revisar lo que la IA anota por ti."
         },
         "es": {
-          "title": "Encuentra lo tuyo en tu correo y tus archivos",
+          "title": "Encuentra un dato en tu correo y tus archivos",
           "intro": "¿Cuándo vence tu seguro? ¿Dónde quedó el correo de la reserva? Hoy aprendes a **encontrar lo tuyo**: buscar en tu correo, tus archivos y tu agenda diciendo qué buscas, dónde y de cuándo.",
           "keyPoints": [],
           "promptExample": "",
@@ -2067,7 +2052,7 @@
           "steps": [
             {
               "type": "text",
-              "title": "Encuentra lo tuyo en tu correo y tus archivos",
+              "title": "Encuentra un dato en tu correo y tus archivos",
               "content": "¿Cuándo vence tu seguro? ¿Dónde quedó el correo de la reserva? Hoy aprendes a **encontrar lo tuyo**: buscar en tu correo, tus archivos y tu agenda diciendo qué buscas, dónde y de cuándo.\n\nGemini, si le das permiso en sus ajustes, busca en tu Gmail y tu Drive y anota citas en tu Calendar. El permiso lo puedes quitar cuando quieras.",
               "flow": [
                 {
@@ -2089,7 +2074,6 @@
               "level": "Descubrir",
               "objective": "Encontrar datos en tu correo, tus archivos y tu agenda, y revisar lo que la IA anota por ti.",
               "nia": "Tu correo guarda media vida. Hoy aprendes a encontrar en segundos lo que antes te tomaba media hora.",
-              "badge": "Orden total",
               "plan": [
                 "Elige cómo pedirlo.",
                 "Mira una cita anotada.",
@@ -2209,7 +2193,7 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te la cuela?",
+              "title": "¿Te quiere engañar?",
               "question": "Le pediste que anotara en tu agenda la cita del correo. Compara el correo con lo que hizo: una frase no coincide. Tócala.",
               "options": [
                 "Encontré tu cita en el correo.",
@@ -2425,8 +2409,6 @@
                   "Anotar citas en tu agenda.",
                   "Revisar fecha y hora antes de confiar."
                 ],
-                "badge": "Orden total",
-                "badgeText": "Reconocimiento por encontrar lo tuyo con la IA.",
                 "message": "**Próxima misión:** le mostrarás a la IA lo que ves con la cámara.",
                 "button": "Continuar mi ruta"
               },
@@ -2486,7 +2468,6 @@
               "level": "Practicar",
               "objective": "Mostrarle a la IA lo que ves con la cámara, preguntar bien y saber cuándo confirmar.",
               "nia": "Ahora la IA también ve. Lo que tú decides es qué le muestras… y qué le preguntas.",
-              "badge": "Ojo atento",
               "plan": [
                 "Elige qué hacer con la cámara.",
                 "Mira cómo te responde.",
@@ -2786,8 +2767,6 @@
                   "Hacer una pregunta clara.",
                   "Confirmar lo de salud o de dinero."
                 ],
-                "badge": "Ojo atento",
-                "badgeText": "Reconocimiento por usar la cámara con la IA.",
                 "message": "**Próxima misión:** compararás opciones con información actual.",
                 "button": "Continuar mi ruta"
               },
@@ -2840,7 +2819,6 @@
               "level": "Practicar",
               "objective": "Mostrarle a la IA lo que ves con la cámara, preguntar bien y saber cuándo confirmar.",
               "nia": "Ahora la IA también ve. Lo que tú decides es qué le muestras… y qué le preguntas.",
-              "badge": "Ojo atento",
               "plan": [
                 "Elige qué hacer con la cámara.",
                 "Mira cómo te responde.",
@@ -3140,8 +3118,6 @@
                   "Hacer una pregunta clara.",
                   "Confirmar lo de salud o de dinero."
                 ],
-                "badge": "Ojo atento",
-                "badgeText": "Reconocimiento por usar la cámara con la IA.",
                 "message": "**Próxima misión:** compararás opciones con información actual.",
                 "button": "Continuar mi ruta"
               },
@@ -3194,7 +3170,6 @@
               "level": "Practicar",
               "objective": "Mostrarle a la IA lo que ves con la cámara, preguntar bien y saber cuándo confirmar.",
               "nia": "Ahora la IA también ve. Lo que tú decides es qué le muestras… y qué le preguntas.",
-              "badge": "Ojo atento",
               "plan": [
                 "Elige qué hacer con la cámara.",
                 "Mira cómo te responde.",
@@ -3494,8 +3469,6 @@
                   "Hacer una pregunta clara.",
                   "Confirmar lo de salud o de dinero."
                 ],
-                "badge": "Ojo atento",
-                "badgeText": "Reconocimiento por usar la cámara con la IA.",
                 "message": "**Próxima misión:** compararás opciones con información actual.",
                 "button": "Continuar mi ruta"
               },
@@ -3555,7 +3528,6 @@
               "level": "Practicar",
               "objective": "Comparar opciones con tus criterios, en una tabla con fuentes y datos vigentes.",
               "nia": "Comparar no es buscar «el mejor»: es buscar el mejor para ti.",
-              "badge": "Mirada comparativa",
               "plan": [
                 "Elige cómo pedirlo.",
                 "Mira una comparación.",
@@ -3675,7 +3647,7 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te la cuela?",
+              "title": "¿Te quiere engañar?",
               "question": "Le pediste comparar dos gimnasios con fuentes. Una frase usa un dato viejo. Tócala.",
               "options": [
                 "Gimnasio A: $90.000 al mes, según su página, consultada hoy.",
@@ -3898,8 +3870,6 @@
                   "Pedir una tabla con fuentes.",
                   "Descartar datos viejos."
                 ],
-                "badge": "Mirada comparativa",
-                "badgeText": "Reconocimiento por comparar opciones con la IA.",
                 "message": "**Próxima misión:** le pedirás fórmulas a tu hoja de cálculo con palabras.",
                 "button": "Continuar mi ruta"
               },
@@ -3952,7 +3922,6 @@
               "level": "Practicar",
               "objective": "Comparar opciones con tus criterios, en una tabla con fuentes y datos vigentes.",
               "nia": "Comparar no es buscar «el mejor»: es buscar el mejor para ti.",
-              "badge": "Mirada comparativa",
               "plan": [
                 "Elige cómo pedirlo.",
                 "Mira una comparación.",
@@ -4072,7 +4041,7 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te la cuela?",
+              "title": "¿Te quiere engañar?",
               "question": "Le pediste comparar dos gimnasios con fuentes. Una frase usa un dato viejo. Tócala.",
               "options": [
                 "Gimnasio A: $90.000 al mes, según su página, consultada hoy.",
@@ -4295,8 +4264,6 @@
                   "Pedir una tabla con fuentes.",
                   "Descartar datos viejos."
                 ],
-                "badge": "Mirada comparativa",
-                "badgeText": "Reconocimiento por comparar opciones con la IA.",
                 "message": "**Próxima misión:** le pedirás fórmulas a tu hoja de cálculo con palabras.",
                 "button": "Continuar mi ruta"
               },
@@ -4349,7 +4316,6 @@
               "level": "Practicar",
               "objective": "Comparar opciones con tus criterios, en una tabla con fuentes y datos vigentes.",
               "nia": "Comparar no es buscar «el mejor»: es buscar el mejor para ti.",
-              "badge": "Mirada comparativa",
               "plan": [
                 "Elige cómo pedirlo.",
                 "Mira una comparación.",
@@ -4469,7 +4435,7 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te la cuela?",
+              "title": "¿Te quiere engañar?",
               "question": "Le pediste comparar dos gimnasios con fuentes. Una frase usa un dato viejo. Tócala.",
               "options": [
                 "Gimnasio A: $90.000 al mes, según su página, consultada hoy.",
@@ -4692,8 +4658,6 @@
                   "Pedir una tabla con fuentes.",
                   "Descartar datos viejos."
                 ],
-                "badge": "Mirada comparativa",
-                "badgeText": "Reconocimiento por comparar opciones con la IA.",
                 "message": "**Próxima misión:** le pedirás fórmulas a tu hoja de cálculo con palabras.",
                 "button": "Continuar mi ruta"
               },
@@ -4753,7 +4717,6 @@
               "level": "Practicar",
               "objective": "Pedir fórmulas describiendo tus columnas y comprobar que calculan lo que quieres.",
               "nia": "No necesitas saberte las fórmulas. Necesitas saber pedirlas… y comprobarlas.",
-              "badge": "Hoja inteligente",
               "plan": [
                 "Elige cómo pedirlo.",
                 "Mira la fórmula.",
@@ -4854,7 +4817,7 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te la cuela?",
+              "title": "¿Te quiere engañar?",
               "question": "Tus gastos de enero, febrero y marzo están en las celdas C2, C3 y C4. Le pediste una fórmula para sumarlos. Una frase tiene un error. Tócala.",
               "options": [
                 "Tus gastos están en la columna C.",
@@ -5068,8 +5031,6 @@
                   "Pedir el cálculo que necesitas.",
                   "Comprobar el resultado."
                 ],
-                "badge": "Hoja inteligente",
-                "badgeText": "Reconocimiento por usar la IA con tus hojas de cálculo.",
                 "message": "**Próxima misión:** editarás tus fotos sin cambiar a nadie.",
                 "button": "Continuar mi ruta"
               },
@@ -5122,7 +5083,6 @@
               "level": "Practicar",
               "objective": "Pedir fórmulas describiendo tus columnas y comprobar que calculan lo que quieres.",
               "nia": "No necesitas saberte las fórmulas. Necesitas saber pedirlas… y comprobarlas.",
-              "badge": "Hoja inteligente",
               "plan": [
                 "Elige cómo pedirlo.",
                 "Mira la fórmula.",
@@ -5223,7 +5183,7 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te la cuela?",
+              "title": "¿Te quiere engañar?",
               "question": "Tus gastos de enero, febrero y marzo están en las celdas C2, C3 y C4. Le pediste una fórmula para sumarlos. Una frase tiene un error. Tócala.",
               "options": [
                 "Tus gastos están en la columna C.",
@@ -5437,8 +5397,6 @@
                   "Pedir el cálculo que necesitas.",
                   "Comprobar el resultado."
                 ],
-                "badge": "Hoja inteligente",
-                "badgeText": "Reconocimiento por usar la IA con tus hojas de cálculo.",
                 "message": "**Próxima misión:** editarás tus fotos sin cambiar a nadie.",
                 "button": "Continuar mi ruta"
               },
@@ -5491,7 +5449,6 @@
               "level": "Practicar",
               "objective": "Pedir fórmulas describiendo tus columnas y comprobar que calculan lo que quieres.",
               "nia": "No necesitas saberte las fórmulas. Necesitas saber pedirlas… y comprobarlas.",
-              "badge": "Hoja inteligente",
               "plan": [
                 "Elige cómo pedirlo.",
                 "Mira la fórmula.",
@@ -5592,7 +5549,7 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te la cuela?",
+              "title": "¿Te quiere engañar?",
               "question": "Tus gastos de enero, febrero y marzo están en las celdas C2, C3 y C4. Le pediste una fórmula para sumarlos. Una frase tiene un error. Tócala.",
               "options": [
                 "Tus gastos están en la columna C.",
@@ -5806,8 +5763,6 @@
                   "Pedir el cálculo que necesitas.",
                   "Comprobar el resultado."
                 ],
-                "badge": "Hoja inteligente",
-                "badgeText": "Reconocimiento por usar la IA con tus hojas de cálculo.",
                 "message": "**Próxima misión:** editarás tus fotos sin cambiar a nadie.",
                 "button": "Continuar mi ruta"
               },
@@ -5860,19 +5815,18 @@
                 },
                 {
                   "tag": "03 · MOVIMIENTO",
-                  "title": "De foto a vídeo",
+                  "title": "De foto a video",
                   "text": "Con Veo, de pago."
                 }
               ],
               "level": "Dominar",
               "objective": "Editar tus fotos diciendo qué cambia y qué se queda igual, sin cambiar a las personas ni tus productos.",
               "nia": "La mejor edición es la que no se nota: tú sigues siendo tú, y tu vela sigue siendo tu vela.",
-              "badge": "Retoque fiel",
               "plan": [
                 "Elige cómo pedir el cambio.",
                 "Mira tu foto editada.",
                 "Decide qué se queda igual.",
-                "Mira cómo se pide un vídeo.",
+                "Mira cómo se pide un video.",
                 "Une cada foto con su cuidado.",
                 "Completa tu regla.",
                 "Mira qué cambia en otras herramientas.",
@@ -5991,17 +5945,17 @@
             {
               "type": "text",
               "title": "Y si quieres que se mueva",
-              "content": "Con **Veo**, Gemini convierte una foto o una descripción en un vídeo corto con sonido. **Es de pago** (desde el plan Google AI Plus). El truco es el mismo: di **qué se mueve y qué se queda igual**.",
+              "content": "Con **Veo**, Gemini convierte una foto o una descripción en un video corto con sonido. **Es de pago** (desde el plan Google AI Plus). El truco es el mismo: di **qué se mueve y qué se queda igual**.",
               "chat": {
                 "tool": "Gemini",
                 "messages": [
                   {
                     "role": "user",
-                    "text": "[Foto de tu vela] Haz un vídeo corto: la llama se mueve suave y la cámara se acerca despacio. La vela, la etiqueta y la repisa no cambian."
+                    "text": "[Foto de tu vela] Haz un video corto: la llama se mueve suave y la cámara se acerca despacio. La vela, la etiqueta y la repisa no cambian."
                   },
                   {
                     "role": "ai",
-                    "text": "[Vídeo de 8 segundos] Aquí tienes tu vídeo: la llama titila y la cámara se acerca hasta la etiqueta."
+                    "text": "[Video de 8 segundos]\nAquí tienes tu video: la llama titila y la cámara se acerca hasta la etiqueta."
                   }
                 ]
               },
@@ -6078,7 +6032,7 @@
             {
               "type": "quiz",
               "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Gemini.\n\nChatGPT también edita tus fotos. **Lo distinto de Gemini:** está pensado para mantener igual a la persona en varias ediciones seguidas y, con Veo (de pago), convierte tu foto en vídeo.\n\n**Quieres cambiar el fondo de tu foto, pero esta vez en ChatGPT. ¿Qué escribes?**",
+              "question": "Lo que aprendiste hoy no es solo de Gemini.\n\nChatGPT también edita tus fotos. **Lo distinto de Gemini:** está pensado para mantener igual a la persona en varias ediciones seguidas y, con Veo (de pago), convierte tu foto en video.\n\n**Quieres cambiar el fondo de tu foto, pero esta vez en ChatGPT. ¿Qué escribes?**",
               "options": [
                 "Lo mismo: qué cambia y que no toque mi cara ni mi ropa.",
                 "Solo «cambia el fondo»: ChatGPT ya sabe qué debe mantener.",
@@ -6203,10 +6157,8 @@
                 "skills": [
                   "Decir qué cambia.",
                   "Decir qué se queda igual.",
-                  "Pedir un vídeo diciendo qué se mueve."
+                  "Pedir un video diciendo qué se mueve."
                 ],
-                "badge": "Retoque fiel",
-                "badgeText": "Reconocimiento por editar fotos con la IA sin perder lo importante.",
                 "message": "**Próxima misión:** estudiarás con tus propios apuntes.",
                 "button": "Continuar mi ruta"
               },
@@ -6252,19 +6204,18 @@
                 },
                 {
                   "tag": "03 · MOVIMIENTO",
-                  "title": "De foto a vídeo",
+                  "title": "De foto a video",
                   "text": "Con Veo, de pago."
                 }
               ],
               "level": "Dominar",
               "objective": "Editar tus fotos diciendo qué cambia y qué se queda igual, sin cambiar a las personas ni tus productos.",
               "nia": "La mejor edición es la que no se nota: tú sigues siendo tú, y tu vela sigue siendo tu vela.",
-              "badge": "Retoque fiel",
               "plan": [
                 "Elige cómo pedir el cambio.",
                 "Mira tu foto editada.",
                 "Decide qué se queda igual.",
-                "Mira cómo se pide un vídeo.",
+                "Mira cómo se pide un video.",
                 "Une cada foto con su cuidado.",
                 "Completa tu regla.",
                 "Mira qué cambia en otras herramientas.",
@@ -6383,17 +6334,17 @@
             {
               "type": "text",
               "title": "Y si quieres que se mueva",
-              "content": "Con **Veo**, Gemini convierte una foto o una descripción en un vídeo corto con sonido. **Es de pago** (desde el plan Google AI Plus). El truco es el mismo: di **qué se mueve y qué se queda igual**.",
+              "content": "Con **Veo**, Gemini convierte una foto o una descripción en un video corto con sonido. **Es de pago** (desde el plan Google AI Plus). El truco es el mismo: di **qué se mueve y qué se queda igual**.",
               "chat": {
                 "tool": "Gemini",
                 "messages": [
                   {
                     "role": "user",
-                    "text": "[Foto de tu vela] Haz un vídeo corto: la llama se mueve suave y la cámara se acerca despacio. La vela, la etiqueta y la repisa no cambian."
+                    "text": "[Foto de tu vela] Haz un video corto: la llama se mueve suave y la cámara se acerca despacio. La vela, la etiqueta y la repisa no cambian."
                   },
                   {
                     "role": "ai",
-                    "text": "[Vídeo de 8 segundos] Aquí tienes tu vídeo: la llama titila y la cámara se acerca hasta la etiqueta."
+                    "text": "[Video de 8 segundos]\nAquí tienes tu video: la llama titila y la cámara se acerca hasta la etiqueta."
                   }
                 ]
               },
@@ -6470,7 +6421,7 @@
             {
               "type": "quiz",
               "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Gemini.\n\nChatGPT también edita tus fotos. **Lo distinto de Gemini:** está pensado para mantener igual a la persona en varias ediciones seguidas y, con Veo (de pago), convierte tu foto en vídeo.\n\n**Quieres cambiar el fondo de tu foto, pero esta vez en ChatGPT. ¿Qué escribes?**",
+              "question": "Lo que aprendiste hoy no es solo de Gemini.\n\nChatGPT también edita tus fotos. **Lo distinto de Gemini:** está pensado para mantener igual a la persona en varias ediciones seguidas y, con Veo (de pago), convierte tu foto en video.\n\n**Quieres cambiar el fondo de tu foto, pero esta vez en ChatGPT. ¿Qué escribes?**",
               "options": [
                 "Lo mismo: qué cambia y que no toque mi cara ni mi ropa.",
                 "Solo «cambia el fondo»: ChatGPT ya sabe qué debe mantener.",
@@ -6595,10 +6546,8 @@
                 "skills": [
                   "Decir qué cambia.",
                   "Decir qué se queda igual.",
-                  "Pedir un vídeo diciendo qué se mueve."
+                  "Pedir un video diciendo qué se mueve."
                 ],
-                "badge": "Retoque fiel",
-                "badgeText": "Reconocimiento por editar fotos con la IA sin perder lo importante.",
                 "message": "**Próxima misión:** estudiarás con tus propios apuntes.",
                 "button": "Continuar mi ruta"
               },
@@ -6644,19 +6593,18 @@
                 },
                 {
                   "tag": "03 · MOVIMIENTO",
-                  "title": "De foto a vídeo",
+                  "title": "De foto a video",
                   "text": "Con Veo, de pago."
                 }
               ],
               "level": "Dominar",
               "objective": "Editar tus fotos diciendo qué cambia y qué se queda igual, sin cambiar a las personas ni tus productos.",
               "nia": "La mejor edición es la que no se nota: tú sigues siendo tú, y tu vela sigue siendo tu vela.",
-              "badge": "Retoque fiel",
               "plan": [
                 "Elige cómo pedir el cambio.",
                 "Mira tu foto editada.",
                 "Decide qué se queda igual.",
-                "Mira cómo se pide un vídeo.",
+                "Mira cómo se pide un video.",
                 "Une cada foto con su cuidado.",
                 "Completa tu regla.",
                 "Mira qué cambia en otras herramientas.",
@@ -6775,17 +6723,17 @@
             {
               "type": "text",
               "title": "Y si quieres que se mueva",
-              "content": "Con **Veo**, Gemini convierte una foto o una descripción en un vídeo corto con sonido. **Es de pago** (desde el plan Google AI Plus). El truco es el mismo: di **qué se mueve y qué se queda igual**.",
+              "content": "Con **Veo**, Gemini convierte una foto o una descripción en un video corto con sonido. **Es de pago** (desde el plan Google AI Plus). El truco es el mismo: di **qué se mueve y qué se queda igual**.",
               "chat": {
                 "tool": "Gemini",
                 "messages": [
                   {
                     "role": "user",
-                    "text": "[Foto de tu vela] Haz un vídeo corto: la llama se mueve suave y la cámara se acerca despacio. La vela, la etiqueta y la repisa no cambian."
+                    "text": "[Foto de tu vela] Haz un video corto: la llama se mueve suave y la cámara se acerca despacio. La vela, la etiqueta y la repisa no cambian."
                   },
                   {
                     "role": "ai",
-                    "text": "[Vídeo de 8 segundos] Aquí tienes tu vídeo: la llama titila y la cámara se acerca hasta la etiqueta."
+                    "text": "[Video de 8 segundos]\nAquí tienes tu video: la llama titila y la cámara se acerca hasta la etiqueta."
                   }
                 ]
               },
@@ -6862,7 +6810,7 @@
             {
               "type": "quiz",
               "title": "Y en otras herramientas",
-              "question": "Lo que aprendiste hoy no es solo de Gemini.\n\nChatGPT también edita tus fotos. **Lo distinto de Gemini:** está pensado para mantener igual a la persona en varias ediciones seguidas y, con Veo (de pago), convierte tu foto en vídeo.\n\n**Quieres cambiar el fondo de tu foto, pero esta vez en ChatGPT. ¿Qué escribes?**",
+              "question": "Lo que aprendiste hoy no es solo de Gemini.\n\nChatGPT también edita tus fotos. **Lo distinto de Gemini:** está pensado para mantener igual a la persona en varias ediciones seguidas y, con Veo (de pago), convierte tu foto en video.\n\n**Quieres cambiar el fondo de tu foto, pero esta vez en ChatGPT. ¿Qué escribes?**",
               "options": [
                 "Lo mismo: qué cambia y que no toque mi cara ni mi ropa.",
                 "Solo «cambia el fondo»: ChatGPT ya sabe qué debe mantener.",
@@ -6987,10 +6935,8 @@
                 "skills": [
                   "Decir qué cambia.",
                   "Decir qué se queda igual.",
-                  "Pedir un vídeo diciendo qué se mueve."
+                  "Pedir un video diciendo qué se mueve."
                 ],
-                "badge": "Retoque fiel",
-                "badgeText": "Reconocimiento por editar fotos con la IA sin perder lo importante.",
                 "message": "**Próxima misión:** estudiarás con tus propios apuntes.",
                 "button": "Continuar mi ruta"
               },
@@ -7029,7 +6975,7 @@
             {
               "type": "text",
               "title": "Estudia con tus apuntes",
-              "content": "¿Un examen, un curso o el manual de un trabajo nuevo? Hoy aprendes a **estudiar con tus propios documentos**: que la IA responda solo con lo que tú le das, te diga de dónde lo saca y te haga practicar.\n\n**NotebookLM** es la herramienta de Google para eso: subes tus apuntes, tus PDF o un vídeo, y responde citando la página. También te prepara un resumen en audio, tarjetas y preguntas de práctica. Es gratis con límites.",
+              "content": "¿Un examen, un curso o el manual de un trabajo nuevo? Hoy aprendes a **estudiar con tus propios documentos**: que la IA responda solo con lo que tú le das, te diga de dónde lo saca y te haga practicar.\n\n**NotebookLM** es la herramienta de Google para eso: subes tus apuntes, tus PDF o un video, y responde citando la página. También te prepara un resumen en audio, tarjetas y preguntas de práctica. Es gratis con límites.",
               "flow": [
                 {
                   "tag": "01 · TUS FUENTES",
@@ -7050,7 +6996,6 @@
               "level": "Dominar",
               "objective": "Estudiar con tus documentos: respuestas con cita, resúmenes en audio y preguntas de práctica.",
               "nia": "Estudiar con tus apuntes y una IA que te pregunta es como tener un tutor que se leyó tu manual.",
-              "badge": "Mente conectada",
               "plan": [
                 "Elige cómo estudiar.",
                 "Mira una respuesta con cita.",
@@ -7062,7 +7007,9 @@
                 "Arma tu plan.",
                 "Supera el desafío final con Nia."
               ],
-              "id": "gemini-m7-s1"
+              "id": "gemini-m7-s1",
+              "badge": "Gemini",
+              "badgeImage": "ruta-gemini"
             },
             {
               "type": "quiz",
@@ -7159,7 +7106,7 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te la cuela?",
+              "title": "¿Te quiere engañar?",
               "question": "Le preguntaste a tu cuaderno cómo guardar la comida en la nevera. Una frase no sale de tu manual. Tócala.",
               "options": [
                 "Por debajo de 5 °C [pág. 14].",
@@ -7375,11 +7322,12 @@
                   "Comparar con datos vigentes y pedir fórmulas.",
                   "Editar fotos y estudiar con tus apuntes."
                 ],
-                "badge": "Mente conectada",
-                "badgeText": "Reconocimiento por completar la especialidad Gemini de Ingenia.",
                 "message": "Aprendiste a usar la IA de Google en tu día a día. ¡Felicitaciones! Tu certificado te espera en el mapa.",
                 "button": "Ver mi certificado",
-                "album": true
+                "album": true,
+                "badge": "Gemini",
+                "badgeImage": "ruta-gemini",
+                "badgeText": "Terminaste la ruta de Gemini."
               },
               "id": "gemini-m7-s11"
             }
@@ -7409,7 +7357,7 @@
             {
               "type": "text",
               "title": "Estudia con tus apuntes",
-              "content": "¿Un examen, un curso o el manual de un trabajo nuevo? Hoy aprendes a **estudiar con tus propios documentos**: que la IA responda solo con lo que tú le das, te diga de dónde lo saca y te haga practicar.\n\n**NotebookLM** es la herramienta de Google para eso: subes tus apuntes, tus PDF o un vídeo, y responde citando la página. También te prepara un resumen en audio, tarjetas y preguntas de práctica. Es gratis con límites.",
+              "content": "¿Un examen, un curso o el manual de un trabajo nuevo? Hoy aprendes a **estudiar con tus propios documentos**: que la IA responda solo con lo que tú le das, te diga de dónde lo saca y te haga practicar.\n\n**NotebookLM** es la herramienta de Google para eso: subes tus apuntes, tus PDF o un video, y responde citando la página. También te prepara un resumen en audio, tarjetas y preguntas de práctica. Es gratis con límites.",
               "flow": [
                 {
                   "tag": "01 · TUS FUENTES",
@@ -7430,7 +7378,6 @@
               "level": "Dominar",
               "objective": "Estudiar con tus documentos: respuestas con cita, resúmenes en audio y preguntas de práctica.",
               "nia": "Estudiar con tus apuntes y una IA que te pregunta es como tener un tutor que se leyó tu manual.",
-              "badge": "Mente conectada",
               "plan": [
                 "Elige cómo estudiar.",
                 "Mira una respuesta con cita.",
@@ -7442,7 +7389,9 @@
                 "Arma tu plan.",
                 "Supera el desafío final con Nia."
               ],
-              "id": "gemini-m7-s1"
+              "id": "gemini-m7-s1",
+              "badge": "Gemini",
+              "badgeImage": "ruta-gemini"
             },
             {
               "type": "quiz",
@@ -7539,7 +7488,7 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te la cuela?",
+              "title": "¿Te quiere engañar?",
               "question": "Le preguntaste a tu cuaderno cómo guardar la comida en la nevera. Una frase no sale de tu manual. Tócala.",
               "options": [
                 "Por debajo de 5 °C [pág. 14].",
@@ -7755,11 +7704,12 @@
                   "Comparar con datos vigentes y pedir fórmulas.",
                   "Editar fotos y estudiar con tus apuntes."
                 ],
-                "badge": "Mente conectada",
-                "badgeText": "Reconocimiento por completar la especialidad Gemini de Ingenia.",
                 "message": "Aprendiste a usar la IA de Google en tu día a día. ¡Felicitaciones! Tu certificado te espera en el mapa.",
                 "button": "Ver mi certificado",
-                "album": true
+                "album": true,
+                "badge": "Gemini",
+                "badgeImage": "ruta-gemini",
+                "badgeText": "Terminaste la ruta de Gemini."
               },
               "id": "gemini-m7-s11"
             }
@@ -7789,7 +7739,7 @@
             {
               "type": "text",
               "title": "Estudia con tus apuntes",
-              "content": "¿Un examen, un curso o el manual de un trabajo nuevo? Hoy aprendes a **estudiar con tus propios documentos**: que la IA responda solo con lo que tú le das, te diga de dónde lo saca y te haga practicar.\n\n**NotebookLM** es la herramienta de Google para eso: subes tus apuntes, tus PDF o un vídeo, y responde citando la página. También te prepara un resumen en audio, tarjetas y preguntas de práctica. Es gratis con límites.",
+              "content": "¿Un examen, un curso o el manual de un trabajo nuevo? Hoy aprendes a **estudiar con tus propios documentos**: que la IA responda solo con lo que tú le das, te diga de dónde lo saca y te haga practicar.\n\n**NotebookLM** es la herramienta de Google para eso: subes tus apuntes, tus PDF o un video, y responde citando la página. También te prepara un resumen en audio, tarjetas y preguntas de práctica. Es gratis con límites.",
               "flow": [
                 {
                   "tag": "01 · TUS FUENTES",
@@ -7810,7 +7760,6 @@
               "level": "Dominar",
               "objective": "Estudiar con tus documentos: respuestas con cita, resúmenes en audio y preguntas de práctica.",
               "nia": "Estudiar con tus apuntes y una IA que te pregunta es como tener un tutor que se leyó tu manual.",
-              "badge": "Mente conectada",
               "plan": [
                 "Elige cómo estudiar.",
                 "Mira una respuesta con cita.",
@@ -7822,7 +7771,9 @@
                 "Arma tu plan.",
                 "Supera el desafío final con Nia."
               ],
-              "id": "gemini-m7-s1"
+              "id": "gemini-m7-s1",
+              "badge": "Gemini",
+              "badgeImage": "ruta-gemini"
             },
             {
               "type": "quiz",
@@ -7919,7 +7870,7 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te la cuela?",
+              "title": "¿Te quiere engañar?",
               "question": "Le preguntaste a tu cuaderno cómo guardar la comida en la nevera. Una frase no sale de tu manual. Tócala.",
               "options": [
                 "Por debajo de 5 °C [pág. 14].",
@@ -8135,11 +8086,12 @@
                   "Comparar con datos vigentes y pedir fórmulas.",
                   "Editar fotos y estudiar con tus apuntes."
                 ],
-                "badge": "Mente conectada",
-                "badgeText": "Reconocimiento por completar la especialidad Gemini de Ingenia.",
                 "message": "Aprendiste a usar la IA de Google en tu día a día. ¡Felicitaciones! Tu certificado te espera en el mapa.",
                 "button": "Ver mi certificado",
-                "album": true
+                "album": true,
+                "badge": "Gemini",
+                "badgeImage": "ruta-gemini",
+                "badgeText": "Terminaste la ruta de Gemini."
               },
               "id": "gemini-m7-s11"
             }

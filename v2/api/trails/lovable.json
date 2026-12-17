@@ -22,7 +22,7 @@
         "Hacer que funcione con un formulario, probarla como cliente y publicarla."
       ],
       "labels": {
-        "module": "Modulo",
+        "module": "Módulo",
         "keyPoints": "Puntos clave",
         "prompt": "Prompt de referencia",
         "practice": "Practica guiada",
@@ -48,7 +48,7 @@
         "Hacer que funcione con un formulario, probarla como cliente y publicarla."
       ],
       "labels": {
-        "module": "Modulo",
+        "module": "Módulo",
         "keyPoints": "Puntos clave",
         "prompt": "Prompt de referencia",
         "practice": "Practica guiada",
@@ -74,7 +74,7 @@
         "Hacer que funcione con un formulario, probarla como cliente y publicarla."
       ],
       "labels": {
-        "module": "Modulo",
+        "module": "Módulo",
         "keyPoints": "Puntos clave",
         "prompt": "Prompt de referencia",
         "practice": "Practica guiada",
@@ -120,7 +120,6 @@
               "level": "Descubrir",
               "objective": "Describir tu idea para que Lovable cree la primera versión de tu página: qué ofreces, para quién es y qué debe hacer quien la visita.",
               "nia": "Lovable construye lo que entiende. Si tu idea es vaga, la página también lo será.",
-              "badge": "Primera página",
               "defaults": {
                 "tipo": "mi repostería por encargo",
                 "name": "Dulce Encargo",
@@ -654,8 +653,6 @@
                   "Usar la primera versión como punto de partida.",
                   "Pedir cambios concretos, uno a la vez."
                 ],
-                "badge": "Primera página",
-                "badgeText": "Reconocimiento por describir tu idea y crear la primera versión de tu página.",
                 "message": "**Próxima misión:** planearás tu página antes de construirla.",
                 "button": "Continuar mi ruta"
               },
@@ -692,7 +689,6 @@
               "level": "Descubrir",
               "objective": "Describir tu idea para que Lovable cree la primera versión de tu página: qué ofreces, para quién es y qué debe hacer quien la visita.",
               "nia": "Lovable construye lo que entiende. Si tu idea es vaga, la página también lo será.",
-              "badge": "Primera página",
               "defaults": {
                 "tipo": "mi repostería por encargo",
                 "name": "Dulce Encargo",
@@ -1226,8 +1222,6 @@
                   "Usar la primera versión como punto de partida.",
                   "Pedir cambios concretos, uno a la vez."
                 ],
-                "badge": "Primera página",
-                "badgeText": "Reconocimiento por describir tu idea y crear la primera versión de tu página.",
                 "message": "**Próxima misión:** planearás tu página antes de construirla.",
                 "button": "Continuar mi ruta"
               },
@@ -1264,7 +1258,6 @@
               "level": "Descubrir",
               "objective": "Describir tu idea para que Lovable cree la primera versión de tu página: qué ofreces, para quién es y qué debe hacer quien la visita.",
               "nia": "Lovable construye lo que entiende. Si tu idea es vaga, la página también lo será.",
-              "badge": "Primera página",
               "defaults": {
                 "tipo": "mi repostería por encargo",
                 "name": "Dulce Encargo",
@@ -1798,8 +1791,6 @@
                   "Usar la primera versión como punto de partida.",
                   "Pedir cambios concretos, uno a la vez."
                 ],
-                "badge": "Primera página",
-                "badgeText": "Reconocimiento por describir tu idea y crear la primera versión de tu página.",
                 "message": "**Próxima misión:** planearás tu página antes de construirla.",
                 "button": "Continuar mi ruta"
               },
@@ -1843,7 +1834,6 @@
               "level": "Descubrir",
               "objective": "Planear tu página antes de construirla: elegir las secciones, ordenarlas y revisar el plan en el modo Plan.",
               "nia": "Un plan revisado a tiempo te ahorra construir dos veces.",
-              "badge": "Plano en mano",
               "plan": [
                 "Elige cómo pedirlo.",
                 "Une cada sección con su pregunta.",
@@ -1939,7 +1929,7 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te la cuela?",
+              "title": "¿Te quiere engañar?",
               "question": "Le pediste un plan para lanzar tu página de tortas. Un punto sobra para lanzarla hoy. Tócalo.",
               "options": [
                 "1. Portada con tu frase y el botón «Pide tu cotización».",
@@ -2217,8 +2207,6 @@
                   "Saber qué pregunta responde cada sección.",
                   "Quitar lo que sobra para lanzar."
                 ],
-                "badge": "Plano en mano",
-                "badgeText": "Reconocimiento por planear tu página antes de construirla.",
                 "message": "**Próxima misión:** ajustarás tu página con pedidos precisos.",
                 "button": "Continuar mi ruta"
               },
@@ -2255,7 +2243,6 @@
               "level": "Descubrir",
               "objective": "Planear tu página antes de construirla: elegir las secciones, ordenarlas y revisar el plan en el modo Plan.",
               "nia": "Un plan revisado a tiempo te ahorra construir dos veces.",
-              "badge": "Plano en mano",
               "plan": [
                 "Elige cómo pedirlo.",
                 "Une cada sección con su pregunta.",
@@ -2351,7 +2338,7 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te la cuela?",
+              "title": "¿Te quiere engañar?",
               "question": "Le pediste un plan para lanzar tu página de tortas. Un punto sobra para lanzarla hoy. Tócalo.",
               "options": [
                 "1. Portada con tu frase y el botón «Pide tu cotización».",
@@ -2629,8 +2616,6 @@
                   "Saber qué pregunta responde cada sección.",
                   "Quitar lo que sobra para lanzar."
                 ],
-                "badge": "Plano en mano",
-                "badgeText": "Reconocimiento por planear tu página antes de construirla.",
                 "message": "**Próxima misión:** ajustarás tu página con pedidos precisos.",
                 "button": "Continuar mi ruta"
               },
@@ -2667,7 +2652,6 @@
               "level": "Descubrir",
               "objective": "Planear tu página antes de construirla: elegir las secciones, ordenarlas y revisar el plan en el modo Plan.",
               "nia": "Un plan revisado a tiempo te ahorra construir dos veces.",
-              "badge": "Plano en mano",
               "plan": [
                 "Elige cómo pedirlo.",
                 "Une cada sección con su pregunta.",
@@ -2763,7 +2747,7 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te la cuela?",
+              "title": "¿Te quiere engañar?",
               "question": "Le pediste un plan para lanzar tu página de tortas. Un punto sobra para lanzarla hoy. Tócalo.",
               "options": [
                 "1. Portada con tu frase y el botón «Pide tu cotización».",
@@ -3041,8 +3025,6 @@
                   "Saber qué pregunta responde cada sección.",
                   "Quitar lo que sobra para lanzar."
                 ],
-                "badge": "Plano en mano",
-                "badgeText": "Reconocimiento por planear tu página antes de construirla.",
                 "message": "**Próxima misión:** ajustarás tu página con pedidos precisos.",
                 "button": "Continuar mi ruta"
               },
@@ -3108,7 +3090,6 @@
               "level": "Practicar",
               "objective": "Corregir tu página con precisión: editar o pedir, decir dónde, qué cambio y qué no tocar, y volver atrás con el historial.",
               "nia": "Un buen pedido dice dónde, qué cambio y qué no tocar.",
-              "badge": "Mirada precisa",
               "plan": [
                 "Elige cómo pedirlo.",
                 "Decide si editas o lo pides.",
@@ -3287,7 +3268,7 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te la cuela?",
+              "title": "¿Te quiere engañar?",
               "question": "Le pediste un cambio y Lovable te cuenta lo que hizo. Una cosa no la pediste. Tócala.",
               "options": [
                 "Cambié el fondo de la portada a un tono crema.",
@@ -3615,8 +3596,6 @@
                   "Pedir dónde, qué cambio y qué no tocar.",
                   "Volver atrás con el historial."
                 ],
-                "badge": "Mirada precisa",
-                "badgeText": "Reconocimiento por ajustar tu página con pedidos precisos.",
                 "message": "**Próxima misión:** escribirás las palabras que convencen.",
                 "button": "Continuar mi ruta"
               },
@@ -3675,7 +3654,6 @@
               "level": "Practicar",
               "objective": "Corregir tu página con precisión: editar o pedir, decir dónde, qué cambio y qué no tocar, y volver atrás con el historial.",
               "nia": "Un buen pedido dice dónde, qué cambio y qué no tocar.",
-              "badge": "Mirada precisa",
               "plan": [
                 "Elige cómo pedirlo.",
                 "Decide si editas o lo pides.",
@@ -3854,7 +3832,7 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te la cuela?",
+              "title": "¿Te quiere engañar?",
               "question": "Le pediste un cambio y Lovable te cuenta lo que hizo. Una cosa no la pediste. Tócala.",
               "options": [
                 "Cambié el fondo de la portada a un tono crema.",
@@ -4182,8 +4160,6 @@
                   "Pedir dónde, qué cambio y qué no tocar.",
                   "Volver atrás con el historial."
                 ],
-                "badge": "Mirada precisa",
-                "badgeText": "Reconocimiento por ajustar tu página con pedidos precisos.",
                 "message": "**Próxima misión:** escribirás las palabras que convencen.",
                 "button": "Continuar mi ruta"
               },
@@ -4242,7 +4218,6 @@
               "level": "Practicar",
               "objective": "Corregir tu página con precisión: editar o pedir, decir dónde, qué cambio y qué no tocar, y volver atrás con el historial.",
               "nia": "Un buen pedido dice dónde, qué cambio y qué no tocar.",
-              "badge": "Mirada precisa",
               "plan": [
                 "Elige cómo pedirlo.",
                 "Decide si editas o lo pides.",
@@ -4421,7 +4396,7 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te la cuela?",
+              "title": "¿Te quiere engañar?",
               "question": "Le pediste un cambio y Lovable te cuenta lo que hizo. Una cosa no la pediste. Tócala.",
               "options": [
                 "Cambié el fondo de la portada a un tono crema.",
@@ -4749,8 +4724,6 @@
                   "Pedir dónde, qué cambio y qué no tocar.",
                   "Volver atrás con el historial."
                 ],
-                "badge": "Mirada precisa",
-                "badgeText": "Reconocimiento por ajustar tu página con pedidos precisos.",
                 "message": "**Próxima misión:** escribirás las palabras que convencen.",
                 "button": "Continuar mi ruta"
               },
@@ -4794,7 +4767,6 @@
               "level": "Practicar",
               "objective": "Escribir los textos de tu página para que convenzan: título, botón y opiniones, hablándole a quien visita.",
               "nia": "Una frase real de alguien que ya te eligió vale más que diez promesas tuyas.",
-              "badge": "Voz que convence",
               "plan": [
                 "Elige cómo pedirlo.",
                 "Compara dos títulos.",
@@ -5210,8 +5182,6 @@
                   "Elegir un botón con una acción clara.",
                   "Combinar herramientas en un mismo proyecto."
                 ],
-                "badge": "Voz que convence",
-                "badgeText": "Reconocimiento por escribir los textos que convencen en tu página.",
                 "message": "**Próxima misión:** harás que tu página funcione de verdad.",
                 "button": "Continuar mi ruta"
               },
@@ -5248,7 +5218,6 @@
               "level": "Practicar",
               "objective": "Escribir los textos de tu página para que convenzan: título, botón y opiniones, hablándole a quien visita.",
               "nia": "Una frase real de alguien que ya te eligió vale más que diez promesas tuyas.",
-              "badge": "Voz que convence",
               "plan": [
                 "Elige cómo pedirlo.",
                 "Compara dos títulos.",
@@ -5664,8 +5633,6 @@
                   "Elegir un botón con una acción clara.",
                   "Combinar herramientas en un mismo proyecto."
                 ],
-                "badge": "Voz que convence",
-                "badgeText": "Reconocimiento por escribir los textos que convencen en tu página.",
                 "message": "**Próxima misión:** harás que tu página funcione de verdad.",
                 "button": "Continuar mi ruta"
               },
@@ -5702,7 +5669,6 @@
               "level": "Practicar",
               "objective": "Escribir los textos de tu página para que convenzan: título, botón y opiniones, hablándole a quien visita.",
               "nia": "Una frase real de alguien que ya te eligió vale más que diez promesas tuyas.",
-              "badge": "Voz que convence",
               "plan": [
                 "Elige cómo pedirlo.",
                 "Compara dos títulos.",
@@ -6118,8 +6084,6 @@
                   "Elegir un botón con una acción clara.",
                   "Combinar herramientas en un mismo proyecto."
                 ],
-                "badge": "Voz que convence",
-                "badgeText": "Reconocimiento por escribir los textos que convencen en tu página.",
                 "message": "**Próxima misión:** harás que tu página funcione de verdad.",
                 "button": "Continuar mi ruta"
               },
@@ -6163,7 +6127,6 @@
               "level": "Dominar",
               "objective": "Agregar un formulario con los datos justos y probar tu página como un cliente antes de publicarla.",
               "nia": "Una página que se ve bien pero no funciona hace perder clientes. Pruébala antes que nadie.",
-              "badge": "Página que trabaja",
               "plan": [
                 "Elige cómo pedirlo.",
                 "Elige tu formulario.",
@@ -6343,7 +6306,7 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te la cuela?",
+              "title": "¿Te quiere engañar?",
               "question": "Probaste tu página como si fueras alguien que quiere reservar. Esto es lo que anotaste. Toca el problema que debes arreglar antes de publicar.",
               "options": [
                 "El botón «Reserva tu sesión» lleva al formulario.",
@@ -6602,8 +6565,6 @@
                   "Mostrar una confirmación al enviar.",
                   "Probar la página como un cliente."
                 ],
-                "badge": "Página que trabaja",
-                "badgeText": "Reconocimiento por hacer que tu página funcione de verdad.",
                 "message": "**Próxima misión:** publicarás tu página.",
                 "button": "Continuar mi ruta"
               },
@@ -6640,7 +6601,6 @@
               "level": "Dominar",
               "objective": "Agregar un formulario con los datos justos y probar tu página como un cliente antes de publicarla.",
               "nia": "Una página que se ve bien pero no funciona hace perder clientes. Pruébala antes que nadie.",
-              "badge": "Página que trabaja",
               "plan": [
                 "Elige cómo pedirlo.",
                 "Elige tu formulario.",
@@ -6820,7 +6780,7 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te la cuela?",
+              "title": "¿Te quiere engañar?",
               "question": "Probaste tu página como si fueras alguien que quiere reservar. Esto es lo que anotaste. Toca el problema que debes arreglar antes de publicar.",
               "options": [
                 "El botón «Reserva tu sesión» lleva al formulario.",
@@ -7079,8 +7039,6 @@
                   "Mostrar una confirmación al enviar.",
                   "Probar la página como un cliente."
                 ],
-                "badge": "Página que trabaja",
-                "badgeText": "Reconocimiento por hacer que tu página funcione de verdad.",
                 "message": "**Próxima misión:** publicarás tu página.",
                 "button": "Continuar mi ruta"
               },
@@ -7117,7 +7075,6 @@
               "level": "Dominar",
               "objective": "Agregar un formulario con los datos justos y probar tu página como un cliente antes de publicarla.",
               "nia": "Una página que se ve bien pero no funciona hace perder clientes. Pruébala antes que nadie.",
-              "badge": "Página que trabaja",
               "plan": [
                 "Elige cómo pedirlo.",
                 "Elige tu formulario.",
@@ -7297,7 +7254,7 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te la cuela?",
+              "title": "¿Te quiere engañar?",
               "question": "Probaste tu página como si fueras alguien que quiere reservar. Esto es lo que anotaste. Toca el problema que debes arreglar antes de publicar.",
               "options": [
                 "El botón «Reserva tu sesión» lleva al formulario.",
@@ -7556,8 +7513,6 @@
                   "Mostrar una confirmación al enviar.",
                   "Probar la página como un cliente."
                 ],
-                "badge": "Página que trabaja",
-                "badgeText": "Reconocimiento por hacer que tu página funcione de verdad.",
                 "message": "**Próxima misión:** publicarás tu página.",
                 "button": "Continuar mi ruta"
               },
@@ -7601,7 +7556,6 @@
               "level": "Dominar",
               "objective": "Publicar tu página, actualizarla, usar bien tus créditos y compartirla donde está tu público.",
               "nia": "Una página publicada no está terminada para siempre: puedes mejorarla y volver a publicarla cuando quieras.",
-              "badge": "Página publicada",
               "plan": [
                 "Elige cómo pedirlo.",
                 "Mira tu página en internet.",
@@ -7612,7 +7566,9 @@
                 "Arma tu prompt.",
                 "Haz la revisión final con Nia."
               ],
-              "id": "lovable-m6-s1"
+              "id": "lovable-m6-s1",
+              "badge": "Lovable",
+              "badgeImage": "ruta-lovable"
             },
             {
               "type": "quiz",
@@ -7958,11 +7914,12 @@
                   "Hacer que funcione y probarla como cliente.",
                   "Publicar y compartir tu página."
                 ],
-                "badge": "Página publicada",
-                "badgeText": "Reconocimiento por completar la especialidad Lovable de Ingenia.",
                 "message": "No aprendiste solo a usar una herramienta: aprendiste a convertir una idea en algo que otras personas pueden usar. ¡Felicitaciones! Tu certificado te espera en el mapa.",
                 "button": "Ver mi certificado",
-                "album": true
+                "album": true,
+                "badge": "Lovable",
+                "badgeImage": "ruta-lovable",
+                "badgeText": "Terminaste la ruta de Lovable."
               },
               "id": "lovable-m6-s10"
             }
@@ -7997,7 +7954,6 @@
               "level": "Dominar",
               "objective": "Publicar tu página, actualizarla, usar bien tus créditos y compartirla donde está tu público.",
               "nia": "Una página publicada no está terminada para siempre: puedes mejorarla y volver a publicarla cuando quieras.",
-              "badge": "Página publicada",
               "plan": [
                 "Elige cómo pedirlo.",
                 "Mira tu página en internet.",
@@ -8008,7 +7964,9 @@
                 "Arma tu prompt.",
                 "Haz la revisión final con Nia."
               ],
-              "id": "lovable-m6-s1"
+              "id": "lovable-m6-s1",
+              "badge": "Lovable",
+              "badgeImage": "ruta-lovable"
             },
             {
               "type": "quiz",
@@ -8354,11 +8312,12 @@
                   "Hacer que funcione y probarla como cliente.",
                   "Publicar y compartir tu página."
                 ],
-                "badge": "Página publicada",
-                "badgeText": "Reconocimiento por completar la especialidad Lovable de Ingenia.",
                 "message": "No aprendiste solo a usar una herramienta: aprendiste a convertir una idea en algo que otras personas pueden usar. ¡Felicitaciones! Tu certificado te espera en el mapa.",
                 "button": "Ver mi certificado",
-                "album": true
+                "album": true,
+                "badge": "Lovable",
+                "badgeImage": "ruta-lovable",
+                "badgeText": "Terminaste la ruta de Lovable."
               },
               "id": "lovable-m6-s10"
             }
@@ -8393,7 +8352,6 @@
               "level": "Dominar",
               "objective": "Publicar tu página, actualizarla, usar bien tus créditos y compartirla donde está tu público.",
               "nia": "Una página publicada no está terminada para siempre: puedes mejorarla y volver a publicarla cuando quieras.",
-              "badge": "Página publicada",
               "plan": [
                 "Elige cómo pedirlo.",
                 "Mira tu página en internet.",
@@ -8404,7 +8362,9 @@
                 "Arma tu prompt.",
                 "Haz la revisión final con Nia."
               ],
-              "id": "lovable-m6-s1"
+              "id": "lovable-m6-s1",
+              "badge": "Lovable",
+              "badgeImage": "ruta-lovable"
             },
             {
               "type": "quiz",
@@ -8750,11 +8710,12 @@
                   "Hacer que funcione y probarla como cliente.",
                   "Publicar y compartir tu página."
                 ],
-                "badge": "Página publicada",
-                "badgeText": "Reconocimiento por completar la especialidad Lovable de Ingenia.",
                 "message": "No aprendiste solo a usar una herramienta: aprendiste a convertir una idea en algo que otras personas pueden usar. ¡Felicitaciones! Tu certificado te espera en el mapa.",
                 "button": "Ver mi certificado",
-                "album": true
+                "album": true,
+                "badge": "Lovable",
+                "badgeImage": "ruta-lovable",
+                "badgeText": "Terminaste la ruta de Lovable."
               },
               "id": "lovable-m6-s10"
             }

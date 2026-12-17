@@ -120,7 +120,6 @@
               "level": "Descubrir",
               "objective": "Explicar una idea propia en una frase (para quién es, qué propones y qué ganan) y usarla para crear tu primera presentación.",
               "nia": "Si no puedes contar tu idea en una frase, la presentación tampoco podrá hacerlo.",
-              "badge": "Idea clara",
               "defaults": {
                 "idea": "tu idea"
               },
@@ -575,8 +574,6 @@
                   "Distinguir una idea clara de una vaga.",
                   "Conversar antes de diseñar."
                 ],
-                "badge": "Idea clara",
-                "badgeText": "Reconocimiento por resumir tu idea en una frase clara.",
                 "message": "**Próxima misión:** ordenarás tu idea como un relato que convence.",
                 "button": "Continuar mi ruta"
               },
@@ -613,7 +610,6 @@
               "level": "Descubrir",
               "objective": "Explicar una idea propia en una frase (para quién es, qué propones y qué ganan) y usarla para crear tu primera presentación.",
               "nia": "Si no puedes contar tu idea en una frase, la presentación tampoco podrá hacerlo.",
-              "badge": "Idea clara",
               "defaults": {
                 "idea": "tu idea"
               },
@@ -1068,8 +1064,6 @@
                   "Distinguir una idea clara de una vaga.",
                   "Conversar antes de diseñar."
                 ],
-                "badge": "Idea clara",
-                "badgeText": "Reconocimiento por resumir tu idea en una frase clara.",
                 "message": "**Próxima misión:** ordenarás tu idea como un relato que convence.",
                 "button": "Continuar mi ruta"
               },
@@ -1106,7 +1100,6 @@
               "level": "Descubrir",
               "objective": "Explicar una idea propia en una frase (para quién es, qué propones y qué ganan) y usarla para crear tu primera presentación.",
               "nia": "Si no puedes contar tu idea en una frase, la presentación tampoco podrá hacerlo.",
-              "badge": "Idea clara",
               "defaults": {
                 "idea": "tu idea"
               },
@@ -1561,8 +1554,6 @@
                   "Distinguir una idea clara de una vaga.",
                   "Conversar antes de diseñar."
                 ],
-                "badge": "Idea clara",
-                "badgeText": "Reconocimiento por resumir tu idea en una frase clara.",
                 "message": "**Próxima misión:** ordenarás tu idea como un relato que convence.",
                 "button": "Continuar mi ruta"
               },
@@ -1628,7 +1619,6 @@
               "level": "Descubrir",
               "objective": "Ordenar tu idea como un relato (problema, propuesta, cómo funciona y próximo paso) y revisarlo en el esquema antes de diseñar.",
               "nia": "Las mismas tarjetas, en otro orden, cuentan otra historia.",
-              "badge": "Buen relato",
               "plan": [
                 "Elige cómo pedirlo.",
                 "Une cada parte con su tarjeta.",
@@ -1760,7 +1750,7 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te la cuela?",
+              "title": "¿Te quiere engañar?",
               "question": "Este es el esquema que Gamma te propuso para la huerta. Toca la tarjeta que no ayuda a convencer a quienes viven en el edificio.",
               "options": [
                 "1. Una huerta en nuestra terraza",
@@ -1979,8 +1969,6 @@
                   "Quitar lo que no ayuda a decidir.",
                   "Terminar siempre con lo que pides."
                 ],
-                "badge": "Buen relato",
-                "badgeText": "Reconocimiento por ordenar tu idea como un relato que convence.",
                 "message": "**Próxima misión:** harás que tu idea se vea.",
                 "button": "Continuar mi ruta"
               },
@@ -2039,7 +2027,6 @@
               "level": "Descubrir",
               "objective": "Ordenar tu idea como un relato (problema, propuesta, cómo funciona y próximo paso) y revisarlo en el esquema antes de diseñar.",
               "nia": "Las mismas tarjetas, en otro orden, cuentan otra historia.",
-              "badge": "Buen relato",
               "plan": [
                 "Elige cómo pedirlo.",
                 "Une cada parte con su tarjeta.",
@@ -2171,7 +2158,7 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te la cuela?",
+              "title": "¿Te quiere engañar?",
               "question": "Este es el esquema que Gamma te propuso para la huerta. Toca la tarjeta que no ayuda a convencer a quienes viven en el edificio.",
               "options": [
                 "1. Una huerta en nuestra terraza",
@@ -2390,8 +2377,6 @@
                   "Quitar lo que no ayuda a decidir.",
                   "Terminar siempre con lo que pides."
                 ],
-                "badge": "Buen relato",
-                "badgeText": "Reconocimiento por ordenar tu idea como un relato que convence.",
                 "message": "**Próxima misión:** harás que tu idea se vea.",
                 "button": "Continuar mi ruta"
               },
@@ -2450,7 +2435,6 @@
               "level": "Descubrir",
               "objective": "Ordenar tu idea como un relato (problema, propuesta, cómo funciona y próximo paso) y revisarlo en el esquema antes de diseñar.",
               "nia": "Las mismas tarjetas, en otro orden, cuentan otra historia.",
-              "badge": "Buen relato",
               "plan": [
                 "Elige cómo pedirlo.",
                 "Une cada parte con su tarjeta.",
@@ -2582,7 +2566,7 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te la cuela?",
+              "title": "¿Te quiere engañar?",
               "question": "Este es el esquema que Gamma te propuso para la huerta. Toca la tarjeta que no ayuda a convencer a quienes viven en el edificio.",
               "options": [
                 "1. Una huerta en nuestra terraza",
@@ -2801,8 +2785,6 @@
                   "Quitar lo que no ayuda a decidir.",
                   "Terminar siempre con lo que pides."
                 ],
-                "badge": "Buen relato",
-                "badgeText": "Reconocimiento por ordenar tu idea como un relato que convence.",
                 "message": "**Próxima misión:** harás que tu idea se vea.",
                 "button": "Continuar mi ruta"
               },
@@ -2846,7 +2828,6 @@
               "level": "Practicar",
               "objective": "Elegir un estilo coherente con tu idea, dejar una idea por tarjeta y acompañar el mensaje con imágenes.",
               "nia": "Si una tarjeta necesita que la leas en voz alta para entenderse, tiene demasiado.",
-              "badge": "Mirada de diseño",
               "plan": [
                 "Elige cómo pedirlo.",
                 "Cambia el estilo con un clic.",
@@ -3029,7 +3010,7 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te la cuela?",
+              "title": "¿Te quiere engañar?",
               "question": "Revisas las tarjetas de la huerta antes de compartirlas. Toca la que falla.",
               "options": [
                 "Portada: «Una huerta en nuestra terraza», con una foto de plantas.",
@@ -3248,8 +3229,6 @@
                   "Dejar una idea por tarjeta.",
                   "Usar imágenes que acompañan el mensaje."
                 ],
-                "badge": "Mirada de diseño",
-                "badgeText": "Reconocimiento por hacer que tu idea se entienda de un vistazo.",
                 "message": "**Próxima misión:** adaptarás tu idea a cada formato.",
                 "button": "Continuar mi ruta"
               },
@@ -3286,7 +3265,6 @@
               "level": "Practicar",
               "objective": "Elegir un estilo coherente con tu idea, dejar una idea por tarjeta y acompañar el mensaje con imágenes.",
               "nia": "Si una tarjeta necesita que la leas en voz alta para entenderse, tiene demasiado.",
-              "badge": "Mirada de diseño",
               "plan": [
                 "Elige cómo pedirlo.",
                 "Cambia el estilo con un clic.",
@@ -3469,7 +3447,7 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te la cuela?",
+              "title": "¿Te quiere engañar?",
               "question": "Revisas las tarjetas de la huerta antes de compartirlas. Toca la que falla.",
               "options": [
                 "Portada: «Una huerta en nuestra terraza», con una foto de plantas.",
@@ -3688,8 +3666,6 @@
                   "Dejar una idea por tarjeta.",
                   "Usar imágenes que acompañan el mensaje."
                 ],
-                "badge": "Mirada de diseño",
-                "badgeText": "Reconocimiento por hacer que tu idea se entienda de un vistazo.",
                 "message": "**Próxima misión:** adaptarás tu idea a cada formato.",
                 "button": "Continuar mi ruta"
               },
@@ -3726,7 +3702,6 @@
               "level": "Practicar",
               "objective": "Elegir un estilo coherente con tu idea, dejar una idea por tarjeta y acompañar el mensaje con imágenes.",
               "nia": "Si una tarjeta necesita que la leas en voz alta para entenderse, tiene demasiado.",
-              "badge": "Mirada de diseño",
               "plan": [
                 "Elige cómo pedirlo.",
                 "Cambia el estilo con un clic.",
@@ -3909,7 +3884,7 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te la cuela?",
+              "title": "¿Te quiere engañar?",
               "question": "Revisas las tarjetas de la huerta antes de compartirlas. Toca la que falla.",
               "options": [
                 "Portada: «Una huerta en nuestra terraza», con una foto de plantas.",
@@ -4128,8 +4103,6 @@
                   "Dejar una idea por tarjeta.",
                   "Usar imágenes que acompañan el mensaje."
                 ],
-                "badge": "Mirada de diseño",
-                "badgeText": "Reconocimiento por hacer que tu idea se entienda de un vistazo.",
                 "message": "**Próxima misión:** adaptarás tu idea a cada formato.",
                 "button": "Continuar mi ruta"
               },
@@ -4173,7 +4146,6 @@
               "level": "Dominar",
               "objective": "Elegir el formato adecuado para cada situación y adaptar tu idea a él: presentación, documento, página web o redes.",
               "nia": "La mejor idea, en el formato equivocado, no llega.",
-              "badge": "Mil formatos",
               "plan": [
                 "Elige cómo pedirlo.",
                 "Cambia el formato con un clic.",
@@ -4515,8 +4487,6 @@
                   "Adaptar el texto al cambiar de formato.",
                   "Distinguir cuándo usar Gamma y cuándo Lovable."
                 ],
-                "badge": "Mil formatos",
-                "badgeText": "Reconocimiento por adaptar tu idea a distintos formatos.",
                 "message": "**Próxima misión:** presentarás tu idea.",
                 "button": "Continuar mi ruta"
               },
@@ -4553,7 +4523,6 @@
               "level": "Dominar",
               "objective": "Elegir el formato adecuado para cada situación y adaptar tu idea a él: presentación, documento, página web o redes.",
               "nia": "La mejor idea, en el formato equivocado, no llega.",
-              "badge": "Mil formatos",
               "plan": [
                 "Elige cómo pedirlo.",
                 "Cambia el formato con un clic.",
@@ -4895,8 +4864,6 @@
                   "Adaptar el texto al cambiar de formato.",
                   "Distinguir cuándo usar Gamma y cuándo Lovable."
                 ],
-                "badge": "Mil formatos",
-                "badgeText": "Reconocimiento por adaptar tu idea a distintos formatos.",
                 "message": "**Próxima misión:** presentarás tu idea.",
                 "button": "Continuar mi ruta"
               },
@@ -4933,7 +4900,6 @@
               "level": "Dominar",
               "objective": "Elegir el formato adecuado para cada situación y adaptar tu idea a él: presentación, documento, página web o redes.",
               "nia": "La mejor idea, en el formato equivocado, no llega.",
-              "badge": "Mil formatos",
               "plan": [
                 "Elige cómo pedirlo.",
                 "Cambia el formato con un clic.",
@@ -5275,8 +5241,6 @@
                   "Adaptar el texto al cambiar de formato.",
                   "Distinguir cuándo usar Gamma y cuándo Lovable."
                 ],
-                "badge": "Mil formatos",
-                "badgeText": "Reconocimiento por adaptar tu idea a distintos formatos.",
                 "message": "**Próxima misión:** presentarás tu idea.",
                 "button": "Continuar mi ruta"
               },
@@ -5320,7 +5284,6 @@
               "level": "Dominar",
               "objective": "Compartir y presentar tu idea, preparando el mensaje que la acompaña y las preguntas que te pueden hacer.",
               "nia": "Una buena presentación también se prepara para las preguntas.",
-              "badge": "Idea en marcha",
               "plan": [
                 "Elige cómo pedirlo.",
                 "Mira la presentación lista.",
@@ -5332,7 +5295,9 @@
                 "Arma tu prompt.",
                 "Supera el desafío final con Nia."
               ],
-              "id": "gamma-m5-s1"
+              "id": "gamma-m5-s1",
+              "badge": "Gamma",
+              "badgeImage": "ruta-gamma"
             },
             {
               "type": "quiz",
@@ -5408,7 +5373,7 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te la cuela?",
+              "title": "¿Te quiere engañar?",
               "question": "Escribes el mensaje para el grupo del edificio, con el enlace. Toca la frase que falla.",
               "options": [
                 "Hola: les comparto una propuesta para la terraza.",
@@ -5703,11 +5668,12 @@
                   "Adaptarla a cada formato.",
                   "Compartirla y presentarla."
                 ],
-                "badge": "Idea en marcha",
-                "badgeText": "Reconocimiento por completar la especialidad Gamma de Ingenia.",
                 "message": "No aprendiste solo a hacer presentaciones: aprendiste a contar una idea para que otras personas la entiendan y se sumen. ¡Felicitaciones! Tu certificado te espera en el mapa.",
                 "button": "Ver mi certificado",
-                "album": true
+                "album": true,
+                "badge": "Gamma",
+                "badgeImage": "ruta-gamma",
+                "badgeText": "Terminaste la ruta de Gamma."
               },
               "id": "gamma-m5-s12"
             }
@@ -5742,7 +5708,6 @@
               "level": "Dominar",
               "objective": "Compartir y presentar tu idea, preparando el mensaje que la acompaña y las preguntas que te pueden hacer.",
               "nia": "Una buena presentación también se prepara para las preguntas.",
-              "badge": "Idea en marcha",
               "plan": [
                 "Elige cómo pedirlo.",
                 "Mira la presentación lista.",
@@ -5754,7 +5719,9 @@
                 "Arma tu prompt.",
                 "Supera el desafío final con Nia."
               ],
-              "id": "gamma-m5-s1"
+              "id": "gamma-m5-s1",
+              "badge": "Gamma",
+              "badgeImage": "ruta-gamma"
             },
             {
               "type": "quiz",
@@ -5830,7 +5797,7 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te la cuela?",
+              "title": "¿Te quiere engañar?",
               "question": "Escribes el mensaje para el grupo del edificio, con el enlace. Toca la frase que falla.",
               "options": [
                 "Hola: les comparto una propuesta para la terraza.",
@@ -6125,11 +6092,12 @@
                   "Adaptarla a cada formato.",
                   "Compartirla y presentarla."
                 ],
-                "badge": "Idea en marcha",
-                "badgeText": "Reconocimiento por completar la especialidad Gamma de Ingenia.",
                 "message": "No aprendiste solo a hacer presentaciones: aprendiste a contar una idea para que otras personas la entiendan y se sumen. ¡Felicitaciones! Tu certificado te espera en el mapa.",
                 "button": "Ver mi certificado",
-                "album": true
+                "album": true,
+                "badge": "Gamma",
+                "badgeImage": "ruta-gamma",
+                "badgeText": "Terminaste la ruta de Gamma."
               },
               "id": "gamma-m5-s12"
             }
@@ -6164,7 +6132,6 @@
               "level": "Dominar",
               "objective": "Compartir y presentar tu idea, preparando el mensaje que la acompaña y las preguntas que te pueden hacer.",
               "nia": "Una buena presentación también se prepara para las preguntas.",
-              "badge": "Idea en marcha",
               "plan": [
                 "Elige cómo pedirlo.",
                 "Mira la presentación lista.",
@@ -6176,7 +6143,9 @@
                 "Arma tu prompt.",
                 "Supera el desafío final con Nia."
               ],
-              "id": "gamma-m5-s1"
+              "id": "gamma-m5-s1",
+              "badge": "Gamma",
+              "badgeImage": "ruta-gamma"
             },
             {
               "type": "quiz",
@@ -6252,7 +6221,7 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te la cuela?",
+              "title": "¿Te quiere engañar?",
               "question": "Escribes el mensaje para el grupo del edificio, con el enlace. Toca la frase que falla.",
               "options": [
                 "Hola: les comparto una propuesta para la terraza.",
@@ -6547,11 +6516,12 @@
                   "Adaptarla a cada formato.",
                   "Compartirla y presentarla."
                 ],
-                "badge": "Idea en marcha",
-                "badgeText": "Reconocimiento por completar la especialidad Gamma de Ingenia.",
                 "message": "No aprendiste solo a hacer presentaciones: aprendiste a contar una idea para que otras personas la entiendan y se sumen. ¡Felicitaciones! Tu certificado te espera en el mapa.",
                 "button": "Ver mi certificado",
-                "album": true
+                "album": true,
+                "badge": "Gamma",
+                "badgeImage": "ruta-gamma",
+                "badgeText": "Terminaste la ruta de Gamma."
               },
               "id": "gamma-m5-s12"
             }

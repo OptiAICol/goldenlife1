@@ -119,7 +119,6 @@
               "title": "Tu primera obra con inteligencia artificial",
               "content": "En esta misión creas **tu primera imagen con inteligencia artificial**, solo con palabras. ✨\n\nNo necesitas saber dibujar ni tener experiencia en diseño: **si puedes imaginarlo, puedes crearlo**.\n\n¡Tu imaginación es el punto de partida!",
               "objective": "Transformar una idea en una imagen escribiendo tu primer prompt en MidJourney.",
-              "badge": "Ingenio creativo",
               "plan": [
                 "Conoce la herramienta y aprende a utilizarla.",
                 "Descubre cómo crear con el comando /imagine.",
@@ -698,8 +697,6 @@
                   "Elegir el formato adecuado para tus imágenes.",
                   "Mejorar tus creaciones ajustando tus instrucciones."
                 ],
-                "badge": "Ingenio creativo",
-                "badgeText": "Reconocimiento por completar la primera misión de arte y dirección visual con inteligencia artificial.",
                 "message": "**¡Esto apenas comienza!** Solo necesitas una idea, curiosidad y ganas de aprender.\n\nAntes de continuar, te espera el desafío final: escribir tu propio prompt.",
                 "button": "Continuar mi ruta"
               },
@@ -735,7 +732,6 @@
               "title": "Tu primera obra con inteligencia artificial",
               "content": "En esta misión creas **tu primera imagen con inteligencia artificial**, solo con palabras. ✨\n\nNo necesitas saber dibujar ni tener experiencia en diseño: **si puedes imaginarlo, puedes crearlo**.\n\n¡Tu imaginación es el punto de partida!",
               "objective": "Transformar una idea en una imagen escribiendo tu primer prompt en MidJourney.",
-              "badge": "Ingenio creativo",
               "plan": [
                 "Conoce la herramienta y aprende a utilizarla.",
                 "Descubre cómo crear con el comando /imagine.",
@@ -1314,8 +1310,6 @@
                   "Elegir el formato adecuado para tus imágenes.",
                   "Mejorar tus creaciones ajustando tus instrucciones."
                 ],
-                "badge": "Ingenio creativo",
-                "badgeText": "Reconocimiento por completar la primera misión de arte y dirección visual con inteligencia artificial.",
                 "message": "**¡Esto apenas comienza!** Solo necesitas una idea, curiosidad y ganas de aprender.\n\nAntes de continuar, te espera el desafío final: escribir tu propio prompt.",
                 "button": "Continuar mi ruta"
               },
@@ -1351,7 +1345,6 @@
               "title": "Tu primera obra con inteligencia artificial",
               "content": "En esta misión creas **tu primera imagen con inteligencia artificial**, solo con palabras. ✨\n\nNo necesitas saber dibujar ni tener experiencia en diseño: **si puedes imaginarlo, puedes crearlo**.\n\n¡Tu imaginación es el punto de partida!",
               "objective": "Transformar una idea en una imagen escribiendo tu primer prompt en MidJourney.",
-              "badge": "Ingenio creativo",
               "plan": [
                 "Conoce la herramienta y aprende a utilizarla.",
                 "Descubre cómo crear con el comando /imagine.",
@@ -1930,8 +1923,6 @@
                   "Elegir el formato adecuado para tus imágenes.",
                   "Mejorar tus creaciones ajustando tus instrucciones."
                 ],
-                "badge": "Ingenio creativo",
-                "badgeText": "Reconocimiento por completar la primera misión de arte y dirección visual con inteligencia artificial.",
                 "message": "**¡Esto apenas comienza!** Solo necesitas una idea, curiosidad y ganas de aprender.\n\nAntes de continuar, te espera el desafío final: escribir tu propio prompt.",
                 "button": "Continuar mi ruta"
               },
@@ -1972,7 +1963,6 @@
               "content": "Descubre cómo **la luz cambia lo que siente** quien mira tu imagen. 💡\n\nUna misma imagen puede sentirse **acogedora**, **misteriosa** o **llena de energía**… cambiando solo la luz.\n\n👀 Mira la cafetería con cuatro luces: mismo lugar, otra emoción. Los fotógrafos lo llaman **«escribir con luz»**.\n\n¡Nia te cuenta un secreto! Antes de escribir, pregúntate **qué quieres que sienta** quien mire tu imagen.",
               "objective": "Elegir la luz de una imagen según la emoción que quieres provocar.",
               "nia": "¿Te has fijado en que tu cocina no se siente igual a las 7 de la mañana que a las 7 de la noche? Es la luz. Hoy vas a aprender a usarla a tu favor.",
-              "badge": "Ojo para la luz",
               "plan": [
                 "Descubre qué emoción despierta cada luz.",
                 "Entrena tu ojo con la cafetería.",
@@ -2440,8 +2430,6 @@
                   "Combinar dos luces que se refuerzan.",
                   "Detectar cuando una luz sabotea tu idea."
                 ],
-                "badge": "Ojo para la luz",
-                "badgeText": "Reconocimiento por aprender a usar la luz para contar emociones.",
                 "message": "A partir de hoy vas a mirar distinto tu casa, tu calle y tus fotos. Ese es el primer paso para crear como quien dirige la imagen.\n\n¡Nos vemos en la próxima misión!",
                 "button": "Continuar mi ruta"
               },
@@ -2477,7 +2465,6 @@
               "content": "Descubre cómo **la luz cambia lo que siente** quien mira tu imagen. 💡\n\nUna misma imagen puede sentirse **acogedora**, **misteriosa** o **llena de energía**… cambiando solo la luz.\n\n👀 Mira la cafetería con cuatro luces: mismo lugar, otra emoción. Los fotógrafos lo llaman **«escribir con luz»**.\n\n¡Nia te cuenta un secreto! Antes de escribir, pregúntate **qué quieres que sienta** quien mire tu imagen.",
               "objective": "Elegir la luz de una imagen según la emoción que quieres provocar.",
               "nia": "¿Te has fijado en que tu cocina no se siente igual a las 7 de la mañana que a las 7 de la noche? Es la luz. Hoy vas a aprender a usarla a tu favor.",
-              "badge": "Ojo para la luz",
               "plan": [
                 "Descubre qué emoción despierta cada luz.",
                 "Entrena tu ojo con la cafetería.",
@@ -2945,8 +2932,6 @@
                   "Combinar dos luces que se refuerzan.",
                   "Detectar cuando una luz sabotea tu idea."
                 ],
-                "badge": "Ojo para la luz",
-                "badgeText": "Reconocimiento por aprender a usar la luz para contar emociones.",
                 "message": "A partir de hoy vas a mirar distinto tu casa, tu calle y tus fotos. Ese es el primer paso para crear como quien dirige la imagen.\n\n¡Nos vemos en la próxima misión!",
                 "button": "Continuar mi ruta"
               },
@@ -2982,7 +2967,6 @@
               "content": "Descubre cómo **la luz cambia lo que siente** quien mira tu imagen. 💡\n\nUna misma imagen puede sentirse **acogedora**, **misteriosa** o **llena de energía**… cambiando solo la luz.\n\n👀 Mira la cafetería con cuatro luces: mismo lugar, otra emoción. Los fotógrafos lo llaman **«escribir con luz»**.\n\n¡Nia te cuenta un secreto! Antes de escribir, pregúntate **qué quieres que sienta** quien mire tu imagen.",
               "objective": "Elegir la luz de una imagen según la emoción que quieres provocar.",
               "nia": "¿Te has fijado en que tu cocina no se siente igual a las 7 de la mañana que a las 7 de la noche? Es la luz. Hoy vas a aprender a usarla a tu favor.",
-              "badge": "Ojo para la luz",
               "plan": [
                 "Descubre qué emoción despierta cada luz.",
                 "Entrena tu ojo con la cafetería.",
@@ -3450,8 +3434,6 @@
                   "Combinar dos luces que se refuerzan.",
                   "Detectar cuando una luz sabotea tu idea."
                 ],
-                "badge": "Ojo para la luz",
-                "badgeText": "Reconocimiento por aprender a usar la luz para contar emociones.",
                 "message": "A partir de hoy vas a mirar distinto tu casa, tu calle y tus fotos. Ese es el primer paso para crear como quien dirige la imagen.\n\n¡Nos vemos en la próxima misión!",
                 "button": "Continuar mi ruta"
               },
@@ -3494,7 +3476,6 @@
               "content": "Dale a cada imagen **la forma justa** para el lugar donde la compartes. 📱\n\nYa sabes qué formato usar en cada red. Ahora vas un paso más allá: **qué se ve y qué se pierde** en cada uno.\n\n👀 Mira la cafetería en cuatro formatos: en el cuadrado apenas entra la barista; en el vertical sale de cuerpo entero; en el horizontal, toda la barra.\n\n¡Nia te cuenta un secreto! Lo más importante tiene que caber en el formato. Si no cabe, MidJourney lo corta.",
               "objective": "Preparar una misma idea para cada red sin que pierda lo importante.",
               "nia": "¿Te ha pasado que subes una foto a tus historias y se corta justo la cara? Hoy aprendes a evitarlo.",
-              "badge": "Formato a la medida",
               "plan": [
                 "Descubre dónde vive cada formato.",
                 "Entrena tu ojo: ¿qué se perdió?",
@@ -3671,7 +3652,7 @@
                     "text": "Una presentación para una reunión",
                     "side": "right",
                     "ok": "Las presentaciones son horizontales.",
-                    "why": "Piensa en la pantalla de un computador o un proyector."
+                    "why": "Piensa en la pantalla de una computadora o un proyector."
                   },
                   {
                     "text": "El fondo de pantalla de tu celular",
@@ -3851,8 +3832,6 @@
                   "Dejar espacio para textos y botones.",
                   "Detectar un formato que arruina la idea."
                 ],
-                "badge": "Formato a la medida",
-                "badgeText": "Reconocimiento por preparar cada imagen para el lugar donde vive.",
                 "message": "Tus imágenes ya no solo se ven bien: funcionan donde las publicas.\n\nEn la próxima misión tomas la cámara. ¡Nos vemos allí!",
                 "button": "Continuar mi ruta"
               },
@@ -3888,7 +3867,6 @@
               "content": "Dale a cada imagen **la forma justa** para el lugar donde la compartes. 📱\n\nYa sabes qué formato usar en cada red. Ahora vas un paso más allá: **qué se ve y qué se pierde** en cada uno.\n\n👀 Mira la cafetería en cuatro formatos: en el cuadrado apenas entra la barista; en el vertical sale de cuerpo entero; en el horizontal, toda la barra.\n\n¡Nia te cuenta un secreto! Lo más importante tiene que caber en el formato. Si no cabe, MidJourney lo corta.",
               "objective": "Preparar una misma idea para cada red sin que pierda lo importante.",
               "nia": "¿Te ha pasado que subes una foto a tus historias y se corta justo la cara? Hoy aprendes a evitarlo.",
-              "badge": "Formato a la medida",
               "plan": [
                 "Descubre dónde vive cada formato.",
                 "Entrena tu ojo: ¿qué se perdió?",
@@ -4065,7 +4043,7 @@
                     "text": "Una presentación para una reunión",
                     "side": "right",
                     "ok": "Las presentaciones son horizontales.",
-                    "why": "Piensa en la pantalla de un computador o un proyector."
+                    "why": "Piensa en la pantalla de una computadora o un proyector."
                   },
                   {
                     "text": "El fondo de pantalla de tu celular",
@@ -4245,8 +4223,6 @@
                   "Dejar espacio para textos y botones.",
                   "Detectar un formato que arruina la idea."
                 ],
-                "badge": "Formato a la medida",
-                "badgeText": "Reconocimiento por preparar cada imagen para el lugar donde vive.",
                 "message": "Tus imágenes ya no solo se ven bien: funcionan donde las publicas.\n\nEn la próxima misión tomas la cámara. ¡Nos vemos allí!",
                 "button": "Continuar mi ruta"
               },
@@ -4282,7 +4258,6 @@
               "content": "Dale a cada imagen **la forma justa** para el lugar donde la compartes. 📱\n\nYa sabes qué formato usar en cada red. Ahora vas un paso más allá: **qué se ve y qué se pierde** en cada uno.\n\n👀 Mira la cafetería en cuatro formatos: en el cuadrado apenas entra la barista; en el vertical sale de cuerpo entero; en el horizontal, toda la barra.\n\n¡Nia te cuenta un secreto! Lo más importante tiene que caber en el formato. Si no cabe, MidJourney lo corta.",
               "objective": "Preparar una misma idea para cada red sin que pierda lo importante.",
               "nia": "¿Te ha pasado que subes una foto a tus historias y se corta justo la cara? Hoy aprendes a evitarlo.",
-              "badge": "Formato a la medida",
               "plan": [
                 "Descubre dónde vive cada formato.",
                 "Entrena tu ojo: ¿qué se perdió?",
@@ -4459,7 +4434,7 @@
                     "text": "Una presentación para una reunión",
                     "side": "right",
                     "ok": "Las presentaciones son horizontales.",
-                    "why": "Piensa en la pantalla de un computador o un proyector."
+                    "why": "Piensa en la pantalla de una computadora o un proyector."
                   },
                   {
                     "text": "El fondo de pantalla de tu celular",
@@ -4639,8 +4614,6 @@
                   "Dejar espacio para textos y botones.",
                   "Detectar un formato que arruina la idea."
                 ],
-                "badge": "Formato a la medida",
-                "badgeText": "Reconocimiento por preparar cada imagen para el lugar donde vive.",
                 "message": "Tus imágenes ya no solo se ven bien: funcionan donde las publicas.\n\nEn la próxima misión tomas la cámara. ¡Nos vemos allí!",
                 "button": "Continuar mi ruta"
               },
@@ -4683,7 +4656,6 @@
               "content": "Hoy **diriges la cámara**. 🎬 Decide desde dónde mira y qué emoción transmite.\n\n👀 Mira a la barista: misma persona, mismo lugar, misma luz. Solo cambia desde dónde la miramos… **y cambia todo lo que sentimos**.\n\n¡Nia te cuenta un secreto! En el cine, cada plano se elige a propósito: ¿quieres que quien mire se sienta cerca, pequeño o con ganas de saber qué pasa?",
               "objective": "Elegir desde dónde mira la cámara según lo que quieres contar.",
               "nia": "Una misma persona puede verse cercana, poderosa o diminuta. Todo depende de dónde pongas la cámara.",
-              "badge": "Mirada de cine",
               "plan": [
                 "Descubre qué cuenta cada ángulo.",
                 "Reconoce desde dónde mira la cámara.",
@@ -5092,8 +5064,6 @@
                   "Combinar ángulo, luz y atmósfera en una misma escena.",
                   "Detectar cuando la distancia arruina la emoción."
                 ],
-                "badge": "Mirada de cine",
-                "badgeText": "Reconocimiento por dirigir la cámara con intención.",
                 "message": "Luz, formato y mirada: ya tienes las piezas principales. En la próxima misión las juntas todas.\n\n¡Nos vemos allí!",
                 "button": "Continuar mi ruta"
               },
@@ -5129,7 +5099,6 @@
               "content": "Hoy **diriges la cámara**. 🎬 Decide desde dónde mira y qué emoción transmite.\n\n👀 Mira a la barista: misma persona, mismo lugar, misma luz. Solo cambia desde dónde la miramos… **y cambia todo lo que sentimos**.\n\n¡Nia te cuenta un secreto! En el cine, cada plano se elige a propósito: ¿quieres que quien mire se sienta cerca, pequeño o con ganas de saber qué pasa?",
               "objective": "Elegir desde dónde mira la cámara según lo que quieres contar.",
               "nia": "Una misma persona puede verse cercana, poderosa o diminuta. Todo depende de dónde pongas la cámara.",
-              "badge": "Mirada de cine",
               "plan": [
                 "Descubre qué cuenta cada ángulo.",
                 "Reconoce desde dónde mira la cámara.",
@@ -5538,8 +5507,6 @@
                   "Combinar ángulo, luz y atmósfera en una misma escena.",
                   "Detectar cuando la distancia arruina la emoción."
                 ],
-                "badge": "Mirada de cine",
-                "badgeText": "Reconocimiento por dirigir la cámara con intención.",
                 "message": "Luz, formato y mirada: ya tienes las piezas principales. En la próxima misión las juntas todas.\n\n¡Nos vemos allí!",
                 "button": "Continuar mi ruta"
               },
@@ -5575,7 +5542,6 @@
               "content": "Hoy **diriges la cámara**. 🎬 Decide desde dónde mira y qué emoción transmite.\n\n👀 Mira a la barista: misma persona, mismo lugar, misma luz. Solo cambia desde dónde la miramos… **y cambia todo lo que sentimos**.\n\n¡Nia te cuenta un secreto! En el cine, cada plano se elige a propósito: ¿quieres que quien mire se sienta cerca, pequeño o con ganas de saber qué pasa?",
               "objective": "Elegir desde dónde mira la cámara según lo que quieres contar.",
               "nia": "Una misma persona puede verse cercana, poderosa o diminuta. Todo depende de dónde pongas la cámara.",
-              "badge": "Mirada de cine",
               "plan": [
                 "Descubre qué cuenta cada ángulo.",
                 "Reconoce desde dónde mira la cámara.",
@@ -5984,8 +5950,6 @@
                   "Combinar ángulo, luz y atmósfera en una misma escena.",
                   "Detectar cuando la distancia arruina la emoción."
                 ],
-                "badge": "Mirada de cine",
-                "badgeText": "Reconocimiento por dirigir la cámara con intención.",
                 "message": "Luz, formato y mirada: ya tienes las piezas principales. En la próxima misión las juntas todas.\n\n¡Nos vemos allí!",
                 "button": "Continuar mi ruta"
               },
@@ -6028,7 +5992,6 @@
               "content": "Hoy **juntas todo lo que sabes** en un solo prompt. 🧩\n\n👉 Desliza la barra: a la izquierda, «una cafetería»; a la derecha, la misma cafetería con seis capas. La diferencia no es suerte: **es intención**.\n\n¡Nia te cuenta un secreto! Un buen prompt se arma como una receta: cada ingrediente tiene su momento.",
               "objective": "Unir sujeto, estilo, luz, ángulo, color y formato en una sola instrucción con intención.",
               "nia": "Ya conoces todas las piezas. Hoy las juntas, como quien arma su propia receta.",
-              "badge": "Arquitectura creativa",
               "plan": [
                 "Aprende el orden de las capas.",
                 "Elige colores con intención.",
@@ -6441,8 +6404,6 @@
                   "Combinar seis capas sin que se contradigan.",
                   "Crear un estilo propio mezclando referencias."
                 ],
-                "badge": "Arquitectura creativa",
-                "badgeText": "Reconocimiento por construir imágenes completas, capa por capa.",
                 "message": "Ya tienes todo para crear con intención. En la última misión lo pones al servicio de un negocio real.\n\n¡Te espero!",
                 "button": "Continuar mi ruta"
               },
@@ -6478,7 +6439,6 @@
               "content": "Hoy **juntas todo lo que sabes** en un solo prompt. 🧩\n\n👉 Desliza la barra: a la izquierda, «una cafetería»; a la derecha, la misma cafetería con seis capas. La diferencia no es suerte: **es intención**.\n\n¡Nia te cuenta un secreto! Un buen prompt se arma como una receta: cada ingrediente tiene su momento.",
               "objective": "Unir sujeto, estilo, luz, ángulo, color y formato en una sola instrucción con intención.",
               "nia": "Ya conoces todas las piezas. Hoy las juntas, como quien arma su propia receta.",
-              "badge": "Arquitectura creativa",
               "plan": [
                 "Aprende el orden de las capas.",
                 "Elige colores con intención.",
@@ -6891,8 +6851,6 @@
                   "Combinar seis capas sin que se contradigan.",
                   "Crear un estilo propio mezclando referencias."
                 ],
-                "badge": "Arquitectura creativa",
-                "badgeText": "Reconocimiento por construir imágenes completas, capa por capa.",
                 "message": "Ya tienes todo para crear con intención. En la última misión lo pones al servicio de un negocio real.\n\n¡Te espero!",
                 "button": "Continuar mi ruta"
               },
@@ -6928,7 +6886,6 @@
               "content": "Hoy **juntas todo lo que sabes** en un solo prompt. 🧩\n\n👉 Desliza la barra: a la izquierda, «una cafetería»; a la derecha, la misma cafetería con seis capas. La diferencia no es suerte: **es intención**.\n\n¡Nia te cuenta un secreto! Un buen prompt se arma como una receta: cada ingrediente tiene su momento.",
               "objective": "Unir sujeto, estilo, luz, ángulo, color y formato en una sola instrucción con intención.",
               "nia": "Ya conoces todas las piezas. Hoy las juntas, como quien arma su propia receta.",
-              "badge": "Arquitectura creativa",
               "plan": [
                 "Aprende el orden de las capas.",
                 "Elige colores con intención.",
@@ -7341,8 +7298,6 @@
                   "Combinar seis capas sin que se contradigan.",
                   "Crear un estilo propio mezclando referencias."
                 ],
-                "badge": "Arquitectura creativa",
-                "badgeText": "Reconocimiento por construir imágenes completas, capa por capa.",
                 "message": "Ya tienes todo para crear con intención. En la última misión lo pones al servicio de un negocio real.\n\n¡Te espero!",
                 "button": "Continuar mi ruta"
               },
@@ -7385,7 +7340,6 @@
               "content": "Lleva tu talento **al mundo de los negocios**. 💼\n\nLas marcas que recordamos se reconocen de lejos: **mismos colores, misma luz, mismo ambiente**.\n\nHoy creas todas las imágenes de un negocio con un mismo estilo. ¡Elige el tuyo y empezamos!",
               "objective": "Crear con un mismo estilo todas las imágenes que necesita un negocio.",
               "nia": "Llegó el momento de crear para algo real. Esta vez te doy menos pistas: confío en todo lo que ya sabes.",
-              "badge": "Marca con identidad",
               "plan": [
                 "Elige tu negocio y define su estilo.",
                 "Crea tu foto de producto.",
@@ -7394,7 +7348,9 @@
                 "Arma tu kit visual.",
                 "Crea la imagen de tu marca con Nia."
               ],
-              "id": "midjourney-m6-s1"
+              "id": "midjourney-m6-s1",
+              "badge": "MidJourney",
+              "badgeImage": "ruta-midjourney"
             },
             {
               "type": "builder",
@@ -7815,11 +7771,12 @@
                   "Adaptar cada pieza a su formato y a su temporada.",
                   "Usar una referencia de estilo para no perder la coherencia."
                 ],
-                "badge": "Marca con identidad",
-                "badgeText": "Reconocimiento por completar la ruta de arte y dirección visual con inteligencia artificial.",
                 "message": "No aprendiste a usar una herramienta: aprendiste a dirigir una imagen. Eso te sirve hoy con MidJourney y te servirá mañana con cualquier otra.\n\n¡Felicitaciones! Tu certificado te espera en el mapa.",
                 "button": "Ver mi certificado",
-                "album": true
+                "album": true,
+                "badge": "MidJourney",
+                "badgeImage": "ruta-midjourney",
+                "badgeText": "Terminaste la ruta de MidJourney."
               },
               "id": "midjourney-m6-s11"
             }
@@ -7853,7 +7810,6 @@
               "content": "Lleva tu talento **al mundo de los negocios**. 💼\n\nLas marcas que recordamos se reconocen de lejos: **mismos colores, misma luz, mismo ambiente**.\n\nHoy creas todas las imágenes de un negocio con un mismo estilo. ¡Elige el tuyo y empezamos!",
               "objective": "Crear con un mismo estilo todas las imágenes que necesita un negocio.",
               "nia": "Llegó el momento de crear para algo real. Esta vez te doy menos pistas: confío en todo lo que ya sabes.",
-              "badge": "Marca con identidad",
               "plan": [
                 "Elige tu negocio y define su estilo.",
                 "Crea tu foto de producto.",
@@ -7862,7 +7818,9 @@
                 "Arma tu kit visual.",
                 "Crea la imagen de tu marca con Nia."
               ],
-              "id": "midjourney-m6-s1"
+              "id": "midjourney-m6-s1",
+              "badge": "MidJourney",
+              "badgeImage": "ruta-midjourney"
             },
             {
               "type": "builder",
@@ -8283,11 +8241,12 @@
                   "Adaptar cada pieza a su formato y a su temporada.",
                   "Usar una referencia de estilo para no perder la coherencia."
                 ],
-                "badge": "Marca con identidad",
-                "badgeText": "Reconocimiento por completar la ruta de arte y dirección visual con inteligencia artificial.",
                 "message": "No aprendiste a usar una herramienta: aprendiste a dirigir una imagen. Eso te sirve hoy con MidJourney y te servirá mañana con cualquier otra.\n\n¡Felicitaciones! Tu certificado te espera en el mapa.",
                 "button": "Ver mi certificado",
-                "album": true
+                "album": true,
+                "badge": "MidJourney",
+                "badgeImage": "ruta-midjourney",
+                "badgeText": "Terminaste la ruta de MidJourney."
               },
               "id": "midjourney-m6-s11"
             }
@@ -8321,7 +8280,6 @@
               "content": "Lleva tu talento **al mundo de los negocios**. 💼\n\nLas marcas que recordamos se reconocen de lejos: **mismos colores, misma luz, mismo ambiente**.\n\nHoy creas todas las imágenes de un negocio con un mismo estilo. ¡Elige el tuyo y empezamos!",
               "objective": "Crear con un mismo estilo todas las imágenes que necesita un negocio.",
               "nia": "Llegó el momento de crear para algo real. Esta vez te doy menos pistas: confío en todo lo que ya sabes.",
-              "badge": "Marca con identidad",
               "plan": [
                 "Elige tu negocio y define su estilo.",
                 "Crea tu foto de producto.",
@@ -8330,7 +8288,9 @@
                 "Arma tu kit visual.",
                 "Crea la imagen de tu marca con Nia."
               ],
-              "id": "midjourney-m6-s1"
+              "id": "midjourney-m6-s1",
+              "badge": "MidJourney",
+              "badgeImage": "ruta-midjourney"
             },
             {
               "type": "builder",
@@ -8751,11 +8711,12 @@
                   "Adaptar cada pieza a su formato y a su temporada.",
                   "Usar una referencia de estilo para no perder la coherencia."
                 ],
-                "badge": "Marca con identidad",
-                "badgeText": "Reconocimiento por completar la ruta de arte y dirección visual con inteligencia artificial.",
                 "message": "No aprendiste a usar una herramienta: aprendiste a dirigir una imagen. Eso te sirve hoy con MidJourney y te servirá mañana con cualquier otra.\n\n¡Felicitaciones! Tu certificado te espera en el mapa.",
                 "button": "Ver mi certificado",
-                "album": true
+                "album": true,
+                "badge": "MidJourney",
+                "badgeImage": "ruta-midjourney",
+                "badgeText": "Terminaste la ruta de MidJourney."
               },
               "id": "midjourney-m6-s11"
             }
