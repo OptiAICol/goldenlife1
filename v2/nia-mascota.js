@@ -235,11 +235,17 @@
     document.body.append(s);
   }
 
+  // Ayuda paso a paso («¡Vamos a resolverlo en equipo!»): Nia guía la ayuda.
+  function ayuda() {
+    document.querySelectorAll('.journey-practice-guide > header:not(:has(.nia-masc))').forEach(h => h.insertAdjacentHTML('afterbegin', img('guia', 'is-ayuda')));
+  }
+
   function decorar() {
     const raiz = document.querySelector('.journey') ?? document.body;
     lecturas(raiz);
     avatares(raiz);
     respuestas(raiz);
+    ayuda();
     if (modo === 'b') { desafioB(raiz); cierreB(raiz); }
     if (modo === 'c') acompanante(raiz);
     if (comparar && document.querySelector('.journey')) selector();
