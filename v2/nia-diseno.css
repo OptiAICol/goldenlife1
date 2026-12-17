@@ -92,9 +92,19 @@
 /* Unir con líneas en el celular: columnas que dejan leer la frase entera */
 .ing-connect-item { font-size: 16px; line-height: 1.35; }
 @media (max-width: 650px) {
-  .ing-connect-board { grid-template-columns: 1.3fr 1fr; gap: 18px; }
-  .ing-connect-item { padding: 10px 10px; gap: 8px; font-size: 15px; overflow-wrap: normal; word-break: normal; hyphens: auto; }
-  .journey .journey-lesson:has(.ing-connect) { margin-inline: -6px; }
+  /* Columnas que nunca pasan del ancho de la tarjeta (antes se salían por los lados en iPhone) */
+  .ing-connect, .ing-connect-board { max-width: 100%; min-width: 0; }
+  .ing-connect-board { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 14px; }
+  .ing-connect-col { min-width: 0; }
+  .ing-connect-item { min-width: 0; padding: 9px 9px; gap: 6px; font-size: 15px; overflow-wrap: break-word; word-break: normal; -webkit-hyphens: auto; hyphens: auto; }
+  .ing-connect-dot { width: 12px; height: 12px; }
+}
+@media (max-width: 385px) {
+  .ing-connect-board { gap: 10px; }
+  .ing-connect-item { padding: 8px 7px; font-size: 14px; }
+  /* Botones de abajo dentro de la tarjeta en celulares angostos */
+  .journey .journey-player-footer .journey-step-next { min-width: 0; padding-inline: 16px; }
+  .journey .journey-player-footer .journey-step-back { padding-inline: 12px; }
 }
 /* En escritorio, todo el contenido del paso en una columna centrada */
 @media (min-width: 900px) {
