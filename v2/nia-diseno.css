@@ -129,3 +129,107 @@ html[data-theme=dark] .academy-logo b { background-image: linear-gradient(120deg
 
 /* Solo español (decisión 2026-12-15): sin selector de idioma */
 .language-select, .mobile-lang, .login-language-wrap { display: none !important; }
+
+/* ═══ «Mira cómo se hace» (bloque tap): pantalla de ejemplo con un dedo que señala dónde tocar ═══ */
+.ing-tap { margin:18px auto 6px; display:grid; grid-template-columns:minmax(0,300px) minmax(0,1fr); gap:24px; align-items:start; max-width:760px; }
+.ing-tap-stage { position:relative; }
+.ing-tap-phone { position:relative; height:440px; border-radius:30px; border:8px solid var(--text); background:var(--surface); display:flex; flex-direction:column; overflow:hidden; box-shadow:0 14px 34px var(--glow); font-size:14px; color:var(--text); }
+.ing-tap-phone header { display:grid; grid-template-columns:40px 1fr 40px; align-items:center; padding:10px 8px; border-bottom:1px solid var(--line); text-align:center; }
+.ing-tap-phone header b { font-size:15px; }
+.ing-tap-body { flex:1; padding:12px; display:flex; flex-direction:column; gap:8px; justify-content:flex-end; overflow:hidden; }
+.ing-tap-empty { margin:auto; color:var(--muted); font-size:16px; text-align:center; }
+.ing-tap-msg { max-width:86%; padding:8px 11px; border-radius:14px; line-height:1.35; background:var(--subtle); align-self:flex-start; }
+.ing-tap-msg.is-user { align-self:flex-end; background:var(--gold-wash); color:var(--text); }
+.ing-tap-msg.is-hot { outline:3px solid var(--nia-naranja); }
+.ing-tap-file { display:inline-block; margin:0 6px 4px 0; padding:3px 8px; border-radius:8px; background:var(--surface); border:1px solid var(--line); font-size:13px; }
+.ing-tap-chips { display:flex; gap:6px; padding:0 10px 6px; flex-wrap:wrap; }
+.ing-tap-chip { padding:5px 10px; border-radius:99px; border:1px solid var(--line); font-size:13px; background:var(--surface); }
+.ing-tap-chip.is-on { background:var(--accent); color:var(--accent-text); border-color:var(--accent); font-weight:700; }
+.ing-tap-bar { display:flex; align-items:center; gap:6px; padding:8px; border-top:1px solid var(--line); }
+.ing-tap-field { flex:1; min-height:36px; padding:7px 10px; border-radius:18px; background:var(--subtle); font-size:13.5px; line-height:1.3; }
+.ing-tap-field em { color:var(--muted); font-style:normal; }
+.ing-tap-btn { width:34px; height:34px; flex:none; display:grid; place-items:center; border-radius:50%; background:var(--subtle); font-size:16px; }
+.ing-tap-btn.is-send { background:var(--accent); color:var(--accent-text); }
+.ing-tap-btn.is-live { background:var(--blue-wash); }
+.ing-tap .is-hot { box-shadow:0 0 0 4px var(--nia-naranja); animation:ing-tap-pulse 1.1s ease-in-out infinite; }
+@keyframes ing-tap-pulse { 50% { box-shadow:0 0 0 8px color-mix(in srgb, var(--nia-naranja) 35%, transparent); } }
+.ing-tap-menu { position:absolute; left:10px; right:10px; bottom:58px; padding:8px; border-radius:16px; background:var(--surface); border:1px solid var(--line); box-shadow:0 10px 28px #0003; display:grid; gap:4px; z-index:2; }
+.ing-tap-menu.is-side { top:52px; bottom:10px; right:auto; width:76%; align-content:start; }
+.ing-tap-menu small { color:var(--muted); padding:2px 8px; }
+.ing-tap-menu span { padding:9px 10px; border-radius:10px; font-size:14px; }
+.ing-tap-menu span.is-on { font-weight:700; color:var(--gold-ink); }
+.ing-tap-over { position:absolute; inset:52px 0 0; background:linear-gradient(160deg,var(--deep-surface),#0B2328); color:#EAF8F8; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:8px; padding:18px; text-align:center; z-index:3; }
+.ing-tap-over i { font-style:normal; font-size:64px; }
+.ing-tap-over b { font-size:17px; }
+.ing-tap-over p { margin:0; font-size:14px; color:#CFE9EA; }
+.ing-tap-toast { position:absolute; left:50%; top:60px; translate:-50% 0; padding:6px 12px; border-radius:99px; background:var(--text); color:var(--background); font-size:13px; font-weight:700; z-index:4; white-space:nowrap; }
+.ing-tap-finger { position:absolute; left:50%; top:50%; z-index:5; font-style:normal; font-size:34px; pointer-events:none; transition:left .6s ease, top .6s ease, opacity .3s; filter:drop-shadow(0 3px 4px #0005); }
+.ing-tap figcaption { display:grid; gap:12px; text-align:left; }
+.ing-tap-note { margin:0; font-size:15px; color:var(--muted); }
+.ing-tap-steps { margin:0; padding:0; list-style:none; counter-reset:paso; display:grid; gap:8px; }
+.ing-tap-steps li { counter-increment:paso; display:flex; gap:10px; align-items:flex-start; padding:10px 12px; border-radius:14px; border:2px solid var(--line); background:var(--surface); font-size:17px; line-height:1.4; cursor:pointer; }
+.ing-tap-steps li::before { content:counter(paso); flex:none; width:28px; height:28px; display:grid; place-items:center; border-radius:50%; background:var(--subtle); font-weight:800; font-size:15px; }
+.ing-tap-steps li.is-now { border-color:var(--accent); background:var(--gold-wash); }
+.ing-tap-steps li.is-now::before { background:var(--accent); color:var(--accent-text); }
+.ing-tap-play { justify-self:start; min-height:44px; padding:8px 18px; border-radius:99px; border:2px solid var(--accent); background:transparent; color:var(--gold-ink); font:700 16px/1 inherit; cursor:pointer; }
+@media (max-width:700px) {
+  .ing-tap { grid-template-columns:1fr; gap:14px; }
+  .ing-tap-stage { width:min(300px,100%); margin:0 auto; }
+  .ing-tap-phone { height:400px; }
+  .ing-tap-steps li { font-size:16px; }
+}
+@media (prefers-reduced-motion:reduce) { .ing-tap .is-hot { animation:none; } .ing-tap-finger { transition:none; } }
+
+/* Dos chats para comparar: en el celular, de a uno con pestañas */
+.ing-chat-tabs { display:none; }
+@media (max-width:700px) {
+  .ing-chats:has(.ing-chat-tabs) { display:block; }
+  .ing-chat-tabs { display:grid; grid-auto-flow:column; grid-auto-columns:1fr; gap:6px; padding:5px; margin-bottom:12px; border-radius:16px; background:var(--subtle); }
+  .ing-chat-tabs button { min-height:48px; padding:6px 8px; border:0; border-radius:12px; background:transparent; color:var(--muted); font:700 15px/1.2 inherit; cursor:pointer; }
+  .ing-chat-tabs button.is-on { background:var(--surface); color:var(--gold-ink); box-shadow:0 2px 8px var(--glow); }
+  .ing-chats:has(.ing-chat-tabs) > .ing-chat { display:none; }
+  .ing-chats:has(.ing-chat-tabs) > .ing-chat > figcaption { display:none; }
+  .ing-chats[data-show="0"] > .ing-chat:nth-of-type(1),
+  .ing-chats[data-show="1"] > .ing-chat:nth-of-type(2),
+  .ing-chats[data-show="2"] > .ing-chat:nth-of-type(3) { display:block; }
+}
+/* Repaso: cada carta con sus dos respuestas, en botones grandes */
+.ing-swipe.is-buttons .ing-big-pick { white-space:normal; line-height:1.3; }
+.ing-flow h3 .ing-emo { display:block; font-size:30px; line-height:1.2; margin-bottom:4px; }
+.ing-swipe.is-buttons .ing-swipe-card p { font-size:clamp(18px,2.4vw,21px); color:var(--text); font-weight:700; line-height:1.35; }
+/* Celular: los pasos de una explicación en filas compactas (emoji a la izquierda) y las tarjetas de a dos */
+@media (max-width:700px) {
+  .ing-flow { gap:8px; }
+  .ing-flow article { grid-template-columns:44px 1fr; column-gap:12px; row-gap:2px; padding:12px 14px; align-items:center; }
+  .ing-flow article > small { grid-column:2; }
+  .ing-flow article > h3 { grid-column:2; font-size:17px; }
+  .ing-flow article > p { grid-column:2; margin:0; font-size:16px; }
+  .ing-flow article > h3 .ing-emo { position:absolute; margin:0; }
+  .ing-flow article { position:relative; }
+  .ing-flow article > h3 .ing-emo { left:14px; top:50%; translate:0 -50%; font-size:30px; }
+  .ing-flow article > :not(small):not(h3):not(p) { grid-column:1 / -1; }
+  .journey .ing-cards { grid-template-columns:1fr 1fr; gap:10px; }
+}
+
+/* Mapa en el celular: todas las misiones en una pantalla */
+.vuelo-map.is-compact .vuelo-head h1 { font-size:24px; margin:2px 0 8px; }
+.vuelo-map.is-compact .vuelo-head .vuelo-brand, .vuelo-map.is-compact .vuelo-head .vuelo-level { margin:0; }
+.vuelo-map.is-compact .vuelo-board { margin-top:6px; }
+.vuelo-map.is-compact .vuelo-node { grid-template-columns:62px 62px 1fr; gap:8px; }
+.vuelo-map.is-compact .vuelo-disc { width:min(58px, calc(var(--row) - 8px)); height:min(58px, calc(var(--row) - 8px)); font-size:26px; }
+.vuelo-map.is-compact .vuelo-disc .icon { width:28px; height:28px; }
+.vuelo-map.is-compact .vuelo-egg { height:58px; }
+.vuelo-map.is-compact .vuelo-stage { width:56px; height:56px; }
+.vuelo-map.is-compact .vuelo-stage.is-now { width:66px; height:66px; }
+.vuelo-map.is-compact .vuelo-node-text b { font-size:15.5px; line-height:1.15; }
+.vuelo-map.is-compact .vuelo-node-text small { font-size:12.5px; }
+.vuelo-map.is-compact .vuelo-start { margin-top:3px; padding:5px 12px; font-size:14px; }
+.vuelo-map.is-compact .vuelo-node-text { position:relative; z-index:2; justify-self:start; padding:4px 9px; border-radius:12px; background:color-mix(in srgb, var(--surface) 88%, transparent); box-shadow:0 2px 8px #0f3d440f; }
+.vuelo-map.is-compact .vuelo-node.is-right .vuelo-node-text { justify-self:end; }
+html[data-theme=dark] .vuelo-map.is-compact .vuelo-node-text { background:color-mix(in srgb, #0D1F24 88%, transparent); box-shadow:none; }
+
+/* ─── Marca Ingenia en la barra de la misión y del mapa (antes la «G» dorada de Golden Life) ─── */
+.journey .journey-brand-mark { background: url('/mascota/bienvenida.png') center / contain no-repeat !important; filter: none !important; box-shadow: none !important; border-radius: 0 !important; }
+.journey .journey-brand-mark svg { visibility: hidden; }
+.journey .journey-brand b { display: block !important; font: 800 18px/1 Bomstad, Gotham, system-ui, sans-serif; letter-spacing: -.02em; background: linear-gradient(120deg, #0E8A8E, #14B4B9 60%, #7C5CD6); -webkit-background-clip: text; background-clip: text; color: transparent; }
+html[data-theme=dark] .journey .journey-brand b { background-image: linear-gradient(120deg, #7FE0E2, #5ED3D6 60%, #B9A0F0); }

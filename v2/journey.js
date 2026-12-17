@@ -555,10 +555,14 @@ export function createJourney({ app, dict, state, save, icon, escapeHTML, format
   function vueloMap() {
     const v = vueloConfig(), d = copy(), done = completed(), total = trail.modules.length;
     const img = name => name.startsWith('/') ? name : `/mascota/vuelo/${name}.png`;
-    const ROW = 132, W = 360, xs = i => (i % 2 ? 238 : 122), ys = i => 70 + i * ROW;
+    // En el celular el camino se compacta para que todas las misiones quepan en una pantalla, como en una app.
+    const compact = matchMedia('(max-width:700px)').matches;
+    const ROW = compact ? Math.max(64, Math.min(132, Math.floor((innerHeight - 300) / trail.modules.length))) : 132;
+    const PAD = compact ? Math.round(ROW * .5) + 6 : 70;
+    const W = 360, xs = i => (i % 2 ? 238 : 122), ys = i => PAD + i * ROW;
     const pts = trail.modules.map((_, i) => [xs(i), ys(i)]);
     const curve = pts.map(([x, y], i) => i ? `C ${pts[i-1][0]} ${pts[i-1][1] + ROW * .55}, ${x} ${y - ROW * .55}, ${x} ${y}` : `M ${x} ${y}`).join(' ');
-    const H = ys(total - 1) + 70, prog = total > 1 ? Math.min(1, done / (total - 1)) : 0;
+    const H = ys(total - 1) + PAD, prog = total > 1 ? Math.min(1, done / (total - 1)) : 0;
     const etapa = [...(v.etapas ?? [])].reverse().find(e => done + 1 >= e.desde) ?? v.etapas?.[0];
     const titleOf = m => m.i18n[state.lang]?.title?.replace(/^(Misión|Módulo) \d+\s*[·:]\s*/, '') ?? '';
     const nodes = trail.modules.map((m, i) => {
@@ -577,7 +581,7 @@ export function createJourney({ app, dict, state, save, icon, escapeHTML, format
     const certificate = finished && v.especialidad ? control(hasTrailCertificate(slug()) ? d.viewCertificate : d.generateCertificate, 'trail-certificate', '', 'vuelo-start', `${hasTrailCertificate(slug()) ? d.viewCertificate : d.generateCertificate} ›`) : '';
     const unit = v.especialidad ? 'módulos' : 'misiones';
     const nia = finished ? '¡Lo lograste! Estoy muy orgullosa de ti.' : done === 0 ? '¡Hola! Empieza por la primera: son pocos minutos.' : `¡Vas muy bien! Te ${total - done === 1 ? 'falta solo una' : `faltan ${total - done}`} para la meta.`;
-    return `${header('map')}<main class="journey-wrap vuelo-map" id="main" tabindex="-1">
+    return `${header('map')}<main class="journey-wrap vuelo-map ${compact ? 'is-compact' : ''}" id="main" tabindex="-1" style="--row:${ROW}px">
       <div class="vuelo-layout">
       <aside class="vuelo-side vuelo-side-left" aria-hidden="true">
         <div class="vuelo-card vuelo-nia-card"><img src="${img(finished ? v.final : (etapa?.img ?? v.final))}" alt=""><p>${nia}</p></div>
@@ -1066,6 +1070,7 @@ export function createJourney({ app, dict, state, save, icon, escapeHTML, format
   }
   function ingBlocks(item, step) {
     let html = '';
+    if (item.tap) html += ingTap(item);
     if (item.site) html += ingSite(item.site);
     if (item.deck) html += ingDeck(item.deck);
     if (item.decks) html += `<div class="ing-decks">${item.decks.map(d => ingDeck(d)).join('')}</div>`;
@@ -1076,9 +1081,10 @@ export function createJourney({ app, dict, state, save, icon, escapeHTML, format
     if (item.connect) html += ingConnect(item);
     if (item.sites) html += `<div class="ing-sites">${item.sites.map(s => ingSite(s)).join('')}</div>`;
     if (item.chat) html += ingChat(item.chat);
-    if (item.chats) html += `<div class="ing-chats">${item.chats.map(ingChat).join('')}</div>`;
+    // Dos chats para comparar: en el celular se ven de a uno, con pestañas (una idea por pantalla).
+    if (item.chats) html += `<div class="ing-chats" data-show="0">${item.chats.length > 1 ? `<div class="ing-chat-tabs" role="tablist">${item.chats.map((c, i) => `<button type="button" role="tab" class="${i ? '' : 'is-on'}" data-journey-action="chat-tab" data-value="${i}">${escapeHTML(c.label ?? `Ejemplo ${i + 1}`)}</button>`).join('')}</div>` : ''}${item.chats.map(ingChat).join('')}</div>`;
     if (item.doc) html += `<article class="ing-doc"><header>${glyph('book')} ${escapeHTML(item.doc.title)}</header>${item.doc.text.split(/\n{2,}/).map(p => `<p>${lessonMarkup(p).replace(/\n/g, '<br>')}</p>`).join('')}</article>`;
-    if (item.flow) html += `<div class="ing-flow">${item.flow.map(f => `<article><small>${escapeHTML(f.tag)}</small><h3>${escapeHTML(f.title)}</h3>${f.text ? `<p>${lessonMarkup(f.text)}</p>` : ''}${f.image ? ingImage(f.image) : ''}</article>`).join('')}</div>`;
+    if (item.flow) html += `<div class="ing-flow">${item.flow.map(f => `<article><small>${escapeHTML(f.tag)}</small><h3>${f.emoji ? `<span class="ing-emo" aria-hidden="true">${f.emoji}</span>` : ''}${escapeHTML(f.title)}</h3>${f.text ? `<p>${lessonMarkup(f.text)}</p>` : ''}${f.image ? ingImage(f.image) : ''}</article>`).join('')}</div>`;
     if (item.gallery) html += `<div class="ing-gallery ${item.gallery.length === 3 ? 'is-three' : ''}">${item.gallery.map(g => ingImage(g)).join('')}</div>`;
     if (item.compare) html += `<div class="ing-compare" style="--pos:50%"><div class="ing-compare-stage">${ingImage(item.compare.before, 'ing-before')}${ingImage(item.compare.after, 'ing-after')}<i class="ing-compare-bar" aria-hidden="true"></i></div>
       <label class="ing-compare-range"><span>${escapeHTML(ing().before)}</span><input type="range" min="0" max="100" value="50" aria-label="${escapeHTML(ing().compare)}"><span>${escapeHTML(ing().after)}</span></label>
@@ -1086,7 +1092,7 @@ export function createJourney({ app, dict, state, save, icon, escapeHTML, format
     if (item.cards) {
       const flipped = progress().activities?.[item.id]?.flipped ?? [];
       html += `<p class="ing-cards-hint">${glyph('sparkles')} ${escapeHTML(item.cardsHint ?? ing().cardsHint)}</p><div class="ing-cards">${item.cards.map((c, i) => `<button type="button" class="ing-card ${flipped.includes(i) ? 'is-flipped' : ''}" data-journey-action="flip" data-value="${i}">
-        <span class="ing-card-front">${c.image ? ingImage(c.image) : ''}<b>${escapeHTML(c.front)}</b><small>${escapeHTML(ing().tap)}</small></span>
+        <span class="ing-card-front">${c.image ? ingImage(c.image) : ''}<b>${c.emoji ? `<span class="ing-emo" aria-hidden="true">${c.emoji}</span> ` : ''}${escapeHTML(c.front)}</b><small>${escapeHTML(ing().tap)}</small></span>
         <span class="ing-card-back"><b>${escapeHTML(c.front)}</b><p>${lessonMarkup(c.back)}</p></span></button>`).join('')}</div>
         ${item.cardsDone ? `<div class="ing-cards-done journey-reading-note" ${readingDone(step) ? '' : 'hidden'}><span aria-hidden="true">${glyph('sparkles')}</span><div><p><b>Nia:</b> ${lessonMarkup(item.cardsDone)}</p></div></div>` : ''}`;
     }
@@ -1269,7 +1275,9 @@ export function createJourney({ app, dict, state, save, icon, escapeHTML, format
     const card = s.cards[e.queue[0]];
     if (s.mode === 'botones') {
       // Propuesta (2026-12-17): una carta por pantalla, dos botones grandes, sin deslizar y con contador.
-      const btn = (k) => control(s[k], 'swipe', k, `ing-pick ing-big-pick is-${k}`, `${s[k + 'Emoji'] ? `<i aria-hidden="true">${s[k + 'Emoji']}</i>` : ''}${escapeHTML(s[k])}`);
+      // En el repaso cada carta trae sus propias dos respuestas (card.left / card.right).
+      const btn = (k) => { const label = card[k] ?? s[k], emoji = card[k] ? card[k + 'Emoji'] : s[k + 'Emoji'];
+        return control(label, 'swipe', k, `ing-pick ing-big-pick is-${k}`, `${emoji ? `<i aria-hidden="true">${emoji}</i>` : ''}${escapeHTML(label)}`); };
       return `<div class="ing-swipe is-buttons">
         <p class="ing-swipe-count">${sorted + 1} de ${total}</p>
         <p class="ing-swipe-question">${lessonMarkup(s.question)}</p>
@@ -1335,6 +1343,71 @@ export function createJourney({ app, dict, state, save, icon, escapeHTML, format
     if (event.key === 'ArrowLeft') swipeTo('left');
     if (event.key === 'ArrowRight') swipeTo('right');
   });
+
+
+  // Pedido de Camila (2026-12-17): «Mira cómo se hace». Una pantalla de ejemplo de la herramienta
+  // en la que un dedo muestra dónde tocar, paso a paso, en bucle. Debajo, los pasos en texto
+  // (se pueden tocar para ir a uno y pausar).
+  //  tap: { tool, chips?:[…], live?:bool, frames:[{ cap, hit, menu?:{items,pick,side?}, type?, attach?,
+  //         user?, ai?, toggle?, screen?:{emoji,title,text}, toast? }] }
+  //  hit: 'plus' | 'send' | 'mic' | 'live' | 'menu' | 'field' | 'chip:N' | 'item:N' | 'screen' | 'msg'
+  const tapSpecs = new Map();
+  function tapState(spec, k) {
+    const st = { msgs: [], chips: new Set(), attach: '', type: '' };
+    spec.frames.slice(0, k + 1).forEach((f, i) => {
+      if (f.toggle) st.chips.has(f.toggle) ? st.chips.delete(f.toggle) : st.chips.add(f.toggle);
+      if (f.attach) st.attach = f.attach;
+      if (f.user) { st.msgs.push({ who: 'user', text: f.user, attach: st.attach }); st.attach = ''; st.type = ''; }
+      if (f.ai) st.msgs.push({ who: 'ai', text: f.ai });
+      st.type = f.type ?? (f.user ? '' : st.type);
+    });
+    return st;
+  }
+  function tapScreen(spec, k) {
+    const f = spec.frames[k], st = tapState(spec, k), tool = escapeHTML(spec.tool ?? 'ChatGPT');
+    const hot = (name) => f.hit === name ? ' is-hot' : '';
+    const chips = (spec.chips ?? []).map((c, i) => `<span class="ing-tap-chip${st.chips.has(c) ? ' is-on' : ''}${hot('chip:' + i)}" data-tap="chip:${i}">${escapeHTML(c)}</span>`).join('');
+    const msgs = st.msgs.map((m, i) => `<div class="ing-tap-msg is-${m.who}${i === st.msgs.length - 1 && f.hit === 'msg' ? ' is-hot' : ''}" ${i === st.msgs.length - 1 ? 'data-tap="msg"' : ''}>${m.attach ? `<span class="ing-tap-file">${escapeHTML(m.attach)}</span>` : ''}${lessonMarkup(m.text)}</div>`).join('');
+    const menu = f.menu ? `<div class="ing-tap-menu${f.menu.side ? ' is-side' : ''}">${f.menu.title ? `<small>${escapeHTML(f.menu.title)}</small>` : ''}${f.menu.items.map((it, i) => `<span class="${f.menu.pick === i && f.hit === 'item:' + i ? 'is-hot' : ''}${f.menu.on?.includes(i) ? ' is-on' : ''}" data-tap="item:${i}">${escapeHTML(it)}</span>`).join('')}</div>` : '';
+    const screen = f.screen ? `<div class="ing-tap-over${hot('screen')}" data-tap="screen"><i aria-hidden="true">${f.screen.emoji ?? '📷'}</i><b>${escapeHTML(f.screen.title ?? '')}</b>${f.screen.text ? `<p>${lessonMarkup(f.screen.text)}</p>` : ''}</div>` : '';
+    return `<div class="ing-tap-phone">
+      <header><span class="ing-tap-btn${hot('menu')}" data-tap="menu">☰</span><b>${tool}</b><span></span></header>
+      <div class="ing-tap-body">${msgs || `<p class="ing-tap-empty">¿En qué te ayudo hoy?</p>`}</div>
+      ${f.toast ? `<div class="ing-tap-toast">${escapeHTML(f.toast)}</div>` : ''}
+      ${chips ? `<div class="ing-tap-chips">${chips}</div>` : ''}
+      <div class="ing-tap-bar"><span class="ing-tap-btn${hot('plus')}" data-tap="plus">＋</span>
+        <span class="ing-tap-field${hot('field')}" data-tap="field">${st.attach ? `<span class="ing-tap-file">${escapeHTML(st.attach)}</span>` : ''}${st.type ? escapeHTML(st.type) : '<em>Escribe aquí…</em>'}</span>
+        <span class="ing-tap-btn${hot('mic')}" data-tap="mic">🎙️</span>${spec.live ? `<span class="ing-tap-btn is-live${hot('live')}" data-tap="live">〰️</span>` : ''}<span class="ing-tap-btn is-send${hot('send')}" data-tap="send">➤</span></div>
+      ${menu}${screen}<i class="ing-tap-finger" aria-hidden="true">👆</i></div>`;
+  }
+  function ingTap(item) {
+    const spec = item.tap; tapSpecs.set(item.id, spec);
+    return `<figure class="ing-tap" data-tap-id="${escapeHTML(item.id)}" data-frame="0">
+      <div class="ing-tap-stage">${tapScreen(spec, 0)}</div>
+      <figcaption><p class="ing-tap-note">👀 Pantalla de ejemplo: en tu celular el botón puede estar en otro lugar.</p>
+        <ol class="ing-tap-steps">${spec.frames.map((f, i) => `<li class="${i === 0 ? 'is-now' : ''}" data-journey-action="tap-go" data-value="${i}"><span>${lessonMarkup(f.cap)}</span></li>`).join('')}</ol>
+        <button type="button" class="ing-tap-play" data-journey-action="tap-play">⏸ Pausar</button></figcaption></figure>`;
+  }
+  function tapPaint(fig, k) {
+    const spec = tapSpecs.get(fig.dataset.tapId); if (!spec) return;
+    fig.dataset.frame = k;
+    const stage = fig.querySelector('.ing-tap-stage');
+    stage.innerHTML = tapScreen(spec, k);
+    fig.querySelectorAll('.ing-tap-steps li').forEach((li, i) => li.classList.toggle('is-now', i === k));
+    const phone = stage.querySelector('.ing-tap-phone'), finger = stage.querySelector('.ing-tap-finger');
+    const target = phone.querySelector('.is-hot');
+    if (!target) { finger.style.opacity = 0; return; }
+    const a = phone.getBoundingClientRect(), b = target.getBoundingClientRect();
+    finger.style.opacity = 1;
+    finger.style.left = `${b.left - a.left + b.width / 2 - 6}px`;
+    finger.style.top = `${b.top - a.top + b.height / 2 - 2}px`;
+  }
+  setInterval(() => {
+    for (const fig of app.querySelectorAll('.ing-tap:not(.is-paused)')) {
+      const spec = tapSpecs.get(fig.dataset.tapId); if (!spec) continue;
+      tapPaint(fig, (Number(fig.dataset.frame) + 1) % spec.frames.length);
+    }
+  }, 2800);
 
   const CONNECT_COLORS = ['#e0559b', '#3cc6e8', '#46d39a', '#a98bf0', '#f2b134', '#ff7a59'];
   function connectEntry(item) {
@@ -1488,7 +1561,7 @@ export function createJourney({ app, dict, state, save, icon, escapeHTML, format
     }
     if (item.closing) reading = closing(item);
     else if (type === 'text') reading += ingBlocks(item, step);
-    return `<section class="journey-lesson ${item.closing ? 'is-closing' : ''}"><span class="journey-lesson-chip"><i aria-hidden="true">${item.closing ? '🎉' : /desaf/i.test(item.chip ?? '') ? '🏆' : /pr[aá]ctic|prueba/i.test(item.chip ?? '') ? '✏️' : type === 'text' ? '⭐' : type === 'challenge' ? '🏆' : isBlanks(item) || type === 'builder' ? '🧩' : '✏️'}</i> ${item.chip ?? label}</span><h1>${highlightedTitle}</h1>
+    return `<section class="journey-lesson ${item.closing ? 'is-closing' : ''}"><span class="journey-lesson-chip"><i aria-hidden="true">${item.closing ? '🎉' : item.tap ? '👀' : /repaso/i.test(item.chip ?? '') ? '🔁' : /desaf/i.test(item.chip ?? '') ? '🏆' : /pr[aá]ctic|prueba/i.test(item.chip ?? '') ? '✏️' : type === 'text' ? '⭐' : type === 'challenge' ? '🏆' : isBlanks(item) || type === 'builder' ? '🧩' : '✏️'}</i> ${item.chip ?? label}</span><h1>${highlightedTitle}</h1>
       ${reading}
       ${item.promptBox ? `<div class="journey-terminal"><div class="journey-terminal-head"><span class="journey-terminal-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="journey-terminal-tag">${glyph('code')} ${escapeHTML(trailLocale().labels?.prompt ?? d.prompt)}</span>${control(d.copyPrompt,'copy-prompt','','journey-terminal-copy',`${glyph('copy')} ${d.copyPrompt}`)}</div><pre class="journey-prompt-box">${escapeHTML(item.promptBox)}</pre><p class="journey-terminal-copy-status" role="status" aria-live="polite" hidden></p></div>` : ''}
       ${isBlanks(item) ? `<p>${lessonText(item.instruction ?? '')}</p>` : ''}
@@ -1821,6 +1894,9 @@ export function createJourney({ app, dict, state, save, icon, escapeHTML, format
   }
 
   const actions = {
+    'chat-tab': (value, el) => { const box = el.closest('.ing-chats'); box.dataset.show = value; box.querySelectorAll('.ing-chat-tabs button').forEach((b, i) => b.classList.toggle('is-on', i === Number(value))); },
+    'tap-go': (value, el) => { const fig = el.closest('.ing-tap'); fig.classList.add('is-paused'); fig.querySelector('.ing-tap-play').textContent = '▶ Ver la animación'; tapPaint(fig, Number(value)); },
+    'tap-play': (value, el) => { const fig = el.closest('.ing-tap'), paused = fig.classList.toggle('is-paused'); el.textContent = paused ? '▶ Ver la animación' : '⏸ Pausar'; },
     'era-mark': (index) => toggleEraMark(Number(index)),
     'era-sidebar': (_, trigger) => {
       eraSidebarOpen = !eraSidebarOpen;
@@ -2210,7 +2286,7 @@ export function createJourney({ app, dict, state, save, icon, escapeHTML, format
       expandedEraMark = null;
       app.className = `journey journey-view-${view}`;
       app.innerHTML = view === 'era1' ? era1Map() : view === 'era1-lesson' ? era1Lesson() : view === 'catalog' ? catalog(id) : view === 'map' ? map() : view === 'library' ? libraryPage() : player(showTutor);
-      if (view === 'player') requestAnimationFrame(drawConnects);
+      if (view === 'player') requestAnimationFrame(() => { drawConnects(); app.querySelectorAll('.ing-tap').forEach(f => tapPaint(f, 0)); });
       if (view === 'era1-lesson') {
         app.querySelector('video')?.addEventListener('error', () => {
           const message = app.querySelector('.era1-video-error');

@@ -52,3 +52,8 @@ input:focus { outline: 2px solid rgb(44 200 205 / .6); outline-offset: 1px; }
 .volver a { color: var(--oro); }
 .oculto { display: none; }
 .versiones.unica { width: min(440px, 100%); grid-template-columns: 1fr; }
+
+/* Marca Ingenia (2026-12-17): Nia y el nombre, en lugar del logo dorado de Golden Life Academy */
+.marca-ingenia { display: flex; align-items: center; justify-content: center; gap: 12px; width: auto; }
+.marca-ingenia img { width: 64px; height: 64px; object-fit: contain; filter: drop-shadow(0 6px 12px rgb(0 0 0 / .25)); }
+.marca-ingenia b { font: 800 40px/1 Bomstad, Gotham, sans-serif; letter-spacing: -.02em; background: linear-gradient(120deg, #7FE0E2, #2CC8CD 60%, #B9A6F2); -webkit-background-clip: text; background-clip: text; color: transparent; }
