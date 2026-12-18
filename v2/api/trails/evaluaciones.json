@@ -84,7 +84,7 @@
                 "Probar selección múltiple y encontrar el error.",
                 "Unir con líneas y completar la frase.",
                 "Imagen y palabras (solo MidJourney).",
-                "Armar tu prompt y el desafío con Nia."
+                "Armar tu mensaje y el desafío con Nia."
               ],
               "id": "evaluaciones-m1-s1"
             },
@@ -296,13 +296,13 @@
                 "ejemplos",
                 "patrones",
                 "compruebas",
-                "prompt"
+                "mensaje"
               ],
               "options": [
                 "ejemplos",
                 "patrones",
                 "compruebas",
-                "prompt",
+                "mensaje",
                 "sentimientos",
                 "adivinas",
                 "contraseña"
@@ -372,7 +372,7 @@
             },
             {
               "type": "builder",
-              "title": "Tipo 8 · Arma tu prompt",
+              "title": "Tipo 8 · Arma tu mensaje",
               "instruction": "Ahora piensa en tu vida. Elige dónde y en qué te gustaría que la IA te ayudara. No hay respuestas incorrectas: lo usaremos en los próximos días.",
               "sentence": "Me gustaría que la IA me ayudara ___ a ___.",
               "groups": [
@@ -406,13 +406,13 @@
               "free": true,
               "id": "evaluaciones-m1-s9",
               "chip": "Tipo 8 de 9",
-              "evalNote": "Eliges las piezas y se arma el prompt."
+              "evalNote": "Eliges las piezas y se arma el mensaje."
             },
             {
               "type": "challenge",
               "title": "Tipo 9 · Desafío con Nia",
               "chip": "Tipo 9 de 9",
-              "niaIntro": "Piensa en un mensaje que tengas pendiente: para tu familia, tu trabajo o tus amistades. Escribe el prompt con las tres piezas: qué quieres, para quién es y cómo lo quieres.",
+              "niaIntro": "Piensa en un mensaje que tengas pendiente: para tu familia, tu trabajo o tus amistades. Escribe el mensaje con las tres piezas: qué quieres, para quién es y cómo lo quieres.",
               "checks": [
                 {
                   "label": "Para quién",
@@ -438,12 +438,12 @@
                 ],
                 "complete": [
                   "¡Lo hiciste increíble!",
-                  "Tu prompt es claro, completo y bien armado. Así el asistente entiende exactamente lo que necesitas.",
+                  "Tu mensaje es claro, completo y bien armado. Así el asistente entiende exactamente lo que necesitas.",
                   "Mira abajo un ejemplo de lo que podrías recibir."
                 ],
                 "almost": [
                   "¡Vamos por muy buen camino!",
-                  "Tu prompt ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
+                  "Tu mensaje ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
                   "¡Dale tu toque y vuelve a intentarlo!"
                 ],
                 "start": [
@@ -453,10 +453,10 @@
                 "team": [
                   "¡Vamos a construirlo en equipo!",
                   "Ya diste el primer paso: tener una idea. Ahora vamos a ordenarla para que el asistente la entienda. Respóndete tres preguntas: ¿qué quieres?, ¿para quién es? y ¿cómo lo quieres?",
-                  "Responde esas preguntas en tu prompt y lo armamos juntos."
+                  "Responde esas preguntas en tu mensaje y lo armamos juntos."
                 ]
               },
-              "placeholder": "Escribe tu prompt aquí…",
+              "placeholder": "Escribe tu mensaje aquí…",
               "minWords": 4,
               "answer": {
                 "tool": "ChatGPT",
@@ -464,7 +464,7 @@
                 "text": "¡Felicidades, hermana! 🎉 Ese nuevo trabajo tiene mucha suerte de tenerte. Estoy muy orgullosa de ti. ¡A celebrarlo pronto!"
               },
               "id": "evaluaciones-m1-s10",
-              "evalNote": "Escribes tu propio prompt y Nia lo revisa."
+              "evalNote": "Escribes tu propio mensaje y Nia lo revisa."
             },
             {
               "type": "text",
@@ -481,7 +481,7 @@
                   "Unir con líneas",
                   "Completa la frase",
                   "Imagen y palabras",
-                  "Arma tu prompt",
+                  "Arma tu mensaje",
                   "Desafío con Nia"
                 ],
                 "message": "**¿Cuál te gustó más?** Cuéntanos qué cambiarías en cada uno.",

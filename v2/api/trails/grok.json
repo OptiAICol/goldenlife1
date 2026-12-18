@@ -1012,7 +1012,7 @@
             {
               "type": "text",
               "title": "Entérate de lo que pasa hoy",
-              "content": "¿Todo el mundo habla de algo y no sabes qué pasó? Hoy aprendes a **ponerte al día rápido y bien**: preguntar qué pasó y desde cuándo, pedir de dónde sale cada cosa y separar lo confirmado de lo que es rumor.\n\nGrok es la IA de X (antes Twitter), la red social de mensajes cortos. Viene dentro de X y también tiene su propia app. Busca en internet y en las publicaciones de X en tiempo real; en la cuenta gratis tiene límites de uso.",
+              "content": "¿Todo el mundo habla de algo y no sabes qué pasó? Hoy aprendes a **ponerte al día rápido y bien**: preguntar qué pasó y desde cuándo, pedir de dónde sale cada cosa y separar lo confirmado de lo que es rumor.\n\nGrok es la IA de X (antes Twitter), la red social de mensajes cortos. Viene dentro de X y también tiene su propia app. Busca en internet y en las publicaciones de X en tiempo real; en la cuenta gratis tiene límites de uso.\n\nRecuerda: lo que le escribes a la IA se llama **prompt**. Aquí le decimos **mensaje** o **petición**: es lo mismo.",
               "flow": [
                 {
                   "tag": "01 · QUÉ PASÓ",
@@ -1043,7 +1043,7 @@
                 "Encuentra la frase sin fuente.",
                 "Une cada duda con su pregunta.",
                 "Completa tu regla.",
-                "Arma tu prompt.",
+                "Arma tu mensaje.",
                 "Supera el desafío con Nia."
               ],
               "id": "grok-m1-s1"
@@ -1273,7 +1273,7 @@
             },
             {
               "type": "builder",
-              "title": "Arma tu prompt",
+              "title": "Arma tu mensaje",
               "instruction": "Tu situación: ves en X que hubo un sismo cerca de tu ciudad y quieres saber qué pasó de verdad.",
               "sentence": "¿___? ___. ___.",
               "groups": [
@@ -1341,12 +1341,12 @@
                 ],
                 "complete": [
                   "¡Lo hiciste increíble!",
-                  "Tu prompt es claro, completo y bien armado. Así Grok entiende exactamente lo que necesitas.",
+                  "Tu mensaje es claro, completo y bien armado. Así Grok entiende exactamente lo que necesitas.",
                   "Mira abajo un ejemplo de lo que podrías recibir."
                 ],
                 "almost": [
                   "¡Vamos por muy buen camino!",
-                  "Tu prompt ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
+                  "Tu mensaje ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
                   "¡Dale tu toque y vuelve a intentarlo!"
                 ],
                 "start": [
@@ -1356,10 +1356,10 @@
                 "team": [
                   "¡Vamos a construirlo en equipo!",
                   "Ya diste el primer paso: tener una idea. Ahora vamos a ordenarla para que Grok la entienda. ¿Qué quieres saber?, ¿desde cuándo? y ¿de qué fuentes?",
-                  "Responde esas preguntas en tu prompt y lo armamos juntos."
+                  "Responde esas preguntas en tu mensaje y lo armamos juntos."
                 ]
               },
-              "placeholder": "Escribe tu prompt aquí…",
+              "placeholder": "Escribe tu mensaje aquí…",
               "minWords": 6,
               "answer": {
                 "tool": "Grok",
@@ -2351,7 +2351,7 @@
                 "Encuentra lo que no prueba nada.",
                 "Une cada señal con qué hacer.",
                 "Completa tu regla.",
-                "Arma tu prompt.",
+                "Arma tu mensaje.",
                 "Supera el desafío con Nia."
               ],
               "id": "grok-m2-s1"
@@ -2560,7 +2560,7 @@
             },
             {
               "type": "builder",
-              "title": "Arma tu prompt",
+              "title": "Arma tu mensaje",
               "instruction": "Tu situación: te llega una foto de una inundación «en tu barrio, hoy», sin fecha ni autor.",
               "sentence": "___ [foto]. Dime ___. ___.",
               "groups": [
@@ -2628,12 +2628,12 @@
                 ],
                 "complete": [
                   "¡Lo hiciste increíble!",
-                  "Tu prompt es claro, completo y bien armado. Así Grok entiende exactamente lo que necesitas.",
+                  "Tu mensaje es claro, completo y bien armado. Así Grok entiende exactamente lo que necesitas.",
                   "Mira abajo un ejemplo de lo que podrías recibir."
                 ],
                 "almost": [
                   "¡Vamos por muy buen camino!",
-                  "Tu prompt ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
+                  "Tu mensaje ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
                   "¡Dale tu toque y vuelve a intentarlo!"
                 ],
                 "start": [
@@ -2643,10 +2643,10 @@
                 "team": [
                   "¡Vamos a construirlo en equipo!",
                   "Ya diste el primer paso: tener una idea. Ahora vamos a ordenarla para que Grok la entienda. ¿Qué te llegó?, ¿quién lo dijo primero? y ¿lo confirma una fuente oficial?",
-                  "Responde esas preguntas en tu prompt y lo armamos juntos."
+                  "Responde esas preguntas en tu mensaje y lo armamos juntos."
                 ]
               },
-              "placeholder": "Escribe tu prompt aquí…",
+              "placeholder": "Escribe tu mensaje aquí…",
               "minWords": 6,
               "answer": {
                 "tool": "Grok",
@@ -3636,7 +3636,7 @@
                 "Encuentra la conclusión apresurada.",
                 "Une cada caso con qué haces.",
                 "Completa tu regla.",
-                "Arma tu prompt.",
+                "Arma tu mensaje.",
                 "Supera el desafío con Nia."
               ],
               "id": "grok-m3-s1"
@@ -3844,7 +3844,7 @@
             },
             {
               "type": "builder",
-              "title": "Arma tu prompt",
+              "title": "Arma tu mensaje",
               "instruction": "Tu situación: quieres inscribirte en un gimnasio y te importa sobre todo que no esté lleno por las noches.",
               "sentence": "Resume ___. ___. ___.",
               "groups": [
@@ -3912,12 +3912,12 @@
                 ],
                 "complete": [
                   "¡Lo hiciste increíble!",
-                  "Tu prompt es claro, completo y bien armado. Así Grok entiende exactamente lo que necesitas.",
+                  "Tu mensaje es claro, completo y bien armado. Así Grok entiende exactamente lo que necesitas.",
                   "Mira abajo un ejemplo de lo que podrías recibir."
                 ],
                 "almost": [
                   "¡Vamos por muy buen camino!",
-                  "Tu prompt ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
+                  "Tu mensaje ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
                   "¡Dale tu toque y vuelve a intentarlo!"
                 ],
                 "start": [
@@ -3927,10 +3927,10 @@
                 "team": [
                   "¡Vamos a construirlo en equipo!",
                   "Ya diste el primer paso: tener una idea. Ahora vamos a ordenarla para que Grok la entienda. ¿Qué piensas comprar?, ¿qué te importa? y ¿le pides lo que se repite?",
-                  "Responde esas preguntas en tu prompt y lo armamos juntos."
+                  "Responde esas preguntas en tu mensaje y lo armamos juntos."
                 ]
               },
-              "placeholder": "Escribe tu prompt aquí…",
+              "placeholder": "Escribe tu mensaje aquí…",
               "minWords": 8,
               "answer": {
                 "tool": "Grok",
@@ -4911,7 +4911,7 @@
                 "Decide qué te sirve.",
                 "Une cada ensayo con su papel.",
                 "Completa tu regla.",
-                "Arma tu prompt.",
+                "Arma tu mensaje.",
                 "Supera el desafío con Nia."
               ],
               "id": "grok-m4-s1"
@@ -5116,7 +5116,7 @@
             },
             {
               "type": "builder",
-              "title": "Arma tu prompt",
+              "title": "Arma tu mensaje",
               "instruction": "Tu situación: tienes que reclamar en tu banco un cobro que no reconoces, y te cuesta hablar por teléfono.",
               "sentence": "Haz de ___. ___. ___.",
               "groups": [
@@ -5184,12 +5184,12 @@
                 ],
                 "complete": [
                   "¡Lo hiciste increíble!",
-                  "Tu prompt es claro, completo y bien armado. Así Grok entiende exactamente lo que necesitas.",
+                  "Tu mensaje es claro, completo y bien armado. Así Grok entiende exactamente lo que necesitas.",
                   "Mira abajo un ejemplo de lo que podrías recibir."
                 ],
                 "almost": [
                   "¡Vamos por muy buen camino!",
-                  "Tu prompt ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
+                  "Tu mensaje ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
                   "¡Dale tu toque y vuelve a intentarlo!"
                 ],
                 "start": [
@@ -5199,10 +5199,10 @@
                 "team": [
                   "¡Vamos a construirlo en equipo!",
                   "Ya diste el primer paso: tener una idea. Ahora vamos a ordenarla para que Grok la entienda. ¿Qué papel le das?, ¿cuál es tu situación? y ¿le pides que te corrija al final?",
-                  "Responde esas preguntas en tu prompt y lo armamos juntos."
+                  "Responde esas preguntas en tu mensaje y lo armamos juntos."
                 ]
               },
-              "placeholder": "Escribe tu prompt aquí…",
+              "placeholder": "Escribe tu mensaje aquí…",
               "minWords": 8,
               "answer": {
                 "tool": "Grok",
@@ -6202,7 +6202,7 @@
                 "Encuentra la suposición.",
                 "Une cada post con su pregunta.",
                 "Completa tu regla.",
-                "Arma tu prompt.",
+                "Arma tu mensaje.",
                 "Supera el desafío con Nia."
               ],
               "id": "grok-m5-s1"
@@ -6415,7 +6415,7 @@
             },
             {
               "type": "builder",
-              "title": "Arma tu prompt",
+              "title": "Arma tu mensaje",
               "instruction": "Tu situación: ves un video corto donde alguien de tu ciudad le grita a quien atiende en un restaurante, y la gente está furiosa.",
               "sentence": "___. ___. ___.",
               "groups": [
@@ -6483,12 +6483,12 @@
                 ],
                 "complete": [
                   "¡Lo hiciste increíble!",
-                  "Tu prompt es claro, completo y bien armado. Así Grok entiende exactamente lo que necesitas.",
+                  "Tu mensaje es claro, completo y bien armado. Así Grok entiende exactamente lo que necesitas.",
                   "Mira abajo un ejemplo de lo que podrías recibir."
                 ],
                 "almost": [
                   "¡Vamos por muy buen camino!",
-                  "Tu prompt ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
+                  "Tu mensaje ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
                   "¡Dale tu toque y vuelve a intentarlo!"
                 ],
                 "start": [
@@ -6498,10 +6498,10 @@
                 "team": [
                   "¡Vamos a construirlo en equipo!",
                   "Ya diste el primer paso: tener una idea. Ahora vamos a ordenarla para que Grok la entienda. ¿Qué viste?, ¿qué contexto te falta? y ¿quién lo dijo?",
-                  "Responde esas preguntas en tu prompt y lo armamos juntos."
+                  "Responde esas preguntas en tu mensaje y lo armamos juntos."
                 ]
               },
-              "placeholder": "Escribe tu prompt aquí…",
+              "placeholder": "Escribe tu mensaje aquí…",
               "minWords": 8,
               "answer": {
                 "tool": "Grok",
@@ -7468,7 +7468,7 @@
                 "Decide qué tendencias te sirven.",
                 "Une cada paso con su pedido.",
                 "Completa tu regla.",
-                "Arma tu prompt.",
+                "Arma tu mensaje.",
                 "Supera el desafío con Nia."
               ],
               "id": "grok-m6-s1",
@@ -7660,7 +7660,7 @@
             },
             {
               "type": "builder",
-              "title": "Arma tu prompt",
+              "title": "Arma tu mensaje",
               "instruction": "Tu situación: tejes desde joven y tus nietos te muestran la tendencia «lo que aprendí con los años».",
               "sentence": "___. ___. ___.",
               "groups": [
@@ -7728,12 +7728,12 @@
                 ],
                 "complete": [
                   "¡Lo hiciste increíble!",
-                  "Tu prompt es claro, completo y bien armado. Así Grok entiende exactamente lo que necesitas.",
+                  "Tu mensaje es claro, completo y bien armado. Así Grok entiende exactamente lo que necesitas.",
                   "Mira abajo un ejemplo de lo que podrías recibir."
                 ],
                 "almost": [
                   "¡Vamos por muy buen camino!",
-                  "Tu prompt ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
+                  "Tu mensaje ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
                   "¡Dale tu toque y vuelve a intentarlo!"
                 ],
                 "start": [
@@ -7743,10 +7743,10 @@
                 "team": [
                   "¡Vamos a construirlo en equipo!",
                   "Ya diste el primer paso: tener una idea. Ahora vamos a ordenarla para que Grok la entienda. ¿Qué tendencia?, ¿encaja contigo? y ¿con qué tono la quieres?",
-                  "Responde esas preguntas en tu prompt y lo armamos juntos."
+                  "Responde esas preguntas en tu mensaje y lo armamos juntos."
                 ]
               },
-              "placeholder": "Escribe tu prompt aquí…",
+              "placeholder": "Escribe tu mensaje aquí…",
               "minWords": 8,
               "answer": {
                 "tool": "Grok",

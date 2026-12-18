@@ -1054,7 +1054,7 @@
             {
               "type": "text",
               "title": "Decide con números",
-              "content": "¿Te alcanza el dinero este mes? ¿Compras de contado o a cuotas? Hoy aprendes a **decidir con números** usando la IA: darle tus cifras, pedirle que piense y no creerle un número sin revisarlo.\n\nEn ChatGPT, para lo que tiene varios pasos, eliges que **piense más** antes de responder (el botón de pensar o «Think»).",
+              "content": "¿Te alcanza el dinero este mes? ¿Compras de contado o a cuotas? Hoy aprendes a **decidir con números** usando la IA: darle tus cifras, pedirle que piense y no creerle un número sin revisarlo.\n\nEn ChatGPT, para lo que tiene varios pasos, eliges que **piense más** antes de responder (el botón de pensar o «Think»).\n\nRecuerda: lo que le escribes a la IA se llama **prompt**. Aquí le decimos **mensaje** o **petición**: es lo mismo.",
               "flow": [
                 {
                   "tag": "01 · TUS CIFRAS",
@@ -1084,7 +1084,7 @@
                 "Decide en tus casos.",
                 "Encuentra el error.",
                 "Une lo que ves con lo que haces.",
-                "Arma tu prompt.",
+                "Arma tu mensaje.",
                 "Supera el desafío con Nia."
               ],
               "id": "chatgpt-m1-s1"
@@ -1182,7 +1182,7 @@
             {
               "type": "quiz",
               "title": "Las cuentas del viaje",
-              "question": "Vuelves de un viaje con dos amistades. Tú pagaste el hotel, Sara la gasolina y Leo las comidas. ¿Qué prompt te deja saber, sin dudas, quién le debe a quién?",
+              "question": "Vuelves de un viaje con dos amistades. Tú pagaste el hotel, Sara la gasolina y Leo las comidas. ¿Qué mensaje te deja saber, sin dudas, quién le debe a quién?",
               "options": [
                 "«Hotel $600.000, gasolina $180.000 y comidas $270.000. Somos 3 en total. Divide el total entre todos y muéstrame la cuenta.»",
                 "«Somos 3 y en el viaje gastamos $1.050.000 en total. ¿Quién le debe a quién? Muestra el cálculo.»",
@@ -1336,7 +1336,7 @@
             },
             {
               "type": "builder",
-              "title": "Arma tu prompt",
+              "title": "Arma tu mensaje",
               "instruction": "Elige la decisión que más se parezca a la tuya.",
               "sentence": "___. ___. ___.",
               "groups": [
@@ -1379,7 +1379,7 @@
               "type": "challenge",
               "title": "Desafío: tu decisión de esta semana",
               "chip": "Desafío",
-              "niaIntro": "¿Qué decisión con números tienes cerca? Escribe el prompt con tus cifras y pide que te muestre cómo llega a la respuesta.",
+              "niaIntro": "¿Qué decisión con números tienes cerca? Escribe el mensaje con tus cifras y pide que te muestre cómo llega a la respuesta.",
               "checks": [
                 {
                   "label": "Tus cifras",
@@ -1405,12 +1405,12 @@
                 ],
                 "complete": [
                   "¡Lo hiciste increíble!",
-                  "Tu prompt es claro, completo y bien armado. Así ChatGPT entiende exactamente lo que necesitas.",
+                  "Tu mensaje es claro, completo y bien armado. Así ChatGPT entiende exactamente lo que necesitas.",
                   "Mira abajo un ejemplo de lo que podrías recibir."
                 ],
                 "almost": [
                   "¡Vamos por muy buen camino!",
-                  "Tu prompt ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
+                  "Tu mensaje ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
                   "¡Dale tu toque y vuelve a intentarlo!"
                 ],
                 "start": [
@@ -1420,10 +1420,10 @@
                 "team": [
                   "¡Vamos a construirlo en equipo!",
                   "Ya diste el primer paso: tener una idea. Ahora vamos a ordenarla para que ChatGPT la entienda. ¿Qué quieres decidir?, ¿qué cifras tienes? y ¿le pides que te muestre el cálculo?",
-                  "Responde esas preguntas en tu prompt y lo armamos juntos."
+                  "Responde esas preguntas en tu mensaje y lo armamos juntos."
                 ]
               },
-              "placeholder": "Escribe tu prompt aquí…",
+              "placeholder": "Escribe tu mensaje aquí…",
               "minWords": 6,
               "answer": {
                 "tool": "ChatGPT",
@@ -2464,7 +2464,7 @@
                 "Decide buscar o investigar.",
                 "Encuentra la frase dudosa.",
                 "Une cada fuente con su confianza.",
-                "Arma tu prompt.",
+                "Arma tu mensaje.",
                 "Supera el desafío con Nia."
               ],
               "id": "chatgpt-m2-s1"
@@ -2701,7 +2701,7 @@
             },
             {
               "type": "builder",
-              "title": "Arma tu prompt",
+              "title": "Arma tu mensaje",
               "instruction": "Elige lo que te sirva a ti.",
               "sentence": "Busca ___ en ___ y ___.",
               "groups": [
@@ -2744,7 +2744,7 @@
               "type": "challenge",
               "title": "Desafío: algo que necesitas saber",
               "chip": "Desafío",
-              "niaIntro": "Piensa en algo actual que necesites saber (un trámite, un precio, un horario). Escribe el prompt para que la IA lo busque y te dé las fuentes.",
+              "niaIntro": "Piensa en algo actual que necesites saber (un trámite, un precio, un horario). Escribe el mensaje para que la IA lo busque y te dé las fuentes.",
               "checks": [
                 {
                   "label": "Que busque",
@@ -2770,12 +2770,12 @@
                 ],
                 "complete": [
                   "¡Lo hiciste increíble!",
-                  "Tu prompt es claro, completo y bien armado. Así ChatGPT entiende exactamente lo que necesitas.",
+                  "Tu mensaje es claro, completo y bien armado. Así ChatGPT entiende exactamente lo que necesitas.",
                   "Mira abajo un ejemplo de lo que podrías recibir."
                 ],
                 "almost": [
                   "¡Vamos por muy buen camino!",
-                  "Tu prompt ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
+                  "Tu mensaje ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
                   "¡Dale tu toque y vuelve a intentarlo!"
                 ],
                 "start": [
@@ -2785,10 +2785,10 @@
                 "team": [
                   "¡Vamos a construirlo en equipo!",
                   "Ya diste el primer paso: tener una idea. Ahora vamos a ordenarla para que ChatGPT la entienda. ¿Qué necesitas saber?, ¿de dónde (ciudad, fuentes oficiales)? y ¿le pides los enlaces?",
-                  "Responde esas preguntas en tu prompt y lo armamos juntos."
+                  "Responde esas preguntas en tu mensaje y lo armamos juntos."
                 ]
               },
-              "placeholder": "Escribe tu prompt aquí…",
+              "placeholder": "Escribe tu mensaje aquí…",
               "minWords": 4,
               "answer": {
                 "tool": "ChatGPT",
@@ -3801,7 +3801,7 @@
                 "Mira un Proyecto en acción.",
                 "Decide dónde va cada cosa.",
                 "Une cada situación con tu jugada.",
-                "Arma tu prompt.",
+                "Arma tu mensaje.",
                 "Supera el desafío con Nia."
               ],
               "id": "chatgpt-m3-s1"
@@ -4025,7 +4025,7 @@
             },
             {
               "type": "builder",
-              "title": "Arma tu prompt",
+              "title": "Arma tu mensaje",
               "instruction": "Elige lo que más se parezca a ti.",
               "sentence": "Recuerda que ___ y que ___. De ahora en adelante, ___.",
               "groups": [
@@ -4094,12 +4094,12 @@
                 ],
                 "complete": [
                   "¡Lo hiciste increíble!",
-                  "Tu prompt es claro, completo y bien armado. Así ChatGPT entiende exactamente lo que necesitas.",
+                  "Tu mensaje es claro, completo y bien armado. Así ChatGPT entiende exactamente lo que necesitas.",
                   "Mira abajo un ejemplo de lo que podrías recibir."
                 ],
                 "almost": [
                   "¡Vamos por muy buen camino!",
-                  "Tu prompt ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
+                  "Tu mensaje ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
                   "¡Dale tu toque y vuelve a intentarlo!"
                 ],
                 "start": [
@@ -4109,10 +4109,10 @@
                 "team": [
                   "¡Vamos a construirlo en equipo!",
                   "Ya diste el primer paso: tener una idea. Ahora vamos a ordenarla para que ChatGPT la entienda. ¿Quién eres?, ¿cómo prefieres las respuestas? y ¿le pides que lo recuerde?",
-                  "Responde esas preguntas en tu prompt y lo armamos juntos."
+                  "Responde esas preguntas en tu mensaje y lo armamos juntos."
                 ]
               },
-              "placeholder": "Escribe tu prompt aquí…",
+              "placeholder": "Escribe tu mensaje aquí…",
               "minWords": 4,
               "answer": {
                 "tool": "ChatGPT",
@@ -5149,7 +5149,7 @@
                 "Mira tu foto editada.",
                 "Decide qué se mantiene.",
                 "Une cada pedido con su truco.",
-                "Arma tu prompt.",
+                "Arma tu mensaje.",
                 "Supera el desafío con Nia."
               ],
               "id": "chatgpt-m4-s1"
@@ -5385,7 +5385,7 @@
             },
             {
               "type": "builder",
-              "title": "Arma tu prompt",
+              "title": "Arma tu mensaje",
               "instruction": "Elige lo que harías con una foto tuya.",
               "sentence": "[Tu foto] ___. ___. ___.",
               "groups": [
@@ -5428,7 +5428,7 @@
               "type": "challenge",
               "title": "Desafío: edita una foto tuya",
               "chip": "Desafío",
-              "niaIntro": "Piensa en una foto tuya que quieras mejorar. Escribe el prompt: qué cambia y qué se mantiene igual.",
+              "niaIntro": "Piensa en una foto tuya que quieras mejorar. Escribe el mensaje: qué cambia y qué se mantiene igual.",
               "checks": [
                 {
                   "label": "Qué cambia",
@@ -5454,12 +5454,12 @@
                 ],
                 "complete": [
                   "¡Lo hiciste increíble!",
-                  "Tu prompt es claro, completo y bien armado. Así ChatGPT entiende exactamente lo que necesitas.",
+                  "Tu mensaje es claro, completo y bien armado. Así ChatGPT entiende exactamente lo que necesitas.",
                   "Mira abajo un ejemplo de lo que podrías recibir."
                 ],
                 "almost": [
                   "¡Vamos por muy buen camino!",
-                  "Tu prompt ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
+                  "Tu mensaje ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
                   "¡Dale tu toque y vuelve a intentarlo!"
                 ],
                 "start": [
@@ -5469,10 +5469,10 @@
                 "team": [
                   "¡Vamos a construirlo en equipo!",
                   "Ya diste el primer paso: tener una idea. Ahora vamos a ordenarla para que ChatGPT la entienda. ¿Qué foto es?, ¿qué quieres cambiar? y ¿qué debe quedar igual?",
-                  "Responde esas preguntas en tu prompt y lo armamos juntos."
+                  "Responde esas preguntas en tu mensaje y lo armamos juntos."
                 ]
               },
-              "placeholder": "Escribe tu prompt aquí…",
+              "placeholder": "Escribe tu mensaje aquí…",
               "minWords": 4,
               "answer": {
                 "tool": "ChatGPT",
@@ -6501,7 +6501,7 @@
                 "Mira la diferencia.",
                 "Decide qué ayuda a tu voz.",
                 "Une cada necesidad con su pedido.",
-                "Arma tu prompt.",
+                "Arma tu mensaje.",
                 "Supera el desafío con Nia."
               ],
               "id": "chatgpt-m5-s1"
@@ -6724,7 +6724,7 @@
             },
             {
               "type": "builder",
-              "title": "Arma tu prompt",
+              "title": "Arma tu mensaje",
               "instruction": "Elige lo que más se parezca a lo tuyo.",
               "sentence": "Tengo ___. Así escribo yo: [pega 2 textos tuyos]. Hazme ___ con ese estilo. Le hablo a ___. Incluye ___.",
               "groups": [
@@ -6776,7 +6776,7 @@
               "type": "challenge",
               "title": "Desafío: tu semana en redes",
               "chip": "Desafío",
-              "niaIntro": "Escribe el prompt para el contenido de tu semana: tu proyecto, qué publicaciones quieres y cómo suena tu voz (o pega un texto tuyo).",
+              "niaIntro": "Escribe el mensaje para el contenido de tu semana: tu proyecto, qué publicaciones quieres y cómo suena tu voz (o pega un texto tuyo).",
               "checks": [
                 {
                   "label": "Redes y formato",
@@ -6802,12 +6802,12 @@
                 ],
                 "complete": [
                   "¡Lo hiciste increíble!",
-                  "Tu prompt es claro, completo y bien armado. Así ChatGPT entiende exactamente lo que necesitas.",
+                  "Tu mensaje es claro, completo y bien armado. Así ChatGPT entiende exactamente lo que necesitas.",
                   "Mira abajo un ejemplo de lo que podrías recibir."
                 ],
                 "almost": [
                   "¡Vamos por muy buen camino!",
-                  "Tu prompt ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
+                  "Tu mensaje ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
                   "¡Dale tu toque y vuelve a intentarlo!"
                 ],
                 "start": [
@@ -6817,10 +6817,10 @@
                 "team": [
                   "¡Vamos a construirlo en equipo!",
                   "Ya diste el primer paso: tener una idea. Ahora vamos a ordenarla para que ChatGPT la entienda. ¿Qué proyecto tienes?, ¿qué publicaciones quieres? y ¿cómo suena tu voz?",
-                  "Responde esas preguntas en tu prompt y lo armamos juntos."
+                  "Responde esas preguntas en tu mensaje y lo armamos juntos."
                 ]
               },
-              "placeholder": "Escribe tu prompt aquí…",
+              "placeholder": "Escribe tu mensaje aquí…",
               "minWords": 4,
               "answer": {
                 "tool": "ChatGPT",
@@ -7814,7 +7814,7 @@
                 "Decide qué pedido es concreto.",
                 "Encuentra lo que cambió sin permiso.",
                 "Une cada problema con su pedido.",
-                "Arma tu prompt.",
+                "Arma tu mensaje.",
                 "Supera el desafío con Nia."
               ],
               "id": "chatgpt-m6-s1"
@@ -8027,7 +8027,7 @@
             },
             {
               "type": "builder",
-              "title": "Arma tu prompt",
+              "title": "Arma tu mensaje",
               "instruction": "Elige el texto que más se parezca al tuyo.",
               "sentence": "Mejora ___: ___. No cambies ___.",
               "groups": [
@@ -8096,12 +8096,12 @@
                 ],
                 "complete": [
                   "¡Lo hiciste increíble!",
-                  "Tu prompt es claro, completo y bien armado. Así ChatGPT entiende exactamente lo que necesitas.",
+                  "Tu mensaje es claro, completo y bien armado. Así ChatGPT entiende exactamente lo que necesitas.",
                   "Mira abajo un ejemplo de lo que podrías recibir."
                 ],
                 "almost": [
                   "¡Vamos por muy buen camino!",
-                  "Tu prompt ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
+                  "Tu mensaje ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
                   "¡Dale tu toque y vuelve a intentarlo!"
                 ],
                 "start": [
@@ -8111,10 +8111,10 @@
                 "team": [
                   "¡Vamos a construirlo en equipo!",
                   "Ya diste el primer paso: tener una idea. Ahora vamos a ordenarla para que ChatGPT la entienda. ¿Qué quieres mejorar?, ¿qué no debe tocar? y ¿pegaste tu texto?",
-                  "Responde esas preguntas en tu prompt y lo armamos juntos."
+                  "Responde esas preguntas en tu mensaje y lo armamos juntos."
                 ]
               },
-              "placeholder": "Escribe tu prompt aquí…",
+              "placeholder": "Escribe tu mensaje aquí…",
               "minWords": 8,
               "answer": {
                 "tool": "ChatGPT",
@@ -9124,7 +9124,7 @@
                 "Decide qué puede responder.",
                 "Encuentra el error.",
                 "Une lo que ves con lo que haces.",
-                "Arma tu prompt.",
+                "Arma tu mensaje.",
                 "Supera el desafío con Nia."
               ],
               "id": "chatgpt-m7-s1"
@@ -9345,7 +9345,7 @@
             },
             {
               "type": "builder",
-              "title": "Arma tu prompt",
+              "title": "Arma tu mensaje",
               "instruction": "Elige lo que te gustaría saber de tus datos.",
               "sentence": "[Tu archivo] ___ Hazme ___ y dime ___.",
               "groups": [
@@ -9388,7 +9388,7 @@
               "type": "challenge",
               "title": "Desafío: analiza tus datos",
               "chip": "Desafío",
-              "niaIntro": "Piensa en un archivo con datos tuyos (gastos, ventas, notas). Escribe el prompt para analizarlo: qué quieres saber y cómo quieres verlo.",
+              "niaIntro": "Piensa en un archivo con datos tuyos (gastos, ventas, notas). Escribe el mensaje para analizarlo: qué quieres saber y cómo quieres verlo.",
               "checks": [
                 {
                   "label": "Tu archivo o datos",
@@ -9414,12 +9414,12 @@
                 ],
                 "complete": [
                   "¡Lo hiciste increíble!",
-                  "Tu prompt es claro, completo y bien armado. Así ChatGPT entiende exactamente lo que necesitas.",
+                  "Tu mensaje es claro, completo y bien armado. Así ChatGPT entiende exactamente lo que necesitas.",
                   "Mira abajo un ejemplo de lo que podrías recibir."
                 ],
                 "almost": [
                   "¡Vamos por muy buen camino!",
-                  "Tu prompt ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
+                  "Tu mensaje ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
                   "¡Dale tu toque y vuelve a intentarlo!"
                 ],
                 "start": [
@@ -9429,10 +9429,10 @@
                 "team": [
                   "¡Vamos a construirlo en equipo!",
                   "Ya diste el primer paso: tener una idea. Ahora vamos a ordenarla para que ChatGPT la entienda. ¿Qué archivo es?, ¿qué quieres saber? y ¿cómo quieres verlo?",
-                  "Responde esas preguntas en tu prompt y lo armamos juntos."
+                  "Responde esas preguntas en tu mensaje y lo armamos juntos."
                 ]
               },
-              "placeholder": "Escribe tu prompt aquí…",
+              "placeholder": "Escribe tu mensaje aquí…",
               "minWords": 4,
               "answer": {
                 "tool": "ChatGPT",
@@ -10709,7 +10709,7 @@
               "type": "challenge",
               "title": "Desafío final: aprende algo tuyo",
               "chip": "Desafío",
-              "niaIntro": "El último desafío de la ruta. Escribe el prompt para que la IA te enseñe algo que quieras aprender: el tema, tu nivel y cómo quieres practicar.",
+              "niaIntro": "El último desafío de la ruta. Escribe el mensaje para que la IA te enseñe algo que quieras aprender: el tema, tu nivel y cómo quieres practicar.",
               "checks": [
                 {
                   "label": "Tu nivel",
@@ -10735,12 +10735,12 @@
                 ],
                 "complete": [
                   "¡Lo hiciste increíble!",
-                  "Tu prompt es claro, completo y bien armado. Así ChatGPT entiende exactamente lo que necesitas.",
+                  "Tu mensaje es claro, completo y bien armado. Así ChatGPT entiende exactamente lo que necesitas.",
                   "Mira abajo un ejemplo de lo que podrías recibir."
                 ],
                 "almost": [
                   "¡Vamos por muy buen camino!",
-                  "Tu prompt ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
+                  "Tu mensaje ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
                   "¡Dale tu toque y vuelve a intentarlo!"
                 ],
                 "start": [
@@ -10750,10 +10750,10 @@
                 "team": [
                   "¡Vamos a construirlo en equipo!",
                   "Ya diste el primer paso: tener una idea. Ahora vamos a ordenarla para que ChatGPT la entienda. ¿Qué quieres aprender?, ¿desde qué nivel? y ¿cómo quieres practicar?",
-                  "Responde esas preguntas en tu prompt y lo armamos juntos."
+                  "Responde esas preguntas en tu mensaje y lo armamos juntos."
                 ]
               },
-              "placeholder": "Escribe tu prompt aquí…",
+              "placeholder": "Escribe tu mensaje aquí…",
               "minWords": 8,
               "answer": {
                 "tool": "ChatGPT",

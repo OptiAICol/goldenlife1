@@ -1248,7 +1248,7 @@
             {
               "type": "text",
               "title": "Tu idea en una frase",
-              "content": "¿Alguna vez viste una presentación llena de diapositivas y saliste sin saber qué te pedían? Hoy aprendes a **explicar tu idea en una frase**: para quién es, qué propones y qué ganan con ella.\n\nGamma crea **presentaciones, documentos, páginas web y publicaciones para redes** a partir de lo que le cuentas. Cada pieza está hecha de **tarjetas**. La cuenta gratis trae una cantidad limitada de créditos.",
+              "content": "¿Alguna vez viste una presentación llena de diapositivas y saliste sin saber qué te pedían? Hoy aprendes a **explicar tu idea en una frase**: para quién es, qué propones y qué ganan con ella.\n\nGamma crea **presentaciones, documentos, páginas web y publicaciones para redes** a partir de lo que le cuentas. Cada pieza está hecha de **tarjetas**. La cuenta gratis trae una cantidad limitada de créditos.\n\nRecuerda: lo que le escribes a la IA se llama **prompt**. Aquí le decimos **mensaje** o **petición**: es lo mismo.",
               "level": "Descubrir",
               "objective": "Explicar una idea propia en una frase (para quién es, qué propones y qué ganan) y usarla para crear tu primera presentación.",
               "nia": "Si no puedes contar tu idea en una frase, la presentación tampoco podrá hacerlo.",
@@ -1262,7 +1262,7 @@
                 "Elige tu idea.",
                 "Decide qué idea es clara.",
                 "Completa tu regla.",
-                "Arma tu prompt.",
+                "Arma tu mensaje.",
                 "Supera el desafío con Nia."
               ],
               "deck": {
@@ -1622,7 +1622,7 @@
             },
             {
               "type": "builder",
-              "title": "Arma tu prompt",
+              "title": "Arma tu mensaje",
               "instruction": "Tu situación: quieres proponerle a tu familia un viaje de cuatro días en junio para descansar en familia.",
               "sentence": "Presentación para ___: propongo ___ para que ___.",
               "groups": [
@@ -1695,12 +1695,12 @@
                 ],
                 "complete": [
                   "¡Lo hiciste increíble!",
-                  "Tu prompt es claro, completo y bien armado. Así Gamma entiende exactamente lo que necesitas.",
+                  "Tu mensaje es claro, completo y bien armado. Así Gamma entiende exactamente lo que necesitas.",
                   "Mira abajo un ejemplo de lo que podrías recibir."
                 ],
                 "almost": [
                   "¡Vamos por muy buen camino!",
-                  "Tu prompt ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
+                  "Tu mensaje ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
                   "¡Dale tu toque y vuelve a intentarlo!"
                 ],
                 "start": [
@@ -1710,7 +1710,7 @@
                 "team": [
                   "¡Vamos a construirlo en equipo!",
                   "Ya diste el primer paso: tener una idea. Ahora vamos a ordenarla para que Gamma la entienda. Cuéntale tu idea: para quién es, qué propones y qué ganan con ella.",
-                  "Responde esas preguntas en tu prompt y lo armamos juntos."
+                  "Responde esas preguntas en tu mensaje y lo armamos juntos."
                 ]
               },
               "placeholder": "Escribe tu idea aquí…",
@@ -2824,7 +2824,7 @@
                 "Encuentra la tarjeta que sobra.",
                 "Decide qué va en el esquema.",
                 "Completa tu regla.",
-                "Arma tu prompt.",
+                "Arma tu mensaje.",
                 "Supera el desafío con Nia."
               ],
               "id": "gamma-m2-s1"
@@ -3080,7 +3080,7 @@
             },
             {
               "type": "builder",
-              "title": "Arma tu prompt",
+              "title": "Arma tu mensaje",
               "instruction": "Tu situación: propones en tu barrio una feria de intercambio de ropa.",
               "sentence": "Primero ___, después ___ y al final ___.",
               "groups": [
@@ -3153,12 +3153,12 @@
                 ],
                 "complete": [
                   "¡Lo hiciste increíble!",
-                  "Tu prompt es claro, completo y bien armado. Así Gamma entiende exactamente lo que necesitas.",
+                  "Tu mensaje es claro, completo y bien armado. Así Gamma entiende exactamente lo que necesitas.",
                   "Mira abajo un ejemplo de lo que podrías recibir."
                 ],
                 "almost": [
                   "¡Vamos por muy buen camino!",
-                  "Tu prompt ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
+                  "Tu mensaje ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
                   "¡Dale tu toque y vuelve a intentarlo!"
                 ],
                 "start": [
@@ -3168,7 +3168,7 @@
                 "team": [
                   "¡Vamos a construirlo en equipo!",
                   "Ya diste el primer paso: tener una idea. Ahora vamos a ordenarla para que Gamma la entienda. Escribe el orden de tus tarjetas: el problema, tu idea y el próximo paso que pides.",
-                  "Responde esas preguntas en tu prompt y lo armamos juntos."
+                  "Responde esas preguntas en tu mensaje y lo armamos juntos."
                 ]
               },
               "placeholder": "Escribe tu esquema aquí…",
@@ -4300,7 +4300,7 @@
                 "Encuentra la tarjeta que falla.",
                 "Une cada idea con su estilo.",
                 "Completa tu regla.",
-                "Arma tu prompt.",
+                "Arma tu mensaje.",
                 "Supera el desafío con Nia."
               ],
               "id": "gamma-m3-s1"
@@ -4601,7 +4601,7 @@
             },
             {
               "type": "builder",
-              "title": "Arma tu prompt",
+              "title": "Arma tu mensaje",
               "instruction": "Tu situación: tu presentación es para tu equipo de trabajo y la portada está llena de texto.",
               "sentence": "Usa un estilo ___. ___. En la portada, ___.",
               "groups": [
@@ -4674,12 +4674,12 @@
                 ],
                 "complete": [
                   "¡Lo hiciste increíble!",
-                  "Tu prompt es claro, completo y bien armado. Así Gamma entiende exactamente lo que necesitas.",
+                  "Tu mensaje es claro, completo y bien armado. Así Gamma entiende exactamente lo que necesitas.",
                   "Mira abajo un ejemplo de lo que podrías recibir."
                 ],
                 "almost": [
                   "¡Vamos por muy buen camino!",
-                  "Tu prompt ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
+                  "Tu mensaje ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
                   "¡Dale tu toque y vuelve a intentarlo!"
                 ],
                 "start": [
@@ -4689,7 +4689,7 @@
                 "team": [
                   "¡Vamos a construirlo en equipo!",
                   "Ya diste el primer paso: tener una idea. Ahora vamos a ordenarla para que Gamma la entienda. Pídele un estilo, una idea por tarjeta y las imágenes que acompañan tu mensaje.",
-                  "Responde esas preguntas en tu prompt y lo armamos juntos."
+                  "Responde esas preguntas en tu mensaje y lo armamos juntos."
                 ]
               },
               "placeholder": "Escribe tu pedido aquí…",
@@ -5709,7 +5709,7 @@
                 "Une cada situación con su formato.",
                 "Decide si es para Gamma o para Lovable.",
                 "Completa tu regla.",
-                "Arma tu prompt.",
+                "Arma tu mensaje.",
                 "Supera el desafío con Nia."
               ],
               "id": "gamma-m4-s1"
@@ -5957,7 +5957,7 @@
             },
             {
               "type": "builder",
-              "title": "Arma tu prompt",
+              "title": "Arma tu mensaje",
               "instruction": "Tu situación: quieres compartir tu propuesta de la feria de ropa en el grupo del barrio, para que la vean cuando puedan.",
               "sentence": "Convierte mi presentación en ___ para ___. ___.",
               "groups": [
@@ -6030,12 +6030,12 @@
                 ],
                 "complete": [
                   "¡Lo hiciste increíble!",
-                  "Tu prompt es claro, completo y bien armado. Así Gamma entiende exactamente lo que necesitas.",
+                  "Tu mensaje es claro, completo y bien armado. Así Gamma entiende exactamente lo que necesitas.",
                   "Mira abajo un ejemplo de lo que podrías recibir."
                 ],
                 "almost": [
                   "¡Vamos por muy buen camino!",
-                  "Tu prompt ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
+                  "Tu mensaje ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
                   "¡Dale tu toque y vuelve a intentarlo!"
                 ],
                 "start": [
@@ -6045,7 +6045,7 @@
                 "team": [
                   "¡Vamos a construirlo en equipo!",
                   "Ya diste el primer paso: tener una idea. Ahora vamos a ordenarla para que Gamma la entienda. Di qué formato quieres, para quién es y qué debe cambiar al adaptarla.",
-                  "Responde esas preguntas en tu prompt y lo armamos juntos."
+                  "Responde esas preguntas en tu mensaje y lo armamos juntos."
                 ]
               },
               "placeholder": "Escribe tu pedido aquí…",
@@ -7150,7 +7150,7 @@
                 "Decide qué te falta para presentar.",
                 "Une cada momento con su herramienta.",
                 "Completa tu regla.",
-                "Arma tu prompt.",
+                "Arma tu mensaje.",
                 "Supera el desafío final con Nia."
               ],
               "id": "gamma-m5-s1",
@@ -7423,7 +7423,7 @@
             },
             {
               "type": "builder",
-              "title": "Arma tu prompt",
+              "title": "Arma tu mensaje",
               "instruction": "Tu situación: mañana presentas tu propuesta a tu equipo y después enviarás el enlace.",
               "sentence": "Prepárame ___. Para la reunión, ___. Después, ___.",
               "groups": [
@@ -7506,12 +7506,12 @@
                 ],
                 "complete": [
                   "¡Lo hiciste increíble!",
-                  "Tu prompt es claro, completo y bien armado. Así Gamma entiende exactamente lo que necesitas.",
+                  "Tu mensaje es claro, completo y bien armado. Así Gamma entiende exactamente lo que necesitas.",
                   "Mira abajo un ejemplo de lo que podrías recibir."
                 ],
                 "almost": [
                   "¡Vamos por muy buen camino!",
-                  "Tu prompt ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
+                  "Tu mensaje ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
                   "¡Dale tu toque y vuelve a intentarlo!"
                 ],
                 "start": [
@@ -7521,7 +7521,7 @@
                 "team": [
                   "¡Vamos a construirlo en equipo!",
                   "Ya diste el primer paso: tener una idea. Ahora vamos a ordenarla para que Gamma la entienda. Escribe tu pedido completo: para quién, qué propones, el orden, el estilo y cómo la vas a compartir.",
-                  "Responde esas preguntas en tu prompt y lo armamos juntos."
+                  "Responde esas preguntas en tu mensaje y lo armamos juntos."
                 ]
               },
               "placeholder": "Escribe tu pedido aquí…",

@@ -986,7 +986,7 @@
             {
               "type": "text",
               "title": "Mira cómo piensa",
-              "content": "¿Te ha pasado que la IA te da una respuesta muy segura… y está mal? Hoy aprendes a **revisar el razonamiento, no solo la respuesta**: pedirle que piense paso a paso, leer sus pasos y encontrar el que falla.\n\nEn DeepSeek, el botón **DeepThink** hace que piense antes de responder y te deja ver su razonamiento. La app es gratis.",
+              "content": "¿Te ha pasado que la IA te da una respuesta muy segura… y está mal? Hoy aprendes a **revisar el razonamiento, no solo la respuesta**: pedirle que piense paso a paso, leer sus pasos y encontrar el que falla.\n\nEn DeepSeek, el botón **DeepThink** hace que piense antes de responder y te deja ver su razonamiento. La app es gratis.\n\nRecuerda: lo que le escribes a la IA se llama **prompt**. Aquí le decimos **mensaje** o **petición**: es lo mismo.",
               "flow": [
                 {
                   "tag": "01 · QUE PIENSE",
@@ -1017,7 +1017,7 @@
                 "Encuentra el paso que falla.",
                 "Une cada caso con qué haces.",
                 "Completa tu regla.",
-                "Arma tu prompt.",
+                "Arma tu mensaje.",
                 "Supera el desafío con Nia."
               ],
               "id": "deepseek-m1-s1"
@@ -1234,7 +1234,7 @@
             },
             {
               "type": "builder",
-              "title": "Arma tu prompt",
+              "title": "Arma tu mensaje",
               "instruction": "Tu situación: quieres saber qué te sale más barato, un gimnasio de $90.000 al mes o uno de $950.000 al año.",
               "sentence": "[___] ¿___? ___.",
               "groups": [
@@ -1302,12 +1302,12 @@
                 ],
                 "complete": [
                   "¡Lo hiciste increíble!",
-                  "Tu prompt es claro, completo y bien armado. Así DeepSeek entiende exactamente lo que necesitas.",
+                  "Tu mensaje es claro, completo y bien armado. Así DeepSeek entiende exactamente lo que necesitas.",
                   "Mira abajo un ejemplo de lo que podrías recibir."
                 ],
                 "almost": [
                   "¡Vamos por muy buen camino!",
-                  "Tu prompt ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
+                  "Tu mensaje ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
                   "¡Dale tu toque y vuelve a intentarlo!"
                 ],
                 "start": [
@@ -1317,10 +1317,10 @@
                 "team": [
                   "¡Vamos a construirlo en equipo!",
                   "Ya diste el primer paso: tener una idea. Ahora vamos a ordenarla para que DeepSeek la entienda. ¿Qué quieres decidir?, ¿qué cifras tienes? y ¿le pides los pasos?",
-                  "Responde esas preguntas en tu prompt y lo armamos juntos."
+                  "Responde esas preguntas en tu mensaje y lo armamos juntos."
                 ]
               },
-              "placeholder": "Escribe tu prompt aquí…",
+              "placeholder": "Escribe tu mensaje aquí…",
               "minWords": 8,
               "answer": {
                 "tool": "DeepSeek",
@@ -2318,7 +2318,7 @@
                 "Encuentra el error.",
                 "Une cada traba con su pedido.",
                 "Completa tu regla.",
-                "Arma tu prompt.",
+                "Arma tu mensaje.",
                 "Supera el desafío con Nia."
               ],
               "id": "deepseek-m2-s1"
@@ -2530,7 +2530,7 @@
             },
             {
               "type": "builder",
-              "title": "Arma tu prompt",
+              "title": "Arma tu mensaje",
               "instruction": "Tu situación: tienes que ayudar a alguien de tu casa con porcentajes y no recuerdas cómo se sacan.",
               "sentence": "___. ___. ___.",
               "groups": [
@@ -2598,12 +2598,12 @@
                 ],
                 "complete": [
                   "¡Lo hiciste increíble!",
-                  "Tu prompt es claro, completo y bien armado. Así DeepSeek entiende exactamente lo que necesitas.",
+                  "Tu mensaje es claro, completo y bien armado. Así DeepSeek entiende exactamente lo que necesitas.",
                   "Mira abajo un ejemplo de lo que podrías recibir."
                 ],
                 "almost": [
                   "¡Vamos por muy buen camino!",
-                  "Tu prompt ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
+                  "Tu mensaje ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
                   "¡Dale tu toque y vuelve a intentarlo!"
                 ],
                 "start": [
@@ -2613,10 +2613,10 @@
                 "team": [
                   "¡Vamos a construirlo en equipo!",
                   "Ya diste el primer paso: tener una idea. Ahora vamos a ordenarla para que DeepSeek la entienda. ¿Qué quieres entender?, ¿con qué ejemplo? y ¿cómo quieres practicar?",
-                  "Responde esas preguntas en tu prompt y lo armamos juntos."
+                  "Responde esas preguntas en tu mensaje y lo armamos juntos."
                 ]
               },
-              "placeholder": "Escribe tu prompt aquí…",
+              "placeholder": "Escribe tu mensaje aquí…",
               "minWords": 8,
               "answer": {
                 "tool": "DeepSeek",
@@ -3614,7 +3614,7 @@
                 "Encuentra la regla rota.",
                 "Une cada deseo con su regla.",
                 "Completa tu regla.",
-                "Arma tu prompt.",
+                "Arma tu mensaje.",
                 "Supera el desafío con Nia."
               ],
               "id": "deepseek-m3-s1"
@@ -3826,7 +3826,7 @@
             },
             {
               "type": "builder",
-              "title": "Arma tu prompt",
+              "title": "Arma tu mensaje",
               "instruction": "Tu situación: tú y dos personas más se turnan para recoger a alguien de tu familia de lunes a viernes, y nadie puede dos días seguidos.",
               "sentence": "[DeepThink] ___. ___. ___.",
               "groups": [
@@ -3894,12 +3894,12 @@
                 ],
                 "complete": [
                   "¡Lo hiciste increíble!",
-                  "Tu prompt es claro, completo y bien armado. Así DeepSeek entiende exactamente lo que necesitas.",
+                  "Tu mensaje es claro, completo y bien armado. Así DeepSeek entiende exactamente lo que necesitas.",
                   "Mira abajo un ejemplo de lo que podrías recibir."
                 ],
                 "almost": [
                   "¡Vamos por muy buen camino!",
-                  "Tu prompt ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
+                  "Tu mensaje ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
                   "¡Dale tu toque y vuelve a intentarlo!"
                 ],
                 "start": [
@@ -3909,10 +3909,10 @@
                 "team": [
                   "¡Vamos a construirlo en equipo!",
                   "Ya diste el primer paso: tener una idea. Ahora vamos a ordenarla para que DeepSeek la entienda. ¿Qué repartes?, ¿entre quiénes? y ¿qué reglas debe cumplir?",
-                  "Responde esas preguntas en tu prompt y lo armamos juntos."
+                  "Responde esas preguntas en tu mensaje y lo armamos juntos."
                 ]
               },
-              "placeholder": "Escribe tu prompt aquí…",
+              "placeholder": "Escribe tu mensaje aquí…",
               "minWords": 10,
               "answer": {
                 "tool": "DeepSeek",
@@ -4944,7 +4944,7 @@
                 "Encuentra dónde te quiere engañar.",
                 "Une cada documento con su truco.",
                 "Completa tu regla.",
-                "Arma tu prompt.",
+                "Arma tu mensaje.",
                 "Supera el desafío con Nia."
               ],
               "id": "deepseek-m4-s1"
@@ -5173,7 +5173,7 @@
             },
             {
               "type": "builder",
-              "title": "Arma tu prompt",
+              "title": "Arma tu mensaje",
               "instruction": "Tu situación: tienes el manual de 200 páginas de tu lavadora y quieres saber qué significa un código de error.",
               "sentence": "[___] ¿___? ___.",
               "groups": [
@@ -5241,12 +5241,12 @@
                 ],
                 "complete": [
                   "¡Lo hiciste increíble!",
-                  "Tu prompt es claro, completo y bien armado. Así DeepSeek entiende exactamente lo que necesitas.",
+                  "Tu mensaje es claro, completo y bien armado. Así DeepSeek entiende exactamente lo que necesitas.",
                   "Mira abajo un ejemplo de lo que podrías recibir."
                 ],
                 "almost": [
                   "¡Vamos por muy buen camino!",
-                  "Tu prompt ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
+                  "Tu mensaje ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
                   "¡Dale tu toque y vuelve a intentarlo!"
                 ],
                 "start": [
@@ -5256,10 +5256,10 @@
                 "team": [
                   "¡Vamos a construirlo en equipo!",
                   "Ya diste el primer paso: tener una idea. Ahora vamos a ordenarla para que DeepSeek la entienda. ¿Qué documento es?, ¿qué necesitas saber? y ¿cómo comprobarás que lo leyó todo?",
-                  "Responde esas preguntas en tu prompt y lo armamos juntos."
+                  "Responde esas preguntas en tu mensaje y lo armamos juntos."
                 ]
               },
-              "placeholder": "Escribe tu prompt aquí…",
+              "placeholder": "Escribe tu mensaje aquí…",
               "minWords": 8,
               "answer": {
                 "tool": "DeepSeek",
@@ -6269,7 +6269,7 @@
                 "Encuentra lo que no justifica.",
                 "Une cada caso con qué haces.",
                 "Completa tu regla.",
-                "Arma tu prompt.",
+                "Arma tu mensaje.",
                 "Supera el desafío con Nia."
               ],
               "id": "deepseek-m5-s1"
@@ -6487,7 +6487,7 @@
             },
             {
               "type": "builder",
-              "title": "Arma tu prompt",
+              "title": "Arma tu mensaje",
               "instruction": "Tu situación: una IA te dijo que tu seguro médico te cubre los audífonos, y te quedan dudas.",
               "sentence": "___. ___. ___.",
               "groups": [
@@ -6555,12 +6555,12 @@
                 ],
                 "complete": [
                   "¡Lo hiciste increíble!",
-                  "Tu prompt es claro, completo y bien armado. Así DeepSeek entiende exactamente lo que necesitas.",
+                  "Tu mensaje es claro, completo y bien armado. Así DeepSeek entiende exactamente lo que necesitas.",
                   "Mira abajo un ejemplo de lo que podrías recibir."
                 ],
                 "almost": [
                   "¡Vamos por muy buen camino!",
-                  "Tu prompt ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
+                  "Tu mensaje ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
                   "¡Dale tu toque y vuelve a intentarlo!"
                 ],
                 "start": [
@@ -6570,10 +6570,10 @@
                 "team": [
                   "¡Vamos a construirlo en equipo!",
                   "Ya diste el primer paso: tener una idea. Ahora vamos a ordenarla para que DeepSeek la entienda. ¿Qué te dijo la otra IA?, ¿cuál es tu pregunta completa? y ¿le pides que justifique?",
-                  "Responde esas preguntas en tu prompt y lo armamos juntos."
+                  "Responde esas preguntas en tu mensaje y lo armamos juntos."
                 ]
               },
-              "placeholder": "Escribe tu prompt aquí…",
+              "placeholder": "Escribe tu mensaje aquí…",
               "minWords": 8,
               "answer": {
                 "tool": "DeepSeek",
@@ -7587,7 +7587,7 @@
                 "Encuentra el dato que sobra.",
                 "Une cada dato con qué haces.",
                 "Completa tu regla.",
-                "Arma tu prompt.",
+                "Arma tu mensaje.",
                 "Supera el desafío con Nia."
               ],
               "id": "deepseek-m6-s1",
@@ -7801,7 +7801,7 @@
             },
             {
               "type": "builder",
-              "title": "Arma tu prompt",
+              "title": "Arma tu mensaje",
               "instruction": "Tu situación: quieres ayuda para escribir una carta para pedir que te cambien una cita médica.",
               "sentence": "___. ___. ___.",
               "groups": [
@@ -7869,12 +7869,12 @@
                 ],
                 "complete": [
                   "¡Lo hiciste increíble!",
-                  "Tu prompt es claro, completo y bien armado. Así DeepSeek entiende exactamente lo que necesitas.",
+                  "Tu mensaje es claro, completo y bien armado. Así DeepSeek entiende exactamente lo que necesitas.",
                   "Mira abajo un ejemplo de lo que podrías recibir."
                 ],
                 "almost": [
                   "¡Vamos por muy buen camino!",
-                  "Tu prompt ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
+                  "Tu mensaje ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
                   "¡Dale tu toque y vuelve a intentarlo!"
                 ],
                 "start": [
@@ -7884,10 +7884,10 @@
                 "team": [
                   "¡Vamos a construirlo en equipo!",
                   "Ya diste el primer paso: tener una idea. Ahora vamos a ordenarla para que DeepSeek la entienda. ¿Qué necesitas?, ¿qué datos personales cambias por etiquetas? y ¿con qué tono?",
-                  "Responde esas preguntas en tu prompt y lo armamos juntos."
+                  "Responde esas preguntas en tu mensaje y lo armamos juntos."
                 ]
               },
-              "placeholder": "Escribe tu prompt aquí…",
+              "placeholder": "Escribe tu mensaje aquí…",
               "minWords": 8,
               "answer": {
                 "tool": "DeepSeek",

@@ -988,7 +988,7 @@
             {
               "type": "text",
               "title": "Plantea bien el problema",
-              "content": "¿Alguna vez pediste un consejo y te dieron una respuesta que servía para cualquiera menos para ti? Hoy aprendes a **plantear una decisión** para pensarla con la IA: contar tu situación, lo que te importa y tus límites, y pedirle que te pregunte antes de opinar.\n\nClaude es especialmente bueno para **pensar contigo**: ordenar ideas, analizar opciones y revisar razonamientos. La cuenta gratis basta para esta misión. Y la decisión siempre es tuya.",
+              "content": "¿Alguna vez pediste un consejo y te dieron una respuesta que servía para cualquiera menos para ti? Hoy aprendes a **plantear una decisión** para pensarla con la IA: contar tu situación, lo que te importa y tus límites, y pedirle que te pregunte antes de opinar.\n\nClaude es especialmente bueno para **pensar contigo**: ordenar ideas, analizar opciones y revisar razonamientos. La cuenta gratis basta para esta misión. Y la decisión siempre es tuya.\n\nRecuerda: lo que le escribes a la IA se llama **prompt**. Aquí le decimos **mensaje** o **petición**: es lo mismo.",
               "flow": [
                 {
                   "tag": "01 · TU SITUACIÓN",
@@ -1024,7 +1024,7 @@
                 "Decide qué le ayuda a entender tu caso.",
                 "Une cada pieza con lo que aporta.",
                 "Completa tu regla.",
-                "Arma tu prompt.",
+                "Arma tu mensaje.",
                 "Supera el desafío con Nia."
               ],
               "id": "claude-m1-s1"
@@ -1232,7 +1232,7 @@
             },
             {
               "type": "builder",
-              "title": "Arma tu prompt",
+              "title": "Arma tu mensaje",
               "instruction": "Tu situación: piensas comprar un auto usado, tomas dos autobuses para ir al médico y a ver a tu familia y tienes algo ahorrado.",
               "sentence": "___. ___. ___.",
               "groups": [
@@ -1305,12 +1305,12 @@
                 ],
                 "complete": [
                   "¡Lo hiciste increíble!",
-                  "Tu prompt es claro, completo y bien armado. Así Claude entiende exactamente lo que necesitas.",
+                  "Tu mensaje es claro, completo y bien armado. Así Claude entiende exactamente lo que necesitas.",
                   "Mira abajo un ejemplo de lo que podrías recibir."
                 ],
                 "almost": [
                   "¡Vamos por muy buen camino!",
-                  "Tu prompt ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
+                  "Tu mensaje ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
                   "¡Dale tu toque y vuelve a intentarlo!"
                 ],
                 "start": [
@@ -1320,7 +1320,7 @@
                 "team": [
                   "¡Vamos a construirlo en equipo!",
                   "Ya diste el primer paso: tener una idea. Ahora vamos a ordenarla para que Claude la entienda. ¿Cuál es tu situación?, ¿qué te importa? y ¿le pides que te pregunte antes de responder?",
-                  "Responde esas preguntas en tu prompt y lo armamos juntos."
+                  "Responde esas preguntas en tu mensaje y lo armamos juntos."
                 ]
               },
               "placeholder": "Escribe tu planteamiento aquí…",
@@ -2338,7 +2338,7 @@
                 "Separa argumentos de ruido.",
                 "Une cada ángulo con su pregunta.",
                 "Completa tu regla.",
-                "Arma tu prompt.",
+                "Arma tu mensaje.",
                 "Supera el desafío con Nia."
               ],
               "id": "claude-m2-s1"
@@ -2546,7 +2546,7 @@
             },
             {
               "type": "builder",
-              "title": "Arma tu prompt",
+              "title": "Arma tu mensaje",
               "instruction": "Tu situación: tu hijo te pide que cuides a tus nietos tres tardes a la semana, pero querías empezar clases de baile.",
               "sentence": "___: ¿___? ___.",
               "groups": [
@@ -2619,12 +2619,12 @@
                 ],
                 "complete": [
                   "¡Lo hiciste increíble!",
-                  "Tu prompt es claro, completo y bien armado. Así Claude entiende exactamente lo que necesitas.",
+                  "Tu mensaje es claro, completo y bien armado. Así Claude entiende exactamente lo que necesitas.",
                   "Mira abajo un ejemplo de lo que podrías recibir."
                 ],
                 "almost": [
                   "¡Vamos por muy buen camino!",
-                  "Tu prompt ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
+                  "Tu mensaje ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
                   "¡Dale tu toque y vuelve a intentarlo!"
                 ],
                 "start": [
@@ -2634,7 +2634,7 @@
                 "team": [
                   "¡Vamos a construirlo en equipo!",
                   "Ya diste el primer paso: tener una idea. Ahora vamos a ordenarla para que Claude la entienda. ¿Cuál es tu decisión?, ¿le pides los dos lados y escenarios? y ¿le pides lo que no estás viendo?",
-                  "Responde esas preguntas en tu prompt y lo armamos juntos."
+                  "Responde esas preguntas en tu mensaje y lo armamos juntos."
                 ]
               },
               "placeholder": "Escribe tu pedido aquí…",
@@ -3708,7 +3708,7 @@
                 "Encuentra un salto.",
                 "Une cada fallo con tu pregunta.",
                 "Completa tu regla.",
-                "Arma tu prompt.",
+                "Arma tu mensaje.",
                 "Supera el desafío con Nia."
               ],
               "id": "claude-m3-s1"
@@ -3941,7 +3941,7 @@
             },
             {
               "type": "builder",
-              "title": "Arma tu prompt",
+              "title": "Arma tu mensaje",
               "instruction": "Tu situación: Claude te dijo que con tu pensión puedes pagar una cuota de $800.000 sin problema, pero nunca le diste tus gastos.",
               "sentence": "___. ___. ___.",
               "groups": [
@@ -4014,12 +4014,12 @@
                 ],
                 "complete": [
                   "¡Lo hiciste increíble!",
-                  "Tu prompt es claro, completo y bien armado. Así Claude entiende exactamente lo que necesitas.",
+                  "Tu mensaje es claro, completo y bien armado. Así Claude entiende exactamente lo que necesitas.",
                   "Mira abajo un ejemplo de lo que podrías recibir."
                 ],
                 "almost": [
                   "¡Vamos por muy buen camino!",
-                  "Tu prompt ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
+                  "Tu mensaje ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
                   "¡Dale tu toque y vuelve a intentarlo!"
                 ],
                 "start": [
@@ -4029,7 +4029,7 @@
                 "team": [
                   "¡Vamos a construirlo en equipo!",
                   "Ya diste el primer paso: tener una idea. Ahora vamos a ordenarla para que Claude la entienda. ¿Qué respuesta quieres revisar?, ¿le pides los supuestos? y ¿le pides qué tan seguro está?",
-                  "Responde esas preguntas en tu prompt y lo armamos juntos."
+                  "Responde esas preguntas en tu mensaje y lo armamos juntos."
                 ]
               },
               "placeholder": "Escribe tu pedido aquí…",
@@ -4973,7 +4973,7 @@
                 "Decide qué subes y qué no.",
                 "Une cada pieza con para qué sirve.",
                 "Completa tu regla.",
-                "Arma tu prompt.",
+                "Arma tu mensaje.",
                 "Supera el desafío con Nia."
               ],
               "project": {
@@ -5183,7 +5183,7 @@
             },
             {
               "type": "builder",
-              "title": "Arma tu prompt",
+              "title": "Arma tu mensaje",
               "instruction": "Tu situación: estás decidiendo si comprar vivienda o seguir alquilando, y vas a crear un proyecto para eso.",
               "sentence": "Estoy decidiendo ___. ___. ___.",
               "groups": [
@@ -5256,12 +5256,12 @@
                 ],
                 "complete": [
                   "¡Lo hiciste increíble!",
-                  "Tu prompt es claro, completo y bien armado. Así Claude entiende exactamente lo que necesitas.",
+                  "Tu mensaje es claro, completo y bien armado. Así Claude entiende exactamente lo que necesitas.",
                   "Mira abajo un ejemplo de lo que podrías recibir."
                 ],
                 "almost": [
                   "¡Vamos por muy buen camino!",
-                  "Tu prompt ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
+                  "Tu mensaje ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
                   "¡Dale tu toque y vuelve a intentarlo!"
                 ],
                 "start": [
@@ -5271,7 +5271,7 @@
                 "team": [
                   "¡Vamos a construirlo en equipo!",
                   "Ya diste el primer paso: tener una idea. Ahora vamos a ordenarla para que Claude la entienda. ¿Qué estás decidiendo?, ¿cómo quieres que te responda? y ¿le pides que te pregunte?",
-                  "Responde esas preguntas en tu prompt y lo armamos juntos."
+                  "Responde esas preguntas en tu mensaje y lo armamos juntos."
                 ]
               },
               "placeholder": "Escribe las instrucciones aquí…",
@@ -6341,7 +6341,7 @@
                 "Decide cuándo pedir un artefacto.",
                 "Une cada necesidad con su artefacto.",
                 "Completa tu regla.",
-                "Arma tu prompt.",
+                "Arma tu mensaje.",
                 "Supera el desafío con Nia."
               ],
               "id": "claude-m5-s1"
@@ -6575,7 +6575,7 @@
             },
             {
               "type": "builder",
-              "title": "Arma tu prompt",
+              "title": "Arma tu mensaje",
               "instruction": "Tu situación: quieres elegir entre tres celulares y te importan el precio, la batería y la cámara.",
               "sentence": "Crea ___ con ___. Criterios: ___.",
               "groups": [
@@ -6648,12 +6648,12 @@
                 ],
                 "complete": [
                   "¡Lo hiciste increíble!",
-                  "Tu prompt es claro, completo y bien armado. Así Claude entiende exactamente lo que necesitas.",
+                  "Tu mensaje es claro, completo y bien armado. Así Claude entiende exactamente lo que necesitas.",
                   "Mira abajo un ejemplo de lo que podrías recibir."
                 ],
                 "almost": [
                   "¡Vamos por muy buen camino!",
-                  "Tu prompt ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
+                  "Tu mensaje ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
                   "¡Dale tu toque y vuelve a intentarlo!"
                 ],
                 "start": [
@@ -6663,7 +6663,7 @@
                 "team": [
                   "¡Vamos a construirlo en equipo!",
                   "Ya diste el primer paso: tener una idea. Ahora vamos a ordenarla para que Claude la entienda. ¿Qué artefacto quieres?, ¿entre qué opciones? y ¿con qué criterios?",
-                  "Responde esas preguntas en tu prompt y lo armamos juntos."
+                  "Responde esas preguntas en tu mensaje y lo armamos juntos."
                 ]
               },
               "placeholder": "Escribe tu pedido aquí…",
@@ -7836,7 +7836,7 @@
                 "Encuentra el paso que necesita permiso.",
                 "Une cada pieza con su ejemplo.",
                 "Completa tu regla.",
-                "Arma tu prompt.",
+                "Arma tu mensaje.",
                 "Supera el desafío con Nia."
               ],
               "id": "claude-m6-s1"
@@ -8120,7 +8120,7 @@
             },
             {
               "type": "builder",
-              "title": "Arma tu prompt",
+              "title": "Arma tu mensaje",
               "instruction": "Tu situación: quieres que Claude junte en una hoja los horarios y precios de los cursos que guardaste en tu carpeta.",
               "sentence": "En mi carpeta ___, ___. ___.",
               "groups": [
@@ -8193,12 +8193,12 @@
                 ],
                 "complete": [
                   "¡Lo hiciste increíble!",
-                  "Tu prompt es claro, completo y bien armado. Así Claude entiende exactamente lo que necesitas.",
+                  "Tu mensaje es claro, completo y bien armado. Así Claude entiende exactamente lo que necesitas.",
                   "Mira abajo un ejemplo de lo que podrías recibir."
                 ],
                 "almost": [
                   "¡Vamos por muy buen camino!",
-                  "Tu prompt ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
+                  "Tu mensaje ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
                   "¡Dale tu toque y vuelve a intentarlo!"
                 ],
                 "start": [
@@ -8208,7 +8208,7 @@
                 "team": [
                   "¡Vamos a construirlo en equipo!",
                   "Ya diste el primer paso: tener una idea. Ahora vamos a ordenarla para que Claude la entienda. ¿Qué resultado quieres?, ¿con qué carpeta? y ¿qué no debe hacer sin preguntarte?",
-                  "Responde esas preguntas en tu prompt y lo armamos juntos."
+                  "Responde esas preguntas en tu mensaje y lo armamos juntos."
                 ]
               },
               "placeholder": "Escribe tu encargo aquí…",
@@ -9242,7 +9242,7 @@
                 "Mira cómo se cierra una decisión.",
                 "Une cada momento con su paso.",
                 "Completa tu regla.",
-                "Arma tu prompt.",
+                "Arma tu mensaje.",
                 "Supera el desafío final con Nia."
               ],
               "id": "claude-m7-s1",
@@ -9433,7 +9433,7 @@
             },
             {
               "type": "builder",
-              "title": "Arma tu prompt",
+              "title": "Arma tu mensaje",
               "instruction": "Tu situación: te acabas de jubilar y estás decidiendo cómo aprender a tocar guitarra.",
               "sentence": "___. ___. ___.",
               "groups": [
@@ -9516,12 +9516,12 @@
                 ],
                 "complete": [
                   "¡Lo hiciste increíble!",
-                  "Tu prompt es claro, completo y bien armado. Así Claude entiende exactamente lo que necesitas.",
+                  "Tu mensaje es claro, completo y bien armado. Así Claude entiende exactamente lo que necesitas.",
                   "Mira abajo un ejemplo de lo que podrías recibir."
                 ],
                 "almost": [
                   "¡Vamos por muy buen camino!",
-                  "Tu prompt ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
+                  "Tu mensaje ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
                   "¡Dale tu toque y vuelve a intentarlo!"
                 ],
                 "start": [
@@ -9531,7 +9531,7 @@
                 "team": [
                   "¡Vamos a construirlo en equipo!",
                   "Ya diste el primer paso: tener una idea. Ahora vamos a ordenarla para que Claude la entienda. ¿Tu situación?, ¿lo que te importa?, ¿tus opciones y criterios? y ¿los próximos pasos?",
-                  "Responde esas preguntas en tu prompt y lo armamos juntos."
+                  "Responde esas preguntas en tu mensaje y lo armamos juntos."
                 ]
               },
               "placeholder": "Escribe tu pedido aquí…",

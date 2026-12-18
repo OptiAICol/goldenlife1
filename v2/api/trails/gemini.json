@@ -1050,7 +1050,7 @@
             {
               "type": "text",
               "title": "Resume lo que no tienes tiempo de ver",
-              "content": "¿Un video de 40 minutos que te interesa y no tienes tiempo de ver? ¿Un documento largo que te mandaron? Hoy aprendes a **resumir para decidir**: pedir el resumen que te sirve para lo que lo necesitas y comprobar que no se inventó nada.\n\nEn Gemini pegas el enlace de YouTube o subes el documento, y le dices para qué lo quieres.",
+              "content": "¿Un video de 40 minutos que te interesa y no tienes tiempo de ver? ¿Un documento largo que te mandaron? Hoy aprendes a **resumir para decidir**: pedir el resumen que te sirve para lo que lo necesitas y comprobar que no se inventó nada.\n\nEn Gemini pegas el enlace de YouTube o subes el documento, y le dices para qué lo quieres.\n\nRecuerda: lo que le escribes a la IA se llama **prompt**. Aquí le decimos **mensaje** o **petición**: es lo mismo.",
               "flow": [
                 {
                   "tag": "01 · PARA QUÉ",
@@ -1081,7 +1081,7 @@
                 "Encuentra la frase dudosa.",
                 "Une cada caso con su resumen.",
                 "Completa tu regla.",
-                "Arma tu prompt.",
+                "Arma tu mensaje.",
                 "Supera el desafío con Nia."
               ],
               "id": "gemini-m1-s1"
@@ -1330,7 +1330,7 @@
             },
             {
               "type": "builder",
-              "title": "Arma tu prompt",
+              "title": "Arma tu mensaje",
               "instruction": "Tu situación: te mandaron un video de 50 minutos sobre impuestos y solo quieres saber si a ti te toca declarar. Arma el pedido.",
               "sentence": "Del video [enlace], ___. ___. ___.",
               "groups": [
@@ -1398,12 +1398,12 @@
                 ],
                 "complete": [
                   "¡Lo hiciste increíble!",
-                  "Tu prompt es claro, completo y bien armado. Así Gemini entiende exactamente lo que necesitas.",
+                  "Tu mensaje es claro, completo y bien armado. Así Gemini entiende exactamente lo que necesitas.",
                   "Mira abajo un ejemplo de lo que podrías recibir."
                 ],
                 "almost": [
                   "¡Vamos por muy buen camino!",
-                  "Tu prompt ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
+                  "Tu mensaje ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
                   "¡Dale tu toque y vuelve a intentarlo!"
                 ],
                 "start": [
@@ -1413,10 +1413,10 @@
                 "team": [
                   "¡Vamos a construirlo en equipo!",
                   "Ya diste el primer paso: tener una idea. Ahora vamos a ordenarla para que Gemini la entienda. ¿Qué video o documento es?, ¿para qué lo quieres? y ¿cómo vas a comprobarlo?",
-                  "Responde esas preguntas en tu prompt y lo armamos juntos."
+                  "Responde esas preguntas en tu mensaje y lo armamos juntos."
                 ]
               },
-              "placeholder": "Escribe tu prompt aquí…",
+              "placeholder": "Escribe tu mensaje aquí…",
               "minWords": 6,
               "answer": {
                 "tool": "Gemini",
@@ -2490,7 +2490,7 @@
                 "Encuentra el error.",
                 "Une cada búsqueda con su pista.",
                 "Completa tu regla.",
-                "Arma tu prompt.",
+                "Arma tu mensaje.",
                 "Supera el desafío con Nia."
               ],
               "id": "gemini-m2-s1"
@@ -2742,7 +2742,7 @@
             },
             {
               "type": "builder",
-              "title": "Arma tu prompt",
+              "title": "Arma tu mensaje",
               "instruction": "Tu situación: necesitas el número de reserva del vuelo que compraste en marzo, y quieres que te recuerde el viaje. Arma el pedido.",
               "sentence": "Busca en ___ ___ y ___.",
               "groups": [
@@ -2810,12 +2810,12 @@
                 ],
                 "complete": [
                   "¡Lo hiciste increíble!",
-                  "Tu prompt es claro, completo y bien armado. Así Gemini entiende exactamente lo que necesitas.",
+                  "Tu mensaje es claro, completo y bien armado. Así Gemini entiende exactamente lo que necesitas.",
                   "Mira abajo un ejemplo de lo que podrías recibir."
                 ],
                 "almost": [
                   "¡Vamos por muy buen camino!",
-                  "Tu prompt ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
+                  "Tu mensaje ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
                   "¡Dale tu toque y vuelve a intentarlo!"
                 ],
                 "start": [
@@ -2825,10 +2825,10 @@
                 "team": [
                   "¡Vamos a construirlo en equipo!",
                   "Ya diste el primer paso: tener una idea. Ahora vamos a ordenarla para que Gemini la entienda. ¿Qué buscas?, ¿dónde está (correo, archivos o agenda)? y ¿de cuándo es?",
-                  "Responde esas preguntas en tu prompt y lo armamos juntos."
+                  "Responde esas preguntas en tu mensaje y lo armamos juntos."
                 ]
               },
-              "placeholder": "Escribe tu prompt aquí…",
+              "placeholder": "Escribe tu mensaje aquí…",
               "minWords": 6,
               "answer": {
                 "tool": "Gemini",
@@ -3836,7 +3836,7 @@
                 "Decide qué confirmas.",
                 "Une cada caso con su truco.",
                 "Completa tu regla.",
-                "Arma tu prompt.",
+                "Arma tu mensaje.",
                 "Supera el desafío con Nia."
               ],
               "id": "gemini-m3-s1"
@@ -4056,7 +4056,7 @@
             },
             {
               "type": "builder",
-              "title": "Arma tu prompt",
+              "title": "Arma tu mensaje",
               "instruction": "Tu situación: compraste una crema, la letra de la etiqueta es diminuta y quieres saber si sirve para piel sensible. Arma lo que harías.",
               "sentence": "___. ___. ___.",
               "groups": [
@@ -4124,12 +4124,12 @@
                 ],
                 "complete": [
                   "¡Lo hiciste increíble!",
-                  "Tu prompt es claro, completo y bien armado. Así Gemini entiende exactamente lo que necesitas.",
+                  "Tu mensaje es claro, completo y bien armado. Así Gemini entiende exactamente lo que necesitas.",
                   "Mira abajo un ejemplo de lo que podrías recibir."
                 ],
                 "almost": [
                   "¡Vamos por muy buen camino!",
-                  "Tu prompt ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
+                  "Tu mensaje ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
                   "¡Dale tu toque y vuelve a intentarlo!"
                 ],
                 "start": [
@@ -4139,10 +4139,10 @@
                 "team": [
                   "¡Vamos a construirlo en equipo!",
                   "Ya diste el primer paso: tener una idea. Ahora vamos a ordenarla para que Gemini la entienda. ¿Qué le muestras? y ¿qué quieres saber de eso?",
-                  "Responde esas preguntas en tu prompt y lo armamos juntos."
+                  "Responde esas preguntas en tu mensaje y lo armamos juntos."
                 ]
               },
-              "placeholder": "Escribe tu prompt aquí…",
+              "placeholder": "Escribe tu mensaje aquí…",
               "minWords": 6,
               "answer": {
                 "tool": "Gemini",
@@ -5231,7 +5231,7 @@
                 "Encuentra el dato viejo.",
                 "Une cada decisión con su búsqueda.",
                 "Completa tu regla.",
-                "Arma tu prompt.",
+                "Arma tu mensaje.",
                 "Supera el desafío con Nia."
               ],
               "id": "gemini-m4-s1"
@@ -5481,7 +5481,7 @@
             },
             {
               "type": "builder",
-              "title": "Arma tu prompt",
+              "title": "Arma tu mensaje",
               "instruction": "Tu situación: vas a comprar una nevera y dudas entre dos modelos. Te importan el consumo de luz y la garantía. Arma el pedido.",
               "sentence": "Compara ___ en ___: ___. ___.",
               "groups": [
@@ -5558,12 +5558,12 @@
                 ],
                 "complete": [
                   "¡Lo hiciste increíble!",
-                  "Tu prompt es claro, completo y bien armado. Así Gemini entiende exactamente lo que necesitas.",
+                  "Tu mensaje es claro, completo y bien armado. Así Gemini entiende exactamente lo que necesitas.",
                   "Mira abajo un ejemplo de lo que podrías recibir."
                 ],
                 "almost": [
                   "¡Vamos por muy buen camino!",
-                  "Tu prompt ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
+                  "Tu mensaje ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
                   "¡Dale tu toque y vuelve a intentarlo!"
                 ],
                 "start": [
@@ -5573,10 +5573,10 @@
                 "team": [
                   "¡Vamos a construirlo en equipo!",
                   "Ya diste el primer paso: tener una idea. Ahora vamos a ordenarla para que Gemini la entienda. ¿Qué opciones comparas?, ¿qué te importa? y ¿le pides fuentes con fecha?",
-                  "Responde esas preguntas en tu prompt y lo armamos juntos."
+                  "Responde esas preguntas en tu mensaje y lo armamos juntos."
                 ]
               },
-              "placeholder": "Escribe tu prompt aquí…",
+              "placeholder": "Escribe tu mensaje aquí…",
               "minWords": 8,
               "answer": {
                 "tool": "Gemini",
@@ -6599,7 +6599,7 @@
                 "Encuentra el error.",
                 "Une cada duda con su pedido.",
                 "Completa tu regla.",
-                "Arma tu prompt.",
+                "Arma tu mensaje.",
                 "Supera el desafío con Nia."
               ],
               "id": "gemini-m5-s1"
@@ -6825,7 +6825,7 @@
             },
             {
               "type": "builder",
-              "title": "Arma tu prompt",
+              "title": "Arma tu mensaje",
               "instruction": "Tu situación: en tu hoja anotas las ventas de tus postres. En la columna A el día, en la B el postre y en la C cuánto vendiste. Quieres saber cuánto vendiste de brownies.",
               "sentence": "En mi hoja, ___. ___. ___.",
               "groups": [
@@ -6893,12 +6893,12 @@
                 ],
                 "complete": [
                   "¡Lo hiciste increíble!",
-                  "Tu prompt es claro, completo y bien armado. Así Gemini entiende exactamente lo que necesitas.",
+                  "Tu mensaje es claro, completo y bien armado. Así Gemini entiende exactamente lo que necesitas.",
                   "Mira abajo un ejemplo de lo que podrías recibir."
                 ],
                 "almost": [
                   "¡Vamos por muy buen camino!",
-                  "Tu prompt ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
+                  "Tu mensaje ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
                   "¡Dale tu toque y vuelve a intentarlo!"
                 ],
                 "start": [
@@ -6908,10 +6908,10 @@
                 "team": [
                   "¡Vamos a construirlo en equipo!",
                   "Ya diste el primer paso: tener una idea. Ahora vamos a ordenarla para que Gemini la entienda. ¿Qué hay en cada columna? y ¿qué quieres calcular?",
-                  "Responde esas preguntas en tu prompt y lo armamos juntos."
+                  "Responde esas preguntas en tu mensaje y lo armamos juntos."
                 ]
               },
-              "placeholder": "Escribe tu prompt aquí…",
+              "placeholder": "Escribe tu mensaje aquí…",
               "minWords": 8,
               "answer": {
                 "tool": "Gemini",
@@ -7980,7 +7980,7 @@
                 "Mira cómo se pide un video.",
                 "Une cada foto con su cuidado.",
                 "Completa tu regla.",
-                "Arma tu prompt.",
+                "Arma tu mensaje.",
                 "Supera el desafío con Nia."
               ],
               "id": "gemini-m6-s1"
@@ -8229,7 +8229,7 @@
             },
             {
               "type": "builder",
-              "title": "Arma tu prompt",
+              "title": "Arma tu mensaje",
               "instruction": "Tu situación: tienes una foto de tu familia en el parque, pero detrás pasó una persona desconocida. Quieres quitarla.",
               "sentence": "[Tu foto] ___. ___. ___.",
               "groups": [
@@ -8297,12 +8297,12 @@
                 ],
                 "complete": [
                   "¡Lo hiciste increíble!",
-                  "Tu prompt es claro, completo y bien armado. Así Gemini entiende exactamente lo que necesitas.",
+                  "Tu mensaje es claro, completo y bien armado. Así Gemini entiende exactamente lo que necesitas.",
                   "Mira abajo un ejemplo de lo que podrías recibir."
                 ],
                 "almost": [
                   "¡Vamos por muy buen camino!",
-                  "Tu prompt ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
+                  "Tu mensaje ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
                   "¡Dale tu toque y vuelve a intentarlo!"
                 ],
                 "start": [
@@ -8312,10 +8312,10 @@
                 "team": [
                   "¡Vamos a construirlo en equipo!",
                   "Ya diste el primer paso: tener una idea. Ahora vamos a ordenarla para que Gemini la entienda. ¿Qué foto es?, ¿qué quieres cambiar? y ¿qué debe quedar igual?",
-                  "Responde esas preguntas en tu prompt y lo armamos juntos."
+                  "Responde esas preguntas en tu mensaje y lo armamos juntos."
                 ]
               },
-              "placeholder": "Escribe tu prompt aquí…",
+              "placeholder": "Escribe tu mensaje aquí…",
               "minWords": 8,
               "answer": {
                 "tool": "Gemini",
@@ -9609,7 +9609,7 @@
             },
             {
               "type": "builder",
-              "title": "Arma tu prompt",
+              "title": "Arma tu mensaje",
               "instruction": "Tu situación: empiezas un trabajo nuevo, te dieron el reglamento interno (40 páginas) y tienes 20 minutos al día en el transporte. Arma tu plan.",
               "sentence": "Subo ___ y le pido ___. ___.",
               "groups": [
@@ -9677,12 +9677,12 @@
                 ],
                 "complete": [
                   "¡Lo hiciste increíble!",
-                  "Tu prompt es claro, completo y bien armado. Así NotebookLM entiende exactamente lo que necesitas.",
+                  "Tu mensaje es claro, completo y bien armado. Así NotebookLM entiende exactamente lo que necesitas.",
                   "Mira abajo un ejemplo de lo que podrías recibir."
                 ],
                 "almost": [
                   "¡Vamos por muy buen camino!",
-                  "Tu prompt ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
+                  "Tu mensaje ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
                   "¡Dale tu toque y vuelve a intentarlo!"
                 ],
                 "start": [
@@ -9692,10 +9692,10 @@
                 "team": [
                   "¡Vamos a construirlo en equipo!",
                   "Ya diste el primer paso: tener una idea. Ahora vamos a ordenarla para que NotebookLM la entienda. ¿Qué tienes que estudiar?, ¿qué fuentes subes? y ¿cómo quieres practicar?",
-                  "Responde esas preguntas en tu prompt y lo armamos juntos."
+                  "Responde esas preguntas en tu mensaje y lo armamos juntos."
                 ]
               },
-              "placeholder": "Escribe tu prompt aquí…",
+              "placeholder": "Escribe tu mensaje aquí…",
               "minWords": 8,
               "answer": {
                 "tool": "NotebookLM",

@@ -1374,7 +1374,7 @@
             {
               "type": "text",
               "title": "Tu primera página",
-              "content": "¿Has entrado a una página y no entendiste a qué se dedicaba? Hoy aprendes a **describir tu idea con claridad** para que una herramienta la construya: qué ofreces, para quién es y qué debe hacer quien la visita.\n\nLovable construye páginas a partir de lo que le escribes: a la izquierda conversas, a la derecha ves tu página. No necesitas programar. La cuenta gratis trae unos pocos créditos cada día.",
+              "content": "¿Has entrado a una página y no entendiste a qué se dedicaba? Hoy aprendes a **describir tu idea con claridad** para que una herramienta la construya: qué ofreces, para quién es y qué debe hacer quien la visita.\n\nLovable construye páginas a partir de lo que le escribes: a la izquierda conversas, a la derecha ves tu página. No necesitas programar. La cuenta gratis trae unos pocos créditos cada día.\n\nRecuerda: lo que le escribes a la IA se llama **prompt**. Aquí le decimos **mensaje** o **petición**: es lo mismo.",
               "level": "Descubrir",
               "objective": "Describir tu idea para que Lovable cree la primera versión de tu página: qué ofreces, para quién es y qué debe hacer quien la visita.",
               "nia": "Lovable construye lo que entiende. Si tu idea es vaga, la página también lo será.",
@@ -1408,7 +1408,7 @@
                 "Elige tu proyecto y mira nacer tu página.",
                 "Decide qué pedido es concreto.",
                 "Completa tu regla.",
-                "Arma tu prompt.",
+                "Arma tu mensaje.",
                 "Supera el desafío con Nia."
               ],
               "site": {
@@ -1811,7 +1811,7 @@
             },
             {
               "type": "builder",
-              "title": "Arma tu prompt",
+              "title": "Arma tu mensaje",
               "instruction": "Tu situación: das clases de guitarra para adultos que nunca han tocado y quieres que reserven su primera clase.",
               "sentence": "Crea una página para ___, ___. Quiero que ___.",
               "groups": [
@@ -1884,12 +1884,12 @@
                 ],
                 "complete": [
                   "¡Lo hiciste increíble!",
-                  "Tu prompt es claro, completo y bien armado. Así Lovable entiende exactamente lo que necesitas.",
+                  "Tu mensaje es claro, completo y bien armado. Así Lovable entiende exactamente lo que necesitas.",
                   "Mira abajo un ejemplo de lo que podrías recibir."
                 ],
                 "almost": [
                   "¡Vamos por muy buen camino!",
-                  "Tu prompt ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
+                  "Tu mensaje ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
                   "¡Dale tu toque y vuelve a intentarlo!"
                 ],
                 "start": [
@@ -1899,7 +1899,7 @@
                 "team": [
                   "¡Vamos a construirlo en equipo!",
                   "Ya diste el primer paso: tener una idea. Ahora vamos a ordenarla para que Lovable la entienda. Respóndete tres preguntas: ¿qué ofreces?, ¿para quién es? y ¿qué quieres que haga quien visita tu página?",
-                  "Responde esas preguntas en tu prompt y lo armamos juntos."
+                  "Responde esas preguntas en tu mensaje y lo armamos juntos."
                 ]
               },
               "placeholder": "Escribe tu descripción aquí…",
@@ -2966,7 +2966,7 @@
                 "Decide cuándo planear.",
                 "Mira tu página crecer.",
                 "Completa tu regla.",
-                "Arma tu prompt.",
+                "Arma tu mensaje.",
                 "Supera el desafío con Nia."
               ],
               "chat": {
@@ -3241,7 +3241,7 @@
             },
             {
               "type": "builder",
-              "title": "Arma tu prompt",
+              "title": "Arma tu mensaje",
               "instruction": "Tu situación: tu página de repostería necesita un catálogo de tortas y un formulario de pedidos.",
               "sentence": "En modo ___, propón ___. ___.",
               "groups": [
@@ -3309,12 +3309,12 @@
                 ],
                 "complete": [
                   "¡Lo hiciste increíble!",
-                  "Tu prompt es claro, completo y bien armado. Así Lovable entiende exactamente lo que necesitas.",
+                  "Tu mensaje es claro, completo y bien armado. Así Lovable entiende exactamente lo que necesitas.",
                   "Mira abajo un ejemplo de lo que podrías recibir."
                 ],
                 "almost": [
                   "¡Vamos por muy buen camino!",
-                  "Tu prompt ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
+                  "Tu mensaje ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
                   "¡Dale tu toque y vuelve a intentarlo!"
                 ],
                 "start": [
@@ -3324,7 +3324,7 @@
                 "team": [
                   "¡Vamos a construirlo en equipo!",
                   "Ya diste el primer paso: tener una idea. Ahora vamos a ordenarla para que Lovable la entienda. Cuéntale qué secciones necesitas y en qué orden quieres que aparezcan.",
-                  "Responde esas preguntas en tu prompt y lo armamos juntos."
+                  "Responde esas preguntas en tu mensaje y lo armamos juntos."
                 ]
               },
               "placeholder": "Escribe tu mensaje para el modo Plan…",
@@ -4742,7 +4742,7 @@
                 "Une cada problema con su herramienta.",
                 "Elige tus colores.",
                 "Completa tu regla.",
-                "Arma tu prompt.",
+                "Arma tu mensaje.",
                 "Supera el desafío con Nia."
               ],
               "id": "lovable-m3-s1"
@@ -5147,7 +5147,7 @@
             },
             {
               "type": "builder",
-              "title": "Arma tu prompt",
+              "title": "Arma tu mensaje",
               "instruction": "Tu situación: el botón de tu portada se pierde y quieres que se vea más, sin cambiar los textos.",
               "sentence": "En ___, ___ y no toques ___.",
               "groups": [
@@ -5220,12 +5220,12 @@
                 ],
                 "complete": [
                   "¡Lo hiciste increíble!",
-                  "Tu prompt es claro, completo y bien armado. Así Lovable entiende exactamente lo que necesitas.",
+                  "Tu mensaje es claro, completo y bien armado. Así Lovable entiende exactamente lo que necesitas.",
                   "Mira abajo un ejemplo de lo que podrías recibir."
                 ],
                 "almost": [
                   "¡Vamos por muy buen camino!",
-                  "Tu prompt ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
+                  "Tu mensaje ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
                   "¡Dale tu toque y vuelve a intentarlo!"
                 ],
                 "start": [
@@ -5235,7 +5235,7 @@
                 "team": [
                   "¡Vamos a construirlo en equipo!",
                   "Ya diste el primer paso: tener una idea. Ahora vamos a ordenarla para que Lovable la entienda. Di qué parte de la página quieres cambiar, cómo debe quedar y qué debe seguir igual.",
-                  "Responde esas preguntas en tu prompt y lo armamos juntos."
+                  "Responde esas preguntas en tu mensaje y lo armamos juntos."
                 ]
               },
               "placeholder": "Escribe tu pedido aquí…",
@@ -6370,7 +6370,7 @@
                 "Une cada texto con su trabajo.",
                 "Elige el botón de tu página.",
                 "Completa tu regla.",
-                "Arma tu prompt.",
+                "Arma tu mensaje.",
                 "Supera el desafío con Nia."
               ],
               "id": "lovable-m4-s1"
@@ -6674,7 +6674,7 @@
             },
             {
               "type": "builder",
-              "title": "Arma tu prompt",
+              "title": "Arma tu mensaje",
               "instruction": "Tu situación: das clases de yoga para personas con mucho estrés y quieres que reserven su primera clase.",
               "sentence": "Título: ___. Botón: ___. Tono: ___.",
               "groups": [
@@ -6747,12 +6747,12 @@
                 ],
                 "complete": [
                   "¡Lo hiciste increíble!",
-                  "Tu prompt es claro, completo y bien armado. Así Lovable entiende exactamente lo que necesitas.",
+                  "Tu mensaje es claro, completo y bien armado. Así Lovable entiende exactamente lo que necesitas.",
                   "Mira abajo un ejemplo de lo que podrías recibir."
                 ],
                 "almost": [
                   "¡Vamos por muy buen camino!",
-                  "Tu prompt ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
+                  "Tu mensaje ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
                   "¡Dale tu toque y vuelve a intentarlo!"
                 ],
                 "start": [
@@ -6762,7 +6762,7 @@
                 "team": [
                   "¡Vamos a construirlo en equipo!",
                   "Ya diste el primer paso: tener una idea. Ahora vamos a ordenarla para que Lovable la entienda. Pídele el título, el texto del botón y el tono con el que le hablas a quien visita.",
-                  "Responde esas preguntas en tu prompt y lo armamos juntos."
+                  "Responde esas preguntas en tu mensaje y lo armamos juntos."
                 ]
               },
               "placeholder": "Escribe tu pedido aquí…",
@@ -7969,7 +7969,7 @@
                 "Decide qué funciona y qué no.",
                 "Une cada prueba con lo que miras.",
                 "Completa tu regla.",
-                "Arma tu prompt.",
+                "Arma tu mensaje.",
                 "Supera el desafío con Nia."
               ],
               "chat": {
@@ -8314,7 +8314,7 @@
             },
             {
               "type": "builder",
-              "title": "Arma tu prompt",
+              "title": "Arma tu mensaje",
               "instruction": "Tu situación: haces arreglos de ropa y quieres que te pidan una cotización desde tu página.",
               "sentence": "Agrega un formulario con ___. Al enviarlo, ___. ___.",
               "groups": [
@@ -8382,12 +8382,12 @@
                 ],
                 "complete": [
                   "¡Lo hiciste increíble!",
-                  "Tu prompt es claro, completo y bien armado. Así Lovable entiende exactamente lo que necesitas.",
+                  "Tu mensaje es claro, completo y bien armado. Así Lovable entiende exactamente lo que necesitas.",
                   "Mira abajo un ejemplo de lo que podrías recibir."
                 ],
                 "almost": [
                   "¡Vamos por muy buen camino!",
-                  "Tu prompt ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
+                  "Tu mensaje ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
                   "¡Dale tu toque y vuelve a intentarlo!"
                 ],
                 "start": [
@@ -8397,7 +8397,7 @@
                 "team": [
                   "¡Vamos a construirlo en equipo!",
                   "Ya diste el primer paso: tener una idea. Ahora vamos a ordenarla para que Lovable la entienda. Di qué datos debe dejar la persona y qué debe pasar cuando lo envía.",
-                  "Responde esas preguntas en tu prompt y lo armamos juntos."
+                  "Responde esas preguntas en tu mensaje y lo armamos juntos."
                 ]
               },
               "placeholder": "Escribe tu pedido aquí…",
@@ -9449,7 +9449,7 @@
                 "Decide qué gasta créditos.",
                 "Une cada lugar con cómo compartirla.",
                 "Completa tu regla.",
-                "Arma tu prompt.",
+                "Arma tu mensaje.",
                 "Haz la revisión final con Nia."
               ],
               "id": "lovable-m6-s1",
@@ -9707,7 +9707,7 @@
             },
             {
               "type": "builder",
-              "title": "Arma tu prompt",
+              "title": "Arma tu mensaje",
               "instruction": "Tu situación: mañana publicas tu página de diseño de uñas y quieres que todo funcione.",
               "sentence": "Antes de publicar, ___. Revisa ___ y ___.",
               "groups": [
@@ -9780,12 +9780,12 @@
                 ],
                 "complete": [
                   "¡Lo hiciste increíble!",
-                  "Tu prompt es claro, completo y bien armado. Así Lovable entiende exactamente lo que necesitas.",
+                  "Tu mensaje es claro, completo y bien armado. Así Lovable entiende exactamente lo que necesitas.",
                   "Mira abajo un ejemplo de lo que podrías recibir."
                 ],
                 "almost": [
                   "¡Vamos por muy buen camino!",
-                  "Tu prompt ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
+                  "Tu mensaje ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
                   "¡Dale tu toque y vuelve a intentarlo!"
                 ],
                 "start": [
@@ -9795,7 +9795,7 @@
                 "team": [
                   "¡Vamos a construirlo en equipo!",
                   "Ya diste el primer paso: tener una idea. Ahora vamos a ordenarla para que Lovable la entienda. Pídele que pruebe la página como un cliente: en el móvil, con cada botón y con el formulario.",
-                  "Responde esas preguntas en tu prompt y lo armamos juntos."
+                  "Responde esas preguntas en tu mensaje y lo armamos juntos."
                 ]
               },
               "placeholder": "Escribe tu pedido de revisión aquí…",

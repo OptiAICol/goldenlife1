@@ -54,7 +54,7 @@
             {
               "type": "text",
               "title": "Escribe mejor",
-              "content": "Te damos la bienvenida a Primer aleteo. Aquí creas con la IA lo que usas de verdad: textos, imágenes, documentos, tablas y presentaciones.\n\nUn mensaje difícil, un correo importante, una publicación para tus redes… Hoy la IA te ayuda a decirlo **con el tono justo**.",
+              "content": "Te damos la bienvenida a Primer aleteo. Aquí creas con la IA lo que usas de verdad: textos, imágenes, documentos, tablas y presentaciones.\n\nUn mensaje difícil, un correo importante, una publicación para tus redes… Hoy la IA te ayuda a decirlo **con el tono justo**.\n\nRecuerda: lo que le escribes a la IA se llama **prompt**. Aquí le decimos **mensaje** o **petición**: es lo mismo.",
               "flow": [
                 {
                   "tag": "01 · ESCRIBE",
@@ -83,7 +83,7 @@
                 "Mejora un texto tuyo.",
                 "Reconoce el tono de un mensaje.",
                 "Une cada texto con su tono.",
-                "Arma tu prompt.",
+                "Arma tu mensaje.",
                 "Supera el desafío con Nia."
               ],
               "id": "ascension-m3-d15-s1"
@@ -239,7 +239,7 @@
             },
             {
               "type": "builder",
-              "title": "Arma tu prompt",
+              "title": "Arma tu mensaje",
               "instruction": "Elige una pieza de cada grupo.",
               "sentence": "Escribe ___ para ___, ___.",
               "groups": [
@@ -273,7 +273,7 @@
                 "un carpintero",
                 "formal y breve"
               ],
-              "explanation": "¡Listo! Ese prompt tiene qué, para quién y el tono.",
+              "explanation": "¡Listo! Ese mensaje tiene qué, para quién y el tono.",
               "niaHint": "Elige una opción en cada grupo.",
               "free": true,
               "id": "ascension-m3-d15-s7"
@@ -282,7 +282,7 @@
               "type": "challenge",
               "title": "Desafío: tu mensaje",
               "chip": "Desafío",
-              "niaIntro": "Piensa en un mensaje que te cuesta escribir. Escribe el prompt diciendo para quién es y el tono que quieres.",
+              "niaIntro": "Piensa en un mensaje que te cuesta escribir. Escribe el mensaje diciendo para quién es y el tono que quieres.",
               "checks": [
                 {
                   "label": "Para quién",
@@ -308,12 +308,12 @@
                 ],
                 "complete": [
                   "¡Lo hiciste increíble!",
-                  "Tu prompt es claro, completo y bien armado. Así el asistente entiende exactamente lo que necesitas.",
+                  "Tu mensaje es claro, completo y bien armado. Así el asistente entiende exactamente lo que necesitas.",
                   "Mira abajo un ejemplo de lo que podrías recibir."
                 ],
                 "almost": [
                   "¡Vamos por muy buen camino!",
-                  "Tu prompt ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
+                  "Tu mensaje ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
                   "¡Dale tu toque y vuelve a intentarlo!"
                 ],
                 "start": [
@@ -323,10 +323,10 @@
                 "team": [
                   "¡Vamos a construirlo en equipo!",
                   "Ya diste el primer paso: tener una idea. Ahora vamos a ordenarla para que el asistente la entienda. ¿Qué quieres decir?, ¿para quién es? y ¿con qué tono?",
-                  "Responde esas preguntas en tu prompt y lo armamos juntos."
+                  "Responde esas preguntas en tu mensaje y lo armamos juntos."
                 ]
               },
-              "placeholder": "Escribe tu prompt aquí…",
+              "placeholder": "Escribe tu mensaje aquí…",
               "minWords": 4,
               "answer": {
                 "tool": "Claude",
@@ -453,7 +453,7 @@
                 "Descubre los ángulos.",
                 "Compara estilos.",
                 "Reconoce cada truco.",
-                "Arma tu prompt de imagen.",
+                "Arma tu mensaje de imagen.",
                 "Supera el desafío con Nia."
               ],
               "id": "ascension-m3-d16-s1"
@@ -461,7 +461,7 @@
             {
               "type": "text",
               "title": "La luz cambia el ambiente",
-              "content": "La misma taza, tres luces distintas. Solo cambió **una frase** del prompt.\n\n**Un consejo de Nia:** «luz de la mañana» = fresca; «atardecer» = cálida; «velas» = íntima.",
+              "content": "La misma taza, tres luces distintas. Solo cambió **una frase** del mensaje.\n\n**Un consejo de Nia:** «luz de la mañana» = fresca; «atardecer» = cálida; «velas» = íntima.",
               "gallery": [
                 {
                   "id": "asc-d16-luz-manana",
@@ -487,7 +487,7 @@
             {
               "type": "quiz",
               "title": "¿Qué cambia?",
-              "question": "Quieres que tu foto de producto se vea cálida y acogedora. ¿Qué añades al prompt?",
+              "question": "Quieres que tu foto de producto se vea cálida y acogedora. ¿Qué añades al mensaje?",
               "options": [
                 "«con luz de atardecer»",
                 "«en blanco y negro, de noche»",
@@ -551,7 +551,7 @@
             {
               "type": "text",
               "title": "¿Luz o ángulo?",
-              "content": "Lee cada frase de un prompt. ¿Habla de la luz o del ángulo?",
+              "content": "Lee cada frase de un mensaje. ¿Habla de la luz o del ángulo?",
               "chip": "Práctica",
               "swipe": {
                 "question": "¿De qué habla?",
@@ -702,7 +702,7 @@
             },
             {
               "type": "builder",
-              "title": "Arma tu prompt de imagen",
+              "title": "Arma tu mensaje de imagen",
               "instruction": "Combina los trucos.",
               "sentence": "Crea una imagen de ___, ___, ___, ___.",
               "groups": [
@@ -780,12 +780,12 @@
                 ],
                 "complete": [
                   "¡Lo hiciste increíble!",
-                  "Tu prompt es claro, completo y bien armado. Así el asistente entiende exactamente lo que necesitas.",
+                  "Tu mensaje es claro, completo y bien armado. Así el asistente entiende exactamente lo que necesitas.",
                   "Mira abajo un ejemplo de lo que podrías recibir."
                 ],
                 "almost": [
                   "¡Vamos por muy buen camino!",
-                  "Tu prompt ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
+                  "Tu mensaje ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
                   "¡Dale tu toque y vuelve a intentarlo!"
                 ],
                 "start": [
@@ -795,10 +795,10 @@
                 "team": [
                   "¡Vamos a construirlo en equipo!",
                   "Ya diste el primer paso: tener una idea. Ahora vamos a ordenarla para que el asistente la entienda. ¿Qué aparece?, ¿con qué luz?, ¿desde qué ángulo? y ¿en qué estilo?",
-                  "Responde esas preguntas en tu prompt y lo armamos juntos."
+                  "Responde esas preguntas en tu mensaje y lo armamos juntos."
                 ]
               },
-              "placeholder": "Escribe tu prompt aquí…",
+              "placeholder": "Escribe tu mensaje aquí…",
               "minWords": 4,
               "answer": {
                 "tool": "Gemini",
@@ -930,7 +930,7 @@
                 "Mira un antes y después.",
                 "Mantén un personaje.",
                 "Decide qué se puede editar.",
-                "Arma tu prompt de edición.",
+                "Arma tu mensaje de edición.",
                 "Supera el desafío con Nia."
               ],
               "id": "ascension-m3-d17-s1"
@@ -938,7 +938,7 @@
             {
               "type": "text",
               "title": "Antes y después",
-              "content": "Una foto del celular, un prompt, y el resultado.\n\n**Prompt:** «Cambia el fondo por una mesa de mármol blanco con luz suave de ventana y unas flores. No cambies el pastel.»\n\n**Un consejo de Nia:** di siempre **qué no debe cambiar**. Así la IA no toca lo importante.",
+              "content": "Una foto del celular, un mensaje, y el resultado.\n\n**Mensaje:** «Cambia el fondo por una mesa de mármol blanco con luz suave de ventana y unas flores. No cambies el pastel.»\n\n**Un consejo de Nia:** di siempre **qué no debe cambiar**. Así la IA no toca lo importante.",
               "gallery": [
                 {
                   "id": "asc-d17-antes",
@@ -967,13 +967,13 @@
               ],
               "correctIndex": 1,
               "explanation": "¡Bien! Dices el cambio y lo que debe quedarse igual.",
-              "niaHint": "Busca el prompt que dice qué cambia y qué no. ¡Inténtalo otra vez!",
+              "niaHint": "Busca el mensaje que dice qué cambia y qué no. ¡Inténtalo otra vez!",
               "id": "ascension-m3-d17-s2"
             },
             {
               "type": "text",
               "title": "El mismo personaje",
-              "content": "Sube la foto de tu mascota (o de un personaje que creaste) y pide escenas nuevas. ChatGPT y Gemini mantienen su aspecto.\n\n**Prompt:** «Usa a este perrito con su collar rojo y ponlo en la nieve con una bufanda.»",
+              "content": "Sube la foto de tu mascota (o de un personaje que creaste) y pide escenas nuevas. ChatGPT y Gemini mantienen su aspecto.\n\n**Mensaje:** «Usa a este perrito con su collar rojo y ponlo en la nieve con una bufanda.»",
               "gallery": [
                 {
                   "id": "asc-d17-mascota-playa",
@@ -1128,7 +1128,7 @@
             },
             {
               "type": "builder",
-              "title": "Arma tu prompt de edición",
+              "title": "Arma tu mensaje de edición",
               "instruction": "Elige las piezas.",
               "sentence": "___. ___. No cambies ___.",
               "groups": [
@@ -1162,7 +1162,7 @@
                 "Usa luz cálida",
                 "a las personas"
               ],
-              "explanation": "¡Listo! Sube tu foto y pega el prompt.",
+              "explanation": "¡Listo! Sube tu foto y pega el mensaje.",
               "niaHint": "Elige una opción en cada grupo.",
               "free": true,
               "id": "ascension-m3-d17-s9"
@@ -1171,7 +1171,7 @@
               "type": "challenge",
               "title": "Desafío: tu edición",
               "chip": "Desafío",
-              "niaIntro": "Piensa en una foto tuya que quieras mejorar. Escribe el prompt de edición: qué cambias y qué debe quedarse igual (o qué estilo quieres).",
+              "niaIntro": "Piensa en una foto tuya que quieras mejorar. Escribe el mensaje de edición: qué cambias y qué debe quedarse igual (o qué estilo quieres).",
               "checks": [
                 {
                   "label": "El cambio",
@@ -1197,12 +1197,12 @@
                 ],
                 "complete": [
                   "¡Lo hiciste increíble!",
-                  "Tu prompt es claro, completo y bien armado. Así el asistente entiende exactamente lo que necesitas.",
+                  "Tu mensaje es claro, completo y bien armado. Así el asistente entiende exactamente lo que necesitas.",
                   "Mira abajo un ejemplo de lo que podrías recibir."
                 ],
                 "almost": [
                   "¡Vamos por muy buen camino!",
-                  "Tu prompt ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
+                  "Tu mensaje ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
                   "¡Dale tu toque y vuelve a intentarlo!"
                 ],
                 "start": [
@@ -1212,10 +1212,10 @@
                 "team": [
                   "¡Vamos a construirlo en equipo!",
                   "Ya diste el primer paso: tener una idea. Ahora vamos a ordenarla para que el asistente la entienda. ¿Qué foto?, ¿qué cambias? y ¿qué debe quedarse igual?",
-                  "Responde esas preguntas en tu prompt y lo armamos juntos."
+                  "Responde esas preguntas en tu mensaje y lo armamos juntos."
                 ]
               },
-              "placeholder": "Escribe tu prompt aquí…",
+              "placeholder": "Escribe tu mensaje aquí…",
               "minWords": 4,
               "answer": {
                 "tool": "ChatGPT",
@@ -1349,7 +1349,7 @@
                 "Mira cómo compara dos presupuestos.",
                 "Decide qué documentos enviar.",
                 "Une cada tarea con su pedido.",
-                "Arma tu prompt.",
+                "Arma tu mensaje.",
                 "Supera el desafío con Nia."
               ],
               "id": "ascension-m3-d18-s1"
@@ -1385,7 +1385,7 @@
               ],
               "correctIndex": 1,
               "explanation": "¡Bien! Dices qué hacer (comparar) y cómo (tabla con precio, tiempo e inclusiones).",
-              "niaHint": "Busca el prompt que dice qué hacer y cómo. ¡Inténtalo otra vez!",
+              "niaHint": "Busca el mensaje que dice qué hacer y cómo. ¡Inténtalo otra vez!",
               "id": "ascension-m3-d18-s2"
             },
             {
@@ -1505,7 +1505,7 @@
             },
             {
               "type": "builder",
-              "title": "Arma tu prompt",
+              "title": "Arma tu mensaje",
               "instruction": "Elige las piezas.",
               "sentence": "Con este documento, ___ y ___.",
               "groups": [
@@ -1530,7 +1530,7 @@
                 "resúmelo en 5 puntos",
                 "dime qué debo preguntar"
               ],
-              "explanation": "¡Listo! Envía el documento y pega este prompt.",
+              "explanation": "¡Listo! Envía el documento y pega este mensaje.",
               "niaHint": "Elige una opción en cada grupo.",
               "free": true,
               "id": "ascension-m3-d18-s7"
@@ -1539,7 +1539,7 @@
               "type": "challenge",
               "title": "Desafío: tu documento",
               "chip": "Desafío",
-              "niaIntro": "Piensa en un documento real (un contrato, una factura, un informe). Escribe el prompt que lo acompaña: qué documento es y qué quieres que haga con él.",
+              "niaIntro": "Piensa en un documento real (un contrato, una factura, un informe). Escribe el mensaje que lo acompaña: qué documento es y qué quieres que haga con él.",
               "checks": [
                 {
                   "label": "El documento",
@@ -1565,12 +1565,12 @@
                 ],
                 "complete": [
                   "¡Lo hiciste increíble!",
-                  "Tu prompt es claro, completo y bien armado. Así el asistente entiende exactamente lo que necesitas.",
+                  "Tu mensaje es claro, completo y bien armado. Así el asistente entiende exactamente lo que necesitas.",
                   "Mira abajo un ejemplo de lo que podrías recibir."
                 ],
                 "almost": [
                   "¡Vamos por muy buen camino!",
-                  "Tu prompt ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
+                  "Tu mensaje ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
                   "¡Dale tu toque y vuelve a intentarlo!"
                 ],
                 "start": [
@@ -1580,10 +1580,10 @@
                 "team": [
                   "¡Vamos a construirlo en equipo!",
                   "Ya diste el primer paso: tener una idea. Ahora vamos a ordenarla para que el asistente la entienda. ¿Qué documento envías?, ¿qué quieres que haga? y ¿cómo quieres la respuesta?",
-                  "Responde esas preguntas en tu prompt y lo armamos juntos."
+                  "Responde esas preguntas en tu mensaje y lo armamos juntos."
                 ]
               },
-              "placeholder": "Escribe tu prompt aquí…",
+              "placeholder": "Escribe tu mensaje aquí…",
               "minWords": 4,
               "answer": {
                 "tool": "Claude",
@@ -1711,7 +1711,7 @@
                 "Mira cómo nace una tabla.",
                 "Decide qué va en una tabla.",
                 "Une cada necesidad con sus columnas.",
-                "Arma tu prompt.",
+                "Arma tu mensaje.",
                 "Supera el desafío con Nia."
               ],
               "id": "ascension-m3-d19-s1"
@@ -1867,7 +1867,7 @@
             },
             {
               "type": "builder",
-              "title": "Arma tu prompt",
+              "title": "Arma tu mensaje",
               "instruction": "Elige una pieza de cada grupo.",
               "sentence": "Crea una tabla para ___ con ___ y ___.",
               "groups": [
@@ -1910,7 +1910,7 @@
               "type": "challenge",
               "title": "Desafío: tu tabla",
               "chip": "Desafío",
-              "niaIntro": "¿Qué te gustaría controlar? Escribe el prompt diciendo qué quieres controlar y qué columnas o datos necesitas.",
+              "niaIntro": "¿Qué te gustaría controlar? Escribe el mensaje diciendo qué quieres controlar y qué columnas o datos necesitas.",
               "checks": [
                 {
                   "label": "Columnas o datos",
@@ -1936,12 +1936,12 @@
                 ],
                 "complete": [
                   "¡Lo hiciste increíble!",
-                  "Tu prompt es claro, completo y bien armado. Así el asistente entiende exactamente lo que necesitas.",
+                  "Tu mensaje es claro, completo y bien armado. Así el asistente entiende exactamente lo que necesitas.",
                   "Mira abajo un ejemplo de lo que podrías recibir."
                 ],
                 "almost": [
                   "¡Vamos por muy buen camino!",
-                  "Tu prompt ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
+                  "Tu mensaje ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
                   "¡Dale tu toque y vuelve a intentarlo!"
                 ],
                 "start": [
@@ -1951,10 +1951,10 @@
                 "team": [
                   "¡Vamos a construirlo en equipo!",
                   "Ya diste el primer paso: tener una idea. Ahora vamos a ordenarla para que el asistente la entienda. ¿Qué quieres controlar?, ¿qué columnas necesitas? y ¿quieres totales?",
-                  "Responde esas preguntas en tu prompt y lo armamos juntos."
+                  "Responde esas preguntas en tu mensaje y lo armamos juntos."
                 ]
               },
-              "placeholder": "Escribe tu prompt aquí…",
+              "placeholder": "Escribe tu mensaje aquí…",
               "minWords": 4,
               "answer": {
                 "tool": "ChatGPT",
@@ -2293,7 +2293,7 @@
               "type": "challenge",
               "title": "Desafío: tu archivo listo",
               "chip": "Desafío",
-              "niaIntro": "Piensa en algo que necesites presentar, imprimir o calcular. Escribe el prompt para pedirle a la IA el archivo: qué tipo, para quién y cuántas partes.",
+              "niaIntro": "Piensa en algo que necesites presentar, imprimir o calcular. Escribe el mensaje para pedirle a la IA el archivo: qué tipo, para quién y cuántas partes.",
               "checks": [
                 {
                   "label": "Qué archivo",
@@ -2319,12 +2319,12 @@
                 ],
                 "complete": [
                   "¡Lo hiciste increíble!",
-                  "Tu prompt es claro, completo y bien armado. Así el asistente entiende exactamente lo que necesitas.",
+                  "Tu mensaje es claro, completo y bien armado. Así el asistente entiende exactamente lo que necesitas.",
                   "Mira abajo un ejemplo de lo que podrías recibir."
                 ],
                 "almost": [
                   "¡Vamos por muy buen camino!",
-                  "Tu prompt ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
+                  "Tu mensaje ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
                   "¡Dale tu toque y vuelve a intentarlo!"
                 ],
                 "start": [
@@ -2334,10 +2334,10 @@
                 "team": [
                   "¡Vamos a construirlo en equipo!",
                   "Ya diste el primer paso: tener una idea. Ahora vamos a ordenarla para que el asistente la entienda. ¿Qué archivo necesitas?, ¿para quién es? y ¿cuántas diapositivas, páginas o columnas?",
-                  "Responde esas preguntas en tu prompt y lo armamos juntos."
+                  "Responde esas preguntas en tu mensaje y lo armamos juntos."
                 ]
               },
-              "placeholder": "Escribe tu prompt aquí…",
+              "placeholder": "Escribe tu mensaje aquí…",
               "minWords": 4,
               "answer": {
                 "tool": "Claude",
@@ -2464,7 +2464,7 @@
                 "Mira un evento armado con IA.",
                 "Revisa antes de enviar.",
                 "Une cada parte con lo aprendido.",
-                "Arma tu prompt.",
+                "Arma tu mensaje.",
                 "Supera el desafío final del nivel."
               ],
               "id": "ascension-m3-d21-s1",
@@ -2654,7 +2654,7 @@
             },
             {
               "type": "builder",
-              "title": "Arma tu prompt",
+              "title": "Arma tu mensaje",
               "instruction": "Elige tu evento.",
               "sentence": "Organiza ___ para ___ el ___. Dame ___.",
               "groups": [
@@ -2706,7 +2706,7 @@
               "type": "challenge",
               "title": "Desafío final del nivel",
               "chip": "Desafío",
-              "niaIntro": "Piensa en un evento real que tengas cerca. Escribe el prompt para organizarlo: qué evento, para cuántas personas o cuándo, y qué necesitas (plan, mensaje o invitación).",
+              "niaIntro": "Piensa en un evento real que tengas cerca. Escribe el mensaje para organizarlo: qué evento, para cuántas personas o cuándo, y qué necesitas (plan, mensaje o invitación).",
               "checks": [
                 {
                   "label": "Cuándo o cuántos",
@@ -2732,12 +2732,12 @@
                 ],
                 "complete": [
                   "¡Lo hiciste increíble!",
-                  "Tu prompt es claro, completo y bien armado. Así el asistente entiende exactamente lo que necesitas.",
+                  "Tu mensaje es claro, completo y bien armado. Así el asistente entiende exactamente lo que necesitas.",
                   "Mira abajo un ejemplo de lo que podrías recibir."
                 ],
                 "almost": [
                   "¡Vamos por muy buen camino!",
-                  "Tu prompt ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
+                  "Tu mensaje ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
                   "¡Dale tu toque y vuelve a intentarlo!"
                 ],
                 "start": [
@@ -2747,10 +2747,10 @@
                 "team": [
                   "¡Vamos a construirlo en equipo!",
                   "Ya diste el primer paso: tener una idea. Ahora vamos a ordenarla para que el asistente la entienda. ¿Qué evento?, ¿cuándo y para cuántas personas? y ¿qué necesitas?",
-                  "Responde esas preguntas en tu prompt y lo armamos juntos."
+                  "Responde esas preguntas en tu mensaje y lo armamos juntos."
                 ]
               },
-              "placeholder": "Escribe tu prompt aquí…",
+              "placeholder": "Escribe tu mensaje aquí…",
               "minWords": 4,
               "answer": {
                 "tool": "Gemini",

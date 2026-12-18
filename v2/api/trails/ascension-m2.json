@@ -54,7 +54,7 @@
             {
               "type": "text",
               "title": "Pide el formato que necesitas",
-              "content": "Te damos la bienvenida a El nido. Aquí aprenderás a pedir como quienes más aprovechan la IA, y a usarla con cuidado.\n\nLa misma información puede llegar como un párrafo eterno… o como una tabla perfecta. Hoy aprendes a **pedir la forma** y a darle un **rol** a la IA.",
+              "content": "Te damos la bienvenida a El nido. Aquí aprenderás a pedir como quienes más aprovechan la IA, y a usarla con cuidado.\n\nLa misma información puede llegar como un párrafo eterno… o como una tabla perfecta. Hoy aprendes a **pedir la forma** y a darle un **rol** a la IA.\n\nRecuerda: lo que le escribes a la IA se llama **prompt**. Aquí le decimos **mensaje** o **petición**: es lo mismo.",
               "flow": [
                 {
                   "tag": "01 · EL ROL",
@@ -83,7 +83,7 @@
                 "Mira el poder del rol.",
                 "Decide tabla o lista.",
                 "Une cada necesidad con su formato.",
-                "Arma tu prompt.",
+                "Arma tu mensaje.",
                 "Supera el desafío con Nia."
               ],
               "id": "ascension-m2-d8-s1"
@@ -251,7 +251,7 @@
             },
             {
               "type": "builder",
-              "title": "Arma tu prompt",
+              "title": "Arma tu mensaje",
               "instruction": "Elige las piezas.",
               "sentence": "Actúa como ___. ___ en ___.",
               "groups": [
@@ -285,7 +285,7 @@
                 "Hazme un plan para correr 5 km",
                 "un calendario de 4 semanas"
               ],
-              "explanation": "¡Gran prompt! Rol, pedido y formato.",
+              "explanation": "¡Gran mensaje! Rol, pedido y formato.",
               "niaHint": "Elige una opción en cada grupo.",
               "free": true,
               "id": "ascension-m2-d8-s7"
@@ -294,7 +294,7 @@
               "type": "challenge",
               "title": "Desafío: rol y formato",
               "chip": "Desafío",
-              "niaIntro": "Escribe un prompt para algo que necesites, dándole un rol a la IA y pidiendo un formato (tabla, lista, pasos…).",
+              "niaIntro": "Escribe un mensaje para algo que necesites, dándole un rol a la IA y pidiendo un formato (tabla, lista, pasos…).",
               "checks": [
                 {
                   "label": "Un rol",
@@ -320,12 +320,12 @@
                 ],
                 "complete": [
                   "¡Lo hiciste increíble!",
-                  "Tu prompt es claro, completo y bien armado. Así el asistente entiende exactamente lo que necesitas.",
+                  "Tu mensaje es claro, completo y bien armado. Así el asistente entiende exactamente lo que necesitas.",
                   "Mira abajo un ejemplo de lo que podrías recibir."
                 ],
                 "almost": [
                   "¡Vamos por muy buen camino!",
-                  "Tu prompt ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
+                  "Tu mensaje ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
                   "¡Dale tu toque y vuelve a intentarlo!"
                 ],
                 "start": [
@@ -335,10 +335,10 @@
                 "team": [
                   "¡Vamos a construirlo en equipo!",
                   "Ya diste el primer paso: tener una idea. Ahora vamos a ordenarla para que el asistente la entienda. ¿Qué rol debe tomar?, ¿qué necesitas? y ¿en qué formato?",
-                  "Responde esas preguntas en tu prompt y lo armamos juntos."
+                  "Responde esas preguntas en tu mensaje y lo armamos juntos."
                 ]
               },
-              "placeholder": "Escribe tu prompt aquí…",
+              "placeholder": "Escribe tu mensaje aquí…",
               "minWords": 4,
               "answer": {
                 "tool": "Gemini",
@@ -406,7 +406,7 @@
                   "Pedir tablas, listas, pasos o calendarios.",
                   "Controlar el largo de la respuesta."
                 ],
-                "message": "**En la próxima misión:** guardarás tus mejores prompts como plantillas.",
+                "message": "**En la próxima misión:** guardarás tus mejores mensajes como plantillas.",
                 "button": "Continuar mi ruta"
               },
               "id": "ascension-m2-d8-s9"
@@ -435,12 +435,12 @@
           "steps": [
             {
               "type": "text",
-              "title": "Tus prompts favoritos",
-              "content": "Escribir el mismo prompt diez veces cansa. Hoy aprenderás a guardar tus prompts favoritos como **plantillas con huecos**.",
+              "title": "Tus mensajes favoritos",
+              "content": "Escribir el mismo mensaje diez veces cansa. Hoy aprenderás a guardar tus mensajes favoritos como **plantillas con huecos**.",
               "flow": [
                 {
                   "tag": "01 · ESCRIBE",
-                  "title": "Un buen prompt",
+                  "title": "Un buen mensaje",
                   "text": "El que ya te funcionó.",
                   "emoji": "💬"
                 },
@@ -458,7 +458,7 @@
                 }
               ],
               "level": "El nido",
-              "objective": "Crear plantillas de prompts con huecos para reutilizarlas.",
+              "objective": "Crear plantillas de mensajes con huecos para reutilizarlas.",
               "nia": "¿Para qué escribir lo mismo diez veces? Hoy creamos tu caja de herramientas.",
               "plan": [
                 "Reconoce una buena plantilla.",
@@ -510,7 +510,7 @@
             {
               "type": "quiz",
               "title": "¿Cuál es una plantilla?",
-              "question": "¿Cuál de estos prompts está listo para reutilizarse?",
+              "question": "¿Cuál de estos mensajes está listo para reutilizarse?",
               "options": [
                 "«Escribe algo.»",
                 "«Escribe un mensaje de cumpleaños para [nombre], que cumple [edad] años. Cariñoso y en 3 líneas.»",
@@ -519,7 +519,7 @@
               ],
               "correctIndex": 1,
               "explanation": "¡Exacto! Los corchetes marcan lo que cambias cada vez.",
-              "niaHint": "Busca el prompt con huecos entre corchetes. ¡Inténtalo otra vez!",
+              "niaHint": "Busca el mensaje con huecos entre corchetes. ¡Inténtalo otra vez!",
               "id": "ascension-m2-d9-s2"
             },
             {
@@ -614,7 +614,7 @@
               "type": "fill_blanks",
               "title": "Tu caja de herramientas",
               "instruction": "Completa la frase.",
-              "sentence": "Una plantilla es un prompt con ___. Lo que cambia va entre ___ y lo demás queda ___. La guardas para ___ la.",
+              "sentence": "Una plantilla es un mensaje con ___. Lo que cambia va entre ___ y lo demás queda ___. La guardas para ___ la.",
               "answers": [
                 "huecos",
                 "corchetes",
@@ -695,12 +695,12 @@
                 ],
                 "complete": [
                   "¡Lo hiciste increíble!",
-                  "Tu prompt es claro, completo y bien armado. Así el asistente entiende exactamente lo que necesitas.",
+                  "Tu mensaje es claro, completo y bien armado. Así el asistente entiende exactamente lo que necesitas.",
                   "Mira abajo un ejemplo de lo que podrías recibir."
                 ],
                 "almost": [
                   "¡Vamos por muy buen camino!",
-                  "Tu prompt ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
+                  "Tu mensaje ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
                   "¡Dale tu toque y vuelve a intentarlo!"
                 ],
                 "start": [
@@ -710,10 +710,10 @@
                 "team": [
                   "¡Vamos a construirlo en equipo!",
                   "Ya diste el primer paso: tener una idea. Ahora vamos a ordenarla para que el asistente la entienda. ¿Qué pides seguido?, ¿qué cambia cada vez? y ¿cómo lo quieres?",
-                  "Responde esas preguntas en tu prompt y lo armamos juntos."
+                  "Responde esas preguntas en tu mensaje y lo armamos juntos."
                 ]
               },
-              "placeholder": "Escribe tu prompt aquí…",
+              "placeholder": "Escribe tu mensaje aquí…",
               "minWords": 4,
               "answer": {
                 "tool": "ChatGPT",
@@ -772,14 +772,14 @@
             {
               "type": "text",
               "title": "¡Tienes tu caja de herramientas!",
-              "content": "Hoy dejaste de empezar de cero: tus mejores prompts ya son plantillas.",
+              "content": "Hoy dejaste de empezar de cero: tus mejores mensajes ya son plantillas.",
               "chip": "¡Misión cumplida!",
               "closing": {
-                "lead": "Hoy dejaste de empezar de cero: tus mejores prompts ya son plantillas.",
+                "lead": "Hoy dejaste de empezar de cero: tus mejores mensajes ya son plantillas.",
                 "skills": [
                   "Crear plantillas con huecos.",
                   "Distinguir lo fijo de lo que cambia.",
-                  "Reutilizar prompts en segundos."
+                  "Reutilizar mensajes en segundos."
                 ],
                 "message": "**En la próxima misión:** convertirás las tareas grandes en pasos pequeños.",
                 "button": "Continuar mi ruta"
@@ -840,7 +840,7 @@
                 "Mira una tarea grande dividida.",
                 "Decide qué pedir primero.",
                 "Une cada tarea con sus pasos.",
-                "Arma tu prompt.",
+                "Arma tu mensaje.",
                 "Supera el desafío con Nia."
               ],
               "id": "ascension-m2-d10-s1"
@@ -884,7 +884,7 @@
               ],
               "correctIndex": 1,
               "explanation": "¡Exacto! Le das el contexto y le pides el plan por partes.",
-              "niaHint": "Busca el prompt que pide dividir la tarea y da contexto. ¡Inténtalo otra vez!",
+              "niaHint": "Busca el mensaje que pide dividir la tarea y da contexto. ¡Inténtalo otra vez!",
               "id": "ascension-m2-d10-s2"
             },
             {
@@ -1004,7 +1004,7 @@
             },
             {
               "type": "builder",
-              "title": "Arma tu prompt",
+              "title": "Arma tu mensaje",
               "instruction": "Elige una pieza de cada grupo.",
               "sentence": "Quiero ___ en ___. Divídelo en ___ y empecemos por el primero.",
               "groups": [
@@ -1047,7 +1047,7 @@
               "type": "challenge",
               "title": "Desafío: tu tarea grande",
               "chip": "Desafío",
-              "niaIntro": "Piensa en una tarea grande de tu vida. Escribe el prompt para pedirle a la IA el plan dividido en pasos, con tu tiempo o tu contexto.",
+              "niaIntro": "Piensa en una tarea grande de tu vida. Escribe el mensaje para pedirle a la IA el plan dividido en pasos, con tu tiempo o tu contexto.",
               "checks": [
                 {
                   "label": "Dividirlo en pasos",
@@ -1073,12 +1073,12 @@
                 ],
                 "complete": [
                   "¡Lo hiciste increíble!",
-                  "Tu prompt es claro, completo y bien armado. Así el asistente entiende exactamente lo que necesitas.",
+                  "Tu mensaje es claro, completo y bien armado. Así el asistente entiende exactamente lo que necesitas.",
                   "Mira abajo un ejemplo de lo que podrías recibir."
                 ],
                 "almost": [
                   "¡Vamos por muy buen camino!",
-                  "Tu prompt ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
+                  "Tu mensaje ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
                   "¡Dale tu toque y vuelve a intentarlo!"
                 ],
                 "start": [
@@ -1088,10 +1088,10 @@
                 "team": [
                   "¡Vamos a construirlo en equipo!",
                   "Ya diste el primer paso: tener una idea. Ahora vamos a ordenarla para que el asistente la entienda. ¿Qué tarea quieres hacer?, ¿cuánto tiempo tienes? y ¿cómo quieres los pasos?",
-                  "Responde esas preguntas en tu prompt y lo armamos juntos."
+                  "Responde esas preguntas en tu mensaje y lo armamos juntos."
                 ]
               },
-              "placeholder": "Escribe tu prompt aquí…",
+              "placeholder": "Escribe tu mensaje aquí…",
               "minWords": 4,
               "answer": {
                 "tool": "ChatGPT",
@@ -1472,12 +1472,12 @@
                 ],
                 "complete": [
                   "¡Lo hiciste increíble!",
-                  "Tu prompt es claro, completo y bien armado. Así el asistente entiende exactamente lo que necesitas.",
+                  "Tu mensaje es claro, completo y bien armado. Así el asistente entiende exactamente lo que necesitas.",
                   "Mira abajo un ejemplo de lo que podrías recibir."
                 ],
                 "almost": [
                   "¡Vamos por muy buen camino!",
-                  "Tu prompt ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
+                  "Tu mensaje ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
                   "¡Dale tu toque y vuelve a intentarlo!"
                 ],
                 "start": [
@@ -1487,10 +1487,10 @@
                 "team": [
                   "¡Vamos a construirlo en equipo!",
                   "Ya diste el primer paso: tener una idea. Ahora vamos a ordenarla para que el asistente la entienda. ¿Quién eres?, ¿para quién escribes? y ¿qué reglas debe seguir siempre?",
-                  "Responde esas preguntas en tu prompt y lo armamos juntos."
+                  "Responde esas preguntas en tu mensaje y lo armamos juntos."
                 ]
               },
-              "placeholder": "Escribe tu prompt aquí…",
+              "placeholder": "Escribe tu mensaje aquí…",
               "minWords": 4,
               "answer": {
                 "tool": "Claude",
@@ -1617,7 +1617,7 @@
                 "Mira cómo pedir ayuda sin nombres.",
                 "Decide qué compartir.",
                 "Une cada dato con qué hacer.",
-                "Arma tu prompt seguro.",
+                "Arma tu mensaje seguro.",
                 "Supera el desafío con Nia."
               ],
               "id": "ascension-m2-d12-s1"
@@ -1800,7 +1800,7 @@
             },
             {
               "type": "builder",
-              "title": "Arma tu prompt seguro",
+              "title": "Arma tu mensaje seguro",
               "instruction": "Elige una pieza de cada grupo para pedir ayuda sin exponer a nadie.",
               "sentence": "Ayúdame a responder a ___ que ___. Escribe el mensaje ___.",
               "groups": [
@@ -1843,7 +1843,7 @@
               "type": "challenge",
               "title": "Desafío: pide ayuda sin exponerte",
               "chip": "Desafío",
-              "niaIntro": "Piensa en una situación real con otra persona (trabajo, familia o vecinos). Escribe el prompt para pedir ayuda **sin nombres ni datos privados**.",
+              "niaIntro": "Piensa en una situación real con otra persona (trabajo, familia o vecinos). Escribe el mensaje para pedir ayuda **sin nombres ni datos privados**.",
               "checks": [
                 {
                   "label": "Sin nombres",
@@ -1869,12 +1869,12 @@
                 ],
                 "complete": [
                   "¡Lo hiciste increíble!",
-                  "Tu prompt es claro, completo y bien armado. Así el asistente entiende exactamente lo que necesitas.",
+                  "Tu mensaje es claro, completo y bien armado. Así el asistente entiende exactamente lo que necesitas.",
                   "Mira abajo un ejemplo de lo que podrías recibir."
                 ],
                 "almost": [
                   "¡Vamos por muy buen camino!",
-                  "Tu prompt ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
+                  "Tu mensaje ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
                   "¡Dale tu toque y vuelve a intentarlo!"
                 ],
                 "start": [
@@ -1884,10 +1884,10 @@
                 "team": [
                   "¡Vamos a construirlo en equipo!",
                   "Ya diste el primer paso: tener una idea. Ahora vamos a ordenarla para que el asistente la entienda. ¿Qué pasó?, ¿con quién (sin su nombre)? y ¿cómo quieres el mensaje?",
-                  "Responde esas preguntas en tu prompt y lo armamos juntos."
+                  "Responde esas preguntas en tu mensaje y lo armamos juntos."
                 ]
               },
-              "placeholder": "Escribe tu prompt aquí…",
+              "placeholder": "Escribe tu mensaje aquí…",
               "minWords": 4,
               "answer": {
                 "tool": "Claude",
@@ -2081,7 +2081,7 @@
             {
               "type": "quiz",
               "title": "Pon a prueba lo aprendido",
-              "question": "Envías la foto de una etiqueta de ropa. ¿Qué prompt la acompaña mejor?",
+              "question": "Envías la foto de una etiqueta de ropa. ¿Qué mensaje la acompaña mejor?",
               "options": [
                 "«Mira.»",
                 "«Foto.»",
@@ -2287,7 +2287,7 @@
               "type": "challenge",
               "title": "Desafío: pide ayuda con lo que tienes",
               "chip": "Desafío",
-              "niaIntro": "Piensa en una foto o un documento de tu vida que te gustaría entender mejor: una factura, una receta médica, una etiqueta o un mensaje en tu pantalla. Escribe el prompt que lo acompañaría: qué le envías y qué quieres que haga.",
+              "niaIntro": "Piensa en una foto o un documento de tu vida que te gustaría entender mejor: una factura, una receta médica, una etiqueta o un mensaje en tu pantalla. Escribe el mensaje que lo acompañaría: qué le envías y qué quieres que haga.",
               "checks": [
                 {
                   "label": "Lo que envías",
@@ -2313,12 +2313,12 @@
                 ],
                 "complete": [
                   "¡Lo hiciste increíble!",
-                  "Tu prompt es claro, completo y bien armado. Así el asistente entiende exactamente lo que necesitas.",
+                  "Tu mensaje es claro, completo y bien armado. Así el asistente entiende exactamente lo que necesitas.",
                   "Mira abajo un ejemplo de lo que podrías recibir."
                 ],
                 "almost": [
                   "¡Vamos por muy buen camino!",
-                  "Tu prompt ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
+                  "Tu mensaje ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
                   "¡Dale tu toque y vuelve a intentarlo!"
                 ],
                 "start": [
@@ -2328,10 +2328,10 @@
                 "team": [
                   "¡Vamos a construirlo en equipo!",
                   "Ya diste el primer paso: tener una idea. Ahora vamos a ordenarla para que el asistente la entienda. Cuéntale qué le envías, qué quieres que haga con eso y cómo quieres la respuesta.",
-                  "Responde esas preguntas en tu prompt y lo armamos juntos."
+                  "Responde esas preguntas en tu mensaje y lo armamos juntos."
                 ]
               },
-              "placeholder": "Escribe tu prompt aquí…",
+              "placeholder": "Escribe tu mensaje aquí…",
               "minWords": 6,
               "answer": {
                 "tool": "ChatGPT",
@@ -2400,7 +2400,7 @@
                   "Conversar en voz alta con el modo de voz.",
                   "Elegir la mejor forma de pedir ayuda en cada situación."
                 ],
-                "message": "**En la próxima misión:** el proyecto del nivel, tu guía personal de prompts.",
+                "message": "**En la próxima misión:** el proyecto del nivel, tu guía personal de mensajes.",
                 "button": "Continuar mi ruta"
               },
               "id": "ascension-m1-d6-s11"
@@ -2429,8 +2429,8 @@
           "steps": [
             {
               "type": "text",
-              "title": "Tu guía personal de prompts",
-              "content": "Llegaste al final de El nido. En este nivel aprendiste a pedir mejor y a usar la IA con cuidado. Hoy lo juntas todo en **tu guía personal**: el prompt completo que usarás desde hoy.",
+              "title": "Tu guía personal de mensajes",
+              "content": "Llegaste al final de El nido. En este nivel aprendiste a pedir mejor y a usar la IA con cuidado. Hoy lo juntas todo en **tu guía personal**: el mensaje completo que usarás desde hoy.",
               "flow": [
                 {
                   "tag": "01 · ROL Y CONTEXTO",
@@ -2452,10 +2452,10 @@
                 }
               ],
               "level": "El nido",
-              "objective": "Unir rol, contexto, tarea, formato y cuidado en un solo prompt.",
-              "nia": "Mira todo lo que sabes ya. Hoy armas el prompt que te acompañará siempre.",
+              "objective": "Unir rol, contexto, tarea, formato y cuidado en un solo mensaje.",
+              "nia": "Mira todo lo que sabes ya. Hoy armas el mensaje que te acompañará siempre.",
               "plan": [
-                "Reconoce el prompt completo.",
+                "Reconoce el mensaje completo.",
                 "Mira el antes y el después.",
                 "Repasa lo que haces tú.",
                 "Une cada pieza con su ejemplo.",
@@ -2468,8 +2468,8 @@
             },
             {
               "type": "quiz",
-              "title": "El prompt completo",
-              "question": "¿Cuál de estos prompts usa todo lo aprendido en El nido?",
+              "title": "El mensaje completo",
+              "question": "¿Cuál de estos mensajes usa todo lo aprendido en El nido?",
               "options": [
                 "«Dame ideas.»",
                 "«Actúa como nutricionista. Tengo 2 hijos y poco tiempo. Hazme un menú de 5 cenas en una tabla. Si te falta algo, pregúntame.»",
@@ -2484,7 +2484,7 @@
             {
               "type": "text",
               "title": "Antes y después de El nido",
-              "content": "Así cambia un mismo pedido después de esta semana:\n\n**Antes:** «Ayúdame con mi negocio.»\n\n**Después:** «Actúa como asesora de pequeños negocios. Vendo postres caseros por encargo. Quiero más pedidos este mes. Divide el plan en 3 pasos, en una lista corta, y pregúntame lo que necesites antes de empezar.»\n\n**¡Nia te cuenta un secreto!** Guarda este prompt como plantilla y cambia solo los huecos cada vez.",
+              "content": "Así cambia un mismo pedido después de esta semana:\n\n**Antes:** «Ayúdame con mi negocio.»\n\n**Después:** «Actúa como asesora de pequeños negocios. Vendo postres caseros por encargo. Quiero más pedidos este mes. Divide el plan en 3 pasos, en una lista corta, y pregúntame lo que necesites antes de empezar.»\n\n**¡Nia te cuenta un secreto!** Guarda este mensaje como plantilla y cambia solo los huecos cada vez.",
               "id": "ascension-m2-d14-s3"
             },
             {
@@ -2544,7 +2544,7 @@
                 "question": "¿Qué ejemplo corresponde?",
                 "leftLabel": "La pieza",
                 "rightLabel": "Ejemplo",
-                "done": "¡Tienes todas las piezas del prompt completo!",
+                "done": "¡Tienes todas las piezas del mensaje completo!",
                 "left": [
                   {
                     "text": "Rol",
@@ -2594,7 +2594,7 @@
               "type": "fill_blanks",
               "title": "El nido, completo",
               "instruction": "Completa la frase.",
-              "sentence": "Un buen prompt tiene ___, contexto, tarea y ___. Las tareas grandes van paso a ___. Y antes de compartir, ___.",
+              "sentence": "Un buen mensaje tiene ___, contexto, tarea y ___. Las tareas grandes van paso a ___. Y antes de compartir, ___.",
               "answers": [
                 "rol",
                 "formato",
@@ -2609,7 +2609,7 @@
                 "contraseña",
                 "adivinas"
               ],
-              "explanation": "¡Lo tienes! Esa es tu guía personal de prompts.",
+              "explanation": "¡Lo tienes! Esa es tu guía personal de mensajes.",
               "niaHint": "Recuerda las piezas del día. ¡Inténtalo otra vez!",
               "id": "ascension-m2-d14-s6"
             },
@@ -2667,7 +2667,7 @@
               "type": "challenge",
               "title": "Desafío final de El nido",
               "chip": "Desafío",
-              "niaIntro": "Escribe tu prompt completo para algo real de tu vida: con un rol, tu contexto (sin datos privados), la tarea y el formato.",
+              "niaIntro": "Escribe tu mensaje completo para algo real de tu vida: con un rol, tu contexto (sin datos privados), la tarea y el formato.",
               "checks": [
                 {
                   "label": "Un rol",
@@ -2693,12 +2693,12 @@
                 ],
                 "complete": [
                   "¡Lo hiciste increíble!",
-                  "Tu prompt es claro, completo y bien armado. Así el asistente entiende exactamente lo que necesitas.",
+                  "Tu mensaje es claro, completo y bien armado. Así el asistente entiende exactamente lo que necesitas.",
                   "Mira abajo un ejemplo de lo que podrías recibir."
                 ],
                 "almost": [
                   "¡Vamos por muy buen camino!",
-                  "Tu prompt ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
+                  "Tu mensaje ya tiene una buena base. Para que la respuesta se parezca más a lo que imaginas, ¿qué te parece si agregas {parts}?",
                   "¡Dale tu toque y vuelve a intentarlo!"
                 ],
                 "start": [
@@ -2708,10 +2708,10 @@
                 "team": [
                   "¡Vamos a construirlo en equipo!",
                   "Ya diste el primer paso: tener una idea. Ahora vamos a ordenarla para que el asistente la entienda. ¿Quién debería responderte (rol)?, ¿cuál es tu situación? y ¿cómo quieres el resultado?",
-                  "Responde esas preguntas en tu prompt y lo armamos juntos."
+                  "Responde esas preguntas en tu mensaje y lo armamos juntos."
                 ]
               },
-              "placeholder": "Escribe tu prompt aquí…",
+              "placeholder": "Escribe tu mensaje aquí…",
               "minWords": 8,
               "answer": {
                 "tool": "ChatGPT",
@@ -2779,7 +2779,7 @@
                   "Usar plantillas e instrucciones guardadas.",
                   "Dividir las tareas grandes.",
                   "Proteger tus datos y comprobar.",
-                  "Armar tu prompt completo."
+                  "Armar tu mensaje completo."
                 ],
                 "message": "**Siguiente nivel: Primer aleteo.** Crearás con la IA lo que usas de verdad: textos, imágenes, documentos, tablas y presentaciones.",
                 "button": "Continuar mi ruta",
