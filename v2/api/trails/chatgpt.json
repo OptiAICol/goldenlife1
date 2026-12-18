@@ -9,8 +9,8 @@
   "i18n": {
     "pt-br": {
       "name": "ChatGPT",
-      "category": "TEXTO, PROMPTS Y OPERACIONES",
-      "signature": "Del prompt suelto al sistema repetible.",
+      "category": "TEXTO, MENSAJES Y OPERACIONES",
+      "signature": "Del mensaje suelto al sistema repetible.",
       "statusBadge": "Ruta activa",
       "heroEyebrow": "ChatGPT",
       "heroTitle": "Especialista en ChatGPT.",
@@ -35,8 +35,8 @@
     },
     "en": {
       "name": "ChatGPT",
-      "category": "TEXTO, PROMPTS Y OPERACIONES",
-      "signature": "Del prompt suelto al sistema repetible.",
+      "category": "TEXTO, MENSAJES Y OPERACIONES",
+      "signature": "Del mensaje suelto al sistema repetible.",
       "statusBadge": "Ruta activa",
       "heroEyebrow": "ChatGPT",
       "heroTitle": "Especialista en ChatGPT.",
@@ -61,8 +61,8 @@
     },
     "es": {
       "name": "ChatGPT",
-      "category": "TEXTO, PROMPTS Y OPERACIONES",
-      "signature": "Del prompt suelto al sistema repetible.",
+      "category": "TEXTO, MENSAJES Y OPERACIONES",
+      "signature": "Del mensaje suelto al sistema repetible.",
       "statusBadge": "Ruta activa",
       "heroEyebrow": "ChatGPT",
       "heroTitle": "Especialista en ChatGPT.",
