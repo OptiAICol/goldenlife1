@@ -455,7 +455,7 @@ body.journey-page:has(:is(.journey-tutor,.era1-glossary-dialog)[open]) { overflo
   display: flex; align-items: center; gap: 12px; min-height: 49px; padding: 8px 12px;
   border: 1px solid var(--warm-wash); border-radius: 11px; background: var(--surface); color: var(--text); text-align: left; font-size: 13px;
 }
-.journey-quiz-option span {
+.journey-quiz-option > span:first-child {
   display: grid; place-items: center; flex: none; width: 26px; height: 26px; border: 1px solid var(--line);
   border-radius: 7px; background: var(--warm-wash); color: var(--warm-ink); font: 700 11px var(--journey-label);
 }
@@ -2041,3 +2041,6 @@ html[data-theme=light] .journey .ing-card-back b { color:var(--gold-ink); }
 .vuelo-deco { position:absolute; top:6px; right:-14px; width:118px; max-width:none; pointer-events:none; opacity:.95; z-index:0; }
 .vuelo-head, .vuelo-board, .vuelo-foot { position:relative; z-index:1; }
 @media (min-width:560px) { .vuelo-deco { right:calc(50% - 250px); } }
+/* INGENIA V2 (2026-12-18): el texto de cada opción va en un solo bloque, así un adjunto («[texto]», «[lista]») queda dentro de la frase y no la parte en columnas. */
+.journey-quiz-option .journey-quiz-text { flex: 1; min-width: 0; }
+.journey-quiz-option .journey-quiz-text .ing-attach { white-space: nowrap; margin: 0 2px; }

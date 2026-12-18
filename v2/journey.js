@@ -772,7 +772,7 @@ export function createJourney({ app, dict, state, save, icon, escapeHTML, format
       <p id="journey-question">${lessonText(question)}</p><p id="journey-choose">${d.choose}</p>
       <div class="journey-quiz-options" role="group" aria-labelledby="journey-question" aria-describedby="journey-choose">${options.map((option, index) =>
         `<button type="button" class="journey-quiz-option ${!approvedMJ() && result && selected[0]===index ? result==='correct'?'is-correct':'is-wrong' : ''}" data-journey-action="choose-option" data-value="${index}"
-          aria-pressed="${selected[0] === index}" ${result ? 'disabled' : ''}><span>${index<26?String.fromCharCode(65+index):index+1}</span>${lessonText(option)}${!approvedMJ() && result && selected[0]===index?`<i class="journey-quiz-result" aria-hidden="true">${result==='correct'?glyph('check'):'×'}</i>` : ''}</button>`).join('')}</div>
+          aria-pressed="${selected[0] === index}" ${result ? 'disabled' : ''}><span>${index<26?String.fromCharCode(65+index):index+1}</span><span class="journey-quiz-text">${lessonText(option)}</span>${!approvedMJ() && result && selected[0]===index?`<i class="journey-quiz-result" aria-hidden="true">${result==='correct'?glyph('check'):'×'}</i>` : ''}</button>`).join('')}</div>
     </div>
     ${result === 'correct' ? feedback(d.feedbackCorrect[(step-1)%4], explanation, result) : result === 'incorrect' ? feedback(d.feedbackWrong[(step-1)%4], d.quizError, result, hintFor(step,d.quizHint)) : ''}`;
   }
@@ -1524,7 +1524,7 @@ export function createJourney({ app, dict, state, save, icon, escapeHTML, format
   // minúscula («[nombre]»), los datos tapados en mayúsculas («[NOMBRE]») y las citas («[pág. 14]»).
   const attachIcon = l => /foto|c[aá]mara|imagen/i.test(l) ? '📷' : /v[ií]deo/i.test(l) ? '🎬' : /enlace/i.test(l) ? '🔗'
     : /gr[aá]fico|xlsx|hoja/i.test(l) ? '📊' : /modo/i.test(l) ? '📘' : /publicaci|texto/i.test(l) ? '💬' : '📄';
-  const isAttach = l => /^(enlace|texto|foto)$/.test(l) || /\.\w{3,4}$/.test(l)
+  const isAttach = l => /^(enlace|texto|foto|lista|receta|documento|contrato)$/.test(l) || /\.\w{3,4}$/.test(l)
     || (/^[A-ZÁÉÍÓÚÑ]/.test(l) && !/^(pág\.|DeepThink$)/.test(l) && l !== l.toUpperCase());
   const attachChips = html => html.replace(/\[([^\[\]<>]{2,48})\]/g, (m, l) => isAttach(l)
     ? `<span class="ing-attach"><i aria-hidden="true">${attachIcon(l)}</i>${l}</span>` : m);

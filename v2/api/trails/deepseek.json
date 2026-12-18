@@ -1017,7 +1017,6 @@
                 "Encuentra el paso que falla.",
                 "Une cada caso con qué haces.",
                 "Completa tu regla.",
-                "Mira qué cambia en otras herramientas.",
                 "Arma tu prompt.",
                 "Supera el desafío con Nia."
               ],
@@ -1066,7 +1065,7 @@
               "options": [
                 "«¿Qué cuesta más, $2.000.000 al mes o $450.000 por semana? Dime solo cuál de los dos, sin explicar nada.»",
                 "«Con DeepThink: ¿qué cuesta más al mes, $2.000.000 mensuales o $450.000 por semana? Muestra cada paso.»",
-                "«Con DeepThink: ¿qué cuesta más, $2.000.000 o $450.000? Muestra cada paso del cálculo, por favor.»",
+                "«Suma $2.000.000 y $450.000 y dime cuánto me cuestan las dos personas juntas.»",
                 "«¿Cuánto se cobra normalmente por ayuda en casa? Dame un promedio de lo que se paga.»"
               ],
               "correctIndex": 1,
@@ -1075,7 +1074,7 @@
               "optionHints": [
                 "Sin los pasos no ves si contó bien las semanas que tiene un mes.",
                 null,
-                "Falta decir que uno es al mes y el otro por semana: así la cuenta no sirve.",
+                "No vas a contratar a las dos: quieres saber cuál cuesta más al mes.",
                 "Tu pregunta es comparar estas dos personas, no el mercado."
               ],
               "id": "deepseek-m1-s2"
@@ -1149,7 +1148,7 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te quiere engañar?",
+              "title": "Encuentra el error",
               "question": "Le pediste comparar los dos precios. Un paso falla y arrastra a los demás. Toca el primero que falla.",
               "options": [
                 "1. Un mes tiene unas 4,3 semanas.",
@@ -2319,7 +2318,6 @@
                 "Encuentra el error.",
                 "Une cada traba con su pedido.",
                 "Completa tu regla.",
-                "Mira qué cambia en otras herramientas.",
                 "Arma tu prompt.",
                 "Supera el desafío con Nia."
               ],
@@ -2446,7 +2444,7 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te quiere engañar?",
+              "title": "Encuentra el error",
               "question": "Le pediste que te explicara cuántos huevos usar para 10 personas si para 4 usas 3. Una frase tiene un error. Tócala.",
               "options": [
                 "Para una persona: 3 ÷ 4 = 0,75 huevos.",
@@ -3616,7 +3614,6 @@
                 "Encuentra la regla rota.",
                 "Une cada deseo con su regla.",
                 "Completa tu regla.",
-                "Mira qué cambia en otras herramientas.",
                 "Arma tu prompt.",
                 "Supera el desafío con Nia."
               ],
@@ -3660,7 +3657,7 @@
               "options": [
                 "«Reparte las tareas de la casa entre todos de forma justa, para que nadie se queje.»",
                 "«Reparte 6 tareas [lista] entre 3 personas: 2 por persona y nadie repite la de la semana pasada.»",
-                "«Reparte estas 6 tareas [lista] entre las 3 personas de mi casa, como te parezca mejor, en una tabla.»",
+                "«Hazme una lista de todas las tareas que hay en una casa, para no olvidar ninguna.»",
                 "«Dame consejos para que en mi casa todos ayuden más con las tareas de cada semana.»"
               ],
               "correctIndex": 1,
@@ -3669,7 +3666,7 @@
               "optionHints": [
                 "No le das las tareas ni qué es «justo» para tu casa.",
                 null,
-                "Sin reglas, puede darle a alguien las más pesadas.",
+                "Ya sabes cuáles son tus 6 tareas: lo que necesitas es repartirlas.",
                 "Los consejos no reparten nada."
               ],
               "id": "deepseek-m3-s2"
@@ -4947,7 +4944,6 @@
                 "Encuentra dónde te quiere engañar.",
                 "Une cada documento con su truco.",
                 "Completa tu regla.",
-                "Mira qué cambia en otras herramientas.",
                 "Arma tu prompt.",
                 "Supera el desafío con Nia."
               ],
@@ -5007,7 +5003,7 @@
               "question": "Tienes el reglamento de tu edificio (100 páginas) y quieres saber qué dice sobre las mascotas. ¿Qué le pides?",
               "options": [
                 "«[Reglamento] Resúmeme todo el reglamento en un párrafo corto, por favor, para leerlo rápido.»",
-                "«[Reglamento] ¿Qué dice sobre mascotas? Respóndeme rápido y sin números de página.»",
+                "«[Reglamento] ¿Puedo tener un perro grande en el edificio? Respóndeme solo sí o no.»",
                 "«[Reglamento] ¿Qué dice sobre mascotas? Dame la página de cada regla y qué páginas leíste.»",
                 "«¿Qué dicen normalmente los reglamentos de los edificios sobre las mascotas que se tienen?»"
               ],
@@ -5016,7 +5012,7 @@
               "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
               "optionHints": [
                 "Un párrafo de 100 páginas pierde justo lo de las mascotas.",
-                "Sin páginas no sabes si lo leyó todo ni puedes comprobarlo.",
+                "Sin páginas no sabes de dónde sale el sí o el no, ni si lo leyó todo.",
                 null,
                 "Te habla de reglamentos en general, no del tuyo."
               ],
@@ -6273,7 +6269,6 @@
                 "Encuentra lo que no justifica.",
                 "Une cada caso con qué haces.",
                 "Completa tu regla.",
-                "Mira qué cambia en otras herramientas.",
                 "Arma tu prompt.",
                 "Supera el desafío con Nia."
               ],
@@ -6319,12 +6314,12 @@
             {
               "type": "quiz",
               "title": "Dos respuestas distintas",
-              "question": "Le preguntaste a ChatGPT y a DeepSeek cuántos días de vacaciones te tocan, y te dan números distintos. ¿Qué haces?",
+              "question": "Le preguntaste a ChatGPT y a DeepSeek desde qué edad tienes descuento en el transporte público de tu ciudad, y te dan edades distintas. ¿Qué haces?",
               "options": [
-                "Te quedas con el número más alto, que es el que más te conviene.",
+                "Te quedas con la edad más baja, que es la que más te conviene.",
                 "Pides que cada una diga de dónde sale y lo compruebas en la fuente.",
                 "Le crees a la que respondió más rápido y con más seguridad.",
-                "Le haces la misma pregunta a la misma IA hasta que te cambie el número."
+                "Le haces la misma pregunta a la misma IA hasta que te cambie la respuesta."
               ],
               "correctIndex": 1,
               "explanation": "¡Exacto! Que justifiquen y comprobarlo tú en la fuente.",
@@ -6346,11 +6341,11 @@
                 "messages": [
                   {
                     "role": "user",
-                    "text": "ChatGPT me dijo que me tocan 15 días hábiles de vacaciones al año y tú me dijiste 12. ¿De dónde sale tu número? Dame la fuente."
+                    "text": "ChatGPT me dijo que el descuento en el transporte para personas mayores empieza a los 60 años y tú me dijiste 62. ¿De dónde sale tu número? Dame la fuente."
                   },
                   {
                     "role": "ai",
-                    "text": "Revisé: la ley laboral de tu país dice 15 días hábiles por cada año trabajado (te dejo el enlace al artículo). Mi número anterior estaba mal; gracias por preguntar."
+                    "text": "Revisé: la página oficial del transporte de tu ciudad dice 60 años (te dejo el enlace). Mi número anterior estaba mal; gracias por preguntar."
                   }
                 ]
               },
@@ -6368,9 +6363,9 @@
                 "done": "Para lo que tiene consecuencias, segunda opinión; para lo creativo, no hace falta.",
                 "cards": [
                   {
-                    "text": "Cuántos días de vacaciones te tocan",
+                    "text": "Desde qué edad tienes descuento en el transporte",
                     "side": "left",
-                    "ok": "Si se equivoca, pierdes días.",
+                    "ok": "Si se equivoca, pagas de más sin saberlo.",
                     "why": "Tiene consecuencias."
                   },
                   {
@@ -6392,9 +6387,9 @@
                     "why": "No hay una respuesta correcta."
                   },
                   {
-                    "text": "Cuánto te van a cobrar de impuestos",
+                    "text": "Qué te cubre tu seguro médico",
                     "side": "left",
-                    "ok": "Si se equivoca, pagas de más o de menos.",
+                    "ok": "Si se equivoca, te llevas una sorpresa en la cuenta.",
                     "why": "Tiene consecuencias."
                   }
                 ],
@@ -6407,19 +6402,19 @@
             {
               "type": "quiz",
               "title": "¿Te quiere engañar?",
-              "question": "Comparas dos respuestas sobre qué crédito te conviene. Una frase de DeepSeek no justifica nada. Tócala.",
+              "question": "Comparas dos respuestas sobre qué plan de celular te conviene. Una frase de DeepSeek no justifica nada. Tócala.",
               "options": [
-                "El A cobra 1,5 % al mes y el B, 1,8 %.",
-                "En 12 meses, el A te cobra menos intereses.",
-                "Además, el A es de un banco más famoso, así que es mejor.",
-                "Revisa también si alguno cobra un seguro aparte."
+                "El plan A cuesta $45.000 al mes y el B, $52.000.",
+                "Con las llamadas que haces cada mes, el A te alcanza.",
+                "Además, el A es de una empresa más famosa, así que es mejor.",
+                "Revisa también si alguno sube de precio después de unos meses."
               ],
               "correctIndex": 2,
-              "explanation": "¡Bien visto! Que un banco sea famoso no lo hace más barato. Una justificación usa datos, no fama.",
+              "explanation": "¡Bien visto! Que una empresa sea famosa no hace su plan más barato. Una justificación usa datos, no fama.",
               "niaHint": "¡Te doy una pista! Busca la frase que no usa ningún dato.",
               "spot": {
                 "tool": "DeepSeek",
-                "ask": "La otra IA me dijo que el crédito A es más barato. ¿Estás de acuerdo? Justifica."
+                "ask": "La otra IA me dijo que el plan A me conviene más. ¿Estás de acuerdo? Justifica."
               },
               "id": "deepseek-m5-s5"
             },
@@ -6493,7 +6488,7 @@
             {
               "type": "builder",
               "title": "Arma tu prompt",
-              "instruction": "Tu situación: una IA te dijo que puedes descontar un gasto de tus impuestos, y te quedan dudas.",
+              "instruction": "Tu situación: una IA te dijo que tu seguro médico te cubre los audífonos, y te quedan dudas.",
               "sentence": "___. ___. ___.",
               "groups": [
                 {
@@ -6548,7 +6543,7 @@
                 }
               ],
               "suggestion": [
-                "Te propongo: «ChatGPT me dijo que este gasto se puede descontar de mis impuestos. ¿Estás de acuerdo? Justifica tu respuesta y dame la fuente oficial.»",
+                "Te propongo: «ChatGPT me dijo que mi seguro médico me cubre los audífonos. ¿Estás de acuerdo? Justifica tu respuesta y dime dónde lo compruebo.»",
                 "¡Ahora inténtalo tú con algo de tu vida! Usa mi sugerencia como inspiración."
               ],
               "replies": {
@@ -6583,7 +6578,7 @@
               "answer": {
                 "tool": "DeepSeek",
                 "label": "Así podría responderte DeepSeek",
-                "text": "Coincido en parte: se puede descontar, pero solo si tienes la factura a tu nombre y no pasas el tope del año. Fuente: la guía oficial de impuestos de tu país. Compruébalo allí antes de declarar."
+                "text": "Depende de tu plan: muchos seguros cubren solo una parte y piden una orden médica. Revisa la tabla de coberturas de tu póliza o llama a la línea de tu seguro antes de comprarlos."
               },
               "id": "deepseek-m5-s10"
             },
@@ -7561,7 +7556,7 @@
             {
               "type": "text",
               "title": "Tus datos y la IA gratis",
-              "content": "Cuando una IA es gratis, ¿qué pasa con lo que le escribes? Hoy aprendes a **cuidar tus datos**: saber qué compartes, conocer lo básico de la política de privacidad y escribir tu pregunta sin datos personales.\n\nLa política de privacidad de DeepSeek (febrero de 2026) dice que guarda y procesa tus datos en China. No es razón para no usarla: es razón para decidir qué le cuentas.",
+              "content": "Cuando una IA es gratis, ¿qué pasa con lo que le escribes? Hoy aprendes a **cuidar tus datos**: saber qué compartes, conocer lo básico de la política de privacidad y escribir tu pregunta sin datos personales.\n\nLa política de privacidad de DeepSeek dice que guarda y procesa tus datos en China. No es razón para no usarla: es razón para decidir qué le cuentas.",
               "flow": [
                 {
                   "tag": "01 · LO QUE ESCRIBES",
@@ -7592,7 +7587,6 @@
                 "Encuentra el dato que sobra.",
                 "Une cada dato con qué haces.",
                 "Completa tu regla.",
-                "Mira qué cambia en otras herramientas.",
                 "Arma tu prompt.",
                 "Supera el desafío con Nia."
               ],
@@ -7638,11 +7632,11 @@
               "options": [
                 "Lo subes tal cual: como es gratis, no pasa nada con tus datos.",
                 "Lo subes tal cual, pero en un chat nuevo para que no se mezcle.",
-                "Tapas tu nombre, tu documento y tu dirección, y luego lo subes.",
+                "Copias solo las cláusulas que te preocupan, sin tu nombre, documento ni dirección.",
                 "No vuelves a usar ninguna IA para nada de tu vida, por si acaso."
               ],
               "correctIndex": 2,
-              "explanation": "¡Exacto! La revisión sirve igual sin tus datos personales.",
+              "explanation": "¡Exacto! La revisión sirve igual sin tus datos. Otra forma fácil: tómale una foto al contrato tapando esos datos con un papel.",
               "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
               "optionHints": [
                 "Gratis no significa privado.",
@@ -7695,9 +7689,9 @@
                     "why": "Es un dato muy sensible."
                   },
                   {
-                    "text": "Un correo de trabajo sin nombres de clientes",
+                    "text": "Una carta a la administración de tu edificio, sin tu nombre",
                     "side": "left",
-                    "ok": "Quitaste lo que identifica a alguien.",
+                    "ok": "Quitaste lo que te identifica.",
                     "why": "Sin riesgo."
                   },
                   {

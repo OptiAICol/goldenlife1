@@ -1012,7 +1012,7 @@
             {
               "type": "text",
               "title": "Entérate de lo que pasa hoy",
-              "content": "¿Todo el mundo habla de algo y no sabes qué pasó? Hoy aprendes a **ponerte al día rápido y bien**: preguntar qué pasó y desde cuándo, pedir de dónde sale cada cosa y separar lo confirmado de lo que es rumor.\n\nGrok busca en internet y en las publicaciones de X en tiempo real. En la cuenta gratis tiene límites de uso.",
+              "content": "¿Todo el mundo habla de algo y no sabes qué pasó? Hoy aprendes a **ponerte al día rápido y bien**: preguntar qué pasó y desde cuándo, pedir de dónde sale cada cosa y separar lo confirmado de lo que es rumor.\n\nGrok es la IA de X (antes Twitter), la red social de mensajes cortos. Viene dentro de X y también tiene su propia app. Busca en internet y en las publicaciones de X en tiempo real; en la cuenta gratis tiene límites de uso.",
               "flow": [
                 {
                   "tag": "01 · QUÉ PASÓ",
@@ -1043,7 +1043,6 @@
                 "Encuentra la frase sin fuente.",
                 "Une cada duda con su pregunta.",
                 "Completa tu regla.",
-                "Mira qué cambia en otras herramientas.",
                 "Arma tu prompt.",
                 "Supera el desafío con Nia."
               ],
@@ -1080,12 +1079,12 @@
             {
               "type": "quiz",
               "title": "Es tendencia",
-              "question": "En X, el nombre de tu ciudad es tendencia y no sabes por qué. ¿Qué le preguntas a Grok?",
+              "question": "En X, el nombre de tu ciudad es tendencia (mucha gente está hablando de ella) y no sabes por qué. ¿Qué le preguntas a Grok?",
               "options": [
                 "«¿Por qué es tendencia mi ciudad? Dime qué opina la gente en X de lo que pasó allí.»",
                 "«¿Qué está pasando hoy en el mundo? Dame las noticias más importantes del día.»",
                 "«¿Por qué es tendencia mi ciudad hoy? Qué pasó, desde cuándo y con qué fuentes.»",
-                "«¿Por qué es tendencia mi ciudad hoy? Resume qué pasó y desde cuándo, en dos líneas.»"
+                "«Cuéntame en dos líneas lo que más se comenta hoy de mi ciudad, para enterarme rápido.»"
               ],
               "correctIndex": 2,
               "explanation": "¡Exacto! Qué pasó, desde cuándo y de dónde sale. Así te enteras de verdad.",
@@ -1094,7 +1093,7 @@
                 "Opiniones primero: todavía no sabes qué pasó.",
                 "Demasiado amplio: tu duda es tu ciudad.",
                 null,
-                "Falta pedir las fuentes: no sabrás si es un hecho o un rumor."
+                "Lo que más se comenta no es lo que pasó: sin fuentes no sabrás si es un hecho o un rumor."
               ],
               "id": "grok-m1-s2"
             },
@@ -1275,15 +1274,15 @@
             {
               "type": "builder",
               "title": "Arma tu prompt",
-              "instruction": "Tu situación: ves en X que hubo un temblor cerca de tu ciudad y quieres saber qué pasó de verdad.",
+              "instruction": "Tu situación: ves en X que hubo un sismo cerca de tu ciudad y quieres saber qué pasó de verdad.",
               "sentence": "¿___? ___. ___.",
               "groups": [
                 {
                   "label": "Pregunta",
                   "options": [
-                    "Qué opina la gente del temblor",
-                    "Qué se sabe del temblor de hoy cerca de mi ciudad",
-                    "Cuántos temblores hay al año en el mundo"
+                    "Qué opina la gente del sismo",
+                    "Qué se sabe del sismo de hoy cerca de mi ciudad",
+                    "Cuántos sismos hay al año en el mundo"
                   ]
                 },
                 {
@@ -1304,7 +1303,7 @@
                 }
               ],
               "answers": [
-                "Qué se sabe del temblor de hoy cerca de mi ciudad",
+                "Qué se sabe del sismo de hoy cerca de mi ciudad",
                 "Separa lo confirmado de los rumores",
                 "Dame las fuentes oficiales"
               ],
@@ -2352,7 +2351,6 @@
                 "Encuentra lo que no prueba nada.",
                 "Une cada señal con qué hacer.",
                 "Completa tu regla.",
-                "Mira qué cambia en otras herramientas.",
                 "Arma tu prompt.",
                 "Supera el desafío con Nia."
               ],
@@ -2397,10 +2395,10 @@
                 "«Busca en X cuántas personas están compartiendo hoy este mensaje [texto] y quiénes.»"
               ],
               "correctIndex": 2,
-              "explanation": "¡Exacto! Quién lo dijo, de cuándo es y quién lo confirma. Así no riegas un rumor.",
+              "explanation": "¡Exacto! Quién lo dijo, de cuándo es y quién lo confirma. Así no difundes un rumor.",
               "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
               "optionHints": [
-                "Lo das por cierto sin verificarlo: así se riega un rumor.",
+                "Lo das por cierto sin verificarlo: así se difunde un rumor.",
                 "Sin fuentes no sabes por qué es verdad o no.",
                 null,
                 "Que mucha gente lo comparta no lo hace cierto."
@@ -2506,7 +2504,7 @@
                 "left": [
                   {
                     "text": "Un mensaje que exige reenviarlo a todos",
-                    "ok": "Desconfía: así se riegan los rumores.",
+                    "ok": "Desconfía: así se difunden los rumores.",
                     "why": "Las cadenas buscan correr, no informar."
                   },
                   {
@@ -2525,7 +2523,7 @@
                     "text": "No lo abras: puede ser una estafa"
                   },
                   {
-                    "text": "Desconfía: así se riegan los rumores"
+                    "text": "Desconfía: así se difunden los rumores"
                   },
                   {
                     "text": "Busca de dónde salió primero"
@@ -2670,12 +2668,12 @@
                 "cards": [
                   {
                     "text": "Un mensaje que exige reenviarlo a todos",
-                    "left": "Desconfía: así se riegan los rumores",
+                    "left": "Desconfía: así se difunden los rumores",
                     "right": "Busca de dónde salió primero",
                     "side": "left",
                     "leftEmoji": "🅰️",
                     "rightEmoji": "🅱️",
-                    "ok": "Desconfía: así se riegan los rumores.",
+                    "ok": "Desconfía: así se difunden los rumores.",
                     "why": "Las cadenas buscan correr, no informar."
                   },
                   {
@@ -2691,7 +2689,7 @@
                   {
                     "text": "Un enlace que pide tus datos bancarios",
                     "left": "No lo abras: puede ser una estafa",
-                    "right": "Desconfía: así se riegan los rumores",
+                    "right": "Desconfía: así se difunden los rumores",
                     "side": "left",
                     "leftEmoji": "🅰️",
                     "rightEmoji": "🅱️",
@@ -3638,7 +3636,6 @@
                 "Encuentra la conclusión apresurada.",
                 "Une cada caso con qué haces.",
                 "Completa tu regla.",
-                "Mira qué cambia en otras herramientas.",
                 "Arma tu prompt.",
                 "Supera el desafío con Nia."
               ],
@@ -4914,7 +4911,6 @@
                 "Decide qué te sirve.",
                 "Une cada ensayo con su papel.",
                 "Completa tu regla.",
-                "Mira qué cambia en otras herramientas.",
                 "Arma tu prompt.",
                 "Supera el desafío con Nia."
               ],
@@ -4962,7 +4958,7 @@
               "options": [
                 "«Dame consejos generales para hablar con cualquier vecino que haga ruido, en cualquier caso.»",
                 "«Haz de mi vecino: te pido que bajes la música de noche; llevo un mes sin dormir bien. Corrígeme.»",
-                "«Haz de mi vecino. Le voy a pedir que baje la música por la noche. Empecemos ya mismo, sin más.»",
+                "«Escríbeme lo que le tengo que decir a mi vecino para que baje la música, y me lo aprendo de memoria.»",
                 "«Haz de mi vecino y dime que sí a todo lo que te pida, para sentirme en calma.»"
               ],
               "correctIndex": 1,
@@ -4971,7 +4967,7 @@
               "optionHints": [
                 "Los consejos sirven, pero no practicas: ensayar es hablar.",
                 null,
-                "Falta tu situación y pedirle que te corrija al final.",
+                "Aprenderte un texto de memoria no es ensayar: no practicas en voz alta.",
                 "Si dice que sí a todo, no ensayas nada real."
               ],
               "id": "grok-m4-s2"
@@ -6206,7 +6202,6 @@
                 "Encuentra la suposición.",
                 "Une cada post con su pregunta.",
                 "Completa tu regla.",
-                "Mira qué cambia en otras herramientas.",
                 "Arma tu prompt.",
                 "Supera el desafío con Nia."
               ],
@@ -7421,9 +7416,9 @@
         },
         "es": {
           "title": "Súbete a la tendencia sin perder tu estilo",
-          "summary": "Usar una tendencia en tus publicaciones: entenderla, ver si encaja y adaptarla a tu voz.",
+          "summary": "Usar una tendencia en tus mensajes y publicaciones: entenderla, ver si encaja y adaptarla a tu voz.",
           "outcome": "",
-          "intro": "¿Quieres publicar sobre lo que está de moda para tu emprendimiento o tus redes, sin parecer una copia? Hoy aprendes a **usar una tendencia con tu propia voz**: entender de qué va, ver si encaja contigo y adaptarla.",
+          "intro": "¿Tus nietos te mandan un meme o un reto que todo el mundo hace y no lo entiendes? ¿Quieres sumarte con algo tuyo en el grupo de la familia o en tus redes, sin parecer una copia? Hoy aprendes a **usar una tendencia con tu propia voz**: entender de qué va, ver si encaja contigo y adaptarla.",
           "keyPoints": [],
           "promptExample": "",
           "practice": {
@@ -7443,7 +7438,7 @@
             {
               "type": "text",
               "title": "Súbete a la tendencia sin perder tu estilo",
-              "content": "¿Quieres publicar sobre lo que está de moda para tu emprendimiento o tus redes, sin parecer una copia? Hoy aprendes a **usar una tendencia con tu propia voz**: entender de qué va, ver si encaja contigo y adaptarla.\n\nGrok te dice qué es tendencia hoy y te ayuda con ideas y textos. Crear imágenes con Grok es de pago.",
+              "content": "¿Tus nietos te mandan un meme o un reto que todo el mundo hace y no lo entiendes? ¿Quieres sumarte con algo tuyo en el grupo de la familia o en tus redes, sin parecer una copia? Hoy aprendes a **usar una tendencia con tu propia voz**: entender de qué va, ver si encaja contigo y adaptarla.\n\nGrok te dice qué es tendencia hoy y te ayuda con ideas y textos. Crear imágenes con Grok es de pago.",
               "flow": [
                 {
                   "tag": "01 · ENTIENDE",
@@ -7465,7 +7460,7 @@
                 }
               ],
               "level": "Dominar",
-              "objective": "Usar una tendencia en tus publicaciones: entenderla, ver si encaja y adaptarla a tu voz.",
+              "objective": "Usar una tendencia en tus mensajes y publicaciones: entenderla, ver si encaja y adaptarla a tu voz.",
               "nia": "Una tendencia es una ola: la gracia no es copiar a quien la surfea, es subirte con tu tabla.",
               "plan": [
                 "Elige cómo pedirlo.",
@@ -7473,7 +7468,6 @@
                 "Decide qué tendencias te sirven.",
                 "Une cada paso con su pedido.",
                 "Completa tu regla.",
-                "Mira qué cambia en otras herramientas.",
                 "Arma tu prompt.",
                 "Supera el desafío con Nia."
               ],
@@ -7492,12 +7486,12 @@
                   {
                     "cap": "Cuéntale la tendencia y quién eres.",
                     "hit": "field",
-                    "type": "Dame 3 ideas para sumarme a esta tendencia con mi estilo: cocino recetas de mi abuela."
+                    "type": "Dame 3 ideas para sumarme a esta tendencia con mi estilo: comparto las recetas de mi familia."
                   },
                   {
                     "cap": "Toca la flecha para enviar.",
                     "hit": "send",
-                    "user": "Dame 3 ideas para sumarme a esta tendencia con mi estilo: cocino recetas de mi abuela."
+                    "user": "Dame 3 ideas para sumarme a esta tendencia con mi estilo: comparto las recetas de mi familia."
                   },
                   {
                     "cap": "Elige la que se parece a ti y descarta el resto.",
@@ -7512,12 +7506,12 @@
             {
               "type": "quiz",
               "title": "La tendencia del día",
-              "question": "Tienes un emprendimiento de pan casero y hoy hay una tendencia divertida en X. ¿Qué le pides a Grok?",
+              "question": "Tus nietos mandan al grupo de la familia una tendencia divertida de X y quieres sumarte con tus recetas. ¿Qué le pides a Grok?",
               "options": [
-                "«Explícame esta tendencia y dame 3 ideas para mi pan casero, con tono cercano.»",
-                "«Copia la publicación más famosa de esta tendencia para que la ponga en mi cuenta.»",
-                "«Dame 3 ideas para usar la tendencia de hoy en cualquier tipo de negocio que exista.»",
-                "«Escríbeme 20 publicaciones sobre la tendencia de hoy para subirlas todas ya mismo.»"
+                "«Explícame esta tendencia y dame 3 ideas para sumarme con mis recetas, con tono cercano.»",
+                "«Copia la publicación más famosa de esta tendencia para mandarla al grupo.»",
+                "«Dame 3 ideas para usar la tendencia de hoy, que le sirvan a cualquier persona.»",
+                "«Escríbeme 20 publicaciones sobre la tendencia de hoy para mandarlas todas ya mismo.»"
               ],
               "correctIndex": 0,
               "explanation": "¡Exacto! Entenderla, llevarla a lo tuyo y con tu tono.",
@@ -7525,7 +7519,7 @@
               "optionHints": [
                 null,
                 "Copiar no suena a ti, y además es de otra persona.",
-                "Ideas genéricas: no dices que es tu pan casero ni cuál es tu tono.",
+                "Ideas genéricas: no dices que son tus recetas ni cuál es tu tono.",
                 "Sin entenderla ni ver si encaja contigo; y 20 de golpe no suenan a ti."
               ],
               "id": "grok-m6-s2"
@@ -7539,11 +7533,11 @@
                 "messages": [
                   {
                     "role": "user",
-                    "text": "Explícame de qué va la tendencia «muéstrame tu mañana» y dime si encaja con mi pan casero. Si encaja, dame 3 ideas con tono cercano."
+                    "text": "Explícame de qué va la tendencia «muéstrame tu mañana» y dime si encaja conmigo: me levanto temprano a cuidar mis plantas. Si encaja, dame 3 ideas para el grupo de la familia, con tono cercano."
                   },
                   {
                     "role": "ai",
-                    "text": "La tendencia es mostrar tu mañana en un video corto. Encaja: tu pan sale temprano.\n1. Tu mañana en 10 segundos: masa, horno, pan listo.\n2. «Lo primero que huelo cada día»: el pan saliendo del horno.\n3. Tu primer cliente del día recogiendo su pedido."
+                    "text": "La tendencia es mostrar tu mañana en un video corto. Encaja: tus plantas son lo primero del día.\n1. Tu mañana en 10 segundos: café, regadera y la primera flor.\n2. «Lo primero que veo cada día»: tu jardín con el sol.\n3. La planta que más ha crecido, con su historia."
                   }
                 ]
               },
@@ -7552,7 +7546,7 @@
             {
               "type": "text",
               "title": "¿Encaja contigo?",
-              "content": "Tendencias de hoy. Para tu pan casero, ¿encajan o mejor las dejas pasar?",
+              "content": "Tendencias de hoy. Para compartir algo tuyo en el grupo de la familia, ¿encajan o mejor las dejas pasar?",
               "chip": "Práctica",
               "swipe": {
                 "question": "¿La usas?",
@@ -7563,8 +7557,8 @@
                   {
                     "text": "«Muéstrame tu mañana» en un video corto",
                     "side": "left",
-                    "ok": "Tu pan sale temprano: encaja.",
-                    "why": "Muestra tu trabajo."
+                    "ok": "Tu café y tus plantas de cada mañana: encaja.",
+                    "why": "Muestra algo tuyo."
                   },
                   {
                     "text": "Un chiste sobre una tragedia reciente",
@@ -7575,8 +7569,8 @@
                   {
                     "text": "«El antes y el después» de algo hecho a mano",
                     "side": "left",
-                    "ok": "La masa y el pan listo: encaja.",
-                    "why": "Muestra tu trabajo."
+                    "ok": "Un tejido o una receta, de principio a fin: encaja.",
+                    "why": "Muestra algo tuyo."
                   },
                   {
                     "text": "Una pelea entre dos personas famosas",
@@ -7585,10 +7579,10 @@
                     "why": "Y puede traerte problemas."
                   },
                   {
-                    "text": "«Lo que nadie te cuenta de tu oficio»",
+                    "text": "«Lo que aprendí con los años»",
                     "side": "left",
-                    "ok": "Puedes contar cómo es hacer pan.",
-                    "why": "Muestra tu trabajo."
+                    "ok": "Tienes mucho que contar.",
+                    "why": "Muestra algo tuyo."
                   }
                 ],
                 "mode": "botones",
@@ -7667,7 +7661,7 @@
             {
               "type": "builder",
               "title": "Arma tu prompt",
-              "instruction": "Tu situación: das clases de yoga y hoy es tendencia «lo que nadie te cuenta de tu trabajo».",
+              "instruction": "Tu situación: tejes desde joven y tus nietos te muestran la tendencia «lo que aprendí con los años».",
               "sentence": "___. ___. ___.",
               "groups": [
                 {
@@ -7681,9 +7675,9 @@
                 {
                   "label": "¿Encaja?",
                   "options": [
-                    "Dime si encaja con mis clases de yoga",
-                    "Úsala para cualquier negocio",
-                    "Hazla para vender lo que sea"
+                    "Dime si encaja con mis tejidos",
+                    "Úsala para cualquier cosa",
+                    "Hazla para que se haga viral"
                   ]
                 },
                 {
@@ -7697,18 +7691,18 @@
               ],
               "answers": [
                 "Explícame de qué va esta tendencia y si hay polémica",
-                "Dime si encaja con mis clases de yoga",
+                "Dime si encaja con mis tejidos",
                 "Dame 3 ideas con mi tono cercano"
               ],
               "explanation": "¡Así se usa una tendencia: entenderla, ver si encaja y hacerla tuya!",
-              "niaHint": "Recuerda: primero entender, luego ver si va con tus clases y por último tu tono.",
+              "niaHint": "Recuerda: primero entender, luego ver si va con tus tejidos y por último tu tono.",
               "id": "grok-m6-s8"
             },
             {
               "type": "challenge",
               "title": "Desafío final: tu tendencia",
               "chip": "Desafío",
-              "niaIntro": "El último desafío de la ruta. Piensa en tu emprendimiento o tus redes. Escribe el pedido para usar una tendencia con tu estilo.",
+              "niaIntro": "El último desafío de la ruta. Piensa en el grupo de la familia o en tus redes. Escribe el pedido para usar una tendencia con tu estilo.",
               "checks": [
                 {
                   "label": "La tendencia",
@@ -7722,8 +7716,8 @@
                 }
               ],
               "suggestion": [
-                "Te propongo: «Explícame de qué va la tendencia del “antes y después” y dime si encaja con mi taller de costura. Si encaja, dame 3 ideas con mi tono cercano.»",
-                "¡Ahora inténtalo tú con tu emprendimiento o tus redes!"
+                "Te propongo: «Explícame de qué va la tendencia del “antes y después” y dime si encaja con mi huerta en casa. Si encaja, dame 3 ideas con mi tono cercano para el grupo de la familia.»",
+                "¡Ahora inténtalo tú con algo tuyo!"
               ],
               "replies": {
                 "parts": [
@@ -7757,7 +7751,7 @@
               "answer": {
                 "tool": "Grok",
                 "label": "Así podría responderte Grok",
-                "text": "La tendencia es mostrar un cambio en dos fotos o un video corto. Encaja muy bien:\n1. Una prenda rota y la misma, arreglada.\n2. Una tela y la prenda terminada.\n3. Tu taller desordenado el lunes y listo el viernes."
+                "text": "La tendencia es mostrar un cambio en dos fotos o un video corto. Encaja muy bien:\n1. La semilla y la planta ya crecida.\n2. Tu huerta hace un mes y hoy.\n3. Los tomates recién cosechados y la salsa lista."
               },
               "id": "grok-m6-s9"
             },
