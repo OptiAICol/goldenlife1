@@ -1311,20 +1311,20 @@
             {
               "type": "quiz",
               "title": "Tu propuesta",
-              "question": "Quieres proponerle a tu equipo trabajar desde casa los viernes por la tarde. ¿Qué le escribes a Gamma?",
+              "question": "Quieres proponerles a tus vecinos una huerta en la terraza del edificio. ¿Qué le escribes a Gamma?",
               "options": [
-                "«Haz una presentación sobre el trabajo desde casa: datos, historia y ventajas.»",
-                "«Presentación para mi equipo: propongo trabajar desde casa los viernes por la tarde.»",
-                "«Propongo trabajar desde casa los viernes por la tarde, para que rindamos más.»",
-                "«Para mi equipo: viernes por la tarde desde casa, para que rindamos más.»"
+                "«Haz una presentación sobre las huertas: su historia, los tipos de plantas y consejos.»",
+                "«Mis vecinos casi no usan la terraza del edificio y está llena de polvo.»",
+                "«Una huerta en la terraza, con fotos bonitas de plantas y flores.»",
+                "«Para mis vecinos: una huerta en la terraza, para tener verduras frescas y conocernos.»"
               ],
               "correctIndex": 3,
               "explanation": "¡Exacto! Para quién, qué propones y qué ganan, en una frase.",
               "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
               "optionHints": [
-                "General: no es tu propuesta ni habla a tu equipo.",
-                "Falta qué ganan: es lo que convence.",
-                "Falta para quién: cambia el tono y lo que conviene contar.",
+                "General: no es tu propuesta ni les habla a tus vecinos.",
+                "Cuenta lo que pasa, pero no qué propones ni qué ganan.",
+                "Falta para quién es y qué ganan con ella.",
                 null
               ],
               "id": "gamma-m1-s2"
@@ -1683,7 +1683,7 @@
                 }
               ],
               "suggestion": [
-                "Te propongo: «Crea una presentación para mi equipo de trabajo. Propongo que los viernes por la tarde trabajemos desde casa, para que ganemos tiempo y lleguemos con más energía a la semana siguiente.»",
+                "Te propongo: «Crea una presentación para quienes viven en mi edificio. Propongo una huerta en la terraza, para que tengamos verduras frescas y nos conozcamos mejor.»",
                 "¡Ahora inténtalo tú con tu propia idea! Usa mi sugerencia como inspiración."
               ],
               "replies": {
@@ -1718,7 +1718,7 @@
               "answer": {
                 "tool": "Gamma",
                 "label": "Así podría responderte Gamma",
-                "text": "¡Entendido! Te propongo cinco tarjetas:\n1. Viernes desde casa: más energía para todo el equipo.\n2. Lo que pasa hoy los viernes por la tarde.\n3. La propuesta, paso a paso.\n4. Lo que gana el equipo.\n5. Probémoslo un mes.\n¿Lo creo así o quieres cambiar algo?"
+                "text": "¡Entendido! Te propongo cinco tarjetas:\n1. Una huerta en nuestra terraza.\n2. Lo que pasa hoy: la terraza está vacía.\n3. La propuesta, paso a paso.\n4. Lo que ganamos los vecinos.\n5. ¿Nos apuntamos?\n¿Lo creo así o quieres cambiar algo?"
               },
               "id": "gamma-m1-s11"
             },
@@ -2875,12 +2875,12 @@
             {
               "type": "quiz",
               "title": "La primera tarjeta",
-              "question": "Vas a proponer trabajar desde casa los viernes por la tarde. ¿Con qué tarjeta empiezas, después de la portada?",
+              "question": "Vas a proponer una huerta en la terraza de tu edificio. ¿Con qué tarjeta empiezas, después de la portada?",
               "options": [
-                "Lo que pasa hoy: los viernes por la tarde rendimos poco.",
-                "La historia del trabajo desde casa en todo el mundo, año a año.",
-                "Gracias por venir hoy a esta presentación, de verdad, a todo el equipo.",
-                "Todos los detalles de cómo funcionaría, hora por hora, día por día."
+                "Lo que pasa hoy: la terraza está vacía y casi no nos conocemos.",
+                "La historia de las huertas en el mundo, año a año.",
+                "Gracias por venir hoy a esta reunión, de verdad, a todos los vecinos.",
+                "Todos los detalles de cómo funcionaría, turno por turno, día por día."
               ],
               "correctIndex": 0,
               "explanation": "¡Exacto! Empiezas por lo que pasa hoy: quien te escucha tiene que reconocerse.",
@@ -3141,7 +3141,7 @@
                 }
               ],
               "suggestion": [
-                "Te propongo: «Esquema de cinco tarjetas. Primero, el problema: los viernes por la tarde rendimos poco. Después, la propuesta: trabajar desde casa ese día. Luego, cómo funcionaría. Después, lo que gana el equipo. Al final, el próximo paso: probarlo un mes.»",
+                "Te propongo: «Esquema de cinco tarjetas. Primero, el problema: la terraza del edificio está vacía. Después, la propuesta: una huerta de todos. Luego, cómo funcionaría. Después, lo que ganamos. Al final, el próximo paso: una reunión el sábado para elegir qué plantar.»",
                 "¡Ahora inténtalo tú con tu propia idea! Usa mi sugerencia como inspiración."
               ],
               "replies": {
@@ -3176,7 +3176,7 @@
               "answer": {
                 "tool": "Gamma",
                 "label": "Así podría responderte Gamma",
-                "text": "Este es tu esquema:\n1. Los viernes por la tarde rendimos poco.\n2. Propuesta: viernes desde casa.\n3. Cómo funcionaría.\n4. Lo que gana el equipo.\n5. Probémoslo un mes.\n¿Lo convierto en tarjetas o quieres cambiar el orden?"
+                "text": "Este es tu esquema:\n1. La terraza está vacía.\n2. Propuesta: una huerta de todos.\n3. Cómo funcionaría.\n4. Lo que ganamos.\n5. Reunión el sábado para elegir qué plantar.\n¿Lo convierto en tarjetas o quieres cambiar el orden?"
               },
               "id": "gamma-m2-s10"
             },
@@ -4515,7 +4515,7 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te quiere engañar?",
+              "title": "¿Qué falla?",
               "question": "Revisas las tarjetas de la huerta antes de compartirlas. Toca la que falla.",
               "options": [
                 "Portada: «Una huerta en nuestra terraza», con una foto de plantas.",
@@ -5679,7 +5679,7 @@
           "title": "Una idea, muchos formatos",
           "summary": "Elegir el formato adecuado para cada situación y adaptar tu idea a él: presentación, documento, página web o redes.",
           "outcome": "",
-          "intro": "No le cuentas lo mismo, ni de la misma manera, a quien está en una reunión que a quien ve tu publicación en el móvil. Hoy aprendes a **adaptar una idea al formato en que la van a recibir**.",
+          "intro": "No le cuentas lo mismo, ni de la misma manera, a quien está en una reunión que a quien ve tu publicación en el celular. Hoy aprendes a **adaptar una idea al formato en que la van a recibir**.",
           "keyPoints": [],
           "promptExample": "",
           "practice": {
@@ -5699,7 +5699,7 @@
             {
               "type": "text",
               "title": "Una idea, muchos formatos",
-              "content": "No le cuentas lo mismo, ni de la misma manera, a quien está en una reunión que a quien ve tu publicación en el móvil. Hoy aprendes a **adaptar una idea al formato en que la van a recibir**.\n\nCon Gamma puedes crear una **presentación**, un **documento**, una **página web** o una **publicación para redes** a partir de la misma idea. Cada formato tiene su manera de contar.",
+              "content": "No le cuentas lo mismo, ni de la misma manera, a quien está en una reunión que a quien ve tu publicación en el celular. Hoy aprendes a **adaptar una idea al formato en que la van a recibir**.\n\nCon Gamma puedes crear una **presentación**, un **documento**, una **página web** o una **publicación para redes** a partir de la misma idea. Cada formato tiene su manera de contar.",
               "level": "Dominar",
               "objective": "Elegir el formato adecuado para cada situación y adaptar tu idea a él: presentación, documento, página web o redes.",
               "nia": "La mejor idea, en el formato equivocado, no llega.",
@@ -7139,7 +7139,7 @@
             {
               "type": "text",
               "title": "Preséntala",
-              "content": "Has trabajado tu idea, su orden, su estilo y su formato. Hoy aprendes a **llevarla a las personas**: compartirla, presentarla con seguridad y prepararte para las preguntas.\n\nCon el botón **Share** de Gamma envías un **enlace**; también puedes **exportar** en PDF o PowerPoint y presentar en pantalla completa con **Present**.",
+              "content": "Has trabajado tu idea, su orden, su estilo y su formato. Hoy aprendes a **llevarla a las personas**: compartirla, presentarla con seguridad y prepararte para las preguntas.\n\nCon el botón **Compartir** de Gamma envías un **enlace**; también puedes **exportar** en PDF o PowerPoint y presentar en pantalla completa con **Presentar**.",
               "level": "Dominar",
               "objective": "Compartir y presentar tu idea, preparando el mensaje que la acompaña y las preguntas que te pueden hacer.",
               "nia": "Una buena presentación también se prepara para las preguntas.",
@@ -7270,7 +7270,7 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te quiere engañar?",
+              "title": "¿Qué falla?",
               "question": "Escribes el mensaje para el grupo del edificio, con el enlace. Toca la frase que falla.",
               "options": [
                 "Hola: les comparto una propuesta para la terraza.",
@@ -7330,7 +7330,7 @@
                     "why": "Te falta."
                   },
                   {
-                    "text": "Ensayaste en el modo Present",
+                    "text": "Ensayaste en el modo Presentar",
                     "side": "left",
                     "ok": "Bien.",
                     "why": "Listo."
@@ -7367,12 +7367,12 @@
                 "left": [
                   {
                     "text": "Estás en la reunión",
-                    "ok": "El modo Present.",
+                    "ok": "El modo Presentar.",
                     "why": "Pantalla completa."
                   },
                   {
                     "text": "Quieres enviarla después",
-                    "ok": "El enlace con Share.",
+                    "ok": "El enlace con Compartir.",
                     "why": "La abren a su ritmo."
                   },
                   {
@@ -7383,13 +7383,13 @@
                 ],
                 "right": [
                   {
-                    "text": "El enlace con Share"
+                    "text": "El enlace con Compartir"
                   },
                   {
                     "text": "Exportar en PDF"
                   },
                   {
-                    "text": "El modo Present"
+                    "text": "El modo Presentar"
                   }
                 ],
                 "pairs": [
@@ -7424,7 +7424,7 @@
             {
               "type": "builder",
               "title": "Arma tu mensaje",
-              "instruction": "Tu situación: mañana presentas tu propuesta a tu equipo y después enviarás el enlace.",
+              "instruction": "Tu situación: mañana presentas tu propuesta de la huerta en la reunión del edificio y después enviarás el enlace al grupo.",
               "sentence": "Prepárame ___. Para la reunión, ___. Después, ___.",
               "groups": [
                 {
@@ -7438,7 +7438,7 @@
                 {
                   "label": "Reunión",
                   "options": [
-                    "dime cómo usar el modo Present",
+                    "dime cómo usar el modo Presentar",
                     "lee tú las tarjetas",
                     "ponle más texto"
                   ]
@@ -7454,11 +7454,11 @@
               ],
               "answers": [
                 "las preguntas que me podrían hacer, con respuestas cortas",
-                "dime cómo usar el modo Present",
+                "dime cómo usar el modo Presentar",
                 "ayúdame con el mensaje que acompaña el enlace"
               ],
               "explanation": "¡Así se prepara una presentación!",
-              "niaHint": "Recuerda: las preguntas, el modo Present y el mensaje con el enlace.",
+              "niaHint": "Recuerda: las preguntas, el modo Presentar y el mensaje con el enlace.",
               "id": "gamma-m5-s10"
             },
             {
@@ -7494,7 +7494,7 @@
                 }
               ],
               "suggestion": [
-                "Te propongo: «Crea una presentación para mi equipo. Propongo trabajar desde casa los viernes por la tarde. Primero el problema, después la propuesta, cómo funcionaría y al final el próximo paso: probarlo un mes. Estilo sobrio en azules. La presentaré en la reunión del lunes y luego compartiré el enlace.»",
+                "Te propongo: «Crea una presentación para quienes viven en mi edificio. Propongo una huerta en la terraza. Primero el problema, después la propuesta, cómo funcionaría y al final el próximo paso: una reunión el sábado. Estilo natural en verdes. La presentaré en la reunión de vecinos y luego compartiré el enlace en el grupo.»",
                 "¡Ahora inténtalo tú con tu propia idea! Usa mi sugerencia como inspiración."
               ],
               "replies": {
@@ -7529,7 +7529,7 @@
               "answer": {
                 "tool": "Gamma",
                 "label": "Así podría responderte Gamma",
-                "text": "¡Lista! Creé cinco tarjetas en un estilo sobrio en azules: el problema, tu propuesta, cómo funcionaría, lo que gana el equipo y el próximo paso. Para el lunes, usa el modo Present; después, comparte el enlace con Share. ¿Te preparo también las preguntas que te podrían hacer?"
+                "text": "¡Lista! Creé cinco tarjetas en un estilo natural en verdes: el problema, tu propuesta, cómo funcionaría, lo que ganan los vecinos y el próximo paso. Para la reunión, usa el modo Presentar; después, comparte el enlace con Compartir. ¿Te preparo también las preguntas que te podrían hacer?"
               },
               "id": "gamma-m5-s11"
             },
@@ -7546,28 +7546,28 @@
                 "cards": [
                   {
                     "text": "Estás en la reunión",
-                    "left": "El modo Present",
-                    "right": "El enlace con Share",
+                    "left": "El modo Presentar",
+                    "right": "El enlace con Compartir",
                     "side": "left",
                     "leftEmoji": "🅰️",
                     "rightEmoji": "🅱️",
-                    "ok": "El modo Present.",
+                    "ok": "El modo Presentar.",
                     "why": "Pantalla completa."
                   },
                   {
                     "text": "Quieres enviarla después",
                     "left": "Exportar en PDF",
-                    "right": "El enlace con Share",
+                    "right": "El enlace con Compartir",
                     "side": "right",
                     "leftEmoji": "🅰️",
                     "rightEmoji": "🅱️",
-                    "ok": "El enlace con Share.",
+                    "ok": "El enlace con Compartir.",
                     "why": "La abren a su ritmo."
                   },
                   {
                     "text": "Alguien la quiere imprimir",
                     "left": "Exportar en PDF",
-                    "right": "El modo Present",
+                    "right": "El modo Presentar",
                     "side": "left",
                     "leftEmoji": "🅰️",
                     "rightEmoji": "🅱️",

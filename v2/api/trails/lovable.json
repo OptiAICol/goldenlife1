@@ -1445,7 +1445,7 @@
               "question": "Haces tortas por encargo y quieres tu primera página. ¿Qué le escribes a Lovable?",
               "options": [
                 "«Hazme una página bonita y moderna para mi negocio, con muchos colores alegres y llamativos.»",
-                "«Crea una página para mis tortas por encargo, con un botón para escribirme.»",
+                "«Quiero que más gente conozca mis tortas: ponlas en internet.»",
                 "«Crea una página para mis tortas por encargo, para fiestas familiares; que pidan cotización.»",
                 "«Crea una página para las familias que celebran cumpleaños y quieren algo especial en su fiesta.»"
               ],
@@ -1454,7 +1454,7 @@
               "niaHint": "¡Casi! Lee bien cada opción: a la que elegiste le falta algo.",
               "optionHints": [
                 "No dice qué ofreces, para quién ni qué debe hacer quien visita.",
-                "Falta para quién: no es lo mismo una boda que un cumpleaños infantil.",
+                "No dice para quién es ni qué debe hacer quien visita.",
                 null,
                 "Falta qué ofreces y qué debe hacer quien visita."
               ],
@@ -1713,7 +1713,7 @@
             {
               "type": "text",
               "title": "Tu página nace",
-              "content": "Esta es la primera versión de tu página: un nombre, una frase y un botón. **La primera versión es un punto de partida**, no el final. Toca **Móvil** arriba a la derecha: mucha gente verá tu página desde el teléfono.",
+              "content": "Esta es la primera versión de tu página: un nombre, una frase y un botón. **La primera versión es un punto de partida**, no el final. Revísala también en el celular: mucha gente verá tu página desde el teléfono.",
               "site": {
                 "tool": "Lovable",
                 "name": "{name}",
@@ -3009,14 +3009,14 @@
               "type": "text",
               "chip": "Míralo en Lovable",
               "title": "Planear antes de construir",
-              "content": "En modo **Planear**, Lovable te propone un plan y espera tu aprobación.",
+              "content": "En modo **Plan**, Lovable te propone un plan y espera tu aprobación.",
               "tap": {
                 "tool": "Lovable",
                 "frames": [
                   {
-                    "cap": "Toca **Planear**.",
+                    "cap": "Toca **Plan**.",
                     "hit": "chip:0",
-                    "toggle": "💬 Planear"
+                    "toggle": "💬 Plan"
                   },
                   {
                     "cap": "Pide el cambio grande.",
@@ -3029,13 +3029,13 @@
                     "user": "Quiero agregar una sección de precios. Propón un plan primero."
                   },
                   {
-                    "cap": "Lee el plan y toca **Aprobar** cuando estés de acuerdo.",
+                    "cap": "Lee el plan y apruébalo cuando estés de acuerdo.",
                     "hit": "msg",
-                    "ai": "**Plan:** 1) tres tarjetas de precios 2) un botón en cada una. **Aprobar plan**"
+                    "ai": "**Plan:** 1) tres tarjetas de precios 2) un botón en cada una."
                   }
                 ],
                 "chips": [
-                  "💬 Planear"
+                  "💬 Plan"
                 ]
               },
               "id": "lovable-m2-tap"
@@ -3088,7 +3088,7 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te quiere engañar?",
+              "title": "¿Qué sobra?",
               "question": "Le pediste un plan para lanzar tu página de tortas. Un punto sobra para lanzarla hoy. Tócalo.",
               "options": [
                 "1. Portada con tu frase y el botón «Pide tu cotización».",
@@ -4793,7 +4793,7 @@
                 "«La galería no me gusta, cámbiala por otra completamente diferente, por favor.»",
                 "«Mejora toda la página, que se vea más moderna y profesional que ahora, empezando por la galería.»",
                 "«En la galería, muestra las fotos más grandes, en dos columnas, y no cambies las fotos.»",
-                "«En la galería, muestra las fotos más grandes y en dos columnas, por favor.»"
+                "«Agrega más fotos a la galería, para que se vea más llena.»"
               ],
               "correctIndex": 2,
               "explanation": "¡Exacto! Dónde, qué cambio y qué no tocar.",
@@ -4802,7 +4802,7 @@
                 "No dice qué cambio quieres ni qué debe quedar igual.",
                 "Vago, y cambia mucho más que la galería.",
                 null,
-                "Falta decir qué no tocar: podría cambiar tus fotos."
+                "No resuelve lo que te molesta: las fotos se siguen viendo pequeñas."
               ],
               "id": "lovable-m3-s2"
             },
@@ -4956,7 +4956,7 @@
               "question": "Le pediste un cambio y Lovable te cuenta lo que hizo. Una cosa no la pediste. Tócala.",
               "options": [
                 "Cambié el fondo de la portada a un tono crema.",
-                "El nuevo fondo ya se ve también en el móvil.",
+                "El nuevo fondo ya se ve también en el celular.",
                 "Reescribí el título para que suene más moderno.",
                 "No toqué el menú ni las demás secciones."
               ],
@@ -5084,7 +5084,7 @@
             {
               "type": "text",
               "title": "Tu página con estilo",
-              "content": "Así se ve tu página con los colores que elegiste. Toca **Móvil** y **Ordenador** para compararla.",
+              "content": "Así se ve tu página con los colores que elegiste.",
               "site": {
                 "tool": "Lovable",
                 "name": "{name}",
@@ -6831,7 +6831,7 @@
                 "skills": [
                   "Escribir un título que muestra lo que gana quien visita.",
                   "Elegir un botón con una acción clara.",
-                  "Combinar herramientas en un mismo proyecto."
+                  "Escribir hablándole a quien visita."
                 ],
                 "message": "**Próxima misión:** harás que tu página funcione de verdad.",
                 "button": "Continuar mi ruta"
@@ -8180,13 +8180,13 @@
             },
             {
               "type": "quiz",
-              "title": "¿Te quiere engañar?",
+              "title": "¿Qué falla?",
               "question": "Probaste tu página como si fueras alguien que quiere reservar. Esto es lo que anotaste. Toca el problema que debes arreglar antes de publicar.",
               "options": [
                 "El botón «Reserva tu sesión» lleva al formulario.",
                 "El formulario pide nombre, fecha y teléfono o correo.",
                 "Al tocar «Pedir reserva» no aparece ningún mensaje: no sé si la reserva llegó.",
-                "En el móvil, la galería se ve en dos columnas."
+                "En el celular, la galería se ve en dos columnas."
               ],
               "correctIndex": 2,
               "explanation": "¡Bien visto! Sin un mensaje de confirmación, la persona no sabe si su reserva llegó: puede enviarla otra vez o irse con dudas.",
@@ -8215,7 +8215,7 @@
                     "why": "Funciona."
                   },
                   {
-                    "text": "En el móvil, una foto tapa el botón",
+                    "text": "En el celular, una foto tapa el botón",
                     "side": "right",
                     "ok": "No se puede tocar.",
                     "why": "Arréglalo."
@@ -9465,11 +9465,11 @@
                 "tool": "Lovable",
                 "frames": [
                   {
-                    "cap": "Toca **Publicar**, arriba a la derecha.",
+                    "cap": "Toca **Publish**, arriba a la derecha.",
                     "hit": "screen",
                     "screen": {
                       "emoji": "🚀",
-                      "title": "Publicar",
+                      "title": "Publish",
                       "text": "arriba a la derecha"
                     }
                   },
@@ -9723,7 +9723,7 @@
                   "label": "Qué revisa",
                   "options": [
                     "los colores que te gusten",
-                    "cómo se ve en el móvil y cada botón",
+                    "cómo se ve en el celular y cada botón",
                     "nada"
                   ]
                 },
@@ -9738,22 +9738,22 @@
               ],
               "answers": [
                 "recorre mi página como un cliente nuevo",
-                "cómo se ve en el móvil y cada botón",
+                "cómo se ve en el celular y cada botón",
                 "si el formulario muestra la confirmación"
               ],
               "explanation": "¡Así se revisa antes de publicar!",
-              "niaHint": "Recuerda: como un cliente, en el móvil, cada botón y el formulario.",
+              "niaHint": "Recuerda: como un cliente, en el celular, cada botón y el formulario.",
               "id": "lovable-m6-s8"
             },
             {
               "type": "challenge",
               "title": "Desafío final: la revisión antes de publicar",
               "chip": "Desafío",
-              "niaIntro": "El último desafío de la ruta. Antes de publicar tu página real, pídele a Lovable que la revise como un cliente: cómo se ve en el móvil, si cada botón lleva a donde dice y si el formulario funciona. Esta vez la revisión de Nia es más exigente.",
+              "niaIntro": "El último desafío de la ruta. Antes de publicar tu página real, pídele a Lovable que la revise como un cliente: cómo se ve en el celular, si cada botón lleva a donde dice y si el formulario funciona. Esta vez la revisión de Nia es más exigente.",
               "checks": [
                 {
-                  "label": "El móvil",
-                  "lower": "cómo se ve en el móvil",
+                  "label": "El celular",
+                  "lower": "cómo se ve en el celular",
                   "pattern": "\\b(movil|celular|telefono|pantalla pequena|tablet)\\b"
                 },
                 {
@@ -9768,7 +9768,7 @@
                 }
               ],
               "suggestion": [
-                "Te propongo: «Antes de publicar, recorre mi página como un cliente nuevo. Revisa cómo se ve en el móvil, toca cada botón y enlace del menú y envía el formulario de reserva para comprobar que aparece la confirmación. Dime qué falla y cómo lo arreglarías.»",
+                "Te propongo: «Antes de publicar, recorre mi página como un cliente nuevo. Revisa cómo se ve en el celular, toca cada botón y enlace del menú y envía el formulario de reserva para comprobar que aparece la confirmación. Dime qué falla y cómo lo arreglarías.»",
                 "¡Ahora inténtalo tú con tu propia página! Usa mi sugerencia como inspiración."
               ],
               "replies": {
@@ -9794,7 +9794,7 @@
                 ],
                 "team": [
                   "¡Vamos a construirlo en equipo!",
-                  "Ya diste el primer paso: tener una idea. Ahora vamos a ordenarla para que Lovable la entienda. Pídele que pruebe la página como un cliente: en el móvil, con cada botón y con el formulario.",
+                  "Ya diste el primer paso: tener una idea. Ahora vamos a ordenarla para que Lovable la entienda. Pídele que pruebe la página como un cliente: en el celular, con cada botón y con el formulario.",
                   "Responde esas preguntas en tu mensaje y lo armamos juntos."
                 ]
               },
@@ -9803,7 +9803,7 @@
               "answer": {
                 "tool": "Lovable",
                 "label": "Así podría responderte Lovable",
-                "text": "Revisé tu página como un cliente nuevo:\n• Móvil: se lee bien, pero el botón de la portada queda muy abajo. Propongo subirlo.\n• Botones y menú: todos llevan a su sección.\n• Formulario: se envía y muestra la confirmación.\n¿Quieres que suba el botón antes de publicar?"
+                "text": "Revisé tu página como un cliente nuevo:\n• Celular: se lee bien, pero el botón de la portada queda muy abajo. Propongo subirlo.\n• Botones y menú: todos llevan a su sección.\n• Formulario: se envía y muestra la confirmación.\n¿Quieres que suba el botón antes de publicar?"
               },
               "id": "lovable-m6-s9"
             },

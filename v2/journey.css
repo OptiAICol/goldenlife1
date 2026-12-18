@@ -2044,3 +2044,11 @@ html[data-theme=light] .journey .ing-card-back b { color:var(--gold-ink); }
 /* INGENIA V2 (2026-12-18): el texto de cada opción va en un solo bloque, así un adjunto («[texto]», «[lista]») queda dentro de la frase y no la parte en columnas. */
 .journey-quiz-option .journey-quiz-text { flex: 1; min-width: 0; }
 .journey-quiz-option .journey-quiz-text .ing-attach { white-space: nowrap; margin: 0 2px; }
+/* INGENIA V2 (2026-12-18): las tarjetas de Gamma tienen su propio fondo: su texto usa siempre el color
+   de la tarjeta (en modo oscuro salía gris claro sobre fondo claro), y entran completas en el celular. */
+.journey .ing-deck-card :is(p, li, span, em, h4, b) { color: var(--pi) !important; opacity: 1; }
+.journey .ing-deck-card small { color: var(--pa) !important; }
+.ing-decks { grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); }
+.ing-deck-cards.format-slides { grid-template-columns: repeat(auto-fill, minmax(min(280px, 100%), 1fr)); }
+.ing-deck, .ing-deck-view, .ing-deck-cards, .ing-deck-card { min-width: 0; max-width: 100%; }
+.ing-deck-card { overflow-wrap: anywhere; }
